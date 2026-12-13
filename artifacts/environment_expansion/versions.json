@@ -1,0 +1,8 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "scipy": "1.18.0",
+  "matplotlib": "3.11.2",
+  "ground_resolution_m": 0.125,
+  "air_resolution_m": 0.125
+}

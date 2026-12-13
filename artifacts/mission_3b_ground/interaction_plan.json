@@ -1,0 +1,87 @@
+{
+  "panel": [
+    "maze_bottleneck_dead_end_optimization",
+    "corridor_above_optimization"
+  ],
+  "assignments": [
+    [
+      "heading_uniform_radius",
+      "fixed",
+      {
+        "n": 40,
+        "radius": 0.8
+      }
+    ],
+    [
+      "heading_uniform_radius",
+      "fixed",
+      {
+        "n": 40,
+        "radius": 1.0
+      }
+    ],
+    [
+      "heading_uniform_radius",
+      "fixed",
+      {
+        "n": 64,
+        "radius": 0.8
+      }
+    ],
+    [
+      "heading_uniform_radius",
+      "fixed",
+      {
+        "n": 64,
+        "radius": 1.0
+      }
+    ],
+    [
+      "heading_halton_backfill",
+      "adaptive",
+      {
+        "spacing": 0.5,
+        "degree": 8,
+        "cap": 1.25,
+        "k": 4,
+        "budget": 4
+      }
+    ],
+    [
+      "heading_halton_backfill",
+      "adaptive",
+      {
+        "spacing": 0.5,
+        "degree": 8,
+        "cap": 1.25,
+        "k": 4,
+        "budget": 8
+      }
+    ],
+    [
+      "heading_halton_backfill",
+      "adaptive",
+      {
+        "spacing": 0.625,
+        "degree": 8,
+        "cap": 1.25,
+        "k": 4,
+        "budget": 4
+      }
+    ],
+    [
+      "heading_halton_backfill",
+      "adaptive",
+      {
+        "spacing": 0.625,
+        "degree": 8,
+        "cap": 1.25,
+        "k": 4,
+        "budget": 8
+      }
+    ]
+  ],
+  "seeds": [
+    31
+  ]
+}

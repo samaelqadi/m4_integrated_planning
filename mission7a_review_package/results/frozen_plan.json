@@ -1,0 +1,168 @@
+{
+  "split": "held_out",
+  "static_seeds": [
+    73,
+    101
+  ],
+  "replay_seed": 73,
+  "combinations": {
+    "A": [
+      "h4",
+      "local_lattice"
+    ],
+    "B": [
+      "h4",
+      "halton_radius"
+    ],
+    "C": [
+      "h4",
+      "halton_backfill"
+    ],
+    "D": [
+      "heading_halton_radius",
+      "local_lattice"
+    ],
+    "E": [
+      "heading_halton_radius",
+      "halton_radius"
+    ],
+    "F": [
+      "heading_halton_radius",
+      "halton_backfill"
+    ],
+    "G": [
+      "heading_halton_backfill",
+      "local_lattice"
+    ],
+    "H": [
+      "heading_halton_backfill",
+      "halton_radius"
+    ],
+    "I": [
+      "heading_halton_backfill",
+      "halton_backfill"
+    ],
+    "J": [
+      "heading_uniform_radius",
+      "uniform_radius"
+    ]
+  },
+  "frozen_ground": {
+    "h4": {
+      "stride": 1
+    },
+    "heading_halton_radius": {
+      "spacing": 0.35,
+      "degree": 12,
+      "cap": 1.3
+    },
+    "heading_halton_backfill": {
+      "spacing": 0.35,
+      "degree": 12,
+      "cap": 1.3,
+      "k": 9,
+      "budget": 18
+    },
+    "heading_uniform_radius": {
+      "spacing": 0.35,
+      "degree": 16,
+      "cap": 1.3
+    }
+  },
+  "frozen_flight": {
+    "local_lattice": {
+      "max_spacing": 0.5,
+      "span_factor": 1.25,
+      "ratio": 1.75
+    },
+    "halton_radius": {
+      "spacing": 0.65,
+      "degree": 8,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape"
+    },
+    "halton_backfill": {
+      "spacing": 0.65,
+      "degree": 8,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 6,
+      "budget": 12
+    },
+    "uniform_radius": {
+      "spacing": 0.5,
+      "degree": 8,
+      "cap": 1.35,
+      "attempt_cap": 640,
+      "model": "shape"
+    }
+  },
+  "transitions": {
+    "tile_m": 0.55,
+    "height_m": 0.625,
+    "attachment_m": 0.75,
+    "checks": 4
+  },
+  "frozen_input_sha256": {
+    "artifacts/mission_3b_ground/selected.json": "a153df2506a3f6ab246c37b7f7b303d04b5b1f04522d42530ea236069d25d618",
+    "artifacts/mission_5_flight/selected.json": "93ee9ca595247c31a8358b900e4b6d0998d053e479960c47f60d561dfdfb8ee9",
+    "artifacts/mission_6/selected.json": "fd8c0d7c18a2d380774b601b830ba8e9cd67dbcde5065bd6f54a37b9bc74c52a"
+  },
+  "mm_prm": {
+    "doi": "10.1038/s41467-023-39018-y",
+    "equations": [
+      14,
+      15,
+      16
+    ],
+    "implementation": "Independent seeded uniform samplers in XY on observed support and XYZ in observed free air; capped same-mode Euclidean radius; shared explicitly verified vertical cross-mode transitions",
+    "evidence": "Approved adaptive Uniform Radius profiles from Missions 3B and 5; frozen before held-out data"
+  },
+  "all_applicable_fixtures": 39,
+  "expected_modes": {
+    "ground": 30,
+    "flight": 6,
+    "combined": 3
+  },
+  "replay_base": "flight_assisted_held_out",
+  "replay_steps": [
+    "ground_and_air_censored",
+    "reveal",
+    "shelf_and_elevation",
+    "remove_shelf",
+    "restore_surface",
+    "noop"
+  ],
+  "cold_and_peak_candidates": [
+    "A",
+    "E",
+    "I",
+    "J"
+  ],
+  "cold_and_peak_fixture": "flight_assisted_held_out",
+  "cold_and_peak_seed": 73,
+  "planned": {
+    "preflight_actual": 26,
+    "A_static": 261,
+    "A_updates": 54,
+    "A_extra_references": 39,
+    "A_cold_peak_conservative_suboperations": 18,
+    "B_static": 90,
+    "B_updates": 6,
+    "B_extra_references": 7,
+    "B_cold_peak_conservative_suboperations": 6
+  },
+  "part_B_hard_ceiling": 180,
+  "all_parts_hard_ceiling": 900,
+  "timing_scope": "Separate ledger entries for native construction, assembly/publication, incremental update and standalone cold/peak jobs, including failures and reconstruction",
+  "paired_quality": "Common fixture, query and seed; collapse two deterministic sides to one effective matched observation when applicable",
+  "route_objectives": [
+    "distance_first",
+    "rotation_first",
+    "ground_first"
+  ],
+  "selection": "Report Pareto evidence only; owner and external reviewer select",
+  "stop_on": "Persist independent safety disagreements, invalid reference equivalence, or exceeded budget before continuing"
+}

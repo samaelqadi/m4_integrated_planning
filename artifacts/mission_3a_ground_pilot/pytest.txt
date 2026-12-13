@@ -1,0 +1,3 @@
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MPLBACKEND=Agg PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -m pytest -q -p no:cacheprovider test/test_mission3a.py test/test_heading_lattice.py test/test_mission2a_heading_audit.py test/test_heading_prm.py test/test_prm_calibration.py -k "not study"
+....................................................................     [100%]
+68 passed, 1 deselected in 9.05s

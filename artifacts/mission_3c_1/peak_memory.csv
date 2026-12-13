@@ -1,0 +1,17 @@
+algorithm,strategy,role,environment,profile,passed,peak_bytes,retained_graph_bytes,memory_profile_s
+h4,adaptive,alternative,corridor_above_development,"{'stride': 3, 'span_factor': 1.0}",True,585448,471008,2.8851018950000054
+h8,adaptive,alternative,corridor_above_development,"{'stride': 3, 'span_factor': 1.0}",True,884944,919584,6.120841198000008
+heading_uniform_knn,fixed,recommended,corridor_above_development,"{'n': 96, 'radius': 1.0, 'k': 9}",True,824532,740704,5.735846620000004
+heading_uniform_knn,adaptive,recommended,corridor_above_development,"{'spacing': 0.4, 'degree': 12, 'cap': 1.3, 'k': 8}",True,123192,109408,1.4685973769999947
+heading_halton_radius,fixed,recommended,corridor_above_development,"{'n': 104, 'radius': 1.075}",True,2104800,2000864,24.963303592999992
+heading_halton_radius,adaptive,recommended,corridor_above_development,"{'spacing': 0.35, 'degree': 12, 'cap': 1.3}",True,227732,213648,2.901688476000004
+heading_halton_backfill,fixed,recommended,corridor_above_development,"{'n': 104, 'radius': 1.075, 'k': 9, 'budget': 18}",True,835572,753776,6.036745764000017
+heading_halton_backfill,adaptive,recommended,corridor_above_development,"{'spacing': 0.35, 'degree': 12, 'cap': 1.3, 'k': 9, 'budget': 18}",True,217784,202256,2.759849854999999
+h4,fixed,alternative,corridor_above_development,{'stride': 2},True,137696,114328,0.8240382580000016
+h8,fixed,alternative,corridor_above_development,{'stride': 2},True,214792,219912,1.6897780660000024
+heading_uniform_knn,fixed,alternative,corridor_above_development,"{'n': 88, 'radius': 0.925, 'k': 7}",True,700260,595456,4.719720209000002
+heading_uniform_knn,adaptive,alternative,corridor_above_development,"{'spacing': 0.375, 'degree': 12, 'cap': 1.25, 'k': 8}",True,165712,146208,1.8727865160000192
+heading_halton_radius,fixed,alternative,corridor_above_development,"{'n': 40, 'radius': 1.25}",True,1422644,1375688,18.406408132999985
+heading_halton_radius,adaptive,alternative,corridor_above_development,"{'spacing': 0.425, 'degree': 10, 'cap': 1.175}",True,102696,89216,1.0520760650000227
+heading_halton_backfill,fixed,alternative,corridor_above_development,"{'n': 64, 'radius': 0.8, 'k': 6, 'budget': 6}",True,580860,494752,3.8968609339999887
+heading_halton_backfill,adaptive,alternative,corridor_above_development,"{'spacing': 0.425, 'degree': 10, 'cap': 1.175, 'k': 7, 'budget': 14}",True,103072,89216,1.2117096250000259

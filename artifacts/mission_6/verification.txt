@@ -1,0 +1,6 @@
+Matched 45 source hashes and 2 frozen profile hashes.
+Verified 186 unique static records and 24 replay pairs against 234 unique attempted operations.
+All independent finding lists are empty. Replay rows certify graph, calibration and ID checks.
+Confirmed non-held-out scope, four verified alternatives to blocked direct sweeps, and four peak probes.
+Verified the progressive CSV correction changes 30 spacing entries only.
+Consolidated pytest exit status zero, 268 passed.

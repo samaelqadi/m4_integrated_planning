@@ -1,0 +1,2103 @@
+[
+  {
+    "method": "halton_backfill",
+    "strategy": "adaptive",
+    "profile_id": "2394e9eebaccb7edcb64485dca42b0ead4481edd3d8dcdcfe69bc46a1fb4b031",
+    "profile": {
+      "spacing": 0.65,
+      "degree": 8,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 6,
+      "budget": 12
+    },
+    "records": 14,
+    "safe": true,
+    "reached": 8,
+    "feasible": 8,
+    "reach_cases": [
+      "ceiling_height_optimization/43",
+      "ceiling_height_optimization/59",
+      "open_air_optimization/43",
+      "open_air_optimization/59",
+      "restricted_air_optimization/43",
+      "restricted_air_optimization/59",
+      "vertical_detour_optimization/43",
+      "vertical_detour_optimization/59"
+    ],
+    "route": {
+      "open_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.823883332177783,
+        "ascent_m": 0.8100000000000005,
+        "descent_m": 0.8100000000000005,
+        "actions": 8
+      },
+      "open_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.708726063043721,
+        "ascent_m": 0.54,
+        "descent_m": 0.54,
+        "actions": 7
+      },
+      "ceiling_height_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.430367706972835,
+        "ascent_m": 0.7109117838097261,
+        "descent_m": 0.7109117838097261,
+        "actions": 6
+      },
+      "ceiling_height_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.0430868168328695,
+        "ascent_m": 0.5796556079124503,
+        "descent_m": 0.5796556079124502,
+        "actions": 5
+      },
+      "restricted_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.944840024752332,
+        "ascent_m": 0.9960000000000004,
+        "descent_m": 0.9960000000000004,
+        "actions": 7
+      },
+      "restricted_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 5.53762770494391,
+        "ascent_m": 1.1760000000000002,
+        "descent_m": 1.1760000000000002,
+        "actions": 8
+      },
+      "vertical_detour_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.907582019414291,
+        "ascent_m": 0.5918235676194513,
+        "descent_m": 0.5918235676194513,
+        "actions": 7
+      },
+      "vertical_detour_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.764600934203074,
+        "ascent_m": 0.7013112158249002,
+        "descent_m": 0.7013112158249002,
+        "actions": 7
+      }
+    },
+    "resources": {
+      "open_air_optimization/43": {
+        "cpu_s": 0.018920753999999818,
+        "bytes": 383296,
+        "checks": 612
+      },
+      "open_air_optimization/59": {
+        "cpu_s": 0.02784726500000012,
+        "bytes": 380324,
+        "checks": 609
+      },
+      "ceiling_height_optimization/43": {
+        "cpu_s": 0.04299411100000028,
+        "bytes": 95816,
+        "checks": 150
+      },
+      "ceiling_height_optimization/59": {
+        "cpu_s": 0.009448932000000188,
+        "bytes": 94896,
+        "checks": 152
+      },
+      "restricted_air_optimization/43": {
+        "cpu_s": 0.0529624980000003,
+        "bytes": 191812,
+        "checks": 321
+      },
+      "restricted_air_optimization/59": {
+        "cpu_s": 0.050657810999999775,
+        "bytes": 190680,
+        "checks": 330
+      },
+      "vertical_detour_optimization/43": {
+        "cpu_s": 0.020340530999999995,
+        "bytes": 243408,
+        "checks": 388
+      },
+      "vertical_detour_optimization/59": {
+        "cpu_s": 0.016565718999999923,
+        "bytes": 248428,
+        "checks": 389
+      },
+      "low_ceiling_optimization/43": {
+        "cpu_s": 0.00019484899999999694,
+        "bytes": 408,
+        "checks": 0
+      },
+      "low_ceiling_optimization/59": {
+        "cpu_s": 9.173499999998169e-05,
+        "bytes": 408,
+        "checks": 0
+      },
+      "air_partition_development/43": {
+        "cpu_s": 0.030796331999999982,
+        "bytes": 141744,
+        "checks": 244
+      },
+      "air_partition_development/59": {
+        "cpu_s": 0.011440130999999631,
+        "bytes": 138768,
+        "checks": 224
+      },
+      "unknown_air_development/43": {
+        "cpu_s": 0.027725311000000197,
+        "bytes": 134620,
+        "checks": 218
+      },
+      "unknown_air_development/59": {
+        "cpu_s": 0.02714452500000064,
+        "bytes": 130824,
+        "checks": 206
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.023742528000000318,
+    "median_bytes": 140256.0,
+    "median_checks": 234.0
+  },
+  {
+    "method": "halton_backfill",
+    "strategy": "fixed",
+    "profile_id": "39c7ca80acdda6fd349018bd91f0f2a637516e51b8c65dce93b2b2eac91129d2",
+    "profile": {
+      "n": 128,
+      "radius": 0.9500000000000001,
+      "attempt_cap": 640,
+      "k": 12,
+      "budget": 36
+    },
+    "records": 14,
+    "safe": true,
+    "reached": 8,
+    "feasible": 8,
+    "reach_cases": [
+      "ceiling_height_optimization/43",
+      "ceiling_height_optimization/59",
+      "open_air_optimization/43",
+      "open_air_optimization/59",
+      "restricted_air_optimization/43",
+      "restricted_air_optimization/59",
+      "vertical_detour_optimization/43",
+      "vertical_detour_optimization/59"
+    ],
+    "route": {
+      "open_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.492834129713917,
+        "ascent_m": 0.5322646485708229,
+        "descent_m": 0.5322646485708229,
+        "actions": 6
+      },
+      "open_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.356142146847277,
+        "ascent_m": 0.4320000000000001,
+        "descent_m": 0.4320000000000001,
+        "actions": 6
+      },
+      "ceiling_height_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.039199696930177,
+        "ascent_m": 0.41520000000000024,
+        "descent_m": 0.41520000000000024,
+        "actions": 7
+      },
+      "ceiling_height_optimization/59": {
+        "reachable": true,
+        "distance_m": 3.9695302302160167,
+        "ascent_m": 0.14645560791245005,
+        "descent_m": 0.14645560791245005,
+        "actions": 7
+      },
+      "restricted_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.061346265565577,
+        "ascent_m": 0.5328000000000002,
+        "descent_m": 0.5328000000000002,
+        "actions": 6
+      },
+      "restricted_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.049371925122354,
+        "ascent_m": 0.6286887841750999,
+        "descent_m": 0.6286887841750999,
+        "actions": 6
+      },
+      "vertical_detour_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.261021401148951,
+        "ascent_m": 0.5750235676194515,
+        "descent_m": 0.5750235676194515,
+        "actions": 7
+      },
+      "vertical_detour_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.446044599420166,
+        "ascent_m": 0.7013112158249002,
+        "descent_m": 0.7013112158249002,
+        "actions": 6
+      }
+    },
+    "resources": {
+      "open_air_optimization/43": {
+        "cpu_s": 0.03355087999999995,
+        "bytes": 614800,
+        "checks": 1160
+      },
+      "open_air_optimization/59": {
+        "cpu_s": 0.03155011899999982,
+        "bytes": 615304,
+        "checks": 1160
+      },
+      "ceiling_height_optimization/43": {
+        "cpu_s": 0.03826084200000013,
+        "bytes": 763536,
+        "checks": 1490
+      },
+      "ceiling_height_optimization/59": {
+        "cpu_s": 0.044654315000000055,
+        "bytes": 766200,
+        "checks": 1502
+      },
+      "restricted_air_optimization/43": {
+        "cpu_s": 0.161329018,
+        "bytes": 666220,
+        "checks": 1384
+      },
+      "restricted_air_optimization/59": {
+        "cpu_s": 0.20458736100000063,
+        "bytes": 671448,
+        "checks": 1394
+      },
+      "vertical_detour_optimization/43": {
+        "cpu_s": 0.06297030599999998,
+        "bytes": 732324,
+        "checks": 1400
+      },
+      "vertical_detour_optimization/59": {
+        "cpu_s": 0.09251072100000002,
+        "bytes": 741964,
+        "checks": 1415
+      },
+      "low_ceiling_optimization/43": {
+        "cpu_s": 0.006215617000000007,
+        "bytes": 424,
+        "checks": 0
+      },
+      "low_ceiling_optimization/59": {
+        "cpu_s": 0.0052649199999999785,
+        "bytes": 416,
+        "checks": 0
+      },
+      "air_partition_development/43": {
+        "cpu_s": 0.11942079499999991,
+        "bytes": 787424,
+        "checks": 1545
+      },
+      "air_partition_development/59": {
+        "cpu_s": 0.13162190699999998,
+        "bytes": 772748,
+        "checks": 1520
+      },
+      "unknown_air_development/43": {
+        "cpu_s": 0.14380834499999917,
+        "bytes": 790892,
+        "checks": 1529
+      },
+      "unknown_air_development/59": {
+        "cpu_s": 0.13457054700000004,
+        "bytes": 781564,
+        "checks": 1519
+      }
+    },
+    "shortfalls": 2,
+    "median_cpu_s": 0.0777405135,
+    "median_bytes": 737144.0,
+    "median_checks": 1407.5
+  },
+  {
+    "method": "halton_knn",
+    "strategy": "adaptive",
+    "profile_id": "c22f1cfc9f9ca986ee88103336b518fb74245efaf139614df837cac689531815",
+    "profile": {
+      "spacing": 0.65,
+      "degree": 10,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 8
+    },
+    "records": 14,
+    "safe": true,
+    "reached": 8,
+    "feasible": 8,
+    "reach_cases": [
+      "ceiling_height_optimization/43",
+      "ceiling_height_optimization/59",
+      "open_air_optimization/43",
+      "open_air_optimization/59",
+      "restricted_air_optimization/43",
+      "restricted_air_optimization/59",
+      "vertical_detour_optimization/43",
+      "vertical_detour_optimization/59"
+    ],
+    "route": {
+      "open_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.492834129713917,
+        "ascent_m": 0.5322646485708229,
+        "descent_m": 0.5322646485708229,
+        "actions": 6
+      },
+      "open_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.356142146847277,
+        "ascent_m": 0.4320000000000001,
+        "descent_m": 0.4320000000000001,
+        "actions": 6
+      },
+      "ceiling_height_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.043419240443668,
+        "ascent_m": 0.3420000000000002,
+        "descent_m": 0.3420000000000002,
+        "actions": 5
+      },
+      "ceiling_height_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.0430868168328695,
+        "ascent_m": 0.5796556079124503,
+        "descent_m": 0.5796556079124502,
+        "actions": 5
+      },
+      "restricted_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.944840024752332,
+        "ascent_m": 0.9960000000000004,
+        "descent_m": 0.9960000000000004,
+        "actions": 7
+      },
+      "restricted_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 5.53762770494391,
+        "ascent_m": 1.1760000000000002,
+        "descent_m": 1.1760000000000002,
+        "actions": 8
+      },
+      "vertical_detour_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.6528345903414285,
+        "ascent_m": 0.4478235676194513,
+        "descent_m": 0.4478235676194513,
+        "actions": 6
+      },
+      "vertical_detour_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.531284192415112,
+        "ascent_m": 0.6773112158249002,
+        "descent_m": 0.6773112158249002,
+        "actions": 6
+      }
+    },
+    "resources": {
+      "open_air_optimization/43": {
+        "cpu_s": 0.024085886999999584,
+        "bytes": 489392,
+        "checks": 830
+      },
+      "open_air_optimization/59": {
+        "cpu_s": 0.022690727000000077,
+        "bytes": 484156,
+        "checks": 823
+      },
+      "ceiling_height_optimization/43": {
+        "cpu_s": 0.005769890999999916,
+        "bytes": 108676,
+        "checks": 175
+      },
+      "ceiling_height_optimization/59": {
+        "cpu_s": 0.0057433300000000465,
+        "bytes": 109284,
+        "checks": 177
+      },
+      "restricted_air_optimization/43": {
+        "cpu_s": 0.07347624600000024,
+        "bytes": 232552,
+        "checks": 415
+      },
+      "restricted_air_optimization/59": {
+        "cpu_s": 0.05926077699999954,
+        "bytes": 224236,
+        "checks": 414
+      },
+      "vertical_detour_optimization/43": {
+        "cpu_s": 0.025644098999999976,
+        "bytes": 294020,
+        "checks": 510
+      },
+      "vertical_detour_optimization/59": {
+        "cpu_s": 0.026259440000000023,
+        "bytes": 295144,
+        "checks": 516
+      },
+      "low_ceiling_optimization/43": {
+        "cpu_s": 0.000109389999999987,
+        "bytes": 440,
+        "checks": 0
+      },
+      "low_ceiling_optimization/59": {
+        "cpu_s": 0.0001006319999999894,
+        "bytes": 432,
+        "checks": 0
+      },
+      "air_partition_development/43": {
+        "cpu_s": 0.03226321699999968,
+        "bytes": 165888,
+        "checks": 308
+      },
+      "air_partition_development/59": {
+        "cpu_s": 0.01754857799999998,
+        "bytes": 171828,
+        "checks": 307
+      },
+      "unknown_air_development/43": {
+        "cpu_s": 0.03574191500000001,
+        "bytes": 161712,
+        "checks": 294
+      },
+      "unknown_air_development/59": {
+        "cpu_s": 0.04003296000000045,
+        "bytes": 162120,
+        "checks": 290
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.02486499299999978,
+    "median_bytes": 168858.0,
+    "median_checks": 307.5
+  },
+  {
+    "method": "halton_knn",
+    "strategy": "fixed",
+    "profile_id": "8cd9a69212f2803728d5befe80770bf74a94c016b672499950bbb9fd9d8c61e8",
+    "profile": {
+      "n": 128,
+      "radius": 0.9500000000000001,
+      "attempt_cap": 640,
+      "k": 12
+    },
+    "records": 14,
+    "safe": true,
+    "reached": 8,
+    "feasible": 8,
+    "reach_cases": [
+      "ceiling_height_optimization/43",
+      "ceiling_height_optimization/59",
+      "open_air_optimization/43",
+      "open_air_optimization/59",
+      "restricted_air_optimization/43",
+      "restricted_air_optimization/59",
+      "vertical_detour_optimization/43",
+      "vertical_detour_optimization/59"
+    ],
+    "route": {
+      "open_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.492834129713917,
+        "ascent_m": 0.5322646485708229,
+        "descent_m": 0.5322646485708229,
+        "actions": 6
+      },
+      "open_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.356142146847277,
+        "ascent_m": 0.4320000000000001,
+        "descent_m": 0.4320000000000001,
+        "actions": 6
+      },
+      "ceiling_height_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.039199696930177,
+        "ascent_m": 0.41520000000000024,
+        "descent_m": 0.41520000000000024,
+        "actions": 7
+      },
+      "ceiling_height_optimization/59": {
+        "reachable": true,
+        "distance_m": 3.9695302302160167,
+        "ascent_m": 0.14645560791245005,
+        "descent_m": 0.14645560791245005,
+        "actions": 7
+      },
+      "restricted_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.061346265565577,
+        "ascent_m": 0.5328000000000002,
+        "descent_m": 0.5328000000000002,
+        "actions": 6
+      },
+      "restricted_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.049371925122354,
+        "ascent_m": 0.6286887841750999,
+        "descent_m": 0.6286887841750999,
+        "actions": 6
+      },
+      "vertical_detour_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.261021401148951,
+        "ascent_m": 0.5750235676194515,
+        "descent_m": 0.5750235676194515,
+        "actions": 7
+      },
+      "vertical_detour_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.446044599420166,
+        "ascent_m": 0.7013112158249002,
+        "descent_m": 0.7013112158249002,
+        "actions": 6
+      }
+    },
+    "resources": {
+      "open_air_optimization/43": {
+        "cpu_s": 0.031065170999999836,
+        "bytes": 614832,
+        "checks": 1160
+      },
+      "open_air_optimization/59": {
+        "cpu_s": 0.03067797799999994,
+        "bytes": 615336,
+        "checks": 1160
+      },
+      "ceiling_height_optimization/43": {
+        "cpu_s": 0.03697328199999994,
+        "bytes": 763568,
+        "checks": 1490
+      },
+      "ceiling_height_optimization/59": {
+        "cpu_s": 0.036496289000000015,
+        "bytes": 766232,
+        "checks": 1502
+      },
+      "restricted_air_optimization/43": {
+        "cpu_s": 0.1567842939999995,
+        "bytes": 662556,
+        "checks": 1366
+      },
+      "restricted_air_optimization/59": {
+        "cpu_s": 0.17555048000000006,
+        "bytes": 662856,
+        "checks": 1355
+      },
+      "vertical_detour_optimization/43": {
+        "cpu_s": 0.06178177000000007,
+        "bytes": 731124,
+        "checks": 1394
+      },
+      "vertical_detour_optimization/59": {
+        "cpu_s": 0.056938904999999984,
+        "bytes": 741996,
+        "checks": 1415
+      },
+      "low_ceiling_optimization/43": {
+        "cpu_s": 0.005674074000000001,
+        "bytes": 456,
+        "checks": 0
+      },
+      "low_ceiling_optimization/59": {
+        "cpu_s": 0.005312849000000008,
+        "bytes": 448,
+        "checks": 0
+      },
+      "air_partition_development/43": {
+        "cpu_s": 0.14661855800000012,
+        "bytes": 783760,
+        "checks": 1532
+      },
+      "air_partition_development/59": {
+        "cpu_s": 0.12311003499999984,
+        "bytes": 767852,
+        "checks": 1500
+      },
+      "unknown_air_development/43": {
+        "cpu_s": 0.13974209299999973,
+        "bytes": 790892,
+        "checks": 1529
+      },
+      "unknown_air_development/59": {
+        "cpu_s": 0.13648487200000048,
+        "bytes": 781564,
+        "checks": 1519
+      }
+    },
+    "shortfalls": 2,
+    "median_cpu_s": 0.05936033750000003,
+    "median_bytes": 736560.0,
+    "median_checks": 1404.5
+  },
+  {
+    "method": "halton_radius",
+    "strategy": "adaptive",
+    "profile_id": "2bccf24df0ea3d889afbd6e3a3e08feb2d077a2f132a20216edc5497255fcc99",
+    "profile": {
+      "spacing": 0.65,
+      "degree": 8,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape"
+    },
+    "records": 14,
+    "safe": true,
+    "reached": 8,
+    "feasible": 8,
+    "reach_cases": [
+      "ceiling_height_optimization/43",
+      "ceiling_height_optimization/59",
+      "open_air_optimization/43",
+      "open_air_optimization/59",
+      "restricted_air_optimization/43",
+      "restricted_air_optimization/59",
+      "vertical_detour_optimization/43",
+      "vertical_detour_optimization/59"
+    ],
+    "route": {
+      "open_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.398532321425424,
+        "ascent_m": 0.41400000000000003,
+        "descent_m": 0.41400000000000003,
+        "actions": 6
+      },
+      "open_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.356142146847277,
+        "ascent_m": 0.4320000000000001,
+        "descent_m": 0.4320000000000001,
+        "actions": 6
+      },
+      "ceiling_height_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.043419240443668,
+        "ascent_m": 0.3420000000000002,
+        "descent_m": 0.3420000000000002,
+        "actions": 5
+      },
+      "ceiling_height_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.0430868168328695,
+        "ascent_m": 0.5796556079124503,
+        "descent_m": 0.5796556079124502,
+        "actions": 5
+      },
+      "restricted_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.944840024752332,
+        "ascent_m": 0.9960000000000004,
+        "descent_m": 0.9960000000000004,
+        "actions": 7
+      },
+      "restricted_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 5.008282783361404,
+        "ascent_m": 1.1760000000000002,
+        "descent_m": 1.1760000000000002,
+        "actions": 7
+      },
+      "vertical_detour_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.469583396031306,
+        "ascent_m": 0.7080000000000004,
+        "descent_m": 0.7080000000000004,
+        "actions": 7
+      },
+      "vertical_detour_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.531284192415112,
+        "ascent_m": 0.6773112158249002,
+        "descent_m": 0.6773112158249002,
+        "actions": 6
+      }
+    },
+    "resources": {
+      "open_air_optimization/43": {
+        "cpu_s": 0.023694587999999683,
+        "bytes": 469336,
+        "checks": 808
+      },
+      "open_air_optimization/59": {
+        "cpu_s": 0.021398646000000188,
+        "bytes": 469536,
+        "checks": 812
+      },
+      "ceiling_height_optimization/43": {
+        "cpu_s": 0.0058509639999999585,
+        "bytes": 110864,
+        "checks": 182
+      },
+      "ceiling_height_optimization/59": {
+        "cpu_s": 0.0056544499999999775,
+        "bytes": 111472,
+        "checks": 184
+      },
+      "restricted_air_optimization/43": {
+        "cpu_s": 0.07021327699999969,
+        "bytes": 236184,
+        "checks": 426
+      },
+      "restricted_air_optimization/59": {
+        "cpu_s": 0.06682634600000004,
+        "bytes": 232272,
+        "checks": 436
+      },
+      "vertical_detour_optimization/43": {
+        "cpu_s": 0.02657915399999977,
+        "bytes": 290680,
+        "checks": 520
+      },
+      "vertical_detour_optimization/59": {
+        "cpu_s": 0.02092595099999972,
+        "bytes": 299288,
+        "checks": 534
+      },
+      "low_ceiling_optimization/43": {
+        "cpu_s": 9.38070000000013e-05,
+        "bytes": 472,
+        "checks": 0
+      },
+      "low_ceiling_optimization/59": {
+        "cpu_s": 6.595400000000695e-05,
+        "bytes": 464,
+        "checks": 0
+      },
+      "air_partition_development/43": {
+        "cpu_s": 0.03149926900000022,
+        "bytes": 169512,
+        "checks": 320
+      },
+      "air_partition_development/59": {
+        "cpu_s": 0.01975574499999988,
+        "bytes": 163760,
+        "checks": 290
+      },
+      "unknown_air_development/43": {
+        "cpu_s": 0.061897806000000166,
+        "bytes": 161912,
+        "checks": 286
+      },
+      "unknown_air_development/59": {
+        "cpu_s": 0.030078179999999843,
+        "bytes": 153296,
+        "checks": 264
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.022546616999999936,
+    "median_bytes": 166636.0,
+    "median_checks": 305.0
+  },
+  {
+    "method": "halton_radius",
+    "strategy": "fixed",
+    "profile_id": "61e28e447dd3d29ec525db0acde937b0625eb24f4d0d8ba2671f5095a02a6c5b",
+    "profile": {
+      "n": 96,
+      "radius": 1.15,
+      "attempt_cap": 384
+    },
+    "records": 14,
+    "safe": true,
+    "reached": 8,
+    "feasible": 8,
+    "reach_cases": [
+      "ceiling_height_optimization/43",
+      "ceiling_height_optimization/59",
+      "open_air_optimization/43",
+      "open_air_optimization/59",
+      "restricted_air_optimization/43",
+      "restricted_air_optimization/59",
+      "vertical_detour_optimization/43",
+      "vertical_detour_optimization/59"
+    ],
+    "route": {
+      "open_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.412310815141617,
+        "ascent_m": 0.43200000000000005,
+        "descent_m": 0.43200000000000005,
+        "actions": 6
+      },
+      "open_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.356142146847277,
+        "ascent_m": 0.4320000000000001,
+        "descent_m": 0.4320000000000001,
+        "actions": 6
+      },
+      "ceiling_height_optimization/43": {
+        "reachable": true,
+        "distance_m": 3.984534664280435,
+        "ascent_m": 0.3216000000000001,
+        "descent_m": 0.3216000000000001,
+        "actions": 5
+      },
+      "ceiling_height_optimization/59": {
+        "reachable": true,
+        "distance_m": 3.8489689012193358,
+        "ascent_m": 0.24965560791245017,
+        "descent_m": 0.24965560791245017,
+        "actions": 5
+      },
+      "restricted_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.047909898053146,
+        "ascent_m": 0.5688000000000004,
+        "descent_m": 0.5688000000000004,
+        "actions": 5
+      },
+      "restricted_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.0552660677640935,
+        "ascent_m": 0.6670887841751,
+        "descent_m": 0.6670887841751,
+        "actions": 5
+      },
+      "vertical_detour_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.23441782460829,
+        "ascent_m": 0.45600000000000007,
+        "descent_m": 0.45600000000000007,
+        "actions": 6
+      },
+      "vertical_detour_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.1396937970619,
+        "ascent_m": 0.7493112158249003,
+        "descent_m": 0.7493112158249003,
+        "actions": 5
+      }
+    },
+    "resources": {
+      "open_air_optimization/43": {
+        "cpu_s": 0.027916658000000094,
+        "bytes": 576072,
+        "checks": 1118
+      },
+      "open_air_optimization/59": {
+        "cpu_s": 0.07178695700000004,
+        "bytes": 574640,
+        "checks": 1130
+      },
+      "ceiling_height_optimization/43": {
+        "cpu_s": 0.04316227700000019,
+        "bytes": 947680,
+        "checks": 1766
+      },
+      "ceiling_height_optimization/59": {
+        "cpu_s": 0.043699683999999905,
+        "bytes": 951376,
+        "checks": 1788
+      },
+      "restricted_air_optimization/43": {
+        "cpu_s": 0.2069342750000005,
+        "bytes": 639064,
+        "checks": 1402
+      },
+      "restricted_air_optimization/59": {
+        "cpu_s": 0.20636698599999992,
+        "bytes": 641088,
+        "checks": 1378
+      },
+      "vertical_detour_optimization/43": {
+        "cpu_s": 0.10123934699999992,
+        "bytes": 798752,
+        "checks": 1478
+      },
+      "vertical_detour_optimization/59": {
+        "cpu_s": 0.06319579299999978,
+        "bytes": 770480,
+        "checks": 1468
+      },
+      "low_ceiling_optimization/43": {
+        "cpu_s": 0.0039971470000000064,
+        "bytes": 488,
+        "checks": 0
+      },
+      "low_ceiling_optimization/59": {
+        "cpu_s": 0.0032424620000000015,
+        "bytes": 480,
+        "checks": 0
+      },
+      "air_partition_development/43": {
+        "cpu_s": 0.2014889740000001,
+        "bytes": 1083712,
+        "checks": 2178
+      },
+      "air_partition_development/59": {
+        "cpu_s": 0.1853960240000001,
+        "bytes": 1052920,
+        "checks": 2060
+      },
+      "unknown_air_development/43": {
+        "cpu_s": 0.2365812169999999,
+        "bytes": 1132256,
+        "checks": 2216
+      },
+      "unknown_air_development/59": {
+        "cpu_s": 0.20089282600000002,
+        "bytes": 1071336,
+        "checks": 2086
+      }
+    },
+    "shortfalls": 2,
+    "median_cpu_s": 0.08651315199999998,
+    "median_bytes": 784616.0,
+    "median_checks": 1473.0
+  },
+  {
+    "method": "local_lattice",
+    "strategy": "adaptive",
+    "profile_id": "4305a9643fb8c49b10abc285377896ae6d496eb00f2bf865a6b05d8a95d834df",
+    "profile": {
+      "max_spacing": 0.5,
+      "span_factor": 1.25,
+      "ratio": 1.75
+    },
+    "records": 7,
+    "safe": true,
+    "reached": 4,
+    "feasible": 4,
+    "reach_cases": [
+      "ceiling_height_optimization/43",
+      "open_air_optimization/43",
+      "restricted_air_optimization/43",
+      "vertical_detour_optimization/43"
+    ],
+    "route": {
+      "open_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 3.774754878398196,
+        "ascent_m": 0.125,
+        "descent_m": 0.125,
+        "actions": 7
+      },
+      "ceiling_height_optimization/43": {
+        "reachable": true,
+        "distance_m": 3.75,
+        "ascent_m": 0.0,
+        "descent_m": -0.0,
+        "actions": 7
+      },
+      "restricted_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 3.8693063937629155,
+        "ascent_m": 0.25,
+        "descent_m": 0.25,
+        "actions": 7
+      },
+      "vertical_detour_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.100781059358212,
+        "ascent_m": 0.5,
+        "descent_m": 0.5,
+        "actions": 7
+      }
+    },
+    "resources": {
+      "open_air_optimization/43": {
+        "cpu_s": 0.1802826259999999,
+        "bytes": 2427500,
+        "checks": 5040
+      },
+      "ceiling_height_optimization/43": {
+        "cpu_s": 0.011950394000000086,
+        "bytes": 277392,
+        "checks": 462
+      },
+      "restricted_air_optimization/43": {
+        "cpu_s": 0.3383547499999999,
+        "bytes": 1158200,
+        "checks": 2382
+      },
+      "vertical_detour_optimization/43": {
+        "cpu_s": 0.11414009799999991,
+        "bytes": 1585472,
+        "checks": 3148
+      },
+      "low_ceiling_optimization/43": {
+        "cpu_s": 0.0008041139999999947,
+        "bytes": 592,
+        "checks": 0
+      },
+      "air_partition_development/43": {
+        "cpu_s": 0.04429576000000002,
+        "bytes": 737352,
+        "checks": 1460
+      },
+      "unknown_air_development/43": {
+        "cpu_s": 0.04272564900000009,
+        "bytes": 737168,
+        "checks": 1460
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.04429576000000002,
+    "median_bytes": 737352,
+    "median_checks": 1460
+  },
+  {
+    "method": "local_lattice",
+    "strategy": "fixed",
+    "profile_id": "7828e2ca79fc260a140b7d123ec20eda7cc7cafa3837b25ccdda04fdcf58a02c",
+    "profile": {
+      "spacing": 0.375,
+      "ratio": 1.5
+    },
+    "records": 7,
+    "safe": true,
+    "reached": 4,
+    "feasible": 4,
+    "reach_cases": [
+      "ceiling_height_optimization/43",
+      "open_air_optimization/43",
+      "restricted_air_optimization/43",
+      "vertical_detour_optimization/43"
+    ],
+    "route": {
+      "open_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 3.760452083564465,
+        "ascent_m": 0.0625,
+        "descent_m": 0.0625,
+        "actions": 8
+      },
+      "ceiling_height_optimization/43": {
+        "reachable": true,
+        "distance_m": 3.760452083564465,
+        "ascent_m": 0.0625,
+        "descent_m": 0.0625,
+        "actions": 8
+      },
+      "restricted_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 3.801538206407453,
+        "ascent_m": 0.0625,
+        "descent_m": 0.0625,
+        "actions": 8
+      },
+      "vertical_detour_optimization/43": {
+        "reachable": true,
+        "distance_m": 3.924038105676658,
+        "ascent_m": 0.3125,
+        "descent_m": 0.3125,
+        "actions": 9
+      }
+    },
+    "resources": {
+      "open_air_optimization/43": {
+        "cpu_s": 0.256605271,
+        "bytes": 4713220,
+        "checks": 10258
+      },
+      "ceiling_height_optimization/43": {
+        "cpu_s": 0.06734894300000005,
+        "bytes": 1311768,
+        "checks": 2698
+      },
+      "restricted_air_optimization/43": {
+        "cpu_s": 0.252017269,
+        "bytes": 2335524,
+        "checks": 4884
+      },
+      "vertical_detour_optimization/43": {
+        "cpu_s": 0.22517188099999996,
+        "bytes": 3020816,
+        "checks": 6276
+      },
+      "low_ceiling_optimization/43": {
+        "cpu_s": 0.002439834000000002,
+        "bytes": 600,
+        "checks": 0
+      },
+      "air_partition_development/43": {
+        "cpu_s": 0.21624609599999994,
+        "bytes": 1750148,
+        "checks": 3596
+      },
+      "unknown_air_development/43": {
+        "cpu_s": 0.21392223599999993,
+        "bytes": 1555672,
+        "checks": 3136
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.21624609599999994,
+    "median_bytes": 1750148,
+    "median_checks": 3596
+  },
+  {
+    "method": "uniform_backfill",
+    "strategy": "adaptive",
+    "profile_id": "2394e9eebaccb7edcb64485dca42b0ead4481edd3d8dcdcfe69bc46a1fb4b031",
+    "profile": {
+      "spacing": 0.65,
+      "degree": 8,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 6,
+      "budget": 12
+    },
+    "records": 14,
+    "safe": true,
+    "reached": 8,
+    "feasible": 8,
+    "reach_cases": [
+      "ceiling_height_optimization/43",
+      "ceiling_height_optimization/59",
+      "open_air_optimization/43",
+      "open_air_optimization/59",
+      "restricted_air_optimization/43",
+      "restricted_air_optimization/59",
+      "vertical_detour_optimization/43",
+      "vertical_detour_optimization/59"
+    ],
+    "route": {
+      "open_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.4006773789614275,
+        "ascent_m": 0.6103591306151699,
+        "descent_m": 0.6103591306151699,
+        "actions": 7
+      },
+      "open_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 5.128915691735731,
+        "ascent_m": 0.7538388474522952,
+        "descent_m": 0.7538388474522952,
+        "actions": 9
+      },
+      "ceiling_height_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.958459585092618,
+        "ascent_m": 0.45247925742557066,
+        "descent_m": 0.45247925742557066,
+        "actions": 6
+      },
+      "ceiling_height_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.718761012579984,
+        "ascent_m": 0.6152946468830582,
+        "descent_m": 0.6152946468830582,
+        "actions": 6
+      },
+      "restricted_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.056616113215686,
+        "ascent_m": 0.5374736046572213,
+        "descent_m": 0.5374736046572213,
+        "actions": 6
+      },
+      "restricted_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.501963407581385,
+        "ascent_m": 0.7778287252079719,
+        "descent_m": 0.7778287252079719,
+        "actions": 6
+      },
+      "vertical_detour_optimization/43": {
+        "reachable": true,
+        "distance_m": 6.7621007301751295,
+        "ascent_m": 1.2815811431641728,
+        "descent_m": 1.2815811431641728,
+        "actions": 11
+      },
+      "vertical_detour_optimization/59": {
+        "reachable": true,
+        "distance_m": 6.674787762533733,
+        "ascent_m": 1.4917505422648756,
+        "descent_m": 1.4917505422648756,
+        "actions": 10
+      }
+    },
+    "resources": {
+      "open_air_optimization/43": {
+        "cpu_s": 0.01831385299999977,
+        "bytes": 386472,
+        "checks": 622
+      },
+      "open_air_optimization/59": {
+        "cpu_s": 0.017514298999999678,
+        "bytes": 375692,
+        "checks": 597
+      },
+      "ceiling_height_optimization/43": {
+        "cpu_s": 0.005564713999999915,
+        "bytes": 105348,
+        "checks": 169
+      },
+      "ceiling_height_optimization/59": {
+        "cpu_s": 0.004997517999999923,
+        "bytes": 94884,
+        "checks": 155
+      },
+      "restricted_air_optimization/43": {
+        "cpu_s": 0.044090753999999954,
+        "bytes": 184936,
+        "checks": 331
+      },
+      "restricted_air_optimization/59": {
+        "cpu_s": 0.041045726999999754,
+        "bytes": 177544,
+        "checks": 294
+      },
+      "vertical_detour_optimization/43": {
+        "cpu_s": 0.011452736999999935,
+        "bytes": 245656,
+        "checks": 388
+      },
+      "vertical_detour_optimization/59": {
+        "cpu_s": 0.013637574000000097,
+        "bytes": 231596,
+        "checks": 359
+      },
+      "low_ceiling_optimization/43": {
+        "cpu_s": 9.226200000000961e-05,
+        "bytes": 504,
+        "checks": 0
+      },
+      "low_ceiling_optimization/59": {
+        "cpu_s": 0.00010615900000002232,
+        "bytes": 496,
+        "checks": 0
+      },
+      "air_partition_development/43": {
+        "cpu_s": 0.014012401000000008,
+        "bytes": 151168,
+        "checks": 243
+      },
+      "air_partition_development/59": {
+        "cpu_s": 0.03358275899999974,
+        "bytes": 136292,
+        "checks": 230
+      },
+      "unknown_air_development/43": {
+        "cpu_s": 0.010204432000000097,
+        "bytes": 137492,
+        "checks": 221
+      },
+      "unknown_air_development/59": {
+        "cpu_s": 0.02749978399999975,
+        "bytes": 131440,
+        "checks": 209
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.013824987500000052,
+    "median_bytes": 144330.0,
+    "median_checks": 236.5
+  },
+  {
+    "method": "uniform_backfill",
+    "strategy": "fixed",
+    "profile_id": "3e0e9650dee6cc88530258b7d2b4018bccb50f01ac63e290dff161fc4c0a42da",
+    "profile": {
+      "n": 96,
+      "radius": 1.15,
+      "attempt_cap": 384,
+      "k": 8,
+      "budget": 24
+    },
+    "records": 14,
+    "safe": true,
+    "reached": 8,
+    "feasible": 8,
+    "reach_cases": [
+      "ceiling_height_optimization/43",
+      "ceiling_height_optimization/59",
+      "open_air_optimization/43",
+      "open_air_optimization/59",
+      "restricted_air_optimization/43",
+      "restricted_air_optimization/59",
+      "vertical_detour_optimization/43",
+      "vertical_detour_optimization/59"
+    ],
+    "route": {
+      "open_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.228366419392487,
+        "ascent_m": 0.5128059367644942,
+        "descent_m": 0.5128059367644942,
+        "actions": 6
+      },
+      "open_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.419853782848431,
+        "ascent_m": 0.6055123829520117,
+        "descent_m": 0.6055123829520117,
+        "actions": 6
+      },
+      "ceiling_height_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.563243871405446,
+        "ascent_m": 0.39607196921709253,
+        "descent_m": 0.39607196921709253,
+        "actions": 9
+      },
+      "ceiling_height_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.494831777243522,
+        "ascent_m": 0.47370404177524894,
+        "descent_m": 0.47370404177524894,
+        "actions": 9
+      },
+      "restricted_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.239274808155696,
+        "ascent_m": 0.7376344160931828,
+        "descent_m": 0.7376344160931828,
+        "actions": 7
+      },
+      "restricted_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.505047317110998,
+        "ascent_m": 0.7778287252079719,
+        "descent_m": 0.7778287252079719,
+        "actions": 6
+      },
+      "vertical_detour_optimization/43": {
+        "reachable": true,
+        "distance_m": 5.41558506970647,
+        "ascent_m": 1.2427587326829326,
+        "descent_m": 1.2427587326829326,
+        "actions": 9
+      },
+      "vertical_detour_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.983898256983865,
+        "ascent_m": 1.1440537982288008,
+        "descent_m": 1.1440537982288008,
+        "actions": 8
+      }
+    },
+    "resources": {
+      "open_air_optimization/43": {
+        "cpu_s": 0.020283483000000047,
+        "bytes": 427828,
+        "checks": 733
+      },
+      "open_air_optimization/59": {
+        "cpu_s": 0.019530445999999868,
+        "bytes": 427604,
+        "checks": 719
+      },
+      "ceiling_height_optimization/43": {
+        "cpu_s": 0.021722136999999808,
+        "bytes": 445160,
+        "checks": 766
+      },
+      "ceiling_height_optimization/59": {
+        "cpu_s": 0.020184331999999916,
+        "bytes": 445356,
+        "checks": 765
+      },
+      "restricted_air_optimization/43": {
+        "cpu_s": 0.10329248300000016,
+        "bytes": 429972,
+        "checks": 801
+      },
+      "restricted_air_optimization/59": {
+        "cpu_s": 0.12154718499999984,
+        "bytes": 436224,
+        "checks": 808
+      },
+      "vertical_detour_optimization/43": {
+        "cpu_s": 0.023849797000000006,
+        "bytes": 442188,
+        "checks": 763
+      },
+      "vertical_detour_optimization/59": {
+        "cpu_s": 0.03351660200000017,
+        "bytes": 444224,
+        "checks": 760
+      },
+      "low_ceiling_optimization/43": {
+        "cpu_s": 0.0026332750000000182,
+        "bytes": 520,
+        "checks": 0
+      },
+      "low_ceiling_optimization/59": {
+        "cpu_s": 0.0027037410000000095,
+        "bytes": 512,
+        "checks": 0
+      },
+      "air_partition_development/43": {
+        "cpu_s": 0.037877209999999994,
+        "bytes": 442192,
+        "checks": 770
+      },
+      "air_partition_development/59": {
+        "cpu_s": 0.05856828099999989,
+        "bytes": 443412,
+        "checks": 776
+      },
+      "unknown_air_development/43": {
+        "cpu_s": 0.049935178999999774,
+        "bytes": 445152,
+        "checks": 768
+      },
+      "unknown_air_development/59": {
+        "cpu_s": 0.06135248000000004,
+        "bytes": 442080,
+        "checks": 768
+      }
+    },
+    "shortfalls": 2,
+    "median_cpu_s": 0.02868319950000009,
+    "median_bytes": 442134.0,
+    "median_checks": 765.5
+  },
+  {
+    "method": "uniform_knn",
+    "strategy": "adaptive",
+    "profile_id": "c22f1cfc9f9ca986ee88103336b518fb74245efaf139614df837cac689531815",
+    "profile": {
+      "spacing": 0.65,
+      "degree": 10,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 8
+    },
+    "records": 14,
+    "safe": true,
+    "reached": 8,
+    "feasible": 8,
+    "reach_cases": [
+      "ceiling_height_optimization/43",
+      "ceiling_height_optimization/59",
+      "open_air_optimization/43",
+      "open_air_optimization/59",
+      "restricted_air_optimization/43",
+      "restricted_air_optimization/59",
+      "vertical_detour_optimization/43",
+      "vertical_detour_optimization/59"
+    ],
+    "route": {
+      "open_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.228366419392487,
+        "ascent_m": 0.5128059367644942,
+        "descent_m": 0.5128059367644942,
+        "actions": 6
+      },
+      "open_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.419853782848431,
+        "ascent_m": 0.6055123829520117,
+        "descent_m": 0.6055123829520117,
+        "actions": 6
+      },
+      "ceiling_height_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.623780014004455,
+        "ascent_m": 0.3903301638153531,
+        "descent_m": 0.3903301638153531,
+        "actions": 6
+      },
+      "ceiling_height_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.6487624440710675,
+        "ascent_m": 0.4301082641489678,
+        "descent_m": 0.4301082641489678,
+        "actions": 5
+      },
+      "restricted_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 3.933593218766206,
+        "ascent_m": 0.37343759631203366,
+        "descent_m": 0.37343759631203366,
+        "actions": 5
+      },
+      "restricted_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.501963407581385,
+        "ascent_m": 0.7778287252079719,
+        "descent_m": 0.7778287252079719,
+        "actions": 6
+      },
+      "vertical_detour_optimization/43": {
+        "reachable": true,
+        "distance_m": 5.632815099447721,
+        "ascent_m": 0.8372090377684447,
+        "descent_m": 0.8372090377684447,
+        "actions": 8
+      },
+      "vertical_detour_optimization/59": {
+        "reachable": true,
+        "distance_m": 6.309031391706249,
+        "ascent_m": 1.4917505422648756,
+        "descent_m": 1.4917505422648756,
+        "actions": 8
+      }
+    },
+    "resources": {
+      "open_air_optimization/43": {
+        "cpu_s": 0.021843221000000135,
+        "bytes": 481908,
+        "checks": 827
+      },
+      "open_air_optimization/59": {
+        "cpu_s": 0.021357148000000103,
+        "bytes": 474196,
+        "checks": 797
+      },
+      "ceiling_height_optimization/43": {
+        "cpu_s": 0.005567848000000097,
+        "bytes": 121388,
+        "checks": 201
+      },
+      "ceiling_height_optimization/59": {
+        "cpu_s": 0.009621709000000145,
+        "bytes": 112768,
+        "checks": 188
+      },
+      "restricted_air_optimization/43": {
+        "cpu_s": 0.056495335000000146,
+        "bytes": 224752,
+        "checks": 419
+      },
+      "restricted_air_optimization/59": {
+        "cpu_s": 0.05951137000000006,
+        "bytes": 230992,
+        "checks": 403
+      },
+      "vertical_detour_optimization/43": {
+        "cpu_s": 0.014914555999999912,
+        "bytes": 299252,
+        "checks": 527
+      },
+      "vertical_detour_optimization/59": {
+        "cpu_s": 0.01832645899999985,
+        "bytes": 271236,
+        "checks": 463
+      },
+      "low_ceiling_optimization/43": {
+        "cpu_s": 0.000133085000000005,
+        "bytes": 536,
+        "checks": 0
+      },
+      "low_ceiling_optimization/59": {
+        "cpu_s": 7.01180000000079e-05,
+        "bytes": 528,
+        "checks": 0
+      },
+      "air_partition_development/43": {
+        "cpu_s": 0.013802802999999919,
+        "bytes": 176964,
+        "checks": 320
+      },
+      "air_partition_development/59": {
+        "cpu_s": 0.04196797799999996,
+        "bytes": 165048,
+        "checks": 298
+      },
+      "unknown_air_development/43": {
+        "cpu_s": 0.018658010000000225,
+        "bytes": 162636,
+        "checks": 292
+      },
+      "unknown_air_development/59": {
+        "cpu_s": 0.06563224899999964,
+        "bytes": 157604,
+        "checks": 276
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.018492234500000038,
+    "median_bytes": 171006.0,
+    "median_checks": 309.0
+  },
+  {
+    "method": "uniform_knn",
+    "strategy": "fixed",
+    "profile_id": "fd8bcddd4d82be886e4c1d404aad534b9db06852bf4c94c242d0767c788748cc",
+    "profile": {
+      "n": 96,
+      "radius": 1.15,
+      "attempt_cap": 384,
+      "k": 10
+    },
+    "records": 14,
+    "safe": true,
+    "reached": 8,
+    "feasible": 8,
+    "reach_cases": [
+      "ceiling_height_optimization/43",
+      "ceiling_height_optimization/59",
+      "open_air_optimization/43",
+      "open_air_optimization/59",
+      "restricted_air_optimization/43",
+      "restricted_air_optimization/59",
+      "vertical_detour_optimization/43",
+      "vertical_detour_optimization/59"
+    ],
+    "route": {
+      "open_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.215579263845675,
+        "ascent_m": 0.5757839644691118,
+        "descent_m": 0.5757839644691118,
+        "actions": 5
+      },
+      "open_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.419853782848431,
+        "ascent_m": 0.6055123829520117,
+        "descent_m": 0.6055123829520117,
+        "actions": 6
+      },
+      "ceiling_height_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.292035784771143,
+        "ascent_m": 0.4429896081754082,
+        "descent_m": 0.4429896081754082,
+        "actions": 6
+      },
+      "ceiling_height_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.429455173404608,
+        "ascent_m": 0.4452175944072917,
+        "descent_m": 0.4452175944072917,
+        "actions": 8
+      },
+      "restricted_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.097347476363993,
+        "ascent_m": 0.2831136152286638,
+        "descent_m": 0.2831136152286638,
+        "actions": 6
+      },
+      "restricted_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.39363683888322,
+        "ascent_m": 0.6565967486973971,
+        "descent_m": 0.6565967486973971,
+        "actions": 6
+      },
+      "vertical_detour_optimization/43": {
+        "reachable": true,
+        "distance_m": 5.199159407951007,
+        "ascent_m": 1.081927785570593,
+        "descent_m": 1.081927785570593,
+        "actions": 8
+      },
+      "vertical_detour_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.983898256983865,
+        "ascent_m": 1.1440537982288008,
+        "descent_m": 1.1440537982288008,
+        "actions": 8
+      }
+    },
+    "resources": {
+      "open_air_optimization/43": {
+        "cpu_s": 0.023191264000000045,
+        "bytes": 479696,
+        "checks": 888
+      },
+      "open_air_optimization/59": {
+        "cpu_s": 0.022312761000000014,
+        "bytes": 467980,
+        "checks": 845
+      },
+      "ceiling_height_optimization/43": {
+        "cpu_s": 0.03155270499999996,
+        "bytes": 505964,
+        "checks": 955
+      },
+      "ceiling_height_optimization/59": {
+        "cpu_s": 0.028813431999999972,
+        "bytes": 505748,
+        "checks": 951
+      },
+      "restricted_air_optimization/43": {
+        "cpu_s": 0.10134941700000022,
+        "bytes": 472704,
+        "checks": 922
+      },
+      "restricted_air_optimization/59": {
+        "cpu_s": 0.136361446,
+        "bytes": 476388,
+        "checks": 930
+      },
+      "vertical_detour_optimization/43": {
+        "cpu_s": 0.03631998400000014,
+        "bytes": 503192,
+        "checks": 946
+      },
+      "vertical_detour_optimization/59": {
+        "cpu_s": 0.03785952800000003,
+        "bytes": 500612,
+        "checks": 934
+      },
+      "low_ceiling_optimization/43": {
+        "cpu_s": 0.0025855529999999904,
+        "bytes": 552,
+        "checks": 0
+      },
+      "low_ceiling_optimization/59": {
+        "cpu_s": 0.002987223000000011,
+        "bytes": 544,
+        "checks": 0
+      },
+      "air_partition_development/43": {
+        "cpu_s": 0.042483665999999864,
+        "bytes": 505860,
+        "checks": 958
+      },
+      "air_partition_development/59": {
+        "cpu_s": 0.06574863899999994,
+        "bytes": 507384,
+        "checks": 959
+      },
+      "unknown_air_development/43": {
+        "cpu_s": 0.0592002100000002,
+        "bytes": 507256,
+        "checks": 959
+      },
+      "unknown_air_development/59": {
+        "cpu_s": 0.11281209800000003,
+        "bytes": 514016,
+        "checks": 960
+      }
+    },
+    "shortfalls": 2,
+    "median_cpu_s": 0.037089756000000085,
+    "median_bytes": 501902.0,
+    "median_checks": 940.0
+  },
+  {
+    "method": "uniform_radius",
+    "strategy": "adaptive",
+    "profile_id": "c72574ea916e6dcf6454e59d0c7983fb5a94d0a04a0758a472aa107e9653f094",
+    "profile": {
+      "spacing": 0.5,
+      "degree": 8,
+      "cap": 1.35,
+      "attempt_cap": 640,
+      "model": "shape"
+    },
+    "records": 14,
+    "safe": true,
+    "reached": 8,
+    "feasible": 8,
+    "reach_cases": [
+      "ceiling_height_optimization/43",
+      "ceiling_height_optimization/59",
+      "open_air_optimization/43",
+      "open_air_optimization/59",
+      "restricted_air_optimization/43",
+      "restricted_air_optimization/59",
+      "vertical_detour_optimization/43",
+      "vertical_detour_optimization/59"
+    ],
+    "route": {
+      "open_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.1811519611850665,
+        "ascent_m": 0.46951996525528805,
+        "descent_m": 0.46951996525528805,
+        "actions": 8
+      },
+      "open_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.553956192807556,
+        "ascent_m": 0.5774587630677999,
+        "descent_m": 0.5774587630677999,
+        "actions": 9
+      },
+      "ceiling_height_optimization/43": {
+        "reachable": true,
+        "distance_m": 5.2669657241474725,
+        "ascent_m": 0.7123015078159982,
+        "descent_m": 0.7123015078159982,
+        "actions": 8
+      },
+      "ceiling_height_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.232037104433321,
+        "ascent_m": 0.41458331115343927,
+        "descent_m": 0.41458331115343927,
+        "actions": 6
+      },
+      "restricted_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.194275635336112,
+        "ascent_m": 0.7019543566421071,
+        "descent_m": 0.7019543566421071,
+        "actions": 7
+      },
+      "restricted_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.664623107719535,
+        "ascent_m": 0.9307367081858613,
+        "descent_m": 0.9307367081858613,
+        "actions": 8
+      },
+      "vertical_detour_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.872736691430601,
+        "ascent_m": 0.8534480271123094,
+        "descent_m": 0.8534480271123094,
+        "actions": 8
+      },
+      "vertical_detour_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.965111390945024,
+        "ascent_m": 0.872356604151722,
+        "descent_m": 0.872356604151722,
+        "actions": 9
+      }
+    },
+    "resources": {
+      "open_air_optimization/43": {
+        "cpu_s": 0.06412740699999997,
+        "bytes": 1049064,
+        "checks": 1884
+      },
+      "open_air_optimization/59": {
+        "cpu_s": 0.048884372999999925,
+        "bytes": 1068528,
+        "checks": 1904
+      },
+      "ceiling_height_optimization/43": {
+        "cpu_s": 0.01477632200000012,
+        "bytes": 276904,
+        "checks": 506
+      },
+      "ceiling_height_optimization/59": {
+        "cpu_s": 0.011876907999999853,
+        "bytes": 248360,
+        "checks": 420
+      },
+      "restricted_air_optimization/43": {
+        "cpu_s": 0.08477176399999964,
+        "bytes": 584256,
+        "checks": 1106
+      },
+      "restricted_air_optimization/59": {
+        "cpu_s": 0.11892670699999996,
+        "bytes": 529656,
+        "checks": 954
+      },
+      "vertical_detour_optimization/43": {
+        "cpu_s": 0.04129272900000003,
+        "bytes": 681376,
+        "checks": 1300
+      },
+      "vertical_detour_optimization/59": {
+        "cpu_s": 0.03775958400000001,
+        "bytes": 656104,
+        "checks": 1208
+      },
+      "low_ceiling_optimization/43": {
+        "cpu_s": 0.00015316800000000907,
+        "bytes": 568,
+        "checks": 0
+      },
+      "low_ceiling_optimization/59": {
+        "cpu_s": 6.267099999998638e-05,
+        "bytes": 560,
+        "checks": 0
+      },
+      "air_partition_development/43": {
+        "cpu_s": 0.03252629299999987,
+        "bytes": 451320,
+        "checks": 842
+      },
+      "air_partition_development/59": {
+        "cpu_s": 0.03865606399999999,
+        "bytes": 355888,
+        "checks": 612
+      },
+      "unknown_air_development/43": {
+        "cpu_s": 0.06483156799999978,
+        "bytes": 412152,
+        "checks": 774
+      },
+      "unknown_air_development/59": {
+        "cpu_s": 0.034591842999999844,
+        "bytes": 318176,
+        "checks": 562
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.038207824,
+    "median_bytes": 431736.0,
+    "median_checks": 808.0
+  },
+  {
+    "method": "uniform_radius",
+    "strategy": "fixed",
+    "profile_id": "61e28e447dd3d29ec525db0acde937b0625eb24f4d0d8ba2671f5095a02a6c5b",
+    "profile": {
+      "n": 96,
+      "radius": 1.15,
+      "attempt_cap": 384
+    },
+    "records": 14,
+    "safe": true,
+    "reached": 8,
+    "feasible": 8,
+    "reach_cases": [
+      "ceiling_height_optimization/43",
+      "ceiling_height_optimization/59",
+      "open_air_optimization/43",
+      "open_air_optimization/59",
+      "restricted_air_optimization/43",
+      "restricted_air_optimization/59",
+      "vertical_detour_optimization/43",
+      "vertical_detour_optimization/59"
+    ],
+    "route": {
+      "open_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.211930792521541,
+        "ascent_m": 0.5190655132491404,
+        "descent_m": 0.5190655132491404,
+        "actions": 5
+      },
+      "open_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.28559670086817,
+        "ascent_m": 0.6796075621492873,
+        "descent_m": 0.6796075621492873,
+        "actions": 5
+      },
+      "ceiling_height_optimization/43": {
+        "reachable": true,
+        "distance_m": 3.8972432025748414,
+        "ascent_m": 0.3059363691798039,
+        "descent_m": 0.3059363691798039,
+        "actions": 5
+      },
+      "ceiling_height_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.062337097940277,
+        "ascent_m": 0.3621806037445981,
+        "descent_m": 0.3621806037445981,
+        "actions": 5
+      },
+      "restricted_air_optimization/43": {
+        "reachable": true,
+        "distance_m": 3.9436388467713566,
+        "ascent_m": 0.40582692091613226,
+        "descent_m": 0.40582692091613226,
+        "actions": 6
+      },
+      "restricted_air_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.39363683888322,
+        "ascent_m": 0.6565967486973971,
+        "descent_m": 0.6565967486973971,
+        "actions": 6
+      },
+      "vertical_detour_optimization/43": {
+        "reachable": true,
+        "distance_m": 4.476603294598888,
+        "ascent_m": 0.8367989616000928,
+        "descent_m": 0.8367989616000928,
+        "actions": 6
+      },
+      "vertical_detour_optimization/59": {
+        "reachable": true,
+        "distance_m": 4.596702214252315,
+        "ascent_m": 0.8658041250692943,
+        "descent_m": 0.8658041250692943,
+        "actions": 6
+      }
+    },
+    "resources": {
+      "open_air_optimization/43": {
+        "cpu_s": 0.04259865300000021,
+        "bytes": 606744,
+        "checks": 1194
+      },
+      "open_air_optimization/59": {
+        "cpu_s": 0.027996573000000025,
+        "bytes": 548656,
+        "checks": 1042
+      },
+      "ceiling_height_optimization/43": {
+        "cpu_s": 0.04519758600000001,
+        "bytes": 976720,
+        "checks": 1850
+      },
+      "ceiling_height_optimization/59": {
+        "cpu_s": 0.044425908999999875,
+        "bytes": 937352,
+        "checks": 1802
+      },
+      "restricted_air_optimization/43": {
+        "cpu_s": 0.19675840099999986,
+        "bytes": 803152,
+        "checks": 1608
+      },
+      "restricted_air_optimization/59": {
+        "cpu_s": 0.18515088299999993,
+        "bytes": 606112,
+        "checks": 1288
+      },
+      "vertical_detour_optimization/43": {
+        "cpu_s": 0.05645567099999993,
+        "bytes": 892024,
+        "checks": 1708
+      },
+      "vertical_detour_optimization/59": {
+        "cpu_s": 0.06883895100000004,
+        "bytes": 743104,
+        "checks": 1432
+      },
+      "low_ceiling_optimization/43": {
+        "cpu_s": 0.0031643680000000007,
+        "bytes": 584,
+        "checks": 0
+      },
+      "low_ceiling_optimization/59": {
+        "cpu_s": 0.0031073189999999973,
+        "bytes": 576,
+        "checks": 0
+      },
+      "air_partition_development/43": {
+        "cpu_s": 0.11076121000000017,
+        "bytes": 1171816,
+        "checks": 2296
+      },
+      "air_partition_development/59": {
+        "cpu_s": 0.14327607499999995,
+        "bytes": 1083792,
+        "checks": 2106
+      },
+      "unknown_air_development/43": {
+        "cpu_s": 0.16450554299999998,
+        "bytes": 1198112,
+        "checks": 2346
+      },
+      "unknown_air_development/59": {
+        "cpu_s": 0.18701430200000013,
+        "bytes": 1118104,
+        "checks": 2166
+      }
+    },
+    "shortfalls": 2,
+    "median_cpu_s": 0.06264731099999998,
+    "median_bytes": 847588.0,
+    "median_checks": 1658.0
+  }
+]

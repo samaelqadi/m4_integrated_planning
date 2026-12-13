@@ -1,0 +1,3 @@
+combination,common_reached,common_feasible,common_success,common_distance_m,common_rotation_rad,common_actions,confirmation_reached,confirmation_feasible,changed_update_cpu_ms,changed_update_wall_p95_ms,changed_update_mib,pareto
+h4 + local_lattice,14,14,13,3.1770509831248424,0.36263954880298044,13,6,6,213.6796894999975,412.57893980003644,13.776674270629883,True
+heading_halton_backfill + local_lattice,14,14,13,3.1770509831248424,1.7066208775202958,12,6,6,177.21695099999124,354.6001878499851,9.793111324310303,True

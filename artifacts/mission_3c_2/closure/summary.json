@@ -1,0 +1,104 @@
+{
+  "completed_pairs": 9,
+  "tests": "104 passed in 32.13s",
+  "outcomes": {
+    "physically_infeasible": 3,
+    "reached": 6,
+    "reached_alternate_observed_route": 3
+  },
+  "common_feasible_successes": 2,
+  "matched_quality": {
+    "heading_halton_radius": {
+      "distance": 2.793388419665523,
+      "rotation": 1.5474540856109424
+    },
+    "heading_halton_backfill": {
+      "distance": 2.828599506936075,
+      "rotation": 1.7257465578167723
+    },
+    "h4": {
+      "distance": 2.7556701271484076,
+      "rotation": 0.36263954880298044
+    }
+  },
+  "profiles": {
+    "heading_halton_radius": {
+      "timing_and_memory": [
+        "267.1 / 1,387.3",
+        "286.2 / 1,425.6",
+        "6.244 / 2.846",
+        "12.465 / 5.350"
+      ],
+      "peak": {
+        "incremental": {
+          "1": {
+            "baseline_bytes": 8061176,
+            "peak_bytes": 12464652,
+            "peak_growth_bytes": 4403476,
+            "end_bytes": 5497640
+          }
+        },
+        "full": {
+          "1": {
+            "baseline_bytes": 2704368,
+            "peak_bytes": 5350457,
+            "peak_growth_bytes": 2646089,
+            "end_bytes": 2810321
+          }
+        }
+      }
+    },
+    "heading_halton_backfill": {
+      "timing_and_memory": [
+        "186.9 / 906.0",
+        "192.1 / 930.3",
+        "4.996 / 2.042",
+        "9.204 / 3.694"
+      ],
+      "peak": {
+        "incremental": {
+          "1": {
+            "baseline_bytes": 5999080,
+            "peak_bytes": 9204098,
+            "peak_growth_bytes": 3205018,
+            "end_bytes": 4216218
+          }
+        },
+        "full": {
+          "1": {
+            "baseline_bytes": 1786037,
+            "peak_bytes": 3693667,
+            "peak_growth_bytes": 1907630,
+            "end_bytes": 1776363
+          }
+        }
+      }
+    },
+    "h4": {
+      "timing_and_memory": [
+        "165.5 / 1,379.1",
+        "169.9 / 1,444.7",
+        "7.431 / 4.313",
+        "13.540 / 8.442"
+      ],
+      "peak": {
+        "incremental": {
+          "1": {
+            "baseline_bytes": 7884886,
+            "peak_bytes": 13540463,
+            "peak_growth_bytes": 5655577,
+            "end_bytes": 6517747
+          }
+        },
+        "full": {
+          "1": {
+            "baseline_bytes": 4228825,
+            "peak_bytes": 8441767,
+            "peak_growth_bytes": 4212942,
+            "end_bytes": 4059275
+          }
+        }
+      }
+    }
+  }
+}

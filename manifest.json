@@ -1,0 +1,41 @@
+{
+  "seed": 433455,
+  "checkpoint": 384,
+  "actions": 1536,
+  "near_m": 0.43,
+  "range_m": 1.75,
+  "approach_m": 0.75,
+  "flush_fraction": 0.125,
+  "profiles": [
+    "F",
+    "I",
+    "A"
+  ],
+  "primary": 0.5,
+  "sensitivity": [
+    0.05,
+    5.0
+  ],
+  "development": [
+    "open_room",
+    "flight_assisted"
+  ],
+  "optimization": [
+    "multiroom",
+    "clutter",
+    "flight_assisted"
+  ],
+  "held_out": [
+    "open_room",
+    "clutter",
+    "solid_wall",
+    "multiroom",
+    "maze_bottleneck_dead_end",
+    "doorway_above",
+    "disconnected",
+    "flight_assisted"
+  ],
+  "selected": "I",
+  "rule": "After safety gates, maximize mean fraction of true free floor cells observed on optimization at candidate test k=0.5, then complete observation rate, robustness, lower cost, work, memory and simplicity. Held-out is evaluation only.",
+  "bootstrap_draws": 10000
+}

@@ -1,0 +1,4 @@
+........Mission 1 OMPL wall: 67 vertices, 1054 directed adjacency records
+.....................OMPL PlannerData: 40 vertices, 690 arcs
+.                                           [100%]
+30 passed in 4.25s

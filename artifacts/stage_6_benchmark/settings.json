@@ -1,0 +1,2089 @@
+{
+  "rooms": {
+    "empty": {
+      "name": "empty",
+      "ground": {
+        "name": "empty",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0
+            ]
+          },
+          "obstacles": [],
+          "unknown": []
+        },
+        "resolution_m": 0.25,
+        "settings": {
+          "footprint_radius_m": 0.15,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 4
+        },
+        "probes": [
+          {
+            "name": "open floor",
+            "start": [
+              0.5,
+              0.5
+            ],
+            "end": [
+              3.5,
+              3.5
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "outside footprint",
+            "start": [
+              0.125,
+              0.5
+            ],
+            "end": [
+              0.125,
+              1.0
+            ],
+            "expected": "outside_bounds",
+            "clearance_m": null
+          }
+        ],
+        "surface": {
+          "base_z_m": 0.0,
+          "rise_per_m_x": 0.0,
+          "platform": null,
+          "platform_rise_m": 0.0
+        },
+        "doorway_config": null
+      },
+      "air": {
+        "name": "empty_air",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0,
+              3.0
+            ]
+          },
+          "obstacles": [],
+          "unknown": []
+        },
+        "clearance_m": 0.15,
+        "probes": []
+      },
+      "voxel_resolution_m": 0.1,
+      "config": {
+        "walk": {
+          "footprint_radius_m": 0.15,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 4
+        },
+        "fly_spacing_m": 0.8,
+        "fly_neighbor_radius_m": 1.1,
+        "fly_clearance_m": 0.15,
+        "staging_height_m": 0.9,
+        "takeoff": {
+          "support_radius_m": 0.2,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        },
+        "land": {
+          "support_radius_m": 0.2,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        }
+      },
+      "reachability_xyz": null,
+      "asymmetric_walk_xyz": null
+    },
+    "solid_wall": {
+      "name": "solid_wall",
+      "ground": {
+        "name": "solid_wall",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "solid wall",
+              "box": {
+                "lower": [
+                  1.75,
+                  0.0
+                ],
+                "upper": [
+                  2.0,
+                  4.0
+                ]
+              }
+            }
+          ],
+          "unknown": []
+        },
+        "resolution_m": 0.25,
+        "settings": {
+          "footprint_radius_m": 0.1,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 4
+        },
+        "probes": [
+          {
+            "name": "along wall",
+            "start": [
+              1.0,
+              0.5
+            ],
+            "end": [
+              1.0,
+              3.5
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "through wall",
+            "start": [
+              1.0,
+              2.0
+            ],
+            "end": [
+              3.0,
+              2.0
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          }
+        ],
+        "surface": {
+          "base_z_m": 0.0,
+          "rise_per_m_x": 0.0,
+          "platform": null,
+          "platform_rise_m": 0.0
+        },
+        "doorway_config": null
+      },
+      "air": {
+        "name": "short_solid_wall",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0,
+              3.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "solid wall",
+              "box": {
+                "lower": [
+                  1.75,
+                  0.0,
+                  0.0
+                ],
+                "upper": [
+                  2.0,
+                  4.0,
+                  0.5
+                ]
+              }
+            }
+          ],
+          "unknown": []
+        },
+        "clearance_m": 0.15,
+        "probes": []
+      },
+      "voxel_resolution_m": 0.1,
+      "config": {
+        "walk": {
+          "footprint_radius_m": 0.1,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 4
+        },
+        "fly_spacing_m": 0.8,
+        "fly_neighbor_radius_m": 1.1,
+        "fly_clearance_m": 0.15,
+        "staging_height_m": 0.9,
+        "takeoff": {
+          "support_radius_m": 0.2,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        },
+        "land": {
+          "support_radius_m": 0.2,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        }
+      },
+      "reachability_xyz": [
+        [
+          1.125,
+          1.125,
+          0.0
+        ],
+        [
+          3.125,
+          1.125,
+          0.0
+        ]
+      ],
+      "asymmetric_walk_xyz": null
+    },
+    "overhead": {
+      "name": "overhead",
+      "ground": {
+        "name": "overhead_obstacle",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "vertical wall",
+              "box": {
+                "lower": [
+                  2.8,
+                  0.0
+                ],
+                "upper": [
+                  3.0,
+                  4.0
+                ]
+              }
+            }
+          ],
+          "unknown": []
+        },
+        "resolution_m": 0.05,
+        "settings": {
+          "footprint_radius_m": 0.1,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "node_stride_cells": 20
+        },
+        "probes": [],
+        "surface": {
+          "base_z_m": 0.0,
+          "rise_per_m_x": 0.0,
+          "platform": null,
+          "platform_rise_m": 0.0
+        },
+        "doorway_config": null
+      },
+      "air": {
+        "name": "overhead_obstacle",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0,
+              3.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "hanging box",
+              "box": {
+                "lower": [
+                  1.3,
+                  1.2,
+                  1.5
+                ],
+                "upper": [
+                  2.4,
+                  2.8,
+                  2.4
+                ]
+              }
+            },
+            {
+              "name": "vertical wall",
+              "box": {
+                "lower": [
+                  2.8,
+                  0.0,
+                  0.0
+                ],
+                "upper": [
+                  3.0,
+                  4.0,
+                  2.6
+                ]
+              }
+            },
+            {
+              "name": "hanging sliver",
+              "box": {
+                "lower": [
+                  0.74,
+                  0.35,
+                  1.1
+                ],
+                "upper": [
+                  0.86,
+                  0.45,
+                  1.3
+                ]
+              }
+            }
+          ],
+          "unknown": [
+            {
+              "name": "unobserved volume",
+              "box": {
+                "lower": [
+                  0.3,
+                  2.9,
+                  0.8
+                ],
+                "upper": [
+                  0.8,
+                  3.5,
+                  2.2
+                ]
+              }
+            }
+          ]
+        },
+        "clearance_m": 0.15,
+        "probes": [
+          {
+            "name": "free air",
+            "start": [
+              0.5,
+              0.5,
+              1.0
+            ],
+            "end": [
+              2.5,
+              0.5,
+              1.0
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "below hanging box",
+            "start": [
+              0.5,
+              2.0,
+              1.0
+            ],
+            "end": [
+              2.5,
+              2.0,
+              1.0
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "through hanging box",
+            "start": [
+              0.5,
+              2.0,
+              2.0
+            ],
+            "end": [
+              2.5,
+              2.0,
+              2.0
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          {
+            "name": "through wall",
+            "start": [
+              2.5,
+              3.5,
+              1.25
+            ],
+            "end": [
+              3.5,
+              3.5,
+              1.25
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          {
+            "name": "too close to ceiling",
+            "start": [
+              0.5,
+              0.5,
+              2.9
+            ],
+            "end": [
+              2.5,
+              0.5,
+              2.9
+            ],
+            "expected": "outside_bounds",
+            "clearance_m": null
+          },
+          {
+            "name": "through unknown volume",
+            "start": [
+              0.5,
+              2.6,
+              1.4
+            ],
+            "end": [
+              0.5,
+              3.8,
+              1.4
+            ],
+            "expected": "unknown",
+            "clearance_m": null
+          }
+        ]
+      },
+      "voxel_resolution_m": 0.05,
+      "config": {
+        "walk": {
+          "footprint_radius_m": 0.1,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "node_stride_cells": 20
+        },
+        "fly_spacing_m": 0.8,
+        "fly_neighbor_radius_m": 1.1,
+        "fly_clearance_m": 0.15,
+        "staging_height_m": 0.9,
+        "takeoff": {
+          "support_radius_m": 0.2,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        },
+        "land": {
+          "support_radius_m": 0.2,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        }
+      },
+      "reachability_xyz": null,
+      "asymmetric_walk_xyz": null
+    },
+    "unknown_airspace": {
+      "name": "unknown_airspace",
+      "ground": {
+        "name": "empty",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0
+            ]
+          },
+          "obstacles": [],
+          "unknown": []
+        },
+        "resolution_m": 0.25,
+        "settings": {
+          "footprint_radius_m": 0.15,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 4
+        },
+        "probes": [
+          {
+            "name": "open floor",
+            "start": [
+              0.5,
+              0.5
+            ],
+            "end": [
+              3.5,
+              3.5
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "outside footprint",
+            "start": [
+              0.125,
+              0.5
+            ],
+            "end": [
+              0.125,
+              1.0
+            ],
+            "expected": "outside_bounds",
+            "clearance_m": null
+          }
+        ],
+        "surface": {
+          "base_z_m": 0.0,
+          "rise_per_m_x": 0.0,
+          "platform": null,
+          "platform_rise_m": 0.0
+        },
+        "doorway_config": null
+      },
+      "air": {
+        "name": "unknown_slab",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0,
+              3.0
+            ]
+          },
+          "obstacles": [],
+          "unknown": [
+            {
+              "name": "unobserved slab",
+              "box": {
+                "lower": [
+                  1.55,
+                  0.0,
+                  0.0
+                ],
+                "upper": [
+                  1.65,
+                  4.0,
+                  3.0
+                ]
+              }
+            },
+            {
+              "name": "unobserved pocket",
+              "box": {
+                "lower": [
+                  2.65,
+                  0.25,
+                  0.25
+                ],
+                "upper": [
+                  2.9,
+                  0.55,
+                  0.55
+                ]
+              }
+            }
+          ]
+        },
+        "clearance_m": 0.15,
+        "probes": []
+      },
+      "voxel_resolution_m": 0.05,
+      "config": {
+        "walk": {
+          "footprint_radius_m": 0.15,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 4
+        },
+        "fly_spacing_m": 0.8,
+        "fly_neighbor_radius_m": 1.1,
+        "fly_clearance_m": 0.15,
+        "staging_height_m": 0.9,
+        "takeoff": {
+          "support_radius_m": 0.2,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        },
+        "land": {
+          "support_radius_m": 0.2,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        }
+      },
+      "reachability_xyz": null,
+      "asymmetric_walk_xyz": null
+    },
+    "ground_only": {
+      "name": "ground_only",
+      "ground": {
+        "name": "doorway",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0
+            ],
+            "upper": [
+              5.0,
+              5.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "wall below doorway",
+              "box": {
+                "lower": [
+                  2.4,
+                  0.0
+                ],
+                "upper": [
+                  2.6,
+                  2.0
+                ]
+              }
+            },
+            {
+              "name": "wall above doorway",
+              "box": {
+                "lower": [
+                  2.4,
+                  3.0
+                ],
+                "upper": [
+                  2.6,
+                  5.0
+                ]
+              }
+            }
+          ],
+          "unknown": []
+        },
+        "resolution_m": 0.1,
+        "settings": {
+          "footprint_radius_m": 0.12,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 8
+        },
+        "probes": [
+          {
+            "name": "through doorway",
+            "start": [
+              1.2,
+              2.5
+            ],
+            "end": [
+              3.8,
+              2.5
+            ],
+            "expected": null,
+            "clearance_m": 0.0
+          },
+          {
+            "name": "through wall",
+            "start": [
+              1.2,
+              1.0
+            ],
+            "end": [
+              3.8,
+              1.0
+            ],
+            "expected": "obstacle",
+            "clearance_m": 0.0
+          }
+        ],
+        "surface": {
+          "base_z_m": 0.0,
+          "rise_per_m_x": 0.0,
+          "platform": null,
+          "platform_rise_m": 0.0
+        },
+        "doorway_config": {
+          "width_m": 5.0,
+          "height_m": 5.0,
+          "resolution_m": 0.1,
+          "origin_x_m": 0.0,
+          "origin_y_m": 0.0,
+          "floor_elevation_m": 0.0,
+          "wall_height_m": 2.0,
+          "wall_x_min_m": 2.4,
+          "wall_x_max_m": 2.6,
+          "doorway_y_min_m": 2.0,
+          "doorway_y_max_m": 3.0
+        }
+      },
+      "air": null,
+      "voxel_resolution_m": null,
+      "config": {
+        "walk": {
+          "footprint_radius_m": 0.12,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 8
+        },
+        "fly_spacing_m": 0.8,
+        "fly_neighbor_radius_m": 1.1,
+        "fly_clearance_m": 0.15,
+        "staging_height_m": 0.9,
+        "takeoff": {
+          "support_radius_m": 0.2,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        },
+        "land": {
+          "support_radius_m": 0.2,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        }
+      },
+      "reachability_xyz": null,
+      "asymmetric_walk_xyz": null
+    },
+    "asymmetric_fine": {
+      "name": "asymmetric_fine",
+      "ground": {
+        "name": "landing_zone",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "pad west rim",
+              "box": {
+                "lower": [
+                  0.5,
+                  0.5
+                ],
+                "upper": [
+                  0.75,
+                  1.5
+                ]
+              }
+            },
+            {
+              "name": "pad east rim",
+              "box": {
+                "lower": [
+                  1.25,
+                  0.5
+                ],
+                "upper": [
+                  1.5,
+                  1.5
+                ]
+              }
+            },
+            {
+              "name": "pad south rim",
+              "box": {
+                "lower": [
+                  0.75,
+                  0.5
+                ],
+                "upper": [
+                  1.25,
+                  0.75
+                ]
+              }
+            },
+            {
+              "name": "pad north rim",
+              "box": {
+                "lower": [
+                  0.75,
+                  1.25
+                ],
+                "upper": [
+                  1.25,
+                  1.5
+                ]
+              }
+            }
+          ],
+          "unknown": []
+        },
+        "resolution_m": 0.05,
+        "settings": {
+          "footprint_radius_m": 0.1,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "node_stride_cells": 20
+        },
+        "probes": [],
+        "surface": {
+          "base_z_m": 0.0,
+          "rise_per_m_x": 0.0,
+          "platform": null,
+          "platform_rise_m": 0.0
+        },
+        "doorway_config": null
+      },
+      "air": {
+        "name": "landing_zone",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0,
+              3.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "pad west rim",
+              "box": {
+                "lower": [
+                  0.5,
+                  0.5,
+                  0.0
+                ],
+                "upper": [
+                  0.75,
+                  1.5,
+                  0.3
+                ]
+              }
+            },
+            {
+              "name": "pad east rim",
+              "box": {
+                "lower": [
+                  1.25,
+                  0.5,
+                  0.0
+                ],
+                "upper": [
+                  1.5,
+                  1.5,
+                  0.3
+                ]
+              }
+            },
+            {
+              "name": "pad south rim",
+              "box": {
+                "lower": [
+                  0.75,
+                  0.5,
+                  0.0
+                ],
+                "upper": [
+                  1.25,
+                  0.75,
+                  0.3
+                ]
+              }
+            },
+            {
+              "name": "pad north rim",
+              "box": {
+                "lower": [
+                  0.75,
+                  1.25,
+                  0.0
+                ],
+                "upper": [
+                  1.25,
+                  1.5,
+                  0.3
+                ]
+              }
+            },
+            {
+              "name": "blocked column shelf",
+              "box": {
+                "lower": [
+                  2.3,
+                  1.8,
+                  0.9
+                ],
+                "upper": [
+                  3.2,
+                  2.7,
+                  1.2
+                ]
+              }
+            }
+          ],
+          "unknown": []
+        },
+        "clearance_m": 0.15,
+        "probes": [
+          {
+            "name": "clear vertical takeoff column",
+            "start": [
+              1.0,
+              1.0,
+              0.16
+            ],
+            "end": [
+              1.0,
+              1.0,
+              2.5
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "clear vertical landing column",
+            "start": [
+              1.0,
+              1.0,
+              2.5
+            ],
+            "end": [
+              1.0,
+              1.0,
+              0.16
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "blocked vertical column",
+            "start": [
+              2.75,
+              2.25,
+              2.5
+            ],
+            "end": [
+              2.75,
+              2.25,
+              0.16
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          {
+            "name": "near pad rim",
+            "start": [
+              1.19,
+              1.0,
+              0.9
+            ],
+            "end": [
+              1.19,
+              1.0,
+              0.16
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          }
+        ]
+      },
+      "voxel_resolution_m": 0.05,
+      "config": {
+        "walk": {
+          "footprint_radius_m": 0.1,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "node_stride_cells": 20
+        },
+        "fly_spacing_m": 0.8,
+        "fly_neighbor_radius_m": 1.1,
+        "fly_clearance_m": 0.15,
+        "staging_height_m": 0.9,
+        "takeoff": {
+          "support_radius_m": 0.2,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        },
+        "land": {
+          "support_radius_m": 0.3,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        }
+      },
+      "reachability_xyz": null,
+      "asymmetric_walk_xyz": [
+        1.0250000000000001,
+        1.0250000000000001,
+        0.0
+      ]
+    },
+    "asymmetric_coarse": {
+      "name": "asymmetric_coarse",
+      "ground": {
+        "name": "landing_zone",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "pad west rim",
+              "box": {
+                "lower": [
+                  0.5,
+                  0.5
+                ],
+                "upper": [
+                  0.75,
+                  1.5
+                ]
+              }
+            },
+            {
+              "name": "pad east rim",
+              "box": {
+                "lower": [
+                  1.25,
+                  0.5
+                ],
+                "upper": [
+                  1.5,
+                  1.5
+                ]
+              }
+            },
+            {
+              "name": "pad south rim",
+              "box": {
+                "lower": [
+                  0.75,
+                  0.5
+                ],
+                "upper": [
+                  1.25,
+                  0.75
+                ]
+              }
+            },
+            {
+              "name": "pad north rim",
+              "box": {
+                "lower": [
+                  0.75,
+                  1.25
+                ],
+                "upper": [
+                  1.25,
+                  1.5
+                ]
+              }
+            }
+          ],
+          "unknown": []
+        },
+        "resolution_m": 0.05,
+        "settings": {
+          "footprint_radius_m": 0.1,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "node_stride_cells": 20
+        },
+        "probes": [],
+        "surface": {
+          "base_z_m": 0.0,
+          "rise_per_m_x": 0.0,
+          "platform": null,
+          "platform_rise_m": 0.0
+        },
+        "doorway_config": null
+      },
+      "air": {
+        "name": "landing_zone",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0,
+              3.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "pad west rim",
+              "box": {
+                "lower": [
+                  0.5,
+                  0.5,
+                  0.0
+                ],
+                "upper": [
+                  0.75,
+                  1.5,
+                  0.3
+                ]
+              }
+            },
+            {
+              "name": "pad east rim",
+              "box": {
+                "lower": [
+                  1.25,
+                  0.5,
+                  0.0
+                ],
+                "upper": [
+                  1.5,
+                  1.5,
+                  0.3
+                ]
+              }
+            },
+            {
+              "name": "pad south rim",
+              "box": {
+                "lower": [
+                  0.75,
+                  0.5,
+                  0.0
+                ],
+                "upper": [
+                  1.25,
+                  0.75,
+                  0.3
+                ]
+              }
+            },
+            {
+              "name": "pad north rim",
+              "box": {
+                "lower": [
+                  0.75,
+                  1.25,
+                  0.0
+                ],
+                "upper": [
+                  1.25,
+                  1.5,
+                  0.3
+                ]
+              }
+            },
+            {
+              "name": "blocked column shelf",
+              "box": {
+                "lower": [
+                  2.3,
+                  1.8,
+                  0.9
+                ],
+                "upper": [
+                  3.2,
+                  2.7,
+                  1.2
+                ]
+              }
+            }
+          ],
+          "unknown": []
+        },
+        "clearance_m": 0.15,
+        "probes": [
+          {
+            "name": "clear vertical takeoff column",
+            "start": [
+              1.0,
+              1.0,
+              0.16
+            ],
+            "end": [
+              1.0,
+              1.0,
+              2.5
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "clear vertical landing column",
+            "start": [
+              1.0,
+              1.0,
+              2.5
+            ],
+            "end": [
+              1.0,
+              1.0,
+              0.16
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "blocked vertical column",
+            "start": [
+              2.75,
+              2.25,
+              2.5
+            ],
+            "end": [
+              2.75,
+              2.25,
+              0.16
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          {
+            "name": "near pad rim",
+            "start": [
+              1.19,
+              1.0,
+              0.9
+            ],
+            "end": [
+              1.19,
+              1.0,
+              0.16
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          }
+        ]
+      },
+      "voxel_resolution_m": 0.5,
+      "config": {
+        "walk": {
+          "footprint_radius_m": 0.1,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "node_stride_cells": 20
+        },
+        "fly_spacing_m": 0.8,
+        "fly_neighbor_radius_m": 1.1,
+        "fly_clearance_m": 0.15,
+        "staging_height_m": 0.9,
+        "takeoff": {
+          "support_radius_m": 0.2,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        },
+        "land": {
+          "support_radius_m": 0.3,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        }
+      },
+      "reachability_xyz": null,
+      "asymmetric_walk_xyz": [
+        1.0250000000000001,
+        1.0250000000000001,
+        0.0
+      ]
+    },
+    "narrow_corridor": {
+      "name": "narrow_corridor",
+      "ground": {
+        "name": "narrow_corridor",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "left wall",
+              "box": {
+                "lower": [
+                  0.0,
+                  0.0
+                ],
+                "upper": [
+                  1.5,
+                  4.0
+                ]
+              }
+            },
+            {
+              "name": "right wall",
+              "box": {
+                "lower": [
+                  2.25,
+                  0.0
+                ],
+                "upper": [
+                  4.0,
+                  4.0
+                ]
+              }
+            }
+          ],
+          "unknown": []
+        },
+        "resolution_m": 0.25,
+        "settings": {
+          "footprint_radius_m": 0.17,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 1
+        },
+        "probes": [
+          {
+            "name": "along aisle",
+            "start": [
+              1.875,
+              0.5
+            ],
+            "end": [
+              1.875,
+              3.5
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "close to side wall",
+            "start": [
+              1.625,
+              0.5
+            ],
+            "end": [
+              1.625,
+              3.5
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          }
+        ],
+        "surface": {
+          "base_z_m": 0.0,
+          "rise_per_m_x": 0.0,
+          "platform": null,
+          "platform_rise_m": 0.0
+        },
+        "doorway_config": null
+      },
+      "air": {
+        "name": "narrow_corridor_air",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0,
+              3.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "left wall",
+              "box": {
+                "lower": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "upper": [
+                  1.5,
+                  4.0,
+                  0.55
+                ]
+              }
+            },
+            {
+              "name": "right wall",
+              "box": {
+                "lower": [
+                  2.25,
+                  0.0,
+                  0.0
+                ],
+                "upper": [
+                  4.0,
+                  4.0,
+                  0.55
+                ]
+              }
+            }
+          ],
+          "unknown": []
+        },
+        "clearance_m": 0.15,
+        "probes": []
+      },
+      "voxel_resolution_m": 0.05,
+      "config": {
+        "walk": {
+          "footprint_radius_m": 0.17,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 1
+        },
+        "fly_spacing_m": 0.8,
+        "fly_neighbor_radius_m": 1.1,
+        "fly_clearance_m": 0.15,
+        "staging_height_m": 0.9,
+        "takeoff": {
+          "support_radius_m": 0.2,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        },
+        "land": {
+          "support_radius_m": 0.2,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        }
+      },
+      "reachability_xyz": null,
+      "asymmetric_walk_xyz": null
+    },
+    "disconnected": {
+      "name": "disconnected",
+      "ground": {
+        "name": "disconnected",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "partition",
+              "box": {
+                "lower": [
+                  2.5,
+                  0.0
+                ],
+                "upper": [
+                  2.75,
+                  4.0
+                ]
+              }
+            },
+            {
+              "name": "grazing block",
+              "box": {
+                "lower": [
+                  1.5,
+                  2.0
+                ],
+                "upper": [
+                  1.75,
+                  2.25
+                ]
+              }
+            },
+            {
+              "name": "corner block",
+              "box": {
+                "lower": [
+                  1.0,
+                  3.0
+                ],
+                "upper": [
+                  1.25,
+                  3.25
+                ]
+              }
+            }
+          ],
+          "unknown": []
+        },
+        "resolution_m": 0.25,
+        "settings": {
+          "footprint_radius_m": 0.177,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 4
+        },
+        "probes": [
+          {
+            "name": "right side",
+            "start": [
+              3.125,
+              1.125
+            ],
+            "end": [
+              3.125,
+              2.125
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "through partition",
+            "start": [
+              2.125,
+              1.125
+            ],
+            "end": [
+              3.125,
+              1.125
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          {
+            "name": "grazing diagonal",
+            "start": [
+              1.125,
+              1.125
+            ],
+            "end": [
+              2.125,
+              2.125
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          }
+        ],
+        "surface": {
+          "base_z_m": 0.0,
+          "rise_per_m_x": 0.0,
+          "platform": null,
+          "platform_rise_m": 0.0
+        },
+        "doorway_config": null
+      },
+      "air": {
+        "name": "disconnected_air",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0,
+              3.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "partition",
+              "box": {
+                "lower": [
+                  2.5,
+                  0.0,
+                  0.0
+                ],
+                "upper": [
+                  2.75,
+                  4.0,
+                  0.5
+                ]
+              }
+            },
+            {
+              "name": "grazing block",
+              "box": {
+                "lower": [
+                  1.5,
+                  2.0,
+                  0.0
+                ],
+                "upper": [
+                  1.75,
+                  2.25,
+                  0.5
+                ]
+              }
+            },
+            {
+              "name": "corner block",
+              "box": {
+                "lower": [
+                  1.0,
+                  3.0,
+                  0.0
+                ],
+                "upper": [
+                  1.25,
+                  3.25,
+                  0.5
+                ]
+              }
+            }
+          ],
+          "unknown": []
+        },
+        "clearance_m": 0.15,
+        "probes": []
+      },
+      "voxel_resolution_m": 0.05,
+      "config": {
+        "walk": {
+          "footprint_radius_m": 0.177,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 4
+        },
+        "fly_spacing_m": 0.8,
+        "fly_neighbor_radius_m": 1.1,
+        "fly_clearance_m": 0.15,
+        "staging_height_m": 0.9,
+        "takeoff": {
+          "support_radius_m": 0.2,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        },
+        "land": {
+          "support_radius_m": 0.2,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        }
+      },
+      "reachability_xyz": null,
+      "asymmetric_walk_xyz": null
+    },
+    "raised_platform": {
+      "name": "raised_platform",
+      "ground": {
+        "name": "raised_platform",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0
+            ]
+          },
+          "obstacles": [],
+          "unknown": []
+        },
+        "resolution_m": 0.25,
+        "settings": {
+          "footprint_radius_m": 0.0,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 1
+        },
+        "probes": [
+          {
+            "name": "across step, XY only",
+            "start": [
+              1.875,
+              2.0
+            ],
+            "end": [
+              2.125,
+              2.0
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "outside the platform room",
+            "start": [
+              3.0,
+              2.0
+            ],
+            "end": [
+              4.0,
+              2.0
+            ],
+            "expected": "outside_bounds",
+            "clearance_m": null
+          }
+        ],
+        "surface": {
+          "base_z_m": 0.0,
+          "rise_per_m_x": 0.0,
+          "platform": {
+            "name": "raised platform",
+            "box": {
+              "lower": [
+                2.0,
+                0.0
+              ],
+              "upper": [
+                4.0,
+                4.0
+              ]
+            }
+          },
+          "platform_rise_m": 0.2
+        },
+        "doorway_config": null
+      },
+      "air": null,
+      "voxel_resolution_m": null,
+      "config": {
+        "walk": {
+          "footprint_radius_m": 0.0,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 1
+        },
+        "fly_spacing_m": 0.8,
+        "fly_neighbor_radius_m": 1.1,
+        "fly_clearance_m": 0.15,
+        "staging_height_m": 0.9,
+        "takeoff": {
+          "support_radius_m": 0.2,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        },
+        "land": {
+          "support_radius_m": 0.2,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        }
+      },
+      "reachability_xyz": null,
+      "asymmetric_walk_xyz": null
+    },
+    "ramp": {
+      "name": "ramp",
+      "ground": {
+        "name": "ramp",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0
+            ]
+          },
+          "obstacles": [],
+          "unknown": []
+        },
+        "resolution_m": 0.25,
+        "settings": {
+          "footprint_radius_m": 0.0,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 1
+        },
+        "probes": [
+          {
+            "name": "along ramp, XY only",
+            "start": [
+              0.5,
+              2.0
+            ],
+            "end": [
+              3.5,
+              2.0
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "outside the ramp room",
+            "start": [
+              3.0,
+              2.0
+            ],
+            "end": [
+              4.1,
+              2.0
+            ],
+            "expected": "outside_bounds",
+            "clearance_m": null
+          }
+        ],
+        "surface": {
+          "base_z_m": 0.0,
+          "rise_per_m_x": 0.1,
+          "platform": null,
+          "platform_rise_m": 0.0
+        },
+        "doorway_config": null
+      },
+      "air": null,
+      "voxel_resolution_m": null,
+      "config": {
+        "walk": {
+          "footprint_radius_m": 0.0,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 1
+        },
+        "fly_spacing_m": 0.8,
+        "fly_neighbor_radius_m": 1.1,
+        "fly_clearance_m": 0.15,
+        "staging_height_m": 0.9,
+        "takeoff": {
+          "support_radius_m": 0.2,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        },
+        "land": {
+          "support_radius_m": 0.2,
+          "max_support_variation_m": 0.3,
+          "max_step_height_m": 0.05,
+          "max_slope_rad": 0.1,
+          "min_staging_height_m": 0.55,
+          "clearance_m": 0.15,
+          "contact_radius_m": 0.18,
+          "contact_body_height_m": 0.3,
+          "lift_gap_m": 0.02
+        }
+      },
+      "reachability_xyz": null,
+      "asymmetric_walk_xyz": null
+    }
+  },
+  "budgets": {
+    "low": [
+      40,
+      56
+    ],
+    "medium": [
+      80,
+      96
+    ],
+    "high": [
+      128,
+      152
+    ]
+  },
+  "main_rooms": [
+    "ground_only",
+    "narrow_corridor",
+    "solid_wall"
+  ],
+  "main_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "other_seeds": [
+    0,
+    1,
+    2
+  ],
+  "pilot": false,
+  "attach_m": {
+    "WALK": 0.8,
+    "FLY": 1.1
+  },
+  "walk_neighbor_radius_m": 0.8,
+  "accepted_cap_multiplier": 4,
+  "wall_seconds": 1200.0,
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "scipy": "1.18.0",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "cpu": "12th Gen Intel(R) Core(TM) i7-12650H",
+  "visible_cpu_count": 16,
+  "memory_total_kib": 7993212
+}

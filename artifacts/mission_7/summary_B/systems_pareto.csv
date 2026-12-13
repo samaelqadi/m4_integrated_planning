@@ -1,0 +1,2 @@
+candidate,mode,matched_all,reached_slots,distance_m,minimum_rotation_rad,actions,retained_mib,update_cpu_ms,update_wall_p95_ms,update_retained_mib,dominated_by,pareto
+J,combined,6,6,1.1337696352525346,0.7296084925151847,5.0,15.183283805847168,327.4154739999915,932.5458255000055,24.576760292053223,,True

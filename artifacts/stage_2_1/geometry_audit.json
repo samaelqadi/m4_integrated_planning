@@ -1,0 +1,2404 @@
+{
+  "ground_rooms": {
+    "empty": {
+      "fixture": {
+        "name": "empty",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0
+            ]
+          },
+          "obstacles": [],
+          "unknown": []
+        },
+        "resolution_m": 0.25,
+        "settings": {
+          "footprint_radius_m": 0.15,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 1
+        },
+        "probes": [
+          {
+            "name": "open floor",
+            "start": [
+              0.5,
+              0.5
+            ],
+            "end": [
+              3.5,
+              3.5
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "outside footprint",
+            "start": [
+              0.125,
+              0.5
+            ],
+            "end": [
+              0.125,
+              1.0
+            ],
+            "expected": "outside_bounds",
+            "clearance_m": null
+          }
+        ],
+        "surface": {
+          "base_z_m": 0.0,
+          "rise_per_m_x": 0.0,
+          "platform": null,
+          "platform_rise_m": 0.0
+        },
+        "doorway_config": null
+      },
+      "audit": {
+        "candidates": 256,
+        "nodes": 196,
+        "edges": 702,
+        "comparable_edge_candidates": 702,
+        "false_accepts": [],
+        "false_rejects": [],
+        "metric_mismatches": []
+      },
+      "probes": [
+        {
+          "probe": {
+            "name": "open floor",
+            "start": [
+              0.5,
+              0.5
+            ],
+            "end": [
+              3.5,
+              3.5
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          "result": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "matches_expectation": true
+        },
+        {
+          "probe": {
+            "name": "outside footprint",
+            "start": [
+              0.125,
+              0.5
+            ],
+            "end": [
+              0.125,
+              1.0
+            ],
+            "expected": "outside_bounds",
+            "clearance_m": null
+          },
+          "result": {
+            "reason": "outside_bounds",
+            "region": null,
+            "distance_m": null
+          },
+          "matches_expectation": true
+        }
+      ],
+      "false_accept_count": 0,
+      "false_reject_count": 0,
+      "passed": true
+    },
+    "doorway": {
+      "fixture": {
+        "name": "doorway",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0
+            ],
+            "upper": [
+              5.0,
+              5.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "wall below doorway",
+              "box": {
+                "lower": [
+                  2.4,
+                  0.0
+                ],
+                "upper": [
+                  2.6,
+                  2.0
+                ]
+              }
+            },
+            {
+              "name": "wall above doorway",
+              "box": {
+                "lower": [
+                  2.4,
+                  3.0
+                ],
+                "upper": [
+                  2.6,
+                  5.0
+                ]
+              }
+            }
+          ],
+          "unknown": []
+        },
+        "resolution_m": 0.1,
+        "settings": {
+          "footprint_radius_m": 0.12,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 2
+        },
+        "probes": [
+          {
+            "name": "through doorway",
+            "start": [
+              1.2,
+              2.5
+            ],
+            "end": [
+              3.8,
+              2.5
+            ],
+            "expected": null,
+            "clearance_m": 0.0
+          },
+          {
+            "name": "through wall",
+            "start": [
+              1.2,
+              1.0
+            ],
+            "end": [
+              3.8,
+              1.0
+            ],
+            "expected": "obstacle",
+            "clearance_m": 0.0
+          }
+        ],
+        "surface": {
+          "base_z_m": 0.0,
+          "rise_per_m_x": 0.0,
+          "platform": null,
+          "platform_rise_m": 0.0
+        },
+        "doorway_config": {
+          "width_m": 5.0,
+          "height_m": 5.0,
+          "resolution_m": 0.1,
+          "origin_x_m": 0.0,
+          "origin_y_m": 0.0,
+          "floor_elevation_m": 0.0,
+          "wall_height_m": 2.0,
+          "wall_x_min_m": 2.4,
+          "wall_x_max_m": 2.6,
+          "doorway_y_min_m": 2.0,
+          "doorway_y_max_m": 3.0
+        }
+      },
+      "audit": {
+        "candidates": 625,
+        "nodes": 536,
+        "edges": 1942,
+        "comparable_edge_candidates": 1942,
+        "false_accepts": [],
+        "false_rejects": [],
+        "metric_mismatches": []
+      },
+      "probes": [
+        {
+          "probe": {
+            "name": "through doorway",
+            "start": [
+              1.2,
+              2.5
+            ],
+            "end": [
+              3.8,
+              2.5
+            ],
+            "expected": null,
+            "clearance_m": 0.0
+          },
+          "result": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "matches_expectation": true
+        },
+        {
+          "probe": {
+            "name": "through wall",
+            "start": [
+              1.2,
+              1.0
+            ],
+            "end": [
+              3.8,
+              1.0
+            ],
+            "expected": "obstacle",
+            "clearance_m": 0.0
+          },
+          "result": {
+            "reason": "obstacle",
+            "region": "wall below doorway",
+            "distance_m": 0.0
+          },
+          "matches_expectation": true
+        }
+      ],
+      "false_accept_count": 0,
+      "false_reject_count": 0,
+      "passed": true
+    },
+    "solid_wall": {
+      "fixture": {
+        "name": "solid_wall",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "solid wall",
+              "box": {
+                "lower": [
+                  1.75,
+                  0.0
+                ],
+                "upper": [
+                  2.0,
+                  4.0
+                ]
+              }
+            }
+          ],
+          "unknown": []
+        },
+        "resolution_m": 0.25,
+        "settings": {
+          "footprint_radius_m": 0.1,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 1
+        },
+        "probes": [
+          {
+            "name": "along wall",
+            "start": [
+              1.0,
+              0.5
+            ],
+            "end": [
+              1.0,
+              3.5
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "through wall",
+            "start": [
+              1.0,
+              2.0
+            ],
+            "end": [
+              3.0,
+              2.0
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          }
+        ],
+        "surface": {
+          "base_z_m": 0.0,
+          "rise_per_m_x": 0.0,
+          "platform": null,
+          "platform_rise_m": 0.0
+        },
+        "doorway_config": null
+      },
+      "audit": {
+        "candidates": 256,
+        "nodes": 240,
+        "edges": 823,
+        "comparable_edge_candidates": 823,
+        "false_accepts": [],
+        "false_rejects": [],
+        "metric_mismatches": []
+      },
+      "probes": [
+        {
+          "probe": {
+            "name": "along wall",
+            "start": [
+              1.0,
+              0.5
+            ],
+            "end": [
+              1.0,
+              3.5
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          "result": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "matches_expectation": true
+        },
+        {
+          "probe": {
+            "name": "through wall",
+            "start": [
+              1.0,
+              2.0
+            ],
+            "end": [
+              3.0,
+              2.0
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          "result": {
+            "reason": "obstacle",
+            "region": "solid wall",
+            "distance_m": 0.0
+          },
+          "matches_expectation": true
+        }
+      ],
+      "false_accept_count": 0,
+      "false_reject_count": 0,
+      "passed": true
+    },
+    "narrow_corridor": {
+      "fixture": {
+        "name": "narrow_corridor",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "left wall",
+              "box": {
+                "lower": [
+                  0.0,
+                  0.0
+                ],
+                "upper": [
+                  1.5,
+                  4.0
+                ]
+              }
+            },
+            {
+              "name": "right wall",
+              "box": {
+                "lower": [
+                  2.25,
+                  0.0
+                ],
+                "upper": [
+                  4.0,
+                  4.0
+                ]
+              }
+            }
+          ],
+          "unknown": []
+        },
+        "resolution_m": 0.25,
+        "settings": {
+          "footprint_radius_m": 0.17,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 1
+        },
+        "probes": [
+          {
+            "name": "along aisle",
+            "start": [
+              1.875,
+              0.5
+            ],
+            "end": [
+              1.875,
+              3.5
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "close to side wall",
+            "start": [
+              1.625,
+              0.5
+            ],
+            "end": [
+              1.625,
+              3.5
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          }
+        ],
+        "surface": {
+          "base_z_m": 0.0,
+          "rise_per_m_x": 0.0,
+          "platform": null,
+          "platform_rise_m": 0.0
+        },
+        "doorway_config": null
+      },
+      "audit": {
+        "candidates": 256,
+        "nodes": 14,
+        "edges": 13,
+        "comparable_edge_candidates": 13,
+        "false_accepts": [],
+        "false_rejects": [],
+        "metric_mismatches": []
+      },
+      "probes": [
+        {
+          "probe": {
+            "name": "along aisle",
+            "start": [
+              1.875,
+              0.5
+            ],
+            "end": [
+              1.875,
+              3.5
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          "result": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "matches_expectation": true
+        },
+        {
+          "probe": {
+            "name": "close to side wall",
+            "start": [
+              1.625,
+              0.5
+            ],
+            "end": [
+              1.625,
+              3.5
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          "result": {
+            "reason": "obstacle",
+            "region": "left wall",
+            "distance_m": 0.125
+          },
+          "matches_expectation": true
+        }
+      ],
+      "false_accept_count": 0,
+      "false_reject_count": 0,
+      "passed": true
+    },
+    "disconnected": {
+      "fixture": {
+        "name": "disconnected",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "partition",
+              "box": {
+                "lower": [
+                  2.5,
+                  0.0
+                ],
+                "upper": [
+                  2.75,
+                  4.0
+                ]
+              }
+            },
+            {
+              "name": "grazing block",
+              "box": {
+                "lower": [
+                  1.5,
+                  2.0
+                ],
+                "upper": [
+                  1.75,
+                  2.25
+                ]
+              }
+            },
+            {
+              "name": "corner block",
+              "box": {
+                "lower": [
+                  1.0,
+                  3.0
+                ],
+                "upper": [
+                  1.25,
+                  3.25
+                ]
+              }
+            }
+          ],
+          "unknown": []
+        },
+        "resolution_m": 0.25,
+        "settings": {
+          "footprint_radius_m": 0.177,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 4
+        },
+        "probes": [
+          {
+            "name": "right side",
+            "start": [
+              3.125,
+              1.125
+            ],
+            "end": [
+              3.125,
+              2.125
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "through partition",
+            "start": [
+              2.125,
+              1.125
+            ],
+            "end": [
+              3.125,
+              1.125
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          {
+            "name": "grazing diagonal",
+            "start": [
+              1.125,
+              1.125
+            ],
+            "end": [
+              2.125,
+              2.125
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          }
+        ],
+        "surface": {
+          "base_z_m": 0.0,
+          "rise_per_m_x": 0.0,
+          "platform": null,
+          "platform_rise_m": 0.0
+        },
+        "doorway_config": null
+      },
+      "audit": {
+        "candidates": 16,
+        "nodes": 8,
+        "edges": 6,
+        "comparable_edge_candidates": 16,
+        "false_accepts": [],
+        "false_rejects": [],
+        "metric_mismatches": []
+      },
+      "probes": [
+        {
+          "probe": {
+            "name": "right side",
+            "start": [
+              3.125,
+              1.125
+            ],
+            "end": [
+              3.125,
+              2.125
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          "result": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "matches_expectation": true
+        },
+        {
+          "probe": {
+            "name": "through partition",
+            "start": [
+              2.125,
+              1.125
+            ],
+            "end": [
+              3.125,
+              1.125
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          "result": {
+            "reason": "obstacle",
+            "region": "partition",
+            "distance_m": 0.0
+          },
+          "matches_expectation": true
+        },
+        {
+          "probe": {
+            "name": "grazing diagonal",
+            "start": [
+              1.125,
+              1.125
+            ],
+            "end": [
+              2.125,
+              2.125
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          "result": {
+            "reason": "obstacle",
+            "region": "grazing block",
+            "distance_m": 0.1767766952966369
+          },
+          "matches_expectation": true
+        }
+      ],
+      "false_accept_count": 0,
+      "false_reject_count": 0,
+      "passed": true
+    },
+    "thin_wall": {
+      "fixture": {
+        "name": "thin_wall",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "0.03 m wall",
+              "box": {
+                "lower": [
+                  1.61,
+                  0.0
+                ],
+                "upper": [
+                  1.64,
+                  4.0
+                ]
+              }
+            }
+          ],
+          "unknown": []
+        },
+        "resolution_m": 0.25,
+        "settings": {
+          "footprint_radius_m": 0.0,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 4
+        },
+        "probes": [
+          {
+            "name": "along wall",
+            "start": [
+              1.125,
+              1.125
+            ],
+            "end": [
+              1.125,
+              2.125
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "jump through wall",
+            "start": [
+              1.125,
+              1.125
+            ],
+            "end": [
+              2.125,
+              1.125
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          }
+        ],
+        "surface": {
+          "base_z_m": 0.0,
+          "rise_per_m_x": 0.0,
+          "platform": null,
+          "platform_rise_m": 0.0
+        },
+        "doorway_config": null
+      },
+      "audit": {
+        "candidates": 16,
+        "nodes": 16,
+        "edges": 32,
+        "comparable_edge_candidates": 42,
+        "false_accepts": [],
+        "false_rejects": [],
+        "metric_mismatches": []
+      },
+      "probes": [
+        {
+          "probe": {
+            "name": "along wall",
+            "start": [
+              1.125,
+              1.125
+            ],
+            "end": [
+              1.125,
+              2.125
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          "result": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "matches_expectation": true
+        },
+        {
+          "probe": {
+            "name": "jump through wall",
+            "start": [
+              1.125,
+              1.125
+            ],
+            "end": [
+              2.125,
+              1.125
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          "result": {
+            "reason": "obstacle",
+            "region": "0.03 m wall",
+            "distance_m": 0.0
+          },
+          "matches_expectation": true
+        }
+      ],
+      "false_accept_count": 0,
+      "false_reject_count": 0,
+      "passed": true
+    },
+    "clearance_gap": {
+      "fixture": {
+        "name": "clearance_gap",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "left gap wall",
+              "box": {
+                "lower": [
+                  0.0,
+                  0.0
+                ],
+                "upper": [
+                  1.6875,
+                  4.0
+                ]
+              }
+            },
+            {
+              "name": "right gap wall",
+              "box": {
+                "lower": [
+                  2.1875,
+                  0.0
+                ],
+                "upper": [
+                  4.0,
+                  4.0
+                ]
+              }
+            }
+          ],
+          "unknown": []
+        },
+        "resolution_m": 0.125,
+        "settings": {
+          "footprint_radius_m": 0.24,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 1
+        },
+        "probes": [
+          {
+            "name": "just inside clearance",
+            "start": [
+              1.9375,
+              0.5
+            ],
+            "end": [
+              1.9375,
+              3.5
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "tangent at clearance limit",
+            "start": [
+              1.9375,
+              0.5
+            ],
+            "end": [
+              1.9375,
+              3.5
+            ],
+            "expected": "obstacle",
+            "clearance_m": 0.25
+          }
+        ],
+        "surface": {
+          "base_z_m": 0.0,
+          "rise_per_m_x": 0.0,
+          "platform": null,
+          "platform_rise_m": 0.0
+        },
+        "doorway_config": null
+      },
+      "audit": {
+        "candidates": 1024,
+        "nodes": 0,
+        "edges": 0,
+        "comparable_edge_candidates": 0,
+        "false_accepts": [],
+        "false_rejects": [
+          {
+            "kind": "node",
+            "node_ids": [
+              79
+            ],
+            "points_m": [
+              [
+                1.9375,
+                0.3125
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              111
+            ],
+            "points_m": [
+              [
+                1.9375,
+                0.4375
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              143
+            ],
+            "points_m": [
+              [
+                1.9375,
+                0.5625
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              175
+            ],
+            "points_m": [
+              [
+                1.9375,
+                0.6875
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              207
+            ],
+            "points_m": [
+              [
+                1.9375,
+                0.8125
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              239
+            ],
+            "points_m": [
+              [
+                1.9375,
+                0.9375
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              271
+            ],
+            "points_m": [
+              [
+                1.9375,
+                1.0625
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              303
+            ],
+            "points_m": [
+              [
+                1.9375,
+                1.1875
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              335
+            ],
+            "points_m": [
+              [
+                1.9375,
+                1.3125
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              367
+            ],
+            "points_m": [
+              [
+                1.9375,
+                1.4375
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              399
+            ],
+            "points_m": [
+              [
+                1.9375,
+                1.5625
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              431
+            ],
+            "points_m": [
+              [
+                1.9375,
+                1.6875
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              463
+            ],
+            "points_m": [
+              [
+                1.9375,
+                1.8125
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              495
+            ],
+            "points_m": [
+              [
+                1.9375,
+                1.9375
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              527
+            ],
+            "points_m": [
+              [
+                1.9375,
+                2.0625
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              559
+            ],
+            "points_m": [
+              [
+                1.9375,
+                2.1875
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              591
+            ],
+            "points_m": [
+              [
+                1.9375,
+                2.3125
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              623
+            ],
+            "points_m": [
+              [
+                1.9375,
+                2.4375
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              655
+            ],
+            "points_m": [
+              [
+                1.9375,
+                2.5625
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              687
+            ],
+            "points_m": [
+              [
+                1.9375,
+                2.6875
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              719
+            ],
+            "points_m": [
+              [
+                1.9375,
+                2.8125
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              751
+            ],
+            "points_m": [
+              [
+                1.9375,
+                2.9375
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              783
+            ],
+            "points_m": [
+              [
+                1.9375,
+                3.0625
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              815
+            ],
+            "points_m": [
+              [
+                1.9375,
+                3.1875
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              847
+            ],
+            "points_m": [
+              [
+                1.9375,
+                3.3125
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              879
+            ],
+            "points_m": [
+              [
+                1.9375,
+                3.4375
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              911
+            ],
+            "points_m": [
+              [
+                1.9375,
+                3.5625
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          },
+          {
+            "kind": "node",
+            "node_ids": [
+              943
+            ],
+            "points_m": [
+              [
+                1.9375,
+                3.6875
+              ]
+            ],
+            "rule": "footprint_not_free",
+            "region": null,
+            "edge_index": null,
+            "distance_m": null
+          }
+        ],
+        "metric_mismatches": []
+      },
+      "probes": [
+        {
+          "probe": {
+            "name": "just inside clearance",
+            "start": [
+              1.9375,
+              0.5
+            ],
+            "end": [
+              1.9375,
+              3.5
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          "result": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "matches_expectation": true
+        },
+        {
+          "probe": {
+            "name": "tangent at clearance limit",
+            "start": [
+              1.9375,
+              0.5
+            ],
+            "end": [
+              1.9375,
+              3.5
+            ],
+            "expected": "obstacle",
+            "clearance_m": 0.25
+          },
+          "result": {
+            "reason": "obstacle",
+            "region": "left gap wall",
+            "distance_m": 0.25
+          },
+          "matches_expectation": true
+        }
+      ],
+      "false_accept_count": 0,
+      "false_reject_count": 28,
+      "passed": true
+    },
+    "unknown_ground": {
+      "fixture": {
+        "name": "unknown_ground",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0
+            ]
+          },
+          "obstacles": [],
+          "unknown": [
+            {
+              "name": "unobserved patch",
+              "box": {
+                "lower": [
+                  1.5,
+                  1.0
+                ],
+                "upper": [
+                  2.5,
+                  3.0
+                ]
+              }
+            }
+          ]
+        },
+        "resolution_m": 0.25,
+        "settings": {
+          "footprint_radius_m": 0.1,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 1
+        },
+        "probes": [
+          {
+            "name": "known floor",
+            "start": [
+              0.5,
+              0.5
+            ],
+            "end": [
+              3.5,
+              0.5
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "across unknown cells",
+            "start": [
+              0.5,
+              2.0
+            ],
+            "end": [
+              3.5,
+              2.0
+            ],
+            "expected": "unknown",
+            "clearance_m": null
+          }
+        ],
+        "surface": {
+          "base_z_m": 0.0,
+          "rise_per_m_x": 0.0,
+          "platform": null,
+          "platform_rise_m": 0.0
+        },
+        "doorway_config": null
+      },
+      "audit": {
+        "candidates": 256,
+        "nodes": 224,
+        "edges": 764,
+        "comparable_edge_candidates": 764,
+        "false_accepts": [],
+        "false_rejects": [],
+        "metric_mismatches": []
+      },
+      "probes": [
+        {
+          "probe": {
+            "name": "known floor",
+            "start": [
+              0.5,
+              0.5
+            ],
+            "end": [
+              3.5,
+              0.5
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          "result": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "matches_expectation": true
+        },
+        {
+          "probe": {
+            "name": "across unknown cells",
+            "start": [
+              0.5,
+              2.0
+            ],
+            "end": [
+              3.5,
+              2.0
+            ],
+            "expected": "unknown",
+            "clearance_m": null
+          },
+          "result": {
+            "reason": "unknown",
+            "region": "unobserved patch",
+            "distance_m": 0.0
+          },
+          "matches_expectation": true
+        }
+      ],
+      "false_accept_count": 0,
+      "false_reject_count": 0,
+      "passed": true
+    },
+    "raised_platform": {
+      "fixture": {
+        "name": "raised_platform",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0
+            ]
+          },
+          "obstacles": [],
+          "unknown": []
+        },
+        "resolution_m": 0.25,
+        "settings": {
+          "footprint_radius_m": 0.0,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 1
+        },
+        "probes": [
+          {
+            "name": "across step, XY only",
+            "start": [
+              1.875,
+              2.0
+            ],
+            "end": [
+              2.125,
+              2.0
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "outside the platform room",
+            "start": [
+              3.0,
+              2.0
+            ],
+            "end": [
+              4.0,
+              2.0
+            ],
+            "expected": "outside_bounds",
+            "clearance_m": null
+          }
+        ],
+        "surface": {
+          "base_z_m": 0.0,
+          "rise_per_m_x": 0.0,
+          "platform": {
+            "name": "raised platform",
+            "box": {
+              "lower": [
+                2.0,
+                0.0
+              ],
+              "upper": [
+                4.0,
+                4.0
+              ]
+            }
+          },
+          "platform_rise_m": 0.2
+        },
+        "doorway_config": null
+      },
+      "audit": {
+        "candidates": 256,
+        "nodes": 256,
+        "edges": 884,
+        "comparable_edge_candidates": null,
+        "false_accepts": [],
+        "false_rejects": null,
+        "metric_mismatches": []
+      },
+      "probes": [
+        {
+          "probe": {
+            "name": "across step, XY only",
+            "start": [
+              1.875,
+              2.0
+            ],
+            "end": [
+              2.125,
+              2.0
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          "result": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "matches_expectation": true
+        },
+        {
+          "probe": {
+            "name": "outside the platform room",
+            "start": [
+              3.0,
+              2.0
+            ],
+            "end": [
+              4.0,
+              2.0
+            ],
+            "expected": "outside_bounds",
+            "clearance_m": null
+          },
+          "result": {
+            "reason": "outside_bounds",
+            "region": null,
+            "distance_m": null
+          },
+          "matches_expectation": true
+        }
+      ],
+      "false_accept_count": 0,
+      "false_reject_count": null,
+      "passed": true
+    },
+    "ramp": {
+      "fixture": {
+        "name": "ramp",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0
+            ]
+          },
+          "obstacles": [],
+          "unknown": []
+        },
+        "resolution_m": 0.25,
+        "settings": {
+          "footprint_radius_m": 0.0,
+          "max_support_variation_m": 0.03,
+          "max_step_height_m": 0.08,
+          "node_stride_cells": 1
+        },
+        "probes": [
+          {
+            "name": "along ramp, XY only",
+            "start": [
+              0.5,
+              2.0
+            ],
+            "end": [
+              3.5,
+              2.0
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "outside the ramp room",
+            "start": [
+              3.0,
+              2.0
+            ],
+            "end": [
+              4.1,
+              2.0
+            ],
+            "expected": "outside_bounds",
+            "clearance_m": null
+          }
+        ],
+        "surface": {
+          "base_z_m": 0.0,
+          "rise_per_m_x": 0.1,
+          "platform": null,
+          "platform_rise_m": 0.0
+        },
+        "doorway_config": null
+      },
+      "audit": {
+        "candidates": 256,
+        "nodes": 256,
+        "edges": 930,
+        "comparable_edge_candidates": null,
+        "false_accepts": [],
+        "false_rejects": null,
+        "metric_mismatches": []
+      },
+      "probes": [
+        {
+          "probe": {
+            "name": "along ramp, XY only",
+            "start": [
+              0.5,
+              2.0
+            ],
+            "end": [
+              3.5,
+              2.0
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          "result": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "matches_expectation": true
+        },
+        {
+          "probe": {
+            "name": "outside the ramp room",
+            "start": [
+              3.0,
+              2.0
+            ],
+            "end": [
+              4.1,
+              2.0
+            ],
+            "expected": "outside_bounds",
+            "clearance_m": null
+          },
+          "result": {
+            "reason": "outside_bounds",
+            "region": null,
+            "distance_m": null
+          },
+          "matches_expectation": true
+        }
+      ],
+      "false_accept_count": 0,
+      "false_reject_count": null,
+      "passed": true
+    }
+  },
+  "air_rooms": {
+    "overhead_obstacle": {
+      "fixture": {
+        "name": "overhead_obstacle",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0,
+              3.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "hanging box",
+              "box": {
+                "lower": [
+                  1.3,
+                  1.2,
+                  1.5
+                ],
+                "upper": [
+                  2.4,
+                  2.8,
+                  2.4
+                ]
+              }
+            },
+            {
+              "name": "vertical wall",
+              "box": {
+                "lower": [
+                  2.8,
+                  0.0,
+                  0.0
+                ],
+                "upper": [
+                  3.0,
+                  4.0,
+                  2.6
+                ]
+              }
+            }
+          ],
+          "unknown": [
+            {
+              "name": "unobserved volume",
+              "box": {
+                "lower": [
+                  0.3,
+                  2.9,
+                  0.8
+                ],
+                "upper": [
+                  0.8,
+                  3.5,
+                  2.2
+                ]
+              }
+            }
+          ]
+        },
+        "clearance_m": 0.15,
+        "probes": [
+          {
+            "name": "free air",
+            "start": [
+              0.5,
+              0.5,
+              1.0
+            ],
+            "end": [
+              2.5,
+              0.5,
+              1.0
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "below hanging box",
+            "start": [
+              0.5,
+              2.0,
+              1.0
+            ],
+            "end": [
+              2.5,
+              2.0,
+              1.0
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "through hanging box",
+            "start": [
+              0.5,
+              2.0,
+              2.0
+            ],
+            "end": [
+              2.5,
+              2.0,
+              2.0
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          {
+            "name": "through wall",
+            "start": [
+              2.5,
+              3.5,
+              1.25
+            ],
+            "end": [
+              3.5,
+              3.5,
+              1.25
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          {
+            "name": "too close to ceiling",
+            "start": [
+              0.5,
+              0.5,
+              2.9
+            ],
+            "end": [
+              2.5,
+              0.5,
+              2.9
+            ],
+            "expected": "outside_bounds",
+            "clearance_m": null
+          },
+          {
+            "name": "through unknown volume",
+            "start": [
+              0.5,
+              2.6,
+              1.4
+            ],
+            "end": [
+              0.5,
+              3.8,
+              1.4
+            ],
+            "expected": "unknown",
+            "clearance_m": null
+          }
+        ]
+      },
+      "probes": [
+        {
+          "probe": {
+            "name": "free air",
+            "start": [
+              0.5,
+              0.5,
+              1.0
+            ],
+            "end": [
+              2.5,
+              0.5,
+              1.0
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          "result": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "matches_expectation": true
+        },
+        {
+          "probe": {
+            "name": "below hanging box",
+            "start": [
+              0.5,
+              2.0,
+              1.0
+            ],
+            "end": [
+              2.5,
+              2.0,
+              1.0
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          "result": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "matches_expectation": true
+        },
+        {
+          "probe": {
+            "name": "through hanging box",
+            "start": [
+              0.5,
+              2.0,
+              2.0
+            ],
+            "end": [
+              2.5,
+              2.0,
+              2.0
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          "result": {
+            "reason": "obstacle",
+            "region": "hanging box",
+            "distance_m": 0.0
+          },
+          "matches_expectation": true
+        },
+        {
+          "probe": {
+            "name": "through wall",
+            "start": [
+              2.5,
+              3.5,
+              1.25
+            ],
+            "end": [
+              3.5,
+              3.5,
+              1.25
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          "result": {
+            "reason": "obstacle",
+            "region": "vertical wall",
+            "distance_m": 0.0
+          },
+          "matches_expectation": true
+        },
+        {
+          "probe": {
+            "name": "too close to ceiling",
+            "start": [
+              0.5,
+              0.5,
+              2.9
+            ],
+            "end": [
+              2.5,
+              0.5,
+              2.9
+            ],
+            "expected": "outside_bounds",
+            "clearance_m": null
+          },
+          "result": {
+            "reason": "outside_bounds",
+            "region": null,
+            "distance_m": null
+          },
+          "matches_expectation": true
+        },
+        {
+          "probe": {
+            "name": "through unknown volume",
+            "start": [
+              0.5,
+              2.6,
+              1.4
+            ],
+            "end": [
+              0.5,
+              3.8,
+              1.4
+            ],
+            "expected": "unknown",
+            "clearance_m": null
+          },
+          "result": {
+            "reason": "unknown",
+            "region": "unobserved volume",
+            "distance_m": 0.0
+          },
+          "matches_expectation": true
+        }
+      ],
+      "passed": true
+    },
+    "landing_zone": {
+      "fixture": {
+        "name": "landing_zone",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0,
+              3.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "pad west rim",
+              "box": {
+                "lower": [
+                  0.5,
+                  0.5,
+                  0.0
+                ],
+                "upper": [
+                  0.75,
+                  1.5,
+                  0.3
+                ]
+              }
+            },
+            {
+              "name": "pad east rim",
+              "box": {
+                "lower": [
+                  1.25,
+                  0.5,
+                  0.0
+                ],
+                "upper": [
+                  1.5,
+                  1.5,
+                  0.3
+                ]
+              }
+            },
+            {
+              "name": "pad south rim",
+              "box": {
+                "lower": [
+                  0.75,
+                  0.5,
+                  0.0
+                ],
+                "upper": [
+                  1.25,
+                  0.75,
+                  0.3
+                ]
+              }
+            },
+            {
+              "name": "pad north rim",
+              "box": {
+                "lower": [
+                  0.75,
+                  1.25,
+                  0.0
+                ],
+                "upper": [
+                  1.25,
+                  1.5,
+                  0.3
+                ]
+              }
+            },
+            {
+              "name": "blocked column shelf",
+              "box": {
+                "lower": [
+                  2.3,
+                  1.8,
+                  0.9
+                ],
+                "upper": [
+                  3.2,
+                  2.7,
+                  1.2
+                ]
+              }
+            }
+          ],
+          "unknown": []
+        },
+        "clearance_m": 0.15,
+        "probes": [
+          {
+            "name": "clear vertical takeoff column",
+            "start": [
+              1.0,
+              1.0,
+              0.16
+            ],
+            "end": [
+              1.0,
+              1.0,
+              2.5
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "clear vertical landing column",
+            "start": [
+              1.0,
+              1.0,
+              2.5
+            ],
+            "end": [
+              1.0,
+              1.0,
+              0.16
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "blocked vertical column",
+            "start": [
+              2.75,
+              2.25,
+              2.5
+            ],
+            "end": [
+              2.75,
+              2.25,
+              0.16
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          {
+            "name": "near pad rim",
+            "start": [
+              1.19,
+              1.0,
+              0.9
+            ],
+            "end": [
+              1.19,
+              1.0,
+              0.16
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          }
+        ]
+      },
+      "probes": [
+        {
+          "probe": {
+            "name": "clear vertical takeoff column",
+            "start": [
+              1.0,
+              1.0,
+              0.16
+            ],
+            "end": [
+              1.0,
+              1.0,
+              2.5
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          "result": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "matches_expectation": true
+        },
+        {
+          "probe": {
+            "name": "clear vertical landing column",
+            "start": [
+              1.0,
+              1.0,
+              2.5
+            ],
+            "end": [
+              1.0,
+              1.0,
+              0.16
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          "result": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "matches_expectation": true
+        },
+        {
+          "probe": {
+            "name": "blocked vertical column",
+            "start": [
+              2.75,
+              2.25,
+              2.5
+            ],
+            "end": [
+              2.75,
+              2.25,
+              0.16
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          "result": {
+            "reason": "obstacle",
+            "region": "blocked column shelf",
+            "distance_m": 0.0
+          },
+          "matches_expectation": true
+        },
+        {
+          "probe": {
+            "name": "near pad rim",
+            "start": [
+              1.19,
+              1.0,
+              0.9
+            ],
+            "end": [
+              1.19,
+              1.0,
+              0.16
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          "result": {
+            "reason": "obstacle",
+            "region": "pad east rim",
+            "distance_m": 0.06000000000000005
+          },
+          "matches_expectation": true
+        }
+      ],
+      "passed": true
+    }
+  },
+  "passed": true
+}

@@ -1,0 +1,67 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "scipy": "1.18.0",
+  "coarse": [
+    "open_room_development",
+    "clutter_optimization",
+    "doorway_above_development",
+    "maze_bottleneck_dead_end_optimization",
+    "ramp_slope_development",
+    "partial_room_optimization"
+  ],
+  "refinement": [
+    "open_room_optimization",
+    "corridor_above_optimization",
+    "multiroom_development",
+    "uneven_surface_optimization",
+    "maze_bottleneck_dead_end_development",
+    "solid_wall_optimization"
+  ],
+  "coarse_seeds": [
+    7,
+    19
+  ],
+  "refinement_seeds": [
+    11,
+    29
+  ],
+  "hard_attempt_cap": 384,
+  "source": {
+    "m4_planning_core/__init__.py": "1ad57e4ba26be2c7c5b7f8f3d3b07304039255bf6a445e93a1fba16abdd5f288",
+    "m4_planning_core/adapter.py": "8d7743c066f5898c7d21e6fbcebbd0f8e8e32550eb54d8c530ec0ee1ff11ba41",
+    "m4_planning_core/airspace.py": "48e5834d6c38cfb51b23f8c616318c252c6b471392ec657fbe4d7d301c52120f",
+    "m4_planning_core/analytic_geometry.py": "3a253100f80aaa0daf01a58ab962c62c479a86ce1682c9d19f7e814af0794843",
+    "m4_planning_core/capabilities.py": "f2388111faa62e83fe7455cf122091d6e4a5ce3c5967d0b4731908948c10ac1f",
+    "m4_planning_core/demo_graph_sampling.py": "6ec02119ea308d51f77ef67ad3b339b7b79f4000e9d7646472367fd76afdef70",
+    "m4_planning_core/fly_validation.py": "b8b639e0b3017f9969b509801c57d5bd5d062e04c3105051a4470c1302025be5",
+    "m4_planning_core/graph.py": "70904779f89a74708590ed4a5e5f94984a650bfc054983a59ae244b9e1ae841d",
+    "m4_planning_core/graph_snapshot.py": "f8630ca333c146135fdb36193d8116161cb6c5c18390db718ed2255a0f308172",
+    "m4_planning_core/heading_lattice.py": "cb9cdd3ca2f79b02b602205fc40f2610e1879fabddfc6dc3a97f87fdfaa7a5d2",
+    "m4_planning_core/heading_prm.py": "9a5c9d6cfa60de66efe477324fc5bfacfa38edb000a08b7a4c3b36ba547a6af0",
+    "m4_planning_core/heading_reference.py": "602cbbcb18db342feabe083f7e74d77ec86218d142bc60178b10b819533e7312",
+    "m4_planning_core/heading_validation.py": "3055da5227d0055e75d11b4635a740c38efa2e204843ddef80c534bd2eb2636c",
+    "m4_planning_core/mission1_environments.py": "1f40e94194c8ca1cd70942cad14fbaa1a06720b66aafbb58cdc9fb3a4516d7fe",
+    "m4_planning_core/mission1_oracle.py": "cf96ea90439963cad0e3f67e5d89bcefd16389a2840d11f3183e835ec10f096c",
+    "m4_planning_core/mission1_parameters.py": "f28b8cea67c96d2952cc2daf3450b71c21c18b354165dbb9a75c76d59241030f",
+    "m4_planning_core/multimodal.py": "c9906e6bb6971e2c94a3024ca507615b13bddeaa03ff4dfe0d6fe39a0598bfda",
+    "m4_planning_core/prm.py": "9cc80ae2a0b8fb50953f58226f89ea2646faceb6a5c30839e2244ab0315324eb",
+    "m4_planning_core/prm_calibration.py": "a353288cd13be205aeb2c1430a3ab6c7e9bc80c8873857667d28967011937dcb",
+    "m4_planning_core/room.py": "425fa18db7cd4ce9499ebd8a623f15549fef329a578479a3d451a1d261034b79",
+    "m4_planning_core/stage4_fixtures.py": "7c4cc7c3f7176ddd42202f1a59de44b483b535b461fb2b8bafa511ddb019ad27",
+    "m4_planning_core/stage5_fixtures.py": "9a7ba3b123136d813695f483cbc7fdb99dbbeb2792621bbda7b69fb3a3408b6d",
+    "m4_planning_core/synthetic.py": "c1da278610347384b43d45acf7be703bae0532e76e48543197b2fbbb78d4336c",
+    "m4_planning_core/test_rooms.py": "242e8597e3a897eccdb5fad7d5eb1cc3a5202053ac66d9c3af546fc32b9b34bb",
+    "m4_planning_core/transition_fixtures.py": "9976d228ec181f163dd0df325e8b741d154e16a619ff37e66ef5d949e6aae3d8",
+    "m4_planning_core/transition_validation.py": "93b803bc221d733e419eaf3b4588b2235b91ba7162c9ed7cee9509a4ea19e730",
+    "m4_planning_core/visualization.py": "ded7cac90c2bc99afc6ba4517122da367afae9502626fa6b0892a3e360a156ea",
+    "m4_planning_core/walk_geometry_audit.py": "328705b5e188fa9d5a13e0c4ee346889a7c1fe4ab73e408f5d11f5cddbc2303c",
+    "m4_planning_core/walk_graph.py": "d2e64b44189bd444291a825e2f2a065ddf02d7252c7292bc4f734b01ae5036aa",
+    "m4_planning_core/walk_graph_conversion.py": "c1fbcffa4dc2a60f050dff31bfa23143a9e44b92fa28f7bcef4e931056f78cb5",
+    "m4_planning_core/walk_graph_visualization.py": "e0d02485c19da5770b5ab2229a31a68af4750cf774629bacf397020b882beda1",
+    "m4_planning_core/world.py": "70a3f1669c7769d2dd22ba616788a8f1107356c9dbe4eb45773592511103cd12",
+    "scripts/optimize_ground_mission3b.py": "cbf41e11f945c4d47894165c4fd6f769233bb94b98e23b360caf09d15354d188",
+    "scripts/benchmark_mission1.py": "a709a92372265413d9c105aba6144e60ae8e7402f06b462049f2e2385e7cbb02",
+    "scripts/benchmark_mission3a.py": "c69c10189d4730f2caf7e613509163fa20bed8fceab060323b9b3ae651a1c3c2"
+  }
+}

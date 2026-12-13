@@ -1,0 +1,1920 @@
+[
+  {
+    "algorithm": "h4",
+    "strategy": "fixed",
+    "recommended": {
+      "algorithm": "h4",
+      "strategy": "fixed",
+      "profile_id": "3015c239feabebb6",
+      "profile": {
+        "stride": 1
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 5,
+      "reached": 5,
+      "reach_cases": [
+        "corridor_above_optimization:11:cross_gap",
+        "maze_bottleneck_dead_end_development:11:weave",
+        "multiroom_development:11:connected_rooms",
+        "open_room_optimization:11:cross",
+        "uneven_surface_optimization:11:bypass_patch"
+      ],
+      "distance_median": 3.7556701271484076,
+      "rotation_median": 0.36263954880298044,
+      "cpu_median": 1.2512493765000001,
+      "bytes_median": 2882544.0,
+      "shortfall_runs": 0
+    },
+    "alternatives": [
+      {
+        "algorithm": "h4",
+        "strategy": "fixed",
+        "profile_id": "222825377f28d9b5",
+        "profile": {
+          "stride": 2
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 5,
+        "reached": 5,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "multiroom_development:11:connected_rooms",
+          "open_room_optimization:11:cross",
+          "uneven_surface_optimization:11:bypass_patch"
+        ],
+        "distance_median": 3.7562966347077924,
+        "rotation_median": 0.4026342167492815,
+        "cpu_median": 0.47471849399999977,
+        "bytes_median": 714588.0,
+        "shortfall_runs": 0
+      }
+    ]
+  },
+  {
+    "algorithm": "h4",
+    "strategy": "adaptive",
+    "recommended": {
+      "algorithm": "h4",
+      "strategy": "adaptive",
+      "profile_id": "0c710e6e7b2d10eb",
+      "profile": {
+        "stride": 2,
+        "span_factor": 0.637
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 5,
+      "reached": 5,
+      "reach_cases": [
+        "corridor_above_optimization:11:cross_gap",
+        "maze_bottleneck_dead_end_development:11:weave",
+        "multiroom_development:11:connected_rooms",
+        "open_room_optimization:11:cross",
+        "uneven_surface_optimization:11:bypass_patch"
+      ],
+      "distance_median": 3.7556701271484076,
+      "rotation_median": 0.4026342167492815,
+      "cpu_median": 0.8769690535000001,
+      "bytes_median": 2057240.0,
+      "shortfall_runs": 0
+    },
+    "alternatives": [
+      {
+        "algorithm": "h4",
+        "strategy": "adaptive",
+        "profile_id": "14830b504c7444ab",
+        "profile": {
+          "stride": 2,
+          "span_factor": 0.9
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 5,
+        "reached": 5,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "multiroom_development:11:connected_rooms",
+          "open_room_optimization:11:cross",
+          "uneven_surface_optimization:11:bypass_patch"
+        ],
+        "distance_median": 3.7562966347077924,
+        "rotation_median": 0.4026342167492815,
+        "cpu_median": 0.6387999250000003,
+        "bytes_median": 943304.0,
+        "shortfall_runs": 0
+      },
+      {
+        "algorithm": "h4",
+        "strategy": "adaptive",
+        "profile_id": "5b0214674c86493c",
+        "profile": {
+          "stride": 2,
+          "span_factor": 0.75
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 5,
+        "reached": 5,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "multiroom_development:11:connected_rooms",
+          "open_room_optimization:11:cross",
+          "uneven_surface_optimization:11:bypass_patch"
+        ],
+        "distance_median": 3.7562966347077924,
+        "rotation_median": 0.4026342167492815,
+        "cpu_median": 0.6387999250000003,
+        "bytes_median": 943304.0,
+        "shortfall_runs": 0
+      },
+      {
+        "algorithm": "h4",
+        "strategy": "adaptive",
+        "profile_id": "3677ce2114d36ffb",
+        "profile": {
+          "stride": 3,
+          "span_factor": 1.0
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 5,
+        "reached": 5,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "multiroom_development:11:connected_rooms",
+          "open_room_optimization:11:cross",
+          "uneven_surface_optimization:11:bypass_patch"
+        ],
+        "distance_median": 3.756923142267177,
+        "rotation_median": 0.4426288846955826,
+        "cpu_median": 0.26132091749999975,
+        "bytes_median": 427620.0,
+        "shortfall_runs": 0
+      }
+    ]
+  },
+  {
+    "algorithm": "h8",
+    "strategy": "fixed",
+    "recommended": {
+      "algorithm": "h8",
+      "strategy": "fixed",
+      "profile_id": "3015c239feabebb6",
+      "profile": {
+        "stride": 1
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 5,
+      "reached": 5,
+      "reach_cases": [
+        "corridor_above_optimization:11:cross_gap",
+        "maze_bottleneck_dead_end_development:11:weave",
+        "multiroom_development:11:connected_rooms",
+        "open_room_optimization:11:cross",
+        "uneven_surface_optimization:11:bypass_patch"
+      ],
+      "distance_median": 3.7556701271484076,
+      "rotation_median": 0.36263954880298044,
+      "cpu_median": 2.908903243,
+      "bytes_median": 5698456.0,
+      "shortfall_runs": 0
+    },
+    "alternatives": [
+      {
+        "algorithm": "h8",
+        "strategy": "fixed",
+        "profile_id": "222825377f28d9b5",
+        "profile": {
+          "stride": 2
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 5,
+        "reached": 5,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "multiroom_development:11:connected_rooms",
+          "open_room_optimization:11:cross",
+          "uneven_surface_optimization:11:bypass_patch"
+        ],
+        "distance_median": 3.7562966347077924,
+        "rotation_median": 0.4026342167492815,
+        "cpu_median": 1.0367351939999994,
+        "bytes_median": 1399996.0,
+        "shortfall_runs": 0
+      }
+    ]
+  },
+  {
+    "algorithm": "h8",
+    "strategy": "adaptive",
+    "recommended": {
+      "algorithm": "h8",
+      "strategy": "adaptive",
+      "profile_id": "0c710e6e7b2d10eb",
+      "profile": {
+        "stride": 2,
+        "span_factor": 0.637
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 5,
+      "reached": 5,
+      "reach_cases": [
+        "corridor_above_optimization:11:cross_gap",
+        "maze_bottleneck_dead_end_development:11:weave",
+        "multiroom_development:11:connected_rooms",
+        "open_room_optimization:11:cross",
+        "uneven_surface_optimization:11:bypass_patch"
+      ],
+      "distance_median": 3.7556701271484076,
+      "rotation_median": 0.4026342167492815,
+      "cpu_median": 2.097838833,
+      "bytes_median": 4061256.0,
+      "shortfall_runs": 0
+    },
+    "alternatives": [
+      {
+        "algorithm": "h8",
+        "strategy": "adaptive",
+        "profile_id": "14830b504c7444ab",
+        "profile": {
+          "stride": 2,
+          "span_factor": 0.9
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 5,
+        "reached": 5,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "multiroom_development:11:connected_rooms",
+          "open_room_optimization:11:cross",
+          "uneven_surface_optimization:11:bypass_patch"
+        ],
+        "distance_median": 3.7562966347077924,
+        "rotation_median": 0.4026342167492815,
+        "cpu_median": 1.463108930999999,
+        "bytes_median": 1853584.0,
+        "shortfall_runs": 0
+      },
+      {
+        "algorithm": "h8",
+        "strategy": "adaptive",
+        "profile_id": "5b0214674c86493c",
+        "profile": {
+          "stride": 2,
+          "span_factor": 0.75
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 5,
+        "reached": 5,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "multiroom_development:11:connected_rooms",
+          "open_room_optimization:11:cross",
+          "uneven_surface_optimization:11:bypass_patch"
+        ],
+        "distance_median": 3.7562966347077924,
+        "rotation_median": 0.4026342167492815,
+        "cpu_median": 1.463108930999999,
+        "bytes_median": 1853584.0,
+        "shortfall_runs": 0
+      },
+      {
+        "algorithm": "h8",
+        "strategy": "adaptive",
+        "profile_id": "3677ce2114d36ffb",
+        "profile": {
+          "stride": 3,
+          "span_factor": 1.0
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 5,
+        "reached": 5,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "multiroom_development:11:connected_rooms",
+          "open_room_optimization:11:cross",
+          "uneven_surface_optimization:11:bypass_patch"
+        ],
+        "distance_median": 3.756923142267177,
+        "rotation_median": 0.4426288846955826,
+        "cpu_median": 0.5634505150000012,
+        "bytes_median": 832788.0,
+        "shortfall_runs": 0
+      }
+    ]
+  },
+  {
+    "algorithm": "heading_uniform_radius",
+    "strategy": "fixed",
+    "recommended": {
+      "algorithm": "heading_uniform_radius",
+      "strategy": "fixed",
+      "profile_id": "b4168ca7eb92e99b",
+      "profile": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "runs": 12,
+      "safe": true,
+      "passed_runs": 12,
+      "feasible_queries": 10,
+      "reached": 10,
+      "reach_cases": [
+        "corridor_above_optimization:11:cross_gap",
+        "corridor_above_optimization:29:cross_gap",
+        "maze_bottleneck_dead_end_development:11:weave",
+        "maze_bottleneck_dead_end_development:29:weave",
+        "multiroom_development:11:connected_rooms",
+        "multiroom_development:29:connected_rooms",
+        "open_room_optimization:11:cross",
+        "open_room_optimization:29:cross",
+        "uneven_surface_optimization:11:bypass_patch",
+        "uneven_surface_optimization:29:bypass_patch"
+      ],
+      "distance_median": 3.7763062912603247,
+      "rotation_median": 1.112278852463628,
+      "cpu_median": 2.9839110275000067,
+      "bytes_median": 2956240.0,
+      "shortfall_runs": 2
+    },
+    "alternatives": [
+      {
+        "algorithm": "heading_uniform_radius",
+        "strategy": "fixed",
+        "profile_id": "4268d9e93415c39d",
+        "profile": {
+          "n": 96,
+          "radius": 1.0
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 10,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.826430790989689,
+        "rotation_median": 1.5168882626956464,
+        "cpu_median": 2.1930707384999995,
+        "bytes_median": 2297728.0,
+        "shortfall_runs": 2
+      },
+      {
+        "algorithm": "heading_uniform_radius",
+        "strategy": "fixed",
+        "profile_id": "8c06107322d36fed",
+        "profile": {
+          "n": 88,
+          "radius": 0.925
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 10,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.841245288746979,
+        "rotation_median": 2.2576977465572536,
+        "cpu_median": 1.6034668734999986,
+        "bytes_median": 1615632.0,
+        "shortfall_runs": 2
+      },
+      {
+        "algorithm": "heading_uniform_radius",
+        "strategy": "fixed",
+        "profile_id": "69e84cb073f53445",
+        "profile": {
+          "n": 64,
+          "radius": 0.8
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 8,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.878465805829049,
+        "rotation_median": 2.786316628587227,
+        "cpu_median": 0.6121327490000001,
+        "bytes_median": 747038.0,
+        "shortfall_runs": 2
+      }
+    ]
+  },
+  {
+    "algorithm": "heading_uniform_radius",
+    "strategy": "adaptive",
+    "recommended": {
+      "algorithm": "heading_uniform_radius",
+      "strategy": "adaptive",
+      "profile_id": "ae5dab3931563bcf",
+      "profile": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3
+      },
+      "runs": 12,
+      "safe": true,
+      "passed_runs": 12,
+      "feasible_queries": 10,
+      "reached": 9,
+      "reach_cases": [
+        "corridor_above_optimization:11:cross_gap",
+        "corridor_above_optimization:29:cross_gap",
+        "maze_bottleneck_dead_end_development:29:weave",
+        "multiroom_development:11:connected_rooms",
+        "multiroom_development:29:connected_rooms",
+        "open_room_optimization:11:cross",
+        "open_room_optimization:29:cross",
+        "uneven_surface_optimization:11:bypass_patch",
+        "uneven_surface_optimization:29:bypass_patch"
+      ],
+      "distance_median": 3.820760664378587,
+      "rotation_median": 2.301946134370987,
+      "cpu_median": 1.361856746499999,
+      "bytes_median": 1636862.0,
+      "shortfall_runs": 0
+    },
+    "alternatives": [
+      {
+        "algorithm": "heading_uniform_radius",
+        "strategy": "adaptive",
+        "profile_id": "4f83e9121eb3b9fe",
+        "profile": {
+          "spacing": 0.375,
+          "degree": 12,
+          "cap": 1.25
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 9,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.8364324463840225,
+        "rotation_median": 2.5872158596150077,
+        "cpu_median": 1.2051328764999951,
+        "bytes_median": 1447062.0,
+        "shortfall_runs": 0
+      },
+      {
+        "algorithm": "heading_uniform_radius",
+        "strategy": "adaptive",
+        "profile_id": "35ae6eea649af449",
+        "profile": {
+          "spacing": 0.425,
+          "degree": 10,
+          "cap": 1.175
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 9,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.964106480312596,
+        "rotation_median": 4.632166940988758,
+        "cpu_median": 0.7324344820000093,
+        "bytes_median": 865392.0,
+        "shortfall_runs": 0
+      },
+      {
+        "algorithm": "heading_uniform_radius",
+        "strategy": "adaptive",
+        "profile_id": "11d89eeec3b928d5",
+        "profile": {
+          "spacing": 0.625,
+          "degree": 8,
+          "cap": 1.25
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 5,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "multiroom_development:11:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 4.019881167657829,
+        "rotation_median": 4.3220816020399635,
+        "cpu_median": 0.32723002150000013,
+        "bytes_median": 305504.0,
+        "shortfall_runs": 0
+      }
+    ]
+  },
+  {
+    "algorithm": "heading_uniform_knn",
+    "strategy": "fixed",
+    "recommended": {
+      "algorithm": "heading_uniform_knn",
+      "strategy": "fixed",
+      "profile_id": "3308094744d1afd3",
+      "profile": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9
+      },
+      "runs": 12,
+      "safe": true,
+      "passed_runs": 12,
+      "feasible_queries": 10,
+      "reached": 10,
+      "reach_cases": [
+        "corridor_above_optimization:11:cross_gap",
+        "corridor_above_optimization:29:cross_gap",
+        "maze_bottleneck_dead_end_development:11:weave",
+        "maze_bottleneck_dead_end_development:29:weave",
+        "multiroom_development:11:connected_rooms",
+        "multiroom_development:29:connected_rooms",
+        "open_room_optimization:11:cross",
+        "open_room_optimization:29:cross",
+        "uneven_surface_optimization:11:bypass_patch",
+        "uneven_surface_optimization:29:bypass_patch"
+      ],
+      "distance_median": 3.9314801605233636,
+      "rotation_median": 2.959793549047,
+      "cpu_median": 1.116872900499997,
+      "bytes_median": 1477328.0,
+      "shortfall_runs": 2
+    },
+    "alternatives": [
+      {
+        "algorithm": "heading_uniform_knn",
+        "strategy": "fixed",
+        "profile_id": "03aea70bb4a3ea4d",
+        "profile": {
+          "n": 96,
+          "radius": 1.0,
+          "k": 8
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 10,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.9907520521462776,
+        "rotation_median": 3.089115078175306,
+        "cpu_median": 0.8579056729999976,
+        "bytes_median": 1235680.0,
+        "shortfall_runs": 2
+      },
+      {
+        "algorithm": "heading_uniform_knn",
+        "strategy": "fixed",
+        "profile_id": "2f15d2e08d9ceb80",
+        "profile": {
+          "n": 88,
+          "radius": 0.925,
+          "k": 7
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 9,
+        "reach_cases": [
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 4.011156581285107,
+        "rotation_median": 3.8384473456311143,
+        "cpu_median": 0.670545652499996,
+        "bytes_median": 947744.0,
+        "shortfall_runs": 2
+      },
+      {
+        "algorithm": "heading_uniform_knn",
+        "strategy": "fixed",
+        "profile_id": "557d563456464341",
+        "profile": {
+          "n": 64,
+          "radius": 0.8,
+          "k": 6
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 4.05931184117263,
+        "rotation_median": 3.9446501886006136,
+        "cpu_median": 0.41537406549998934,
+        "bytes_median": 579100.0,
+        "shortfall_runs": 2
+      }
+    ]
+  },
+  {
+    "algorithm": "heading_uniform_knn",
+    "strategy": "adaptive",
+    "recommended": {
+      "algorithm": "heading_uniform_knn",
+      "strategy": "adaptive",
+      "profile_id": "ec5a2448351a2708",
+      "profile": {
+        "spacing": 0.425,
+        "degree": 10,
+        "cap": 1.175,
+        "k": 7
+      },
+      "runs": 12,
+      "safe": true,
+      "passed_runs": 12,
+      "feasible_queries": 10,
+      "reached": 9,
+      "reach_cases": [
+        "corridor_above_optimization:11:cross_gap",
+        "corridor_above_optimization:29:cross_gap",
+        "maze_bottleneck_dead_end_development:29:weave",
+        "multiroom_development:11:connected_rooms",
+        "multiroom_development:29:connected_rooms",
+        "open_room_optimization:11:cross",
+        "open_room_optimization:29:cross",
+        "uneven_surface_optimization:11:bypass_patch",
+        "uneven_surface_optimization:29:bypass_patch"
+      ],
+      "distance_median": 4.011156581285107,
+      "rotation_median": 4.671847393074022,
+      "cpu_median": 0.5232171779999994,
+      "bytes_median": 640438.0,
+      "shortfall_runs": 0
+    },
+    "alternatives": [
+      {
+        "algorithm": "heading_uniform_knn",
+        "strategy": "adaptive",
+        "profile_id": "dc93aac717219b5d",
+        "profile": {
+          "spacing": 0.35,
+          "degree": 12,
+          "cap": 1.3,
+          "k": 9
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 8,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.821258909696571,
+        "rotation_median": 2.319443987455844,
+        "cpu_median": 0.8814076439999923,
+        "bytes_median": 1215560.0,
+        "shortfall_runs": 0
+      },
+      {
+        "algorithm": "heading_uniform_knn",
+        "strategy": "adaptive",
+        "profile_id": "b4ea69b00a93c901",
+        "profile": {
+          "spacing": 0.375,
+          "degree": 12,
+          "cap": 1.25,
+          "k": 8
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 8,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.9175342933942074,
+        "rotation_median": 2.986349886772442,
+        "cpu_median": 0.7058093924999973,
+        "bytes_median": 987462.0,
+        "shortfall_runs": 0
+      },
+      {
+        "algorithm": "heading_uniform_knn",
+        "strategy": "adaptive",
+        "profile_id": "d901141e530aaf20",
+        "profile": {
+          "spacing": 0.625,
+          "degree": 8,
+          "cap": 1.25,
+          "k": 6
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 5,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "multiroom_development:11:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 4.019881167657829,
+        "rotation_median": 4.3220816020399635,
+        "cpu_median": 0.21084913149999807,
+        "bytes_median": 245112.0,
+        "shortfall_runs": 0
+      }
+    ]
+  },
+  {
+    "algorithm": "heading_uniform_backfill",
+    "strategy": "fixed",
+    "recommended": {
+      "algorithm": "heading_uniform_backfill",
+      "strategy": "fixed",
+      "profile_id": "20805edbe64c5268",
+      "profile": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9,
+        "budget": 18
+      },
+      "runs": 12,
+      "safe": true,
+      "passed_runs": 12,
+      "feasible_queries": 10,
+      "reached": 10,
+      "reach_cases": [
+        "corridor_above_optimization:11:cross_gap",
+        "corridor_above_optimization:29:cross_gap",
+        "maze_bottleneck_dead_end_development:11:weave",
+        "maze_bottleneck_dead_end_development:29:weave",
+        "multiroom_development:11:connected_rooms",
+        "multiroom_development:29:connected_rooms",
+        "open_room_optimization:11:cross",
+        "open_room_optimization:29:cross",
+        "uneven_surface_optimization:11:bypass_patch",
+        "uneven_surface_optimization:29:bypass_patch"
+      ],
+      "distance_median": 3.8366619756789584,
+      "rotation_median": 2.9034133852441446,
+      "cpu_median": 1.0832476414999945,
+      "bytes_median": 1491568.0,
+      "shortfall_runs": 2
+    },
+    "alternatives": [
+      {
+        "algorithm": "heading_uniform_backfill",
+        "strategy": "fixed",
+        "profile_id": "b87f9e5468592066",
+        "profile": {
+          "n": 96,
+          "radius": 1.0,
+          "k": 8,
+          "budget": 16
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 10,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.9117852139311173,
+        "rotation_median": 2.959793549047,
+        "cpu_median": 0.8918629615000029,
+        "bytes_median": 1248496.0,
+        "shortfall_runs": 2
+      },
+      {
+        "algorithm": "heading_uniform_backfill",
+        "strategy": "fixed",
+        "profile_id": "e691e7a8cf0e5e08",
+        "profile": {
+          "n": 88,
+          "radius": 0.925,
+          "k": 7,
+          "budget": 14
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 9,
+        "reach_cases": [
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 4.011156581285107,
+        "rotation_median": 3.8384473456311143,
+        "cpu_median": 0.7136159159999984,
+        "bytes_median": 954336.0,
+        "shortfall_runs": 2
+      },
+      {
+        "algorithm": "heading_uniform_backfill",
+        "strategy": "fixed",
+        "profile_id": "e5040a4ce4dcf8eb",
+        "profile": {
+          "n": 64,
+          "radius": 0.8,
+          "k": 6,
+          "budget": 6
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 4.05931184117263,
+        "rotation_median": 3.9446501886006136,
+        "cpu_median": 0.4147941269999862,
+        "bytes_median": 579100.0,
+        "shortfall_runs": 2
+      }
+    ]
+  },
+  {
+    "algorithm": "heading_uniform_backfill",
+    "strategy": "adaptive",
+    "recommended": {
+      "algorithm": "heading_uniform_backfill",
+      "strategy": "adaptive",
+      "profile_id": "aa41d3afffbea28b",
+      "profile": {
+        "spacing": 0.425,
+        "degree": 10,
+        "cap": 1.175,
+        "k": 7,
+        "budget": 14
+      },
+      "runs": 12,
+      "safe": true,
+      "passed_runs": 12,
+      "feasible_queries": 10,
+      "reached": 9,
+      "reach_cases": [
+        "corridor_above_optimization:11:cross_gap",
+        "corridor_above_optimization:29:cross_gap",
+        "maze_bottleneck_dead_end_development:29:weave",
+        "multiroom_development:11:connected_rooms",
+        "multiroom_development:29:connected_rooms",
+        "open_room_optimization:11:cross",
+        "open_room_optimization:29:cross",
+        "uneven_surface_optimization:11:bypass_patch",
+        "uneven_surface_optimization:29:bypass_patch"
+      ],
+      "distance_median": 4.011156581285107,
+      "rotation_median": 4.671847393074022,
+      "cpu_median": 0.5246741465000007,
+      "bytes_median": 654678.0,
+      "shortfall_runs": 0
+    },
+    "alternatives": [
+      {
+        "algorithm": "heading_uniform_backfill",
+        "strategy": "adaptive",
+        "profile_id": "844255a8845c5e1e",
+        "profile": {
+          "spacing": 0.35,
+          "degree": 12,
+          "cap": 1.3,
+          "k": 9,
+          "budget": 18
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 8,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.821258909696571,
+        "rotation_median": 2.168549774483114,
+        "cpu_median": 0.9378858255000004,
+        "bytes_median": 1233360.0,
+        "shortfall_runs": 0
+      },
+      {
+        "algorithm": "heading_uniform_backfill",
+        "strategy": "adaptive",
+        "profile_id": "ac230ab7932d33a5",
+        "profile": {
+          "spacing": 0.375,
+          "degree": 12,
+          "cap": 1.25,
+          "k": 8,
+          "budget": 16
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 8,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.9175342933942074,
+        "rotation_median": 2.986349886772442,
+        "cpu_median": 0.744348079500007,
+        "bytes_median": 1001702.0,
+        "shortfall_runs": 0
+      },
+      {
+        "algorithm": "heading_uniform_backfill",
+        "strategy": "adaptive",
+        "profile_id": "0c556a5f0f885239",
+        "profile": {
+          "spacing": 0.625,
+          "degree": 8,
+          "cap": 1.25,
+          "k": 6,
+          "budget": 18
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 5,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "multiroom_development:11:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 4.019881167657829,
+        "rotation_median": 4.3220816020399635,
+        "cpu_median": 0.21648788449999756,
+        "bytes_median": 250096.0,
+        "shortfall_runs": 0
+      }
+    ]
+  },
+  {
+    "algorithm": "heading_halton_radius",
+    "strategy": "fixed",
+    "recommended": {
+      "algorithm": "heading_halton_radius",
+      "strategy": "fixed",
+      "profile_id": "b4168ca7eb92e99b",
+      "profile": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "runs": 12,
+      "safe": true,
+      "passed_runs": 12,
+      "feasible_queries": 10,
+      "reached": 10,
+      "reach_cases": [
+        "corridor_above_optimization:11:cross_gap",
+        "corridor_above_optimization:29:cross_gap",
+        "maze_bottleneck_dead_end_development:11:weave",
+        "maze_bottleneck_dead_end_development:29:weave",
+        "multiroom_development:11:connected_rooms",
+        "multiroom_development:29:connected_rooms",
+        "open_room_optimization:11:cross",
+        "open_room_optimization:29:cross",
+        "uneven_surface_optimization:11:bypass_patch",
+        "uneven_surface_optimization:29:bypass_patch"
+      ],
+      "distance_median": 3.7862460164479796,
+      "rotation_median": 1.2304435269606406,
+      "cpu_median": 3.379188134500005,
+      "bytes_median": 3053498.0,
+      "shortfall_runs": 2
+    },
+    "alternatives": [
+      {
+        "algorithm": "heading_halton_radius",
+        "strategy": "fixed",
+        "profile_id": "4268d9e93415c39d",
+        "profile": {
+          "n": 96,
+          "radius": 1.0
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 10,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.7874868614870456,
+        "rotation_median": 1.3369221616343538,
+        "cpu_median": 2.2521154705000015,
+        "bytes_median": 2375612.0,
+        "shortfall_runs": 2
+      },
+      {
+        "algorithm": "heading_halton_radius",
+        "strategy": "fixed",
+        "profile_id": "8c06107322d36fed",
+        "profile": {
+          "n": 88,
+          "radius": 0.925
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 10,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.7874868614870456,
+        "rotation_median": 1.654752938580732,
+        "cpu_median": 1.6951552845000109,
+        "bytes_median": 1646708.0,
+        "shortfall_runs": 2
+      },
+      {
+        "algorithm": "heading_halton_radius",
+        "strategy": "fixed",
+        "profile_id": "b21477f47db925b1",
+        "profile": {
+          "n": 40,
+          "radius": 1.25
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 10,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.8831348910350076,
+        "rotation_median": 2.78682814952526,
+        "cpu_median": 0.7118105770000014,
+        "bytes_median": 554758.0,
+        "shortfall_runs": 0
+      }
+    ]
+  },
+  {
+    "algorithm": "heading_halton_radius",
+    "strategy": "adaptive",
+    "recommended": {
+      "algorithm": "heading_halton_radius",
+      "strategy": "adaptive",
+      "profile_id": "ae5dab3931563bcf",
+      "profile": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3
+      },
+      "runs": 12,
+      "safe": true,
+      "passed_runs": 12,
+      "feasible_queries": 10,
+      "reached": 10,
+      "reach_cases": [
+        "corridor_above_optimization:11:cross_gap",
+        "corridor_above_optimization:29:cross_gap",
+        "maze_bottleneck_dead_end_development:11:weave",
+        "maze_bottleneck_dead_end_development:29:weave",
+        "multiroom_development:11:connected_rooms",
+        "multiroom_development:29:connected_rooms",
+        "open_room_optimization:11:cross",
+        "open_room_optimization:29:cross",
+        "uneven_surface_optimization:11:bypass_patch",
+        "uneven_surface_optimization:29:bypass_patch"
+      ],
+      "distance_median": 3.79089019737632,
+      "rotation_median": 1.4568845288719627,
+      "cpu_median": 1.3978668295000034,
+      "bytes_median": 1650834.0,
+      "shortfall_runs": 0
+    },
+    "alternatives": [
+      {
+        "algorithm": "heading_halton_radius",
+        "strategy": "adaptive",
+        "profile_id": "4f83e9121eb3b9fe",
+        "profile": {
+          "spacing": 0.375,
+          "degree": 12,
+          "cap": 1.25
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 10,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.7967037492113365,
+        "rotation_median": 1.5204252036877701,
+        "cpu_median": 1.3009966730000073,
+        "bytes_median": 1467846.0,
+        "shortfall_runs": 0
+      },
+      {
+        "algorithm": "heading_halton_radius",
+        "strategy": "adaptive",
+        "profile_id": "35ae6eea649af449",
+        "profile": {
+          "spacing": 0.425,
+          "degree": 10,
+          "cap": 1.175
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 10,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.8052620857199058,
+        "rotation_median": 2.1178345045864306,
+        "cpu_median": 0.8321615940000058,
+        "bytes_median": 965752.0,
+        "shortfall_runs": 0
+      },
+      {
+        "algorithm": "heading_halton_radius",
+        "strategy": "adaptive",
+        "profile_id": "11d89eeec3b928d5",
+        "profile": {
+          "spacing": 0.625,
+          "degree": 8,
+          "cap": 1.25
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 8,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.9349342296349032,
+        "rotation_median": 3.472017231638285,
+        "cpu_median": 0.3545441344999958,
+        "bytes_median": 327050.0,
+        "shortfall_runs": 0
+      }
+    ]
+  },
+  {
+    "algorithm": "heading_halton_knn",
+    "strategy": "fixed",
+    "recommended": {
+      "algorithm": "heading_halton_knn",
+      "strategy": "fixed",
+      "profile_id": "3308094744d1afd3",
+      "profile": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9
+      },
+      "runs": 12,
+      "safe": true,
+      "passed_runs": 12,
+      "feasible_queries": 10,
+      "reached": 10,
+      "reach_cases": [
+        "corridor_above_optimization:11:cross_gap",
+        "corridor_above_optimization:29:cross_gap",
+        "maze_bottleneck_dead_end_development:11:weave",
+        "maze_bottleneck_dead_end_development:29:weave",
+        "multiroom_development:11:connected_rooms",
+        "multiroom_development:29:connected_rooms",
+        "open_room_optimization:11:cross",
+        "open_room_optimization:29:cross",
+        "uneven_surface_optimization:11:bypass_patch",
+        "uneven_surface_optimization:29:bypass_patch"
+      ],
+      "distance_median": 3.8132222986093574,
+      "rotation_median": 2.374830563184797,
+      "cpu_median": 1.1022150614999973,
+      "bytes_median": 1481416.0,
+      "shortfall_runs": 2
+    },
+    "alternatives": [
+      {
+        "algorithm": "heading_halton_knn",
+        "strategy": "fixed",
+        "profile_id": "03aea70bb4a3ea4d",
+        "profile": {
+          "n": 96,
+          "radius": 1.0,
+          "k": 8
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 10,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.832733769532571,
+        "rotation_median": 2.383469666708214,
+        "cpu_median": 0.8989179464999992,
+        "bytes_median": 1238402.0,
+        "shortfall_runs": 2
+      },
+      {
+        "algorithm": "heading_halton_knn",
+        "strategy": "fixed",
+        "profile_id": "2f15d2e08d9ceb80",
+        "profile": {
+          "n": 88,
+          "radius": 0.925,
+          "k": 7
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 10,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.8710415891572856,
+        "rotation_median": 2.9619171689346224,
+        "cpu_median": 0.6977964925000002,
+        "bytes_median": 950064.0,
+        "shortfall_runs": 2
+      },
+      {
+        "algorithm": "heading_halton_knn",
+        "strategy": "fixed",
+        "profile_id": "557d563456464341",
+        "profile": {
+          "n": 64,
+          "radius": 0.8,
+          "k": 6
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 10,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.9433951145942796,
+        "rotation_median": 3.7091223213279125,
+        "cpu_median": 0.44295242150001,
+        "bytes_median": 586530.0,
+        "shortfall_runs": 2
+      }
+    ]
+  },
+  {
+    "algorithm": "heading_halton_knn",
+    "strategy": "adaptive",
+    "recommended": {
+      "algorithm": "heading_halton_knn",
+      "strategy": "adaptive",
+      "profile_id": "dc93aac717219b5d",
+      "profile": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9
+      },
+      "runs": 12,
+      "safe": true,
+      "passed_runs": 12,
+      "feasible_queries": 10,
+      "reached": 10,
+      "reach_cases": [
+        "corridor_above_optimization:11:cross_gap",
+        "corridor_above_optimization:29:cross_gap",
+        "maze_bottleneck_dead_end_development:11:weave",
+        "maze_bottleneck_dead_end_development:29:weave",
+        "multiroom_development:11:connected_rooms",
+        "multiroom_development:29:connected_rooms",
+        "open_room_optimization:11:cross",
+        "open_room_optimization:29:cross",
+        "uneven_surface_optimization:11:bypass_patch",
+        "uneven_surface_optimization:29:bypass_patch"
+      ],
+      "distance_median": 3.8110843229699443,
+      "rotation_median": 1.9676981190157505,
+      "cpu_median": 0.9453586255000062,
+      "bytes_median": 1244978.0,
+      "shortfall_runs": 0
+    },
+    "alternatives": [
+      {
+        "algorithm": "heading_halton_knn",
+        "strategy": "adaptive",
+        "profile_id": "b4ea69b00a93c901",
+        "profile": {
+          "spacing": 0.375,
+          "degree": 12,
+          "cap": 1.25,
+          "k": 8
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 10,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.8259543369994318,
+        "rotation_median": 2.6032813645951007,
+        "cpu_median": 0.7218295810000015,
+        "bytes_median": 1014596.0,
+        "shortfall_runs": 0
+      },
+      {
+        "algorithm": "heading_halton_knn",
+        "strategy": "adaptive",
+        "profile_id": "ec5a2448351a2708",
+        "profile": {
+          "spacing": 0.425,
+          "degree": 10,
+          "cap": 1.175,
+          "k": 7
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 10,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.871020189181713,
+        "rotation_median": 2.6406185803804565,
+        "cpu_median": 0.5138763694999966,
+        "bytes_median": 659832.0,
+        "shortfall_runs": 0
+      },
+      {
+        "algorithm": "heading_halton_knn",
+        "strategy": "adaptive",
+        "profile_id": "d901141e530aaf20",
+        "profile": {
+          "spacing": 0.625,
+          "degree": 8,
+          "cap": 1.25,
+          "k": 6
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 8,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.9899811823092994,
+        "rotation_median": 3.9197494170145477,
+        "cpu_median": 0.25718302800000004,
+        "bytes_median": 267678.0,
+        "shortfall_runs": 0
+      }
+    ]
+  },
+  {
+    "algorithm": "heading_halton_backfill",
+    "strategy": "fixed",
+    "recommended": {
+      "algorithm": "heading_halton_backfill",
+      "strategy": "fixed",
+      "profile_id": "20805edbe64c5268",
+      "profile": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9,
+        "budget": 18
+      },
+      "runs": 12,
+      "safe": true,
+      "passed_runs": 12,
+      "feasible_queries": 10,
+      "reached": 10,
+      "reach_cases": [
+        "corridor_above_optimization:11:cross_gap",
+        "corridor_above_optimization:29:cross_gap",
+        "maze_bottleneck_dead_end_development:11:weave",
+        "maze_bottleneck_dead_end_development:29:weave",
+        "multiroom_development:11:connected_rooms",
+        "multiroom_development:29:connected_rooms",
+        "open_room_optimization:11:cross",
+        "open_room_optimization:29:cross",
+        "uneven_surface_optimization:11:bypass_patch",
+        "uneven_surface_optimization:29:bypass_patch"
+      ],
+      "distance_median": 3.8132222986093574,
+      "rotation_median": 2.374830563184797,
+      "cpu_median": 1.1287598305000017,
+      "bytes_median": 1494634.0,
+      "shortfall_runs": 2
+    },
+    "alternatives": [
+      {
+        "algorithm": "heading_halton_backfill",
+        "strategy": "fixed",
+        "profile_id": "b87f9e5468592066",
+        "profile": {
+          "n": 96,
+          "radius": 1.0,
+          "k": 8,
+          "budget": 16
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 10,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.832733769532571,
+        "rotation_median": 2.383469666708214,
+        "cpu_median": 0.8769366574999964,
+        "bytes_median": 1254066.0,
+        "shortfall_runs": 2
+      },
+      {
+        "algorithm": "heading_halton_backfill",
+        "strategy": "fixed",
+        "profile_id": "e691e7a8cf0e5e08",
+        "profile": {
+          "n": 88,
+          "radius": 0.925,
+          "k": 7,
+          "budget": 14
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 10,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.8710415891572856,
+        "rotation_median": 2.9619171689346224,
+        "cpu_median": 0.697781519000003,
+        "bytes_median": 956656.0,
+        "shortfall_runs": 2
+      },
+      {
+        "algorithm": "heading_halton_backfill",
+        "strategy": "fixed",
+        "profile_id": "e5040a4ce4dcf8eb",
+        "profile": {
+          "n": 64,
+          "radius": 0.8,
+          "k": 6,
+          "budget": 6
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 10,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.9433951145942796,
+        "rotation_median": 3.7091223213279125,
+        "cpu_median": 0.43062052000001216,
+        "bytes_median": 586530.0,
+        "shortfall_runs": 2
+      }
+    ]
+  },
+  {
+    "algorithm": "heading_halton_backfill",
+    "strategy": "adaptive",
+    "recommended": {
+      "algorithm": "heading_halton_backfill",
+      "strategy": "adaptive",
+      "profile_id": "844255a8845c5e1e",
+      "profile": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9,
+        "budget": 18
+      },
+      "runs": 12,
+      "safe": true,
+      "passed_runs": 12,
+      "feasible_queries": 10,
+      "reached": 10,
+      "reach_cases": [
+        "corridor_above_optimization:11:cross_gap",
+        "corridor_above_optimization:29:cross_gap",
+        "maze_bottleneck_dead_end_development:11:weave",
+        "maze_bottleneck_dead_end_development:29:weave",
+        "multiroom_development:11:connected_rooms",
+        "multiroom_development:29:connected_rooms",
+        "open_room_optimization:11:cross",
+        "open_room_optimization:29:cross",
+        "uneven_surface_optimization:11:bypass_patch",
+        "uneven_surface_optimization:29:bypass_patch"
+      ],
+      "distance_median": 3.8110843229699443,
+      "rotation_median": 1.9676981190157505,
+      "cpu_median": 0.9219127800000138,
+      "bytes_median": 1249962.0,
+      "shortfall_runs": 0
+    },
+    "alternatives": [
+      {
+        "algorithm": "heading_halton_backfill",
+        "strategy": "adaptive",
+        "profile_id": "ac230ab7932d33a5",
+        "profile": {
+          "spacing": 0.375,
+          "degree": 12,
+          "cap": 1.25,
+          "k": 8,
+          "budget": 16
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 10,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.8259543369994318,
+        "rotation_median": 2.6032813645951007,
+        "cpu_median": 0.766208625499992,
+        "bytes_median": 1018156.0,
+        "shortfall_runs": 0
+      },
+      {
+        "algorithm": "heading_halton_backfill",
+        "strategy": "adaptive",
+        "profile_id": "aa41d3afffbea28b",
+        "profile": {
+          "spacing": 0.425,
+          "degree": 10,
+          "cap": 1.175,
+          "k": 7,
+          "budget": 14
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 10,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "maze_bottleneck_dead_end_development:11:weave",
+          "maze_bottleneck_dead_end_development:29:weave",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.871020189181713,
+        "rotation_median": 2.6406185803804565,
+        "cpu_median": 0.5287280760000073,
+        "bytes_median": 668376.0,
+        "shortfall_runs": 0
+      },
+      {
+        "algorithm": "heading_halton_backfill",
+        "strategy": "adaptive",
+        "profile_id": "0c556a5f0f885239",
+        "profile": {
+          "spacing": 0.625,
+          "degree": 8,
+          "cap": 1.25,
+          "k": 6,
+          "budget": 18
+        },
+        "runs": 12,
+        "safe": true,
+        "passed_runs": 12,
+        "feasible_queries": 10,
+        "reached": 8,
+        "reach_cases": [
+          "corridor_above_optimization:11:cross_gap",
+          "corridor_above_optimization:29:cross_gap",
+          "multiroom_development:11:connected_rooms",
+          "multiroom_development:29:connected_rooms",
+          "open_room_optimization:11:cross",
+          "open_room_optimization:29:cross",
+          "uneven_surface_optimization:11:bypass_patch",
+          "uneven_surface_optimization:29:bypass_patch"
+        ],
+        "distance_median": 3.9349342296349032,
+        "rotation_median": 3.9197494170145477,
+        "cpu_median": 0.26884300599999733,
+        "bytes_median": 270984.0,
+        "shortfall_runs": 0
+      }
+    ]
+  }
+]

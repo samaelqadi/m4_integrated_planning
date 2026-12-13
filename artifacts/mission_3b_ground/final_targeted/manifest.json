@@ -1,0 +1,388 @@
+{
+  "panel": [
+    "corridor_above_development",
+    "multiroom_optimization",
+    "uneven_surface_development"
+  ],
+  "seeds": [
+    43,
+    59
+  ],
+  "assignments": [
+    [
+      "h4",
+      "fixed",
+      {
+        "stride": 1
+      }
+    ],
+    [
+      "h4",
+      "fixed",
+      {
+        "stride": 2
+      }
+    ],
+    [
+      "h4",
+      "adaptive",
+      {
+        "stride": 2,
+        "span_factor": 0.637
+      }
+    ],
+    [
+      "h4",
+      "adaptive",
+      {
+        "stride": 3,
+        "span_factor": 1.0
+      }
+    ],
+    [
+      "h8",
+      "fixed",
+      {
+        "stride": 1
+      }
+    ],
+    [
+      "h8",
+      "fixed",
+      {
+        "stride": 2
+      }
+    ],
+    [
+      "h8",
+      "adaptive",
+      {
+        "stride": 2,
+        "span_factor": 0.637
+      }
+    ],
+    [
+      "h8",
+      "adaptive",
+      {
+        "stride": 3,
+        "span_factor": 1.0
+      }
+    ],
+    [
+      "heading_uniform_radius",
+      "fixed",
+      {
+        "n": 104,
+        "radius": 1.075
+      }
+    ],
+    [
+      "heading_uniform_radius",
+      "fixed",
+      {
+        "n": 88,
+        "radius": 0.925
+      }
+    ],
+    [
+      "heading_uniform_radius",
+      "adaptive",
+      {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3
+      }
+    ],
+    [
+      "heading_uniform_radius",
+      "adaptive",
+      {
+        "spacing": 0.35,
+        "degree": 16,
+        "cap": 1.3
+      }
+    ],
+    [
+      "heading_uniform_knn",
+      "fixed",
+      {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9
+      }
+    ],
+    [
+      "heading_uniform_knn",
+      "fixed",
+      {
+        "n": 96,
+        "radius": 1.0,
+        "k": 8
+      }
+    ],
+    [
+      "heading_uniform_knn",
+      "adaptive",
+      {
+        "spacing": 0.425,
+        "degree": 10,
+        "cap": 1.175,
+        "k": 7
+      }
+    ],
+    [
+      "heading_uniform_knn",
+      "adaptive",
+      {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8
+      }
+    ],
+    [
+      "heading_uniform_backfill",
+      "fixed",
+      {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9,
+        "budget": 18
+      }
+    ],
+    [
+      "heading_uniform_backfill",
+      "fixed",
+      {
+        "n": 96,
+        "radius": 1.0,
+        "k": 8,
+        "budget": 16
+      }
+    ],
+    [
+      "heading_uniform_backfill",
+      "adaptive",
+      {
+        "spacing": 0.425,
+        "degree": 10,
+        "cap": 1.175,
+        "k": 7,
+        "budget": 14
+      }
+    ],
+    [
+      "heading_uniform_backfill",
+      "adaptive",
+      {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8,
+        "budget": 20
+      }
+    ],
+    [
+      "heading_halton_radius",
+      "fixed",
+      {
+        "n": 104,
+        "radius": 1.075
+      }
+    ],
+    [
+      "heading_halton_radius",
+      "fixed",
+      {
+        "n": 64,
+        "radius": 1.0
+      }
+    ],
+    [
+      "heading_halton_radius",
+      "adaptive",
+      {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3
+      }
+    ],
+    [
+      "heading_halton_radius",
+      "adaptive",
+      {
+        "spacing": 0.425,
+        "degree": 10,
+        "cap": 1.175
+      }
+    ],
+    [
+      "heading_halton_knn",
+      "fixed",
+      {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9
+      }
+    ],
+    [
+      "heading_halton_knn",
+      "fixed",
+      {
+        "n": 64,
+        "radius": 0.8,
+        "k": 6
+      }
+    ],
+    [
+      "heading_halton_knn",
+      "adaptive",
+      {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9
+      }
+    ],
+    [
+      "heading_halton_knn",
+      "adaptive",
+      {
+        "spacing": 0.425,
+        "degree": 10,
+        "cap": 1.175,
+        "k": 7
+      }
+    ],
+    [
+      "heading_halton_backfill",
+      "fixed",
+      {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9,
+        "budget": 18
+      }
+    ],
+    [
+      "heading_halton_backfill",
+      "fixed",
+      {
+        "n": 64,
+        "radius": 0.8,
+        "k": 6,
+        "budget": 12
+      }
+    ],
+    [
+      "heading_halton_backfill",
+      "adaptive",
+      {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9,
+        "budget": 18
+      }
+    ],
+    [
+      "heading_halton_backfill",
+      "adaptive",
+      {
+        "spacing": 0.425,
+        "degree": 10,
+        "cap": 1.175,
+        "k": 7,
+        "budget": 14
+      }
+    ]
+  ],
+  "control_panel": [
+    "maze_bottleneck_dead_end_development"
+  ],
+  "control_seeds": [
+    11
+  ],
+  "controls": [
+    [
+      "heading_uniform_radius",
+      "adaptive",
+      {
+        "spacing": 0.35,
+        "degree": 16,
+        "cap": 1.3
+      }
+    ],
+    [
+      "heading_uniform_knn",
+      "adaptive",
+      {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8
+      }
+    ],
+    [
+      "heading_uniform_knn",
+      "fixed",
+      {
+        "n": 42,
+        "radius": 1.5,
+        "k": 7
+      }
+    ],
+    [
+      "heading_uniform_knn",
+      "fixed",
+      {
+        "n": 62,
+        "radius": 1.1260110196135025,
+        "k": 7
+      }
+    ],
+    [
+      "heading_uniform_backfill",
+      "adaptive",
+      {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8,
+        "budget": 20
+      }
+    ],
+    [
+      "heading_uniform_backfill",
+      "fixed",
+      {
+        "n": 42,
+        "radius": 1.5,
+        "k": 7,
+        "budget": 14
+      }
+    ],
+    [
+      "heading_uniform_backfill",
+      "fixed",
+      {
+        "n": 62,
+        "radius": 1.1260110196135025,
+        "k": 7,
+        "budget": 14
+      }
+    ],
+    [
+      "heading_uniform_backfill",
+      "fixed",
+      {
+        "n": 42,
+        "radius": 1.1260110196135025,
+        "k": 7,
+        "budget": 24
+      }
+    ]
+  ],
+  "initial_selection_sha256": "4dbb5464a8d448ae1091929577ac91715500f01c3e564a1f22d132dd5ab8ebcb"
+}

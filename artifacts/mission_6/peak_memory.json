@@ -1,0 +1,54 @@
+[
+  {
+    "ground": "h4",
+    "flight": "local_lattice",
+    "seed": 43,
+    "step": "reveal",
+    "mode": "full",
+    "walk_states": 2288,
+    "fly_states": 162,
+    "live_before_bytes": 7431711,
+    "current_bytes": 14056847,
+    "peak_bytes": 14852215,
+    "peak_above_baseline_bytes": 7420504
+  },
+  {
+    "ground": "h4",
+    "flight": "local_lattice",
+    "seed": 43,
+    "step": "reveal",
+    "mode": "incremental",
+    "walk_states": 2288,
+    "fly_states": 162,
+    "live_before_bytes": 13313662,
+    "current_bytes": 18402371,
+    "peak_bytes": 19490163,
+    "peak_above_baseline_bytes": 6176501
+  },
+  {
+    "ground": "heading_halton_backfill",
+    "flight": "local_lattice",
+    "seed": 43,
+    "step": "reveal",
+    "mode": "full",
+    "walk_states": 1248,
+    "fly_states": 162,
+    "live_before_bytes": 5046437,
+    "current_bytes": 9833965,
+    "peak_bytes": 10531573,
+    "peak_above_baseline_bytes": 5485136
+  },
+  {
+    "ground": "heading_halton_backfill",
+    "flight": "local_lattice",
+    "seed": 43,
+    "step": "reveal",
+    "mode": "incremental",
+    "walk_states": 1248,
+    "fly_states": 162,
+    "live_before_bytes": 10438972,
+    "current_bytes": 14505066,
+    "peak_bytes": 15492610,
+    "peak_above_baseline_bytes": 5053638
+  }
+]

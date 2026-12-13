@@ -1,0 +1,88 @@
+{
+  "status": "proposed for Mission 5; no parameter selection",
+  "units": {
+    "spacing": "m",
+    "radius": "m",
+    "volume": "m^3",
+    "candidate_degree": "directed candidate neighbors per physical source"
+  },
+  "synthetic_clearance_m": 0.15,
+  "direct": {
+    "parameters": [],
+    "verification": "two exact endpoints and one straight swept segment"
+  },
+  "local_lattice": {
+    "fixed_spacing_m": [
+      0.375,
+      0.5,
+      0.65,
+      0.8
+    ],
+    "radius_to_spacing": [
+      1,
+      1.5,
+      1.75
+    ],
+    "adaptive": "use the observed valid-center mask and clearance-limited thickness; test finer pitch in thin regions",
+    "neighborhood": "at most adjacent cells in all three axes; exact XYZ radius and swept clearance also apply"
+  },
+  "prm": {
+    "fixed_accepted_targets": [
+      32,
+      64,
+      96,
+      160
+    ],
+    "fixed_radius_m": [
+      0.55,
+      0.8,
+      1.0,
+      1.35
+    ],
+    "adaptive_spacing_m": [
+      0.375,
+      0.5,
+      0.65,
+      0.8
+    ],
+    "adaptive_degree_targets": [
+      4,
+      6,
+      8,
+      12
+    ],
+    "adaptive_radius_caps_m": [
+      0.8,
+      1.0,
+      1.35
+    ],
+    "knn_k": [
+      4,
+      6,
+      8,
+      12
+    ],
+    "backfill_b_to_k": [
+      1,
+      2,
+      3
+    ],
+    "candidate_check_ceiling": 36,
+    "sampling_attempt_cap_options": [
+      192,
+      384,
+      640
+    ],
+    "attachment_radius_m": 0.85,
+    "degree_target_is_pre_validation": true,
+    "adaptive_budget": "choose bounded attempts at modeled shortfall <=5% using p_stressed=0.8*p when possible; log realized N",
+    "radius_policy": "test full-sphere versus FFT shape correction. Record infeasible targets under a cap and degree at cap rather than silently substituting a radius",
+    "controls": "pair shared sample prefixes across policies and separate matched-N radius/policy changes from coupled adaptive trials"
+  },
+  "boundary_limits": [
+    "probe finer than the voxel resolution on thin regions as needed",
+    "shape degree measures pairs of valid centers, not swept-visible pairs",
+    "binomial risk is a planning approximation, especially for scrambled Halton",
+    "fixed spatial candidate caps do not imply hardware limits"
+  ]
+}

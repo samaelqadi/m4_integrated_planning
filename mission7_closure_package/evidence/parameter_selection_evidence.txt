@@ -1,0 +1,7 @@
+MISSION_3B_PROGRESS.md
+| halton backfill | adaptive | s=0.35, degree=12, cap=1.3, K=9, B=18 | 6/6 | +0.034 / +0.488 | -357.0 ms / -424.3 kB |
+| halton backfill | adaptive | s=0.35, degree=12, cap=1.3, K=9, B=18 | 10/10 | 3.811 / 1.968 | 3 |
+MISSION_5_PROGRESS.md
+| uniform backfill | N=96, R=1.15, attempt cap=384, K=8, B=24 | s=0.65, degree=8, R cap=1.35, attempt cap=384, shape, K=6, B=12 |
+| halton backfill | N=128, R=0.95, attempt cap=640, K=12, B=36 | s=0.65, degree=8, R cap=1.35, attempt cap=384, shape, K=6, B=12 |
+- At K=6, raising backfill B from 6 to 12 added up to ten candidate checks in the two obstacle controls, with no shortest-route or reachability change. This is a limited sensitivity check. It leaves the selected backfill caps in place. [Budget controls](artifacts/mission_5_flight/budget_controls.csv)

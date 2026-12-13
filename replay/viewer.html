@@ -1,0 +1,53 @@
+<!doctype html><meta charset="utf-8"><title>M4 • Simulation replay</title>
+<style>*{box-sizing:border-box}body{background:#0e151e;color:#dfecf3;font:16px Arial;margin:0}main{width:1090px;margin:auto}header,footer{display:flex;align-items:center;gap:14px;height:60px;background:#1d2a39;padding:0 23px}header strong{margin-right:auto}select,button{font:15px Arial;background:#13202e;border:1px solid #546579;color:white;padding:7px;border-radius:4px}canvas{display:block;width:1090px;height:770px}input{flex:1;accent-color:#57e6cc}footer span{font:16px monospace}</style>
+<main><header><strong>M4 &nbsp; / &nbsp; Simulation replay &nbsp; · &nbsp; Profile I</strong><select id="scene"><option>Multiroom</option><option>Flight-assisted</option><option>Maze</option></select><select id="layer"><option>Integrated stack</option><option>Graph Generation</option><option>Cost Function V5</option><option>Global Planner</option></select></header>
+<canvas id="screen1" width="2180" height="1540"></canvas>
+<footer><button id="back">‹</button><input type="range" id="slider" min="0" value="230"><button id="forward">›</button><span id="pos"></span></footer></main>
+<script>
+const scenes=SCENES, c=screen1.getContext('2d'), teal='#0c9376',orange='#ff6b1c',blue='#3759eb',fg='#dfedf7',grey='#9fb2c7',dark='#132234';
+c.scale(2,2)
+function line(a,b,color,w=1){c.beginPath();c.moveTo(...a);c.lineTo(...b);c.strokeStyle=color;c.lineWidth=w;c.stroke()}
+function circle(a,r,color){c.beginPath();c.arc(...a,r,0,7);c.fillStyle=color;c.fill()}
+function text(a,x,y,col=fg,size=16){c.fillStyle=col;c.font=size+'px monospace';c.fillText(a,x,y)}
+function show(idx,l,i){scene.selectedIndex=idx;layer.selectedIndex=l;let q=scenes[idx],N=q.s.length-1;slider.max=N;slider.value=i;pos.innerText='Action '+i+' / '+N
+let [fi,p,kind,w,route]=q.s[i],v=q.f[fi],occ=q.occ[l===1||l===2?v.step:i],P=t=>[58+t[0]*144,745-t[1]*144],xy=v.p.map(P),colors=['#8f9daa','#f3f6f9','#263446']
+c.fillStyle='#101a26';c.fillRect(0,0,1090,770);
+for(let h=0;h<1440;h++){c.fillStyle=colors[occ[h]];c.fillRect(58+h%36*18,25+Math.floor(h/36)*18,18,18)}
+for(let k=0;k<=10;k++){let y=745-72*k;line([58,y],[706,y],'#2a4f6b30');if(k%2===0)text(k/2,31,y+5,grey,14);if(k<10){let x=58+72*k;line([x,25],[x,745],'#2a4f6b30');if(k%2===0)text(k/2,x-4,763,grey,14)}}
+text('m',6,32,grey,14);text('m',698,763,grey,14)
+c.lineCap='round'
+let max=Math.max(.00001,...v.e.map(e=>e[2])),scale=f=>'hsl('+(230-222*f)+',80%,46%)';
+if(l>0){
+ let cache=new Set()
+ for(let [a,b,val] of v.e){let k=a+','+b;if(cache.has(k))continue;cache.add(k);let u=xy[a],t=xy[b],A=Math.atan2(t[1]-u[1],t[0]-u[0]);c.globalAlpha=l===3?.20:l===2?.75:.55;let color=l===2?scale(val/max):'#12618c';line(u,t,color,l===2?1.9:1.3);if(l===1){let x=.35*u[0]+.65*t[0],y=.35*u[1]+.65*t[1];for(let d of [-.55,.55])line([x,y],[x-5*Math.cos(A+d),y-5*Math.sin(A+d)],color,1.1)}}
+ c.globalAlpha=1;for(let a of xy){circle(a,l===3?2.5:3.7,l===3?'#7d91a3':'#0c243d')}
+}
+if(l===0||l===3){
+ for(let k=0;k<i;k++){let m=q.s[k],a=P(m[1]),b=P(q.s[k+1][1]);if(m[2]==='ROTATE')continue;if(m[2]==='TAKEOFF'||m[2]==='LAND'){circle(a,4,'#8545bb');continue}line(a,b,m[2]==='FLY'?blue:teal,l===3?2.7:3.4)}
+ let a=P(p)
+ for(let e of route){let b=P(e[1]);if(e[2]!=='ROTATE'){line(a,b,'white',9);line(a,b,orange,5);circle(b,5,orange)}a=b}
+ if(route.length){circle(a,10,orange);circle(a,5,'white')}
+ circle(P(q.s[0][1]),7,'#485665');circle(P(q.s[0][1]),3,'white')
+ const [x,y]=P(p);circle([x,y],13,fg);circle([x,y],11,dark);circle([x,y],8,orange)
+ if(!(idx===1&&p[2]>0)){line([x,y],[x+20*Math.cos(p[3]),y-20*Math.sin(p[3])],dark,4)}
+}
+function sub(t,y){text(t,745,y,'#75e1ce',16)}
+function entry(a,b,y){text(a,745,y,grey,16);text(b,907,y,fg,16)}
+function key(a,b,y){c.fillStyle=a;c.fillRect(745,y-12,16,14);text(b,775,y)}
+sub('OBSERVATION',44);entry('Revision',v.rev,81);entry('Grid','36 × 40',112);entry('Cell size','0.125 m',143);entry('Free seen',occ.split('1').length-1+' / '+q.free,174)
+key(colors[1],'Free',220);key(colors[2],'Obstacle',249);key(colors[0],'Unknown',278)
+line([745,308],[1052,308],'#354656')
+if(l===0||l===3){
+ sub(l===0?'EXECUTED PATH':'PLANNER',349);key(teal,'Crawl',385);if(idx===1){key(blue,'Flight',415);key('#8545bb','Takeoff / landing',445)}else{key(orange,'Robot / proposed path',415);key('#485665','Start point',445)}
+ entry('Position',p.slice(0,2).map(v=>v.toFixed(2)).join(', ')+' m',490);entry('Height',p[2].toFixed(3)+' m',520)
+ text(kind,745,571,'#ffad70',21)
+ if(l===3&&route.length){text('First edges         Weight',745,611,grey,15);route.slice(0,6).forEach(([id,t,m,w],z)=>text(String(id).padEnd(9)+m.padEnd(11)+w.toFixed(4),745,635+z*21,z?fg:'#ffad70',15))}
+ else{entry('Moves',i,619);entry('Turns',q.s.slice(0,i).filter(s=>s[2]==='ROTATE').length,651);entry('Cost',q.s.slice(0,i).reduce((sum,a)=>sum+a[3],0).toFixed(3),683);text(route.length?'Next edge #'+route[0][0]:'Replay ended',745,735,grey)}
+}else{
+ sub('PUBLISHED GRAPH',348);entry('States',v.n,388);entry('Edges',v.a,422);entry('Rotations',v.a-v.e.length,456);entry('Published at','Action '+v.step,490)
+ if(l===1){key('#12618c','Directed motion',550);key('#354661','Position',590);text('Headings at the same XYZ',745,658,grey);text('overlap in this view.',745,685,grey)}
+ else{sub('TRANSLATION WEIGHT',550);for(let k=0;k<280;k++){c.fillStyle=scale(k/280);c.fillRect(745+k,575,1,18)}text('0',745,617);text(max.toFixed(3),979,617);text('In-place turns',745,665,grey);text('0.5 × |angle in radians|',745,694)}
+}}
+function draw(){show(scene.selectedIndex,layer.selectedIndex,+slider.value)}
+slider.oninput=layer.onchange=draw;scene.onchange=()=>show(scene.selectedIndex,layer.selectedIndex,[230,65,463][scene.selectedIndex]);back.onclick=()=>{slider.stepDown();draw()};forward.onclick=()=>{slider.stepUp();draw()};show(0,0,230)
+</script>

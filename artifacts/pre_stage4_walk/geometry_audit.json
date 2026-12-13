@@ -1,0 +1,4126 @@
+{
+  "passed": true,
+  "original_rooms": {
+    "graphs": 10,
+    "nodes": 1746,
+    "edges": 6096,
+    "false_accepts": 0,
+    "false_rejects": 28,
+    "metric_mismatches": 0,
+    "reverse_failures": 0
+  },
+  "original_room_details": [
+    {
+      "room": "empty",
+      "candidates": 256,
+      "nodes": 196,
+      "edges": 702,
+      "comparable_edge_candidates": 702,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true
+    },
+    {
+      "room": "doorway",
+      "candidates": 625,
+      "nodes": 536,
+      "edges": 1942,
+      "comparable_edge_candidates": 1942,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true
+    },
+    {
+      "room": "solid_wall",
+      "candidates": 256,
+      "nodes": 240,
+      "edges": 823,
+      "comparable_edge_candidates": 823,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true
+    },
+    {
+      "room": "narrow_corridor",
+      "candidates": 256,
+      "nodes": 14,
+      "edges": 13,
+      "comparable_edge_candidates": 13,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true
+    },
+    {
+      "room": "disconnected",
+      "candidates": 16,
+      "nodes": 8,
+      "edges": 6,
+      "comparable_edge_candidates": 16,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true
+    },
+    {
+      "room": "thin_wall",
+      "candidates": 16,
+      "nodes": 16,
+      "edges": 32,
+      "comparable_edge_candidates": 42,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true
+    },
+    {
+      "room": "clearance_gap",
+      "candidates": 1024,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [
+        {
+          "kind": "node",
+          "node_ids": [
+            79
+          ],
+          "points_m": [
+            [
+              1.9375,
+              0.3125
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            111
+          ],
+          "points_m": [
+            [
+              1.9375,
+              0.4375
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            143
+          ],
+          "points_m": [
+            [
+              1.9375,
+              0.5625
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            175
+          ],
+          "points_m": [
+            [
+              1.9375,
+              0.6875
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            207
+          ],
+          "points_m": [
+            [
+              1.9375,
+              0.8125
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            239
+          ],
+          "points_m": [
+            [
+              1.9375,
+              0.9375
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            271
+          ],
+          "points_m": [
+            [
+              1.9375,
+              1.0625
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            303
+          ],
+          "points_m": [
+            [
+              1.9375,
+              1.1875
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            335
+          ],
+          "points_m": [
+            [
+              1.9375,
+              1.3125
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            367
+          ],
+          "points_m": [
+            [
+              1.9375,
+              1.4375
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            399
+          ],
+          "points_m": [
+            [
+              1.9375,
+              1.5625
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            431
+          ],
+          "points_m": [
+            [
+              1.9375,
+              1.6875
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            463
+          ],
+          "points_m": [
+            [
+              1.9375,
+              1.8125
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            495
+          ],
+          "points_m": [
+            [
+              1.9375,
+              1.9375
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            527
+          ],
+          "points_m": [
+            [
+              1.9375,
+              2.0625
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            559
+          ],
+          "points_m": [
+            [
+              1.9375,
+              2.1875
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            591
+          ],
+          "points_m": [
+            [
+              1.9375,
+              2.3125
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            623
+          ],
+          "points_m": [
+            [
+              1.9375,
+              2.4375
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            655
+          ],
+          "points_m": [
+            [
+              1.9375,
+              2.5625
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            687
+          ],
+          "points_m": [
+            [
+              1.9375,
+              2.6875
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            719
+          ],
+          "points_m": [
+            [
+              1.9375,
+              2.8125
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            751
+          ],
+          "points_m": [
+            [
+              1.9375,
+              2.9375
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            783
+          ],
+          "points_m": [
+            [
+              1.9375,
+              3.0625
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            815
+          ],
+          "points_m": [
+            [
+              1.9375,
+              3.1875
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            847
+          ],
+          "points_m": [
+            [
+              1.9375,
+              3.3125
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            879
+          ],
+          "points_m": [
+            [
+              1.9375,
+              3.4375
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            911
+          ],
+          "points_m": [
+            [
+              1.9375,
+              3.5625
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        },
+        {
+          "kind": "node",
+          "node_ids": [
+            943
+          ],
+          "points_m": [
+            [
+              1.9375,
+              3.6875
+            ]
+          ],
+          "rule": "footprint_not_free",
+          "region": null,
+          "edge_index": null,
+          "distance_m": null
+        }
+      ],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true
+    },
+    {
+      "room": "unknown_ground",
+      "candidates": 256,
+      "nodes": 224,
+      "edges": 764,
+      "comparable_edge_candidates": 764,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true
+    },
+    {
+      "room": "raised_platform",
+      "candidates": 256,
+      "nodes": 256,
+      "edges": 884,
+      "comparable_edge_candidates": null,
+      "false_accepts": [],
+      "false_rejects": null,
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true
+    },
+    {
+      "room": "ramp",
+      "candidates": 256,
+      "nodes": 256,
+      "edges": 930,
+      "comparable_edge_candidates": null,
+      "false_accepts": [],
+      "false_rejects": null,
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true
+    }
+  ],
+  "stationary_tangency": {
+    "graphs": 48,
+    "nodes": 120,
+    "edges": 96,
+    "false_accepts": 0,
+    "false_rejects": 0,
+    "metric_mismatches": 0,
+    "reverse_failures": 0
+  },
+  "stationary_tangency_details": [
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "blocked_row_col": [
+        1,
+        0
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        1.5,
+        1.5
+      ],
+      "radius_m": 0.5,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.5
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "blocked_row_col": [
+        1,
+        0
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        1.5,
+        1.5
+      ],
+      "radius_m": 0.5,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.5
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "blocked_row_col": [
+        1,
+        2
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        1.5,
+        1.5
+      ],
+      "radius_m": 0.5,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.5
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "blocked_row_col": [
+        1,
+        2
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        1.5,
+        1.5
+      ],
+      "radius_m": 0.5,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.5
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "blocked_row_col": [
+        0,
+        1
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        1.5,
+        1.5
+      ],
+      "radius_m": 0.5,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.5
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "blocked_row_col": [
+        0,
+        1
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        1.5,
+        1.5
+      ],
+      "radius_m": 0.5,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.5
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "blocked_row_col": [
+        2,
+        1
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        1.5,
+        1.5
+      ],
+      "radius_m": 0.5,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.5
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "blocked_row_col": [
+        2,
+        1
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        1.5,
+        1.5
+      ],
+      "radius_m": 0.5,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.5
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "blocked_row_col": [
+        0,
+        0
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        1.5,
+        1.5
+      ],
+      "radius_m": 0.7071067811865476,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.7071067811865476
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "blocked_row_col": [
+        0,
+        0
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        1.5,
+        1.5
+      ],
+      "radius_m": 0.7071067811865476,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.7071067811865476
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "blocked_row_col": [
+        0,
+        2
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        1.5,
+        1.5
+      ],
+      "radius_m": 0.7071067811865476,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.7071067811865476
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "blocked_row_col": [
+        0,
+        2
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        1.5,
+        1.5
+      ],
+      "radius_m": 0.7071067811865476,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.7071067811865476
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "blocked_row_col": [
+        2,
+        0
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        1.5,
+        1.5
+      ],
+      "radius_m": 0.7071067811865476,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.7071067811865476
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "blocked_row_col": [
+        2,
+        0
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        1.5,
+        1.5
+      ],
+      "radius_m": 0.7071067811865476,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.7071067811865476
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "blocked_row_col": [
+        2,
+        2
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        1.5,
+        1.5
+      ],
+      "radius_m": 0.7071067811865476,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.7071067811865476
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "blocked_row_col": [
+        2,
+        2
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        1.5,
+        1.5
+      ],
+      "radius_m": 0.7071067811865476,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.7071067811865476
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "blocked_row_col": [
+        1,
+        0
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        4.375,
+        3.375
+      ],
+      "radius_m": 0.125,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.125
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "blocked_row_col": [
+        1,
+        0
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        4.375,
+        3.375
+      ],
+      "radius_m": 0.125,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.125
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "blocked_row_col": [
+        1,
+        2
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        4.375,
+        3.375
+      ],
+      "radius_m": 0.125,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.125
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "blocked_row_col": [
+        1,
+        2
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        4.375,
+        3.375
+      ],
+      "radius_m": 0.125,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.125
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "blocked_row_col": [
+        0,
+        1
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        4.375,
+        3.375
+      ],
+      "radius_m": 0.125,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.125
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "blocked_row_col": [
+        0,
+        1
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        4.375,
+        3.375
+      ],
+      "radius_m": 0.125,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.125
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "blocked_row_col": [
+        2,
+        1
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        4.375,
+        3.375
+      ],
+      "radius_m": 0.125,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.125
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "blocked_row_col": [
+        2,
+        1
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        4.375,
+        3.375
+      ],
+      "radius_m": 0.125,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.125
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "blocked_row_col": [
+        0,
+        0
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        4.375,
+        3.375
+      ],
+      "radius_m": 0.1767766952966369,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.1767766952966369
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "blocked_row_col": [
+        0,
+        0
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        4.375,
+        3.375
+      ],
+      "radius_m": 0.1767766952966369,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.1767766952966369
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "blocked_row_col": [
+        0,
+        2
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        4.375,
+        3.375
+      ],
+      "radius_m": 0.1767766952966369,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.1767766952966369
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "blocked_row_col": [
+        0,
+        2
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        4.375,
+        3.375
+      ],
+      "radius_m": 0.1767766952966369,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.1767766952966369
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "blocked_row_col": [
+        2,
+        0
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        4.375,
+        3.375
+      ],
+      "radius_m": 0.1767766952966369,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.1767766952966369
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "blocked_row_col": [
+        2,
+        0
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        4.375,
+        3.375
+      ],
+      "radius_m": 0.1767766952966369,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.1767766952966369
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "blocked_row_col": [
+        2,
+        2
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        4.375,
+        3.375
+      ],
+      "radius_m": 0.1767766952966369,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.1767766952966369
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "blocked_row_col": [
+        2,
+        2
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        4.375,
+        3.375
+      ],
+      "radius_m": 0.1767766952966369,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.1767766952966369
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "blocked_row_col": [
+        1,
+        0
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        -5.25,
+        -2.25
+      ],
+      "radius_m": 0.25,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.25
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "blocked_row_col": [
+        1,
+        0
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        -5.25,
+        -2.25
+      ],
+      "radius_m": 0.25,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.25
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "blocked_row_col": [
+        1,
+        2
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        -5.25,
+        -2.25
+      ],
+      "radius_m": 0.25,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.25
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "blocked_row_col": [
+        1,
+        2
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        -5.25,
+        -2.25
+      ],
+      "radius_m": 0.25,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.25
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "blocked_row_col": [
+        0,
+        1
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        -5.25,
+        -2.25
+      ],
+      "radius_m": 0.25,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.25
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "blocked_row_col": [
+        0,
+        1
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        -5.25,
+        -2.25
+      ],
+      "radius_m": 0.25,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.25
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "blocked_row_col": [
+        2,
+        1
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        -5.25,
+        -2.25
+      ],
+      "radius_m": 0.25,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.25
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 5,
+      "edges": 4,
+      "comparable_edge_candidates": 4,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "blocked_row_col": [
+        2,
+        1
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        -5.25,
+        -2.25
+      ],
+      "radius_m": 0.25,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.25
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "blocked_row_col": [
+        0,
+        0
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        -5.25,
+        -2.25
+      ],
+      "radius_m": 0.3535533905932738,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.3535533905932738
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "blocked_row_col": [
+        0,
+        0
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        -5.25,
+        -2.25
+      ],
+      "radius_m": 0.3535533905932738,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.3535533905932738
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "blocked_row_col": [
+        0,
+        2
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        -5.25,
+        -2.25
+      ],
+      "radius_m": 0.3535533905932738,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.3535533905932738
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "blocked_row_col": [
+        0,
+        2
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        -5.25,
+        -2.25
+      ],
+      "radius_m": 0.3535533905932738,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.3535533905932738
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "blocked_row_col": [
+        2,
+        0
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        -5.25,
+        -2.25
+      ],
+      "radius_m": 0.3535533905932738,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.3535533905932738
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "blocked_row_col": [
+        2,
+        0
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        -5.25,
+        -2.25
+      ],
+      "radius_m": 0.3535533905932738,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.3535533905932738
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "blocked_row_col": [
+        2,
+        2
+      ],
+      "blocked_state": "occupied",
+      "centre_xy_m": [
+        -5.25,
+        -2.25
+      ],
+      "radius_m": 0.3535533905932738,
+      "centre_oracle": {
+        "reason": "obstacle",
+        "region": "occupied",
+        "distance_m": 0.3535533905932738
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    },
+    {
+      "room": "stationary_tangency",
+      "candidates": 9,
+      "nodes": 0,
+      "edges": 0,
+      "comparable_edge_candidates": 0,
+      "false_accepts": [],
+      "false_rejects": [],
+      "metric_mismatches": [],
+      "reverse_failures": [],
+      "passed": true,
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "blocked_row_col": [
+        2,
+        2
+      ],
+      "blocked_state": "unknown",
+      "centre_xy_m": [
+        -5.25,
+        -2.25
+      ],
+      "radius_m": 0.3535533905932738,
+      "centre_oracle": {
+        "reason": "unknown",
+        "region": "unknown",
+        "distance_m": 0.3535533905932738
+      },
+      "centre_production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_not_free"
+      }
+    }
+  ],
+  "historical_unsafe_pairs_absent": [
+    [
+      68,
+      136
+    ],
+    [
+      72,
+      132
+    ]
+  ],
+  "map_boundaries": {
+    "checks": 60,
+    "mismatches": 0
+  },
+  "map_boundary_details": [
+    {
+      "origin_xy_m": [
+        -1.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "x",
+      "probe": "below_lower",
+      "point_xy_m": [
+        -1.0000000000000002,
+        0.5
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -1.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "x",
+      "probe": "exact_lower",
+      "point_xy_m": [
+        -1.0,
+        0.5
+      ],
+      "expected_cell": [
+        0,
+        0
+      ],
+      "actual_cell": [
+        0,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -1.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "x",
+      "probe": "above_lower",
+      "point_xy_m": [
+        -0.9999999999999999,
+        0.5
+      ],
+      "expected_cell": [
+        0,
+        0
+      ],
+      "actual_cell": [
+        0,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -1.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "x",
+      "probe": "below_upper",
+      "point_xy_m": [
+        0.9999999999999999,
+        0.5
+      ],
+      "expected_cell": [
+        0,
+        1
+      ],
+      "actual_cell": [
+        0,
+        1
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -1.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "x",
+      "probe": "exact_upper",
+      "point_xy_m": [
+        1.0,
+        0.5
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -1.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "x",
+      "probe": "above_upper",
+      "point_xy_m": [
+        1.0000000000000002,
+        0.5
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -1.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "y",
+      "probe": "below_lower",
+      "point_xy_m": [
+        -0.5,
+        -5e-324
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -1.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "y",
+      "probe": "exact_lower",
+      "point_xy_m": [
+        -0.5,
+        0.0
+      ],
+      "expected_cell": [
+        0,
+        0
+      ],
+      "actual_cell": [
+        0,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -1.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "y",
+      "probe": "above_lower",
+      "point_xy_m": [
+        -0.5,
+        5e-324
+      ],
+      "expected_cell": [
+        0,
+        0
+      ],
+      "actual_cell": [
+        0,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -1.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "y",
+      "probe": "below_upper",
+      "point_xy_m": [
+        -0.5,
+        1.9999999999999998
+      ],
+      "expected_cell": [
+        1,
+        0
+      ],
+      "actual_cell": [
+        1,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -1.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "y",
+      "probe": "exact_upper",
+      "point_xy_m": [
+        -0.5,
+        2.0
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -1.0,
+        0.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "y",
+      "probe": "above_upper",
+      "point_xy_m": [
+        -0.5,
+        2.0000000000000004
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        -1.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "x",
+      "probe": "below_lower",
+      "point_xy_m": [
+        -5e-324,
+        -0.5
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        -1.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "x",
+      "probe": "exact_lower",
+      "point_xy_m": [
+        0.0,
+        -0.5
+      ],
+      "expected_cell": [
+        0,
+        0
+      ],
+      "actual_cell": [
+        0,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        -1.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "x",
+      "probe": "above_lower",
+      "point_xy_m": [
+        5e-324,
+        -0.5
+      ],
+      "expected_cell": [
+        0,
+        0
+      ],
+      "actual_cell": [
+        0,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        -1.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "x",
+      "probe": "below_upper",
+      "point_xy_m": [
+        1.9999999999999998,
+        -0.5
+      ],
+      "expected_cell": [
+        0,
+        1
+      ],
+      "actual_cell": [
+        0,
+        1
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        -1.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "x",
+      "probe": "exact_upper",
+      "point_xy_m": [
+        2.0,
+        -0.5
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        -1.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "x",
+      "probe": "above_upper",
+      "point_xy_m": [
+        2.0000000000000004,
+        -0.5
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        -1.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "y",
+      "probe": "below_lower",
+      "point_xy_m": [
+        0.5,
+        -1.0000000000000002
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        -1.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "y",
+      "probe": "exact_lower",
+      "point_xy_m": [
+        0.5,
+        -1.0
+      ],
+      "expected_cell": [
+        0,
+        0
+      ],
+      "actual_cell": [
+        0,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        -1.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "y",
+      "probe": "above_lower",
+      "point_xy_m": [
+        0.5,
+        -0.9999999999999999
+      ],
+      "expected_cell": [
+        0,
+        0
+      ],
+      "actual_cell": [
+        0,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        -1.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "y",
+      "probe": "below_upper",
+      "point_xy_m": [
+        0.5,
+        0.9999999999999999
+      ],
+      "expected_cell": [
+        1,
+        0
+      ],
+      "actual_cell": [
+        1,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        -1.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "y",
+      "probe": "exact_upper",
+      "point_xy_m": [
+        0.5,
+        1.0
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        -1.0
+      ],
+      "resolution_m": 1.0,
+      "axis": "y",
+      "probe": "above_upper",
+      "point_xy_m": [
+        0.5,
+        1.0000000000000002
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "x",
+      "probe": "below_lower",
+      "point_xy_m": [
+        3.9999999999999996,
+        3.125
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "x",
+      "probe": "exact_lower",
+      "point_xy_m": [
+        4.0,
+        3.125
+      ],
+      "expected_cell": [
+        0,
+        0
+      ],
+      "actual_cell": [
+        0,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "x",
+      "probe": "above_lower",
+      "point_xy_m": [
+        4.000000000000001,
+        3.125
+      ],
+      "expected_cell": [
+        0,
+        0
+      ],
+      "actual_cell": [
+        0,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "x",
+      "probe": "below_upper",
+      "point_xy_m": [
+        4.499999999999999,
+        3.125
+      ],
+      "expected_cell": [
+        0,
+        1
+      ],
+      "actual_cell": [
+        0,
+        1
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "x",
+      "probe": "exact_upper",
+      "point_xy_m": [
+        4.5,
+        3.125
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "x",
+      "probe": "above_upper",
+      "point_xy_m": [
+        4.500000000000001,
+        3.125
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "y",
+      "probe": "below_lower",
+      "point_xy_m": [
+        4.125,
+        2.9999999999999996
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "y",
+      "probe": "exact_lower",
+      "point_xy_m": [
+        4.125,
+        3.0
+      ],
+      "expected_cell": [
+        0,
+        0
+      ],
+      "actual_cell": [
+        0,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "y",
+      "probe": "above_lower",
+      "point_xy_m": [
+        4.125,
+        3.0000000000000004
+      ],
+      "expected_cell": [
+        0,
+        0
+      ],
+      "actual_cell": [
+        0,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "y",
+      "probe": "below_upper",
+      "point_xy_m": [
+        4.125,
+        3.4999999999999996
+      ],
+      "expected_cell": [
+        1,
+        0
+      ],
+      "actual_cell": [
+        1,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "y",
+      "probe": "exact_upper",
+      "point_xy_m": [
+        4.125,
+        3.5
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        4.0,
+        3.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "y",
+      "probe": "above_upper",
+      "point_xy_m": [
+        4.125,
+        3.5000000000000004
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "axis": "x",
+      "probe": "below_lower",
+      "point_xy_m": [
+        -6.000000000000001,
+        -2.75
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "axis": "x",
+      "probe": "exact_lower",
+      "point_xy_m": [
+        -6.0,
+        -2.75
+      ],
+      "expected_cell": [
+        0,
+        0
+      ],
+      "actual_cell": [
+        0,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "axis": "x",
+      "probe": "above_lower",
+      "point_xy_m": [
+        -5.999999999999999,
+        -2.75
+      ],
+      "expected_cell": [
+        0,
+        0
+      ],
+      "actual_cell": [
+        0,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "axis": "x",
+      "probe": "below_upper",
+      "point_xy_m": [
+        -5.000000000000001,
+        -2.75
+      ],
+      "expected_cell": [
+        0,
+        1
+      ],
+      "actual_cell": [
+        0,
+        1
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "axis": "x",
+      "probe": "exact_upper",
+      "point_xy_m": [
+        -5.0,
+        -2.75
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "axis": "x",
+      "probe": "above_upper",
+      "point_xy_m": [
+        -4.999999999999999,
+        -2.75
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "axis": "y",
+      "probe": "below_lower",
+      "point_xy_m": [
+        -5.75,
+        -3.0000000000000004
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "axis": "y",
+      "probe": "exact_lower",
+      "point_xy_m": [
+        -5.75,
+        -3.0
+      ],
+      "expected_cell": [
+        0,
+        0
+      ],
+      "actual_cell": [
+        0,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "axis": "y",
+      "probe": "above_lower",
+      "point_xy_m": [
+        -5.75,
+        -2.9999999999999996
+      ],
+      "expected_cell": [
+        0,
+        0
+      ],
+      "actual_cell": [
+        0,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "axis": "y",
+      "probe": "below_upper",
+      "point_xy_m": [
+        -5.75,
+        -2.0000000000000004
+      ],
+      "expected_cell": [
+        1,
+        0
+      ],
+      "actual_cell": [
+        1,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "axis": "y",
+      "probe": "exact_upper",
+      "point_xy_m": [
+        -5.75,
+        -2.0
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        -6.0,
+        -3.0
+      ],
+      "resolution_m": 0.5,
+      "axis": "y",
+      "probe": "above_upper",
+      "point_xy_m": [
+        -5.75,
+        -1.9999999999999998
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "x",
+      "probe": "below_lower",
+      "point_xy_m": [
+        -5e-324,
+        0.125
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "x",
+      "probe": "exact_lower",
+      "point_xy_m": [
+        0.0,
+        0.125
+      ],
+      "expected_cell": [
+        0,
+        0
+      ],
+      "actual_cell": [
+        0,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "x",
+      "probe": "above_lower",
+      "point_xy_m": [
+        5e-324,
+        0.125
+      ],
+      "expected_cell": [
+        0,
+        0
+      ],
+      "actual_cell": [
+        0,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "x",
+      "probe": "below_upper",
+      "point_xy_m": [
+        0.49999999999999994,
+        0.125
+      ],
+      "expected_cell": [
+        0,
+        1
+      ],
+      "actual_cell": [
+        0,
+        1
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "x",
+      "probe": "exact_upper",
+      "point_xy_m": [
+        0.5,
+        0.125
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "x",
+      "probe": "above_upper",
+      "point_xy_m": [
+        0.5000000000000001,
+        0.125
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "y",
+      "probe": "below_lower",
+      "point_xy_m": [
+        0.125,
+        -5e-324
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "y",
+      "probe": "exact_lower",
+      "point_xy_m": [
+        0.125,
+        0.0
+      ],
+      "expected_cell": [
+        0,
+        0
+      ],
+      "actual_cell": [
+        0,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "y",
+      "probe": "above_lower",
+      "point_xy_m": [
+        0.125,
+        5e-324
+      ],
+      "expected_cell": [
+        0,
+        0
+      ],
+      "actual_cell": [
+        0,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "y",
+      "probe": "below_upper",
+      "point_xy_m": [
+        0.125,
+        0.49999999999999994
+      ],
+      "expected_cell": [
+        1,
+        0
+      ],
+      "actual_cell": [
+        1,
+        0
+      ],
+      "oracle": {
+        "reason": null,
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": true,
+        "ground_z_m": 0.0,
+        "reason": null
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "y",
+      "probe": "exact_upper",
+      "point_xy_m": [
+        0.125,
+        0.5
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "outside_map"
+      },
+      "passed": true
+    },
+    {
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 0.25,
+      "axis": "y",
+      "probe": "above_upper",
+      "point_xy_m": [
+        0.125,
+        0.5000000000000001
+      ],
+      "expected_cell": null,
+      "actual_cell": null,
+      "oracle": {
+        "reason": "outside_bounds",
+        "region": null,
+        "distance_m": null
+      },
+      "production": {
+        "valid": false,
+        "ground_z_m": null,
+        "reason": "footprint_outside_map"
+      },
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+PASS trusted completion with deferred headings, stale proof invalidation, pending guard
+PASS F/I/A anchored rotation-free crawl/takeoff/fly/land interface fixtures

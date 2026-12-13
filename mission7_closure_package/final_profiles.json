@@ -1,0 +1,68 @@
+{
+  "roles": {
+    "default": "F",
+    "resource_efficient_alternative": "I",
+    "validation_baseline": "A"
+  },
+  "profiles": {
+    "F": {
+      "ground": {
+        "algorithm": "heading_halton_radius",
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3
+      },
+      "flight": {
+        "algorithm": "halton_backfill",
+        "spacing": 0.65,
+        "degree": 8,
+        "cap": 1.35,
+        "attempt_cap": 384,
+        "model": "shape",
+        "k": 6,
+        "budget": 12
+      }
+    },
+    "I": {
+      "ground": {
+        "algorithm": "heading_halton_backfill",
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9,
+        "budget": 18
+      },
+      "flight": {
+        "algorithm": "halton_backfill",
+        "spacing": 0.65,
+        "degree": 8,
+        "cap": 1.35,
+        "attempt_cap": 384,
+        "model": "shape",
+        "k": 6,
+        "budget": 12
+      }
+    },
+    "A": {
+      "ground": {
+        "algorithm": "h4",
+        "stride": 1
+      },
+      "flight": {
+        "algorithm": "local_lattice",
+        "max_spacing": 0.5,
+        "span_factor": 1.25,
+        "ratio": 1.75
+      }
+    }
+  },
+  "transition": {
+    "tile_m": 0.55,
+    "height_m": 0.625,
+    "attachment_m": 0.75,
+    "checks": 4
+  },
+  "ground_sampling_attempt_ceiling": 384,
+  "runtime_policy": "Choose exactly one profile explicitly. No automatic profile substitution or concurrent profile execution.",
+  "source": "artifacts/mission_7/frozen_plan.json"
+}

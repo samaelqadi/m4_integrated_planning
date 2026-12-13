@@ -1,0 +1,22 @@
+[
+  {
+    "ground": "h4",
+    "flight": "local_lattice",
+    "policy": {
+      "tile_m": 0.55,
+      "height_m": 0.625,
+      "attachment_m": 0.75,
+      "checks": 4
+    }
+  },
+  {
+    "ground": "heading_halton_backfill",
+    "flight": "local_lattice",
+    "policy": {
+      "tile_m": 0.55,
+      "height_m": 0.625,
+      "attachment_m": 0.75,
+      "checks": 4
+    }
+  }
+]

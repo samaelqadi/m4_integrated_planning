@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "m4-planning-core"
+version = "0.0.0"
+description = "Standalone M4 Morphobot world and deterministic WALK graph generation"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy", "matplotlib", "PyYAML", "scipy>=1.15,<2"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["m4_planning_core"]
+
+[tool.pytest.ini_options]
+testpaths = ["test"]

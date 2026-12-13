@@ -1,0 +1,49 @@
+.................................................................F...... [ 12%]
+........................................................................ [ 24%]
+........................................................................ [ 36%]
+........................................................................ [ 49%]
+........................................................................ [ 61%]
+.................................OMPL PlannerData: 39 vertices, 670 arcs
+....................................... [ 73%]
+........................................................................ [ 86%]
+........................................................................ [ 98%]
+.........                                                                [100%]
+=================================== FAILURES ===================================
+________________ test_ompl_reference_wall_no_exported_crossing _________________
+
+    def test_ompl_reference_wall_no_exported_crossing():
+        ob, og = external("ompl.base"), external("ompl.geometric")
+        e = by_name("solid_wall_development")
+        space = ob.RealVectorStateSpace(2)
+        bounds = ob.RealVectorBounds(2)
+        for i,(lo,hi) in enumerate(zip(e.ground_truth.bounds.lower,e.ground_truth.bounds.upper)):
+            bounds.setLow(i,lo)
+            bounds.setHigh(i,hi)
+        space.setBounds(bounds)
+        si = ob.SpaceInformation(space)
+        radius = e.config.walk.footprint_radius_m
+        si.setStateValidityCheckingResolution(.005)
+        si.setStateValidityChecker(lambda p: check_point(e.ground_truth,(p[0],p[1]),radius).valid)
+        si.setup()
+        planner = og.PRM(si)
+        planner.setProblemDefinition(ob.ProblemDefinition(si))
+        planner.setup()
+        planner.growRoadmap(.025)
+        data = ob.PlannerData(si)
+        xy = [tuple(data.getVertex(i).getState()[j] for j in range(2)) for i in range(data.numVertices())]
+        edges = [(i,j) for i in range(len(xy)) for j in data.getEdges(i)]
+>       assert edges and all(check_segment(e.ground_truth,xy[i],xy[j],radius).valid for i,j in edges)
+E       assert ([])
+
+test/test_environment_expansion.py:129: AssertionError
+=============================== warnings summary ===============================
+test/test_visualization.py::test_observations_are_placed_in_metric_coordinates
+test/test_visualization.py::test_all_unknown_elevation_can_be_plotted
+test/test_visualization.py::test_constant_elevation_legend_shows_only_observed_value
+  /home/amr/projects/m4_graph_generation/m4_planning_core/visualization.py:33: PendingDeprecationWarning: The set_bad function will be deprecated in a future version. Use cmap.with_extremes(bad=...) or Colormap(bad=...) instead.
+    elevation_cmap.set_bad('lightgray')
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED test/test_environment_expansion.py::test_ompl_reference_wall_no_exported_crossing
+1 failed, 584 passed, 3 warnings in 47.46s

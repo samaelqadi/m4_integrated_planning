@@ -1,0 +1,29 @@
+{
+  "attempted": 234,
+  "repeated_attempts": 0,
+  "phase_records": {
+    "common": 162,
+    "refine": 12,
+    "confirm": 8,
+    "vertical": 4
+  },
+  "replay_pairs": 24,
+  "independent_findings": 0,
+  "missing_common": [],
+  "common_ground_reuse": 117,
+  "common_flight_reuse": 117,
+  "manifest_fixture_splits": {
+    "air_partition_development": "development",
+    "ceiling_height_development": "development",
+    "clutter_optimization": "optimization",
+    "flight_assisted_development": "development",
+    "flight_assisted_optimization": "optimization",
+    "landing_regions_optimization": "optimization",
+    "multiroom_development": "development",
+    "overhead_obstacle_development": "development",
+    "takeoff_regions_development": "development",
+    "uneven_surface_development": "development",
+    "unknown_air_development": "development"
+  },
+  "complete": true
+}

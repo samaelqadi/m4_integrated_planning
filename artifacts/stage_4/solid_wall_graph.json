@@ -1,0 +1,7235 @@
+{
+  "algorithm": "deterministic_multimodal_lattice",
+  "edges": [
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 0,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 0,
+      "target_id": 4
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.0,
+      "id": 1,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 4,
+      "target_id": 0
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 2,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 0,
+      "target_id": 64
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.0,
+      "id": 3,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 64,
+      "target_id": 0
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 4,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 0,
+      "target_id": 68
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 5,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 68,
+      "target_id": 0
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 6,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 4,
+      "target_id": 68
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.0,
+      "id": 7,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 68,
+      "target_id": 4
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 8,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 4,
+      "target_id": 64
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 9,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 64,
+      "target_id": 4
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 10,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 8,
+      "target_id": 12
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.0,
+      "id": 11,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 12,
+      "target_id": 8
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 12,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 8,
+      "target_id": 72
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.0,
+      "id": 13,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 72,
+      "target_id": 8
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 14,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 8,
+      "target_id": 76
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 15,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 76,
+      "target_id": 8
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 16,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 12,
+      "target_id": 76
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.0,
+      "id": 17,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 76,
+      "target_id": 12
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 18,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 12,
+      "target_id": 72
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 19,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 72,
+      "target_id": 12
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 20,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 64,
+      "target_id": 68
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.0,
+      "id": 21,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 68,
+      "target_id": 64
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 22,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 64,
+      "target_id": 128
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.0,
+      "id": 23,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 128,
+      "target_id": 64
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 24,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 64,
+      "target_id": 132
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 25,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 132,
+      "target_id": 64
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 26,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 68,
+      "target_id": 132
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.0,
+      "id": 27,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 132,
+      "target_id": 68
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 28,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 68,
+      "target_id": 128
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 29,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 128,
+      "target_id": 68
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 30,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 72,
+      "target_id": 76
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.0,
+      "id": 31,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 76,
+      "target_id": 72
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 32,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 72,
+      "target_id": 136
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.0,
+      "id": 33,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 136,
+      "target_id": 72
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 34,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 72,
+      "target_id": 140
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 35,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 140,
+      "target_id": 72
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 36,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 76,
+      "target_id": 140
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.0,
+      "id": 37,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 140,
+      "target_id": 76
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 38,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 76,
+      "target_id": 136
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 39,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 136,
+      "target_id": 76
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 40,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 128,
+      "target_id": 132
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.0,
+      "id": 41,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 132,
+      "target_id": 128
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 42,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 128,
+      "target_id": 192
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.0,
+      "id": 43,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 192,
+      "target_id": 128
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 44,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 128,
+      "target_id": 196
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 45,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 196,
+      "target_id": 128
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 46,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 132,
+      "target_id": 196
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.0,
+      "id": 47,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 196,
+      "target_id": 132
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 48,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 132,
+      "target_id": 192
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 49,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 192,
+      "target_id": 132
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 50,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 136,
+      "target_id": 140
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.0,
+      "id": 51,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 140,
+      "target_id": 136
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 52,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 136,
+      "target_id": 200
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.0,
+      "id": 53,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 200,
+      "target_id": 136
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 54,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 136,
+      "target_id": 204
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 55,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 204,
+      "target_id": 136
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 56,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 140,
+      "target_id": 204
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.0,
+      "id": 57,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 204,
+      "target_id": 140
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 58,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 140,
+      "target_id": 200
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.4142135623730951,
+      "id": 59,
+      "length_m": 1.4142135623730951,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 200,
+      "target_id": 140
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 60,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 192,
+      "target_id": 196
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.0,
+      "id": 61,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 196,
+      "target_id": 192
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 62,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": 0.0,
+      "source_id": 200,
+      "target_id": 204
+    },
+    {
+      "delta_z_m": -0.0,
+      "horizontal_length_m": 1.0,
+      "id": 63,
+      "length_m": 1.0,
+      "movement_type": "WALK",
+      "slope_rad": -0.0,
+      "source_id": 204,
+      "target_id": 200
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 64,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 205,
+      "target_id": 206
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 65,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 206,
+      "target_id": 205
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 66,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 205,
+      "target_id": 209
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 67,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 209,
+      "target_id": 205
+    },
+    {
+      "delta_z_m": 0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 68,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 205,
+      "target_id": 231
+    },
+    {
+      "delta_z_m": -0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 69,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 231,
+      "target_id": 205
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 70,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 206,
+      "target_id": 210
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 71,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 210,
+      "target_id": 206
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.7288689868556626,
+      "id": 72,
+      "length_m": 0.8838834764831844,
+      "movement_type": "FLY",
+      "slope_rad": 0.6012642166791283,
+      "source_id": 206,
+      "target_id": 225
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.7288689868556626,
+      "id": 73,
+      "length_m": 0.8838834764831844,
+      "movement_type": "FLY",
+      "slope_rad": -0.6012642166791283,
+      "source_id": 225,
+      "target_id": 206
+    },
+    {
+      "delta_z_m": 0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 74,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 206,
+      "target_id": 232
+    },
+    {
+      "delta_z_m": -0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 75,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 232,
+      "target_id": 206
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 76,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 207,
+      "target_id": 208
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 77,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 208,
+      "target_id": 207
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 78,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 207,
+      "target_id": 211
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 79,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 211,
+      "target_id": 207
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.794512429103535,
+      "id": 80,
+      "length_m": 0.9387491677759293,
+      "movement_type": "FLY",
+      "slope_rad": 0.561697492695918,
+      "source_id": 207,
+      "target_id": 226
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.794512429103535,
+      "id": 81,
+      "length_m": 0.9387491677759293,
+      "movement_type": "FLY",
+      "slope_rad": -0.561697492695918,
+      "source_id": 226,
+      "target_id": 207
+    },
+    {
+      "delta_z_m": 0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 82,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 207,
+      "target_id": 234
+    },
+    {
+      "delta_z_m": -0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 83,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 234,
+      "target_id": 207
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 84,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 208,
+      "target_id": 212
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 85,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 212,
+      "target_id": 208
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.8667467911679858,
+      "id": 86,
+      "length_m": 1.000624804809475,
+      "movement_type": "FLY",
+      "slope_rad": 0.5232383071211522,
+      "source_id": 208,
+      "target_id": 226
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.8667467911679858,
+      "id": 87,
+      "length_m": 1.000624804809475,
+      "movement_type": "FLY",
+      "slope_rad": -0.5232383071211522,
+      "source_id": 226,
+      "target_id": 208
+    },
+    {
+      "delta_z_m": 0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 88,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 208,
+      "target_id": 235
+    },
+    {
+      "delta_z_m": -0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 89,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 235,
+      "target_id": 208
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 90,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 209,
+      "target_id": 210
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 91,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 210,
+      "target_id": 209
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 92,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 209,
+      "target_id": 213
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 93,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 213,
+      "target_id": 209
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.7288689868556626,
+      "id": 94,
+      "length_m": 0.8838834764831844,
+      "movement_type": "FLY",
+      "slope_rad": 0.6012642166791283,
+      "source_id": 209,
+      "target_id": 225
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.7288689868556626,
+      "id": 95,
+      "length_m": 0.8838834764831844,
+      "movement_type": "FLY",
+      "slope_rad": -0.6012642166791283,
+      "source_id": 225,
+      "target_id": 209
+    },
+    {
+      "delta_z_m": 0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 96,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 209,
+      "target_id": 236
+    },
+    {
+      "delta_z_m": -0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 97,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 236,
+      "target_id": 209
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 98,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 210,
+      "target_id": 214
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 99,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 214,
+      "target_id": 210
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.10606601717798238,
+      "id": 100,
+      "length_m": 0.5111262075065218,
+      "movement_type": "FLY",
+      "slope_rad": 1.361763027760376,
+      "source_id": 210,
+      "target_id": 225
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.10606601717798238,
+      "id": 101,
+      "length_m": 0.5111262075065218,
+      "movement_type": "FLY",
+      "slope_rad": -1.361763027760376,
+      "source_id": 225,
+      "target_id": 210
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.9280355596635291,
+      "id": 102,
+      "length_m": 1.0541584321154007,
+      "movement_type": "FLY",
+      "slope_rad": 0.49418237193120124,
+      "source_id": 210,
+      "target_id": 227
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.9280355596635291,
+      "id": 103,
+      "length_m": 1.0541584321154007,
+      "movement_type": "FLY",
+      "slope_rad": -0.49418237193120124,
+      "source_id": 227,
+      "target_id": 210
+    },
+    {
+      "delta_z_m": 0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 104,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 210,
+      "target_id": 237
+    },
+    {
+      "delta_z_m": -0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 105,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 237,
+      "target_id": 210
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 106,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 211,
+      "target_id": 212
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 107,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 212,
+      "target_id": 211
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 108,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 211,
+      "target_id": 215
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 109,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 215,
+      "target_id": 211
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.3335416016031581,
+      "id": 110,
+      "length_m": 0.6010407640085653,
+      "movement_type": "FLY",
+      "slope_rad": 0.9825054072328644,
+      "source_id": 211,
+      "target_id": 226
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.3335416016031581,
+      "id": 111,
+      "length_m": 0.6010407640085653,
+      "movement_type": "FLY",
+      "slope_rad": -0.9825054072328644,
+      "source_id": 226,
+      "target_id": 211
+    },
+    {
+      "delta_z_m": 0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 112,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 211,
+      "target_id": 239
+    },
+    {
+      "delta_z_m": -0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 113,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 239,
+      "target_id": 211
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 114,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 212,
+      "target_id": 216
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 115,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 216,
+      "target_id": 212
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.48088460154178375,
+      "id": 116,
+      "length_m": 0.6937218462755804,
+      "movement_type": "FLY",
+      "slope_rad": 0.8048836146974139,
+      "source_id": 212,
+      "target_id": 226
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.48088460154178375,
+      "id": 117,
+      "length_m": 0.6937218462755804,
+      "movement_type": "FLY",
+      "slope_rad": -0.8048836146974139,
+      "source_id": 226,
+      "target_id": 212
+    },
+    {
+      "delta_z_m": 0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 118,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 212,
+      "target_id": 240
+    },
+    {
+      "delta_z_m": -0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 119,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 240,
+      "target_id": 212
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 120,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 213,
+      "target_id": 214
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 121,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 214,
+      "target_id": 213
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 122,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 213,
+      "target_id": 217
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 123,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 217,
+      "target_id": 213
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.7356969484781081,
+      "id": 124,
+      "length_m": 0.8895223437328598,
+      "movement_type": "FLY",
+      "slope_rad": 0.5969220092721338,
+      "source_id": 213,
+      "target_id": 227
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.7356969484781081,
+      "id": 125,
+      "length_m": 0.8895223437328598,
+      "movement_type": "FLY",
+      "slope_rad": -0.5969220092721338,
+      "source_id": 227,
+      "target_id": 213
+    },
+    {
+      "delta_z_m": 0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 126,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 213,
+      "target_id": 241
+    },
+    {
+      "delta_z_m": -0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 127,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 241,
+      "target_id": 213
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 128,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 214,
+      "target_id": 218
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 129,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 218,
+      "target_id": 214
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.8782084035125148,
+      "id": 130,
+      "length_m": 1.0105691465703868,
+      "movement_type": "FLY",
+      "slope_rad": 0.5175709478403681,
+      "source_id": 214,
+      "target_id": 225
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.8782084035125148,
+      "id": 131,
+      "length_m": 1.0105691465703868,
+      "movement_type": "FLY",
+      "slope_rad": -0.5175709478403681,
+      "source_id": 225,
+      "target_id": 214
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.1457737973711326,
+      "id": 132,
+      "length_m": 0.5208166663999915,
+      "movement_type": "FLY",
+      "slope_rad": 1.28711195778406,
+      "source_id": 214,
+      "target_id": 227
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.1457737973711326,
+      "id": 133,
+      "length_m": 0.5208166663999915,
+      "movement_type": "FLY",
+      "slope_rad": -1.28711195778406,
+      "source_id": 227,
+      "target_id": 214
+    },
+    {
+      "delta_z_m": 0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 134,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 214,
+      "target_id": 242
+    },
+    {
+      "delta_z_m": -0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 135,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 242,
+      "target_id": 214
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 136,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 215,
+      "target_id": 216
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 137,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 216,
+      "target_id": 215
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 138,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 215,
+      "target_id": 219
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 139,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 219,
+      "target_id": 215
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.9334077351297234,
+      "id": 140,
+      "length_m": 1.0588909292273685,
+      "movement_type": "FLY",
+      "slope_rad": 0.49177599587503273,
+      "source_id": 215,
+      "target_id": 226
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.9334077351297234,
+      "id": 141,
+      "length_m": 1.0588909292273685,
+      "movement_type": "FLY",
+      "slope_rad": -0.49177599587503273,
+      "source_id": 226,
+      "target_id": 215
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.34820970692960274,
+      "id": 142,
+      "length_m": 0.6093028803476969,
+      "movement_type": "FLY",
+      "slope_rad": 0.9624774848632177,
+      "source_id": 215,
+      "target_id": 228
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.34820970692960274,
+      "id": 143,
+      "length_m": 0.6093028803476969,
+      "movement_type": "FLY",
+      "slope_rad": -0.9624774848632177,
+      "source_id": 228,
+      "target_id": 215
+    },
+    {
+      "delta_z_m": 0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 144,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 215,
+      "target_id": 244
+    },
+    {
+      "delta_z_m": -0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 145,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 244,
+      "target_id": 215
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 146,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 216,
+      "target_id": 220
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 147,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 220,
+      "target_id": 216
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.4911720676097126,
+      "id": 148,
+      "length_m": 0.7008922884438094,
+      "movement_type": "FLY",
+      "slope_rad": 0.7943044867890762,
+      "source_id": 216,
+      "target_id": 228
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.4911720676097126,
+      "id": 149,
+      "length_m": 0.7008922884438094,
+      "movement_type": "FLY",
+      "slope_rad": -0.7943044867890762,
+      "source_id": 228,
+      "target_id": 216
+    },
+    {
+      "delta_z_m": 0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 150,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 216,
+      "target_id": 245
+    },
+    {
+      "delta_z_m": -0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 151,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 245,
+      "target_id": 216
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 152,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 217,
+      "target_id": 218
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 153,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 218,
+      "target_id": 217
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 154,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 217,
+      "target_id": 221
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 155,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 221,
+      "target_id": 217
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.794512429103535,
+      "id": 156,
+      "length_m": 0.9387491677759293,
+      "movement_type": "FLY",
+      "slope_rad": 0.561697492695918,
+      "source_id": 217,
+      "target_id": 229
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.794512429103535,
+      "id": 157,
+      "length_m": 0.9387491677759293,
+      "movement_type": "FLY",
+      "slope_rad": -0.561697492695918,
+      "source_id": 229,
+      "target_id": 217
+    },
+    {
+      "delta_z_m": 0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 158,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 217,
+      "target_id": 246
+    },
+    {
+      "delta_z_m": -0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 159,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 246,
+      "target_id": 217
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 160,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 218,
+      "target_id": 222
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 161,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 222,
+      "target_id": 218
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.6791538853603065,
+      "id": 162,
+      "length_m": 0.8433563896716503,
+      "movement_type": "FLY",
+      "slope_rad": 0.6346170475990492,
+      "source_id": 218,
+      "target_id": 227
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.6791538853603065,
+      "id": 163,
+      "length_m": 0.8433563896716503,
+      "movement_type": "FLY",
+      "slope_rad": -0.6346170475990492,
+      "source_id": 227,
+      "target_id": 218
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.3335416016031581,
+      "id": 164,
+      "length_m": 0.6010407640085653,
+      "movement_type": "FLY",
+      "slope_rad": 0.9825054072328644,
+      "source_id": 218,
+      "target_id": 229
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.3335416016031581,
+      "id": 165,
+      "length_m": 0.6010407640085653,
+      "movement_type": "FLY",
+      "slope_rad": -0.9825054072328644,
+      "source_id": 229,
+      "target_id": 218
+    },
+    {
+      "delta_z_m": 0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 166,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 218,
+      "target_id": 247
+    },
+    {
+      "delta_z_m": -0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 167,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 247,
+      "target_id": 218
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 168,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 219,
+      "target_id": 220
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 169,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 220,
+      "target_id": 219
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 170,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 219,
+      "target_id": 223
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 171,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 223,
+      "target_id": 219
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.749166203188585,
+      "id": 172,
+      "length_m": 0.9006941767325912,
+      "movement_type": "FLY",
+      "slope_rad": 0.5885161044529554,
+      "source_id": 219,
+      "target_id": 228
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.749166203188585,
+      "id": 173,
+      "length_m": 0.9006941767325912,
+      "movement_type": "FLY",
+      "slope_rad": -0.5885161044529554,
+      "source_id": 228,
+      "target_id": 219
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.45961940777125554,
+      "id": 174,
+      "length_m": 0.679153885360306,
+      "movement_type": "FLY",
+      "slope_rad": 0.8274531521692284,
+      "source_id": 219,
+      "target_id": 230
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.45961940777125554,
+      "id": 175,
+      "length_m": 0.679153885360306,
+      "movement_type": "FLY",
+      "slope_rad": -0.8274531521692284,
+      "source_id": 230,
+      "target_id": 219
+    },
+    {
+      "delta_z_m": 0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 176,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 219,
+      "target_id": 249
+    },
+    {
+      "delta_z_m": -0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 177,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 249,
+      "target_id": 219
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 178,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 220,
+      "target_id": 224
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 179,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 224,
+      "target_id": 220
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.8253787009609591,
+      "id": 180,
+      "length_m": 0.9650129532809394,
+      "movement_type": "FLY",
+      "slope_rad": 0.5446605178094319,
+      "source_id": 220,
+      "target_id": 228
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.8253787009609591,
+      "id": 181,
+      "length_m": 0.9650129532809394,
+      "movement_type": "FLY",
+      "slope_rad": -0.5446605178094319,
+      "source_id": 228,
+      "target_id": 220
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.5755432216610669,
+      "id": 182,
+      "length_m": 0.7623975340988453,
+      "movement_type": "FLY",
+      "slope_rad": 0.7152760507688681,
+      "source_id": 220,
+      "target_id": 230
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.5755432216610669,
+      "id": 183,
+      "length_m": 0.7623975340988453,
+      "movement_type": "FLY",
+      "slope_rad": -0.7152760507688681,
+      "source_id": 230,
+      "target_id": 220
+    },
+    {
+      "delta_z_m": 0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 184,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 220,
+      "target_id": 250
+    },
+    {
+      "delta_z_m": -0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 185,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 250,
+      "target_id": 220
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 186,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 221,
+      "target_id": 222
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 187,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 222,
+      "target_id": 221
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.8667467911679858,
+      "id": 188,
+      "length_m": 1.000624804809475,
+      "movement_type": "FLY",
+      "slope_rad": 0.5232383071211522,
+      "source_id": 221,
+      "target_id": 229
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.8667467911679858,
+      "id": 189,
+      "length_m": 1.000624804809475,
+      "movement_type": "FLY",
+      "slope_rad": -0.5232383071211522,
+      "source_id": 229,
+      "target_id": 221
+    },
+    {
+      "delta_z_m": 0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 190,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 221,
+      "target_id": 251
+    },
+    {
+      "delta_z_m": -0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 191,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 251,
+      "target_id": 221
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.48088460154178375,
+      "id": 192,
+      "length_m": 0.6937218462755804,
+      "movement_type": "FLY",
+      "slope_rad": 0.8048836146974139,
+      "source_id": 222,
+      "target_id": 229
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.48088460154178375,
+      "id": 193,
+      "length_m": 0.6937218462755804,
+      "movement_type": "FLY",
+      "slope_rad": -0.8048836146974139,
+      "source_id": 229,
+      "target_id": 222
+    },
+    {
+      "delta_z_m": 0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 194,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 222,
+      "target_id": 252
+    },
+    {
+      "delta_z_m": -0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 195,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 252,
+      "target_id": 222
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 196,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 223,
+      "target_id": 224
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 197,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 224,
+      "target_id": 223
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.5755432216610669,
+      "id": 198,
+      "length_m": 0.7623975340988453,
+      "movement_type": "FLY",
+      "slope_rad": 0.7152760507688681,
+      "source_id": 223,
+      "target_id": 230
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.5755432216610669,
+      "id": 199,
+      "length_m": 0.7623975340988453,
+      "movement_type": "FLY",
+      "slope_rad": -0.7152760507688681,
+      "source_id": 230,
+      "target_id": 223
+    },
+    {
+      "delta_z_m": 0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 200,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 223,
+      "target_id": 254
+    },
+    {
+      "delta_z_m": -0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 201,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 254,
+      "target_id": 223
+    },
+    {
+      "delta_z_m": 0.5,
+      "horizontal_length_m": 0.6717514421272203,
+      "id": 202,
+      "length_m": 0.8374067112222114,
+      "movement_type": "FLY",
+      "slope_rad": 0.6398578707053,
+      "source_id": 224,
+      "target_id": 230
+    },
+    {
+      "delta_z_m": -0.5,
+      "horizontal_length_m": 0.6717514421272203,
+      "id": 203,
+      "length_m": 0.8374067112222114,
+      "movement_type": "FLY",
+      "slope_rad": -0.6398578707053,
+      "source_id": 230,
+      "target_id": 224
+    },
+    {
+      "delta_z_m": 0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 204,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 224,
+      "target_id": 255
+    },
+    {
+      "delta_z_m": -0.8000000000000002,
+      "horizontal_length_m": 0.0,
+      "id": 205,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 255,
+      "target_id": 224
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 206,
+      "length_m": 1.0,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 225,
+      "target_id": 227
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 207,
+      "length_m": 1.0,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 227,
+      "target_id": 225
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 1.0253048327204939,
+      "id": 208,
+      "length_m": 1.0682930309610748,
+      "movement_type": "FLY",
+      "slope_rad": 0.2846502852981261,
+      "source_id": 225,
+      "target_id": 231
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 1.0253048327204939,
+      "id": 209,
+      "length_m": 1.0682930309610748,
+      "movement_type": "FLY",
+      "slope_rad": -0.2846502852981261,
+      "source_id": 231,
+      "target_id": 225
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.7288689868556626,
+      "id": 210,
+      "length_m": 0.7881941385217224,
+      "movement_type": "FLY",
+      "slope_rad": 0.3904633034011954,
+      "source_id": 225,
+      "target_id": 232
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.7288689868556626,
+      "id": 211,
+      "length_m": 0.7881941385217224,
+      "movement_type": "FLY",
+      "slope_rad": -0.3904633034011954,
+      "source_id": 232,
+      "target_id": 225
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.7288689868556626,
+      "id": 212,
+      "length_m": 0.7881941385217224,
+      "movement_type": "FLY",
+      "slope_rad": 0.3904633034011954,
+      "source_id": 225,
+      "target_id": 236
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.7288689868556626,
+      "id": 213,
+      "length_m": 0.7881941385217224,
+      "movement_type": "FLY",
+      "slope_rad": -0.3904633034011954,
+      "source_id": 236,
+      "target_id": 225
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.10606601717798238,
+      "id": 214,
+      "length_m": 0.3181980515339466,
+      "movement_type": "FLY",
+      "slope_rad": 1.230959417340774,
+      "source_id": 225,
+      "target_id": 237
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.10606601717798238,
+      "id": 215,
+      "length_m": 0.3181980515339466,
+      "movement_type": "FLY",
+      "slope_rad": -1.230959417340774,
+      "source_id": 237,
+      "target_id": 225
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.8782084035125148,
+      "id": 216,
+      "length_m": 0.9280355596635294,
+      "movement_type": "FLY",
+      "slope_rad": 0.3291761008982429,
+      "source_id": 225,
+      "target_id": 238
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.8782084035125148,
+      "id": 217,
+      "length_m": 0.9280355596635294,
+      "movement_type": "FLY",
+      "slope_rad": -0.3291761008982429,
+      "source_id": 238,
+      "target_id": 225
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.8782084035125148,
+      "id": 218,
+      "length_m": 0.9280355596635294,
+      "movement_type": "FLY",
+      "slope_rad": 0.3291761008982429,
+      "source_id": 225,
+      "target_id": 242
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.8782084035125148,
+      "id": 219,
+      "length_m": 0.9280355596635294,
+      "movement_type": "FLY",
+      "slope_rad": -0.3291761008982429,
+      "source_id": 242,
+      "target_id": 225
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 220,
+      "length_m": 1.0,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 226,
+      "target_id": 228
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 221,
+      "length_m": 1.0,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 228,
+      "target_id": 226
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.794512429103535,
+      "id": 222,
+      "length_m": 0.8492643875731514,
+      "movement_type": "FLY",
+      "slope_rad": 0.36103947661682095,
+      "source_id": 226,
+      "target_id": 234
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.794512429103535,
+      "id": 223,
+      "length_m": 0.8492643875731514,
+      "movement_type": "FLY",
+      "slope_rad": -0.36103947661682095,
+      "source_id": 234,
+      "target_id": 226
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.8667467911679858,
+      "id": 224,
+      "length_m": 0.9171968163922072,
+      "movement_type": "FLY",
+      "slope_rad": 0.3332157253792428,
+      "source_id": 226,
+      "target_id": 235
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.8667467911679858,
+      "id": 225,
+      "length_m": 0.9171968163922072,
+      "movement_type": "FLY",
+      "slope_rad": -0.3332157253792428,
+      "source_id": 235,
+      "target_id": 226
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.3335416016031581,
+      "id": 226,
+      "length_m": 0.44860896112315896,
+      "movement_type": "FLY",
+      "slope_rad": 0.7325045325791515,
+      "source_id": 226,
+      "target_id": 239
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.3335416016031581,
+      "id": 227,
+      "length_m": 0.44860896112315896,
+      "movement_type": "FLY",
+      "slope_rad": -0.7325045325791515,
+      "source_id": 239,
+      "target_id": 226
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.48088460154178375,
+      "id": 228,
+      "length_m": 0.5667892024377319,
+      "movement_type": "FLY",
+      "slope_rad": 0.5577721331549824,
+      "source_id": 226,
+      "target_id": 240
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.48088460154178375,
+      "id": 229,
+      "length_m": 0.5667892024377319,
+      "movement_type": "FLY",
+      "slope_rad": -0.5577721331549824,
+      "source_id": 240,
+      "target_id": 226
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.9334077351297234,
+      "id": 230,
+      "length_m": 0.9804335775563788,
+      "movement_type": "FLY",
+      "slope_rad": 0.3109750586012587,
+      "source_id": 226,
+      "target_id": 244
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.9334077351297234,
+      "id": 231,
+      "length_m": 0.9804335775563788,
+      "movement_type": "FLY",
+      "slope_rad": -0.3109750586012587,
+      "source_id": 244,
+      "target_id": 226
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.9956153875869939,
+      "id": 232,
+      "length_m": 1.0398317171542713,
+      "movement_type": "FLY",
+      "slope_rad": 0.2926684418948453,
+      "source_id": 226,
+      "target_id": 245
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.9956153875869939,
+      "id": 233,
+      "length_m": 1.0398317171542713,
+      "movement_type": "FLY",
+      "slope_rad": -0.2926684418948453,
+      "source_id": 245,
+      "target_id": 226
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 234,
+      "length_m": 1.0,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 227,
+      "target_id": 229
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 235,
+      "length_m": 1.0,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 229,
+      "target_id": 227
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.9280355596635291,
+      "id": 236,
+      "length_m": 0.9753204601565578,
+      "movement_type": "FLY",
+      "slope_rad": 0.31266047082040155,
+      "source_id": 227,
+      "target_id": 237
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.9280355596635291,
+      "id": 237,
+      "length_m": 0.9753204601565578,
+      "movement_type": "FLY",
+      "slope_rad": -0.31266047082040155,
+      "source_id": 237,
+      "target_id": 227
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.7356969484781081,
+      "id": 238,
+      "length_m": 0.7945124291035353,
+      "movement_type": "FLY",
+      "slope_rad": 0.38719231349341976,
+      "source_id": 227,
+      "target_id": 241
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.7356969484781081,
+      "id": 239,
+      "length_m": 0.7945124291035353,
+      "movement_type": "FLY",
+      "slope_rad": -0.38719231349341976,
+      "source_id": 241,
+      "target_id": 227
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.1457737973711326,
+      "id": 240,
+      "length_m": 0.33354160160315854,
+      "movement_type": "FLY",
+      "slope_rad": 1.1184819711228788,
+      "source_id": 227,
+      "target_id": 242
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.1457737973711326,
+      "id": 241,
+      "length_m": 0.33354160160315854,
+      "movement_type": "FLY",
+      "slope_rad": -1.1184819711228788,
+      "source_id": 242,
+      "target_id": 227
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.8838834764831844,
+      "id": 242,
+      "length_m": 0.9334077351297235,
+      "movement_type": "FLY",
+      "slope_rad": 0.327210673655883,
+      "source_id": 227,
+      "target_id": 243
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.8838834764831844,
+      "id": 243,
+      "length_m": 0.9334077351297235,
+      "movement_type": "FLY",
+      "slope_rad": -0.327210673655883,
+      "source_id": 243,
+      "target_id": 227
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.9905806378079476,
+      "id": 244,
+      "length_m": 1.0350120772242228,
+      "movement_type": "FLY",
+      "slope_rad": 0.2940718720733636,
+      "source_id": 227,
+      "target_id": 246
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.9905806378079476,
+      "id": 245,
+      "length_m": 1.0350120772242228,
+      "movement_type": "FLY",
+      "slope_rad": -0.2940718720733636,
+      "source_id": 246,
+      "target_id": 227
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.6791538853603065,
+      "id": 246,
+      "length_m": 0.7424621202458752,
+      "movement_type": "FLY",
+      "slope_rad": 0.4159520869501076,
+      "source_id": 227,
+      "target_id": 247
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.6791538853603065,
+      "id": 247,
+      "length_m": 0.7424621202458752,
+      "movement_type": "FLY",
+      "slope_rad": -0.4159520869501076,
+      "source_id": 247,
+      "target_id": 227
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 248,
+      "length_m": 1.0,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 228,
+      "target_id": 230
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 1.0,
+      "id": 249,
+      "length_m": 1.0,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 230,
+      "target_id": 228
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.9804335775563786,
+      "id": 250,
+      "length_m": 1.0253048327204937,
+      "movement_type": "FLY",
+      "slope_rad": 0.29694043028610123,
+      "source_id": 228,
+      "target_id": 239
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.9804335775563786,
+      "id": 251,
+      "length_m": 1.0253048327204937,
+      "movement_type": "FLY",
+      "slope_rad": -0.29694043028610123,
+      "source_id": 239,
+      "target_id": 228
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 1.039831717154271,
+      "id": 252,
+      "length_m": 1.082243041095668,
+      "movement_type": "FLY",
+      "slope_rad": 0.2808808215794356,
+      "source_id": 228,
+      "target_id": 240
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 1.039831717154271,
+      "id": 253,
+      "length_m": 1.082243041095668,
+      "movement_type": "FLY",
+      "slope_rad": -0.2808808215794356,
+      "source_id": 240,
+      "target_id": 228
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.34820970692960274,
+      "id": 254,
+      "length_m": 0.4596194077712558,
+      "movement_type": "FLY",
+      "slope_rad": 0.7111612141129093,
+      "source_id": 228,
+      "target_id": 244
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.34820970692960274,
+      "id": 255,
+      "length_m": 0.4596194077712558,
+      "movement_type": "FLY",
+      "slope_rad": -0.7111612141129093,
+      "source_id": 244,
+      "target_id": 228
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.4911720676097126,
+      "id": 256,
+      "length_m": 0.5755432216610671,
+      "movement_type": "FLY",
+      "slope_rad": 0.5483111419704083,
+      "source_id": 228,
+      "target_id": 245
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.4911720676097126,
+      "id": 257,
+      "length_m": 0.5755432216610671,
+      "movement_type": "FLY",
+      "slope_rad": -0.5483111419704083,
+      "source_id": 245,
+      "target_id": 228
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.749166203188585,
+      "id": 258,
+      "length_m": 0.8070006195784488,
+      "movement_type": "FLY",
+      "slope_rad": 0.38089009970416976,
+      "source_id": 228,
+      "target_id": 249
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.749166203188585,
+      "id": 259,
+      "length_m": 0.8070006195784488,
+      "movement_type": "FLY",
+      "slope_rad": -0.38089009970416976,
+      "source_id": 249,
+      "target_id": 228
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.8253787009609591,
+      "id": 260,
+      "length_m": 0.8782084035125151,
+      "movement_type": "FLY",
+      "slope_rad": 0.3486236371657052,
+      "source_id": 228,
+      "target_id": 250
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.8253787009609591,
+      "id": 261,
+      "length_m": 0.8782084035125151,
+      "movement_type": "FLY",
+      "slope_rad": -0.3486236371657052,
+      "source_id": 250,
+      "target_id": 228
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.794512429103535,
+      "id": 262,
+      "length_m": 0.8492643875731514,
+      "movement_type": "FLY",
+      "slope_rad": 0.36103947661682095,
+      "source_id": 229,
+      "target_id": 246
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.794512429103535,
+      "id": 263,
+      "length_m": 0.8492643875731514,
+      "movement_type": "FLY",
+      "slope_rad": -0.36103947661682095,
+      "source_id": 246,
+      "target_id": 229
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.3335416016031581,
+      "id": 264,
+      "length_m": 0.44860896112315896,
+      "movement_type": "FLY",
+      "slope_rad": 0.7325045325791515,
+      "source_id": 229,
+      "target_id": 247
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.3335416016031581,
+      "id": 265,
+      "length_m": 0.44860896112315896,
+      "movement_type": "FLY",
+      "slope_rad": -0.7325045325791515,
+      "source_id": 247,
+      "target_id": 229
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.9334077351297234,
+      "id": 266,
+      "length_m": 0.9804335775563788,
+      "movement_type": "FLY",
+      "slope_rad": 0.3109750586012587,
+      "source_id": 229,
+      "target_id": 248
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.9334077351297234,
+      "id": 267,
+      "length_m": 0.9804335775563788,
+      "movement_type": "FLY",
+      "slope_rad": -0.3109750586012587,
+      "source_id": 248,
+      "target_id": 229
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.8667467911679858,
+      "id": 268,
+      "length_m": 0.9171968163922072,
+      "movement_type": "FLY",
+      "slope_rad": 0.3332157253792428,
+      "source_id": 229,
+      "target_id": 251
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.8667467911679858,
+      "id": 269,
+      "length_m": 0.9171968163922072,
+      "movement_type": "FLY",
+      "slope_rad": -0.3332157253792428,
+      "source_id": 251,
+      "target_id": 229
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.48088460154178375,
+      "id": 270,
+      "length_m": 0.5667892024377319,
+      "movement_type": "FLY",
+      "slope_rad": 0.5577721331549824,
+      "source_id": 229,
+      "target_id": 252
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.48088460154178375,
+      "id": 271,
+      "length_m": 0.5667892024377319,
+      "movement_type": "FLY",
+      "slope_rad": -0.5577721331549824,
+      "source_id": 252,
+      "target_id": 229
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.9956153875869939,
+      "id": 272,
+      "length_m": 1.0398317171542713,
+      "movement_type": "FLY",
+      "slope_rad": 0.2926684418948453,
+      "source_id": 229,
+      "target_id": 253
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.9956153875869939,
+      "id": 273,
+      "length_m": 1.0398317171542713,
+      "movement_type": "FLY",
+      "slope_rad": -0.2926684418948453,
+      "source_id": 253,
+      "target_id": 229
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.45961940777125554,
+      "id": 274,
+      "length_m": 0.5488624600025035,
+      "movement_type": "FLY",
+      "slope_rad": 0.5782807299973179,
+      "source_id": 230,
+      "target_id": 249
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.45961940777125554,
+      "id": 275,
+      "length_m": 0.5488624600025035,
+      "movement_type": "FLY",
+      "slope_rad": -0.5782807299973179,
+      "source_id": 249,
+      "target_id": 230
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.5755432216610669,
+      "id": 276,
+      "length_m": 0.6490377492873585,
+      "movement_type": "FLY",
+      "slope_rad": 0.4805001287837841,
+      "source_id": 230,
+      "target_id": 250
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.5755432216610669,
+      "id": 277,
+      "length_m": 0.6490377492873585,
+      "movement_type": "FLY",
+      "slope_rad": -0.4805001287837841,
+      "source_id": 250,
+      "target_id": 230
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.5755432216610669,
+      "id": 278,
+      "length_m": 0.6490377492873585,
+      "movement_type": "FLY",
+      "slope_rad": 0.4805001287837841,
+      "source_id": 230,
+      "target_id": 254
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.5755432216610669,
+      "id": 279,
+      "length_m": 0.6490377492873585,
+      "movement_type": "FLY",
+      "slope_rad": -0.4805001287837841,
+      "source_id": 254,
+      "target_id": 230
+    },
+    {
+      "delta_z_m": 0.30000000000000016,
+      "horizontal_length_m": 0.6717514421272203,
+      "id": 280,
+      "length_m": 0.7356969484781083,
+      "movement_type": "FLY",
+      "slope_rad": 0.42001768351561775,
+      "source_id": 230,
+      "target_id": 255
+    },
+    {
+      "delta_z_m": -0.30000000000000016,
+      "horizontal_length_m": 0.6717514421272203,
+      "id": 281,
+      "length_m": 0.7356969484781083,
+      "movement_type": "FLY",
+      "slope_rad": -0.42001768351561775,
+      "source_id": 255,
+      "target_id": 230
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 282,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 231,
+      "target_id": 232
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 283,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 232,
+      "target_id": 231
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 284,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 231,
+      "target_id": 236
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 285,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 236,
+      "target_id": 231
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 286,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 231,
+      "target_id": 256
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 287,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 256,
+      "target_id": 231
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 288,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 232,
+      "target_id": 233
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 289,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 233,
+      "target_id": 232
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 290,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 232,
+      "target_id": 237
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 291,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 237,
+      "target_id": 232
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 292,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 232,
+      "target_id": 257
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 293,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 257,
+      "target_id": 232
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 294,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 233,
+      "target_id": 234
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 295,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 234,
+      "target_id": 233
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 296,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 233,
+      "target_id": 238
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 297,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 238,
+      "target_id": 233
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 298,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 233,
+      "target_id": 258
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 299,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 258,
+      "target_id": 233
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 300,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 234,
+      "target_id": 235
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 301,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 235,
+      "target_id": 234
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 302,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 234,
+      "target_id": 239
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 303,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 239,
+      "target_id": 234
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 304,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 234,
+      "target_id": 259
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 305,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 259,
+      "target_id": 234
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 306,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 235,
+      "target_id": 240
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 307,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 240,
+      "target_id": 235
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 308,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 235,
+      "target_id": 260
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 309,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 260,
+      "target_id": 235
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 310,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 236,
+      "target_id": 237
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 311,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 237,
+      "target_id": 236
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 312,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 236,
+      "target_id": 241
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 313,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 241,
+      "target_id": 236
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 314,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 236,
+      "target_id": 261
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 315,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 261,
+      "target_id": 236
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 316,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 237,
+      "target_id": 238
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 317,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 238,
+      "target_id": 237
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 318,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 237,
+      "target_id": 242
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 319,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 242,
+      "target_id": 237
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 320,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 237,
+      "target_id": 262
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 321,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 262,
+      "target_id": 237
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 322,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 238,
+      "target_id": 239
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 323,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 239,
+      "target_id": 238
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 324,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 238,
+      "target_id": 243
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 325,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 243,
+      "target_id": 238
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 326,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 238,
+      "target_id": 263
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 327,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 263,
+      "target_id": 238
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 328,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 239,
+      "target_id": 240
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 329,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 240,
+      "target_id": 239
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 330,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 239,
+      "target_id": 244
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 331,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 244,
+      "target_id": 239
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 332,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 239,
+      "target_id": 264
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 333,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 264,
+      "target_id": 239
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 334,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 240,
+      "target_id": 245
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 335,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 245,
+      "target_id": 240
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 336,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 240,
+      "target_id": 265
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 337,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 265,
+      "target_id": 240
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 338,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 241,
+      "target_id": 242
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 339,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 242,
+      "target_id": 241
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 340,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 241,
+      "target_id": 246
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 341,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 246,
+      "target_id": 241
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 342,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 241,
+      "target_id": 266
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 343,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 266,
+      "target_id": 241
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 344,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 242,
+      "target_id": 243
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 345,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 243,
+      "target_id": 242
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 346,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 242,
+      "target_id": 247
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 347,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 247,
+      "target_id": 242
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 348,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 242,
+      "target_id": 267
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 349,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 267,
+      "target_id": 242
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 350,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 243,
+      "target_id": 244
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 351,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 244,
+      "target_id": 243
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 352,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 243,
+      "target_id": 248
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 353,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 248,
+      "target_id": 243
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 354,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 243,
+      "target_id": 268
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 355,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 268,
+      "target_id": 243
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 356,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 244,
+      "target_id": 245
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 357,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 245,
+      "target_id": 244
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 358,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 244,
+      "target_id": 249
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 359,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 249,
+      "target_id": 244
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 360,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 244,
+      "target_id": 269
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 361,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 269,
+      "target_id": 244
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 362,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 245,
+      "target_id": 250
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 363,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 250,
+      "target_id": 245
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 364,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 245,
+      "target_id": 270
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 365,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 270,
+      "target_id": 245
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 366,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 246,
+      "target_id": 247
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 367,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 247,
+      "target_id": 246
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 368,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 246,
+      "target_id": 251
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 369,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 251,
+      "target_id": 246
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 370,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 246,
+      "target_id": 271
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 371,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 271,
+      "target_id": 246
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 372,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 247,
+      "target_id": 248
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 373,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 248,
+      "target_id": 247
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 374,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 247,
+      "target_id": 252
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 375,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 252,
+      "target_id": 247
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 376,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 247,
+      "target_id": 272
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 377,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 272,
+      "target_id": 247
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 378,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 248,
+      "target_id": 249
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 379,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 249,
+      "target_id": 248
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 380,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 248,
+      "target_id": 253
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 381,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 253,
+      "target_id": 248
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 382,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 248,
+      "target_id": 273
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 383,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 273,
+      "target_id": 248
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 384,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 249,
+      "target_id": 250
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 385,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 250,
+      "target_id": 249
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 386,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 249,
+      "target_id": 254
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 387,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 254,
+      "target_id": 249
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 388,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 249,
+      "target_id": 274
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 389,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 274,
+      "target_id": 249
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 390,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 250,
+      "target_id": 255
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 391,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 255,
+      "target_id": 250
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 392,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 250,
+      "target_id": 275
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 393,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 275,
+      "target_id": 250
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 394,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 251,
+      "target_id": 252
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 395,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 252,
+      "target_id": 251
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 396,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 251,
+      "target_id": 276
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 397,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 276,
+      "target_id": 251
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 398,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 252,
+      "target_id": 253
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 399,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 253,
+      "target_id": 252
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 400,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 252,
+      "target_id": 277
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 401,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 277,
+      "target_id": 252
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 402,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 253,
+      "target_id": 254
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 403,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 254,
+      "target_id": 253
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 404,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 253,
+      "target_id": 278
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 405,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 278,
+      "target_id": 253
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 406,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 254,
+      "target_id": 255
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 407,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 255,
+      "target_id": 254
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 408,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 254,
+      "target_id": 279
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 409,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 279,
+      "target_id": 254
+    },
+    {
+      "delta_z_m": 0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 410,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 255,
+      "target_id": 280
+    },
+    {
+      "delta_z_m": -0.7999999999999998,
+      "horizontal_length_m": 0.0,
+      "id": 411,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 280,
+      "target_id": 255
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 412,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 256,
+      "target_id": 257
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 413,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 257,
+      "target_id": 256
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 414,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 256,
+      "target_id": 261
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 415,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 261,
+      "target_id": 256
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 416,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 256,
+      "target_id": 281
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 417,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 281,
+      "target_id": 256
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 418,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 257,
+      "target_id": 258
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 419,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 258,
+      "target_id": 257
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 420,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 257,
+      "target_id": 262
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 421,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 262,
+      "target_id": 257
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 422,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 257,
+      "target_id": 282
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 423,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 282,
+      "target_id": 257
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 424,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 258,
+      "target_id": 259
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 425,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 259,
+      "target_id": 258
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 426,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 258,
+      "target_id": 263
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 427,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 263,
+      "target_id": 258
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 428,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 258,
+      "target_id": 283
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 429,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 283,
+      "target_id": 258
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 430,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 259,
+      "target_id": 260
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 431,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 260,
+      "target_id": 259
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 432,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 259,
+      "target_id": 264
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 433,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 264,
+      "target_id": 259
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 434,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 259,
+      "target_id": 284
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 435,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 284,
+      "target_id": 259
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 436,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 260,
+      "target_id": 265
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 437,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 265,
+      "target_id": 260
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 438,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 260,
+      "target_id": 285
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 439,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 285,
+      "target_id": 260
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 440,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 261,
+      "target_id": 262
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 441,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 262,
+      "target_id": 261
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 442,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 261,
+      "target_id": 266
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 443,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 266,
+      "target_id": 261
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 444,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 261,
+      "target_id": 286
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 445,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 286,
+      "target_id": 261
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 446,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 262,
+      "target_id": 263
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 447,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 263,
+      "target_id": 262
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 448,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 262,
+      "target_id": 267
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 449,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 267,
+      "target_id": 262
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 450,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 262,
+      "target_id": 287
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 451,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 287,
+      "target_id": 262
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 452,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 263,
+      "target_id": 264
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 453,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 264,
+      "target_id": 263
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 454,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 263,
+      "target_id": 268
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 455,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 268,
+      "target_id": 263
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 456,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 263,
+      "target_id": 288
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 457,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 288,
+      "target_id": 263
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 458,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 264,
+      "target_id": 265
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 459,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 265,
+      "target_id": 264
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 460,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 264,
+      "target_id": 269
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 461,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 269,
+      "target_id": 264
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 462,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 264,
+      "target_id": 289
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 463,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 289,
+      "target_id": 264
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 464,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 265,
+      "target_id": 270
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 465,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 270,
+      "target_id": 265
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 466,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 265,
+      "target_id": 290
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 467,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 290,
+      "target_id": 265
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 468,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 266,
+      "target_id": 267
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 469,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 267,
+      "target_id": 266
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 470,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 266,
+      "target_id": 271
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 471,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 271,
+      "target_id": 266
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 472,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 266,
+      "target_id": 291
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 473,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 291,
+      "target_id": 266
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 474,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 267,
+      "target_id": 268
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 475,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 268,
+      "target_id": 267
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 476,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 267,
+      "target_id": 272
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 477,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 272,
+      "target_id": 267
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 478,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 267,
+      "target_id": 292
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 479,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 292,
+      "target_id": 267
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 480,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 268,
+      "target_id": 269
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 481,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 269,
+      "target_id": 268
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 482,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 268,
+      "target_id": 273
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 483,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 273,
+      "target_id": 268
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 484,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 268,
+      "target_id": 293
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 485,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 293,
+      "target_id": 268
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 486,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 269,
+      "target_id": 270
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 487,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 270,
+      "target_id": 269
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 488,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 269,
+      "target_id": 274
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 489,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 274,
+      "target_id": 269
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 490,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 269,
+      "target_id": 294
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 491,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 294,
+      "target_id": 269
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 492,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 270,
+      "target_id": 275
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 493,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 275,
+      "target_id": 270
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 494,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 270,
+      "target_id": 295
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 495,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 295,
+      "target_id": 270
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 496,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 271,
+      "target_id": 272
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 497,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 272,
+      "target_id": 271
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 498,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 271,
+      "target_id": 276
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 499,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 276,
+      "target_id": 271
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 500,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 271,
+      "target_id": 296
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 501,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 296,
+      "target_id": 271
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 502,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 272,
+      "target_id": 273
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 503,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 273,
+      "target_id": 272
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 504,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 272,
+      "target_id": 277
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 505,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 277,
+      "target_id": 272
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 506,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 272,
+      "target_id": 297
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 507,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 297,
+      "target_id": 272
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 508,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 273,
+      "target_id": 274
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 509,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 274,
+      "target_id": 273
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 510,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 273,
+      "target_id": 278
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 511,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 278,
+      "target_id": 273
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 512,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 273,
+      "target_id": 298
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 513,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 298,
+      "target_id": 273
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 514,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 274,
+      "target_id": 275
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 515,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 275,
+      "target_id": 274
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 516,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 274,
+      "target_id": 279
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 517,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 279,
+      "target_id": 274
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 518,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 274,
+      "target_id": 299
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 519,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 299,
+      "target_id": 274
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 520,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 275,
+      "target_id": 280
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 521,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 280,
+      "target_id": 275
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 522,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 275,
+      "target_id": 300
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 523,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 300,
+      "target_id": 275
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 524,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 276,
+      "target_id": 277
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 525,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 277,
+      "target_id": 276
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 526,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 276,
+      "target_id": 301
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 527,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 301,
+      "target_id": 276
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 528,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 277,
+      "target_id": 278
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 529,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 278,
+      "target_id": 277
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 530,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 277,
+      "target_id": 302
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 531,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 302,
+      "target_id": 277
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 532,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 278,
+      "target_id": 279
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 533,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 279,
+      "target_id": 278
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 534,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 278,
+      "target_id": 303
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 535,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 303,
+      "target_id": 278
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 536,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 279,
+      "target_id": 280
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 537,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 280,
+      "target_id": 279
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 538,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 279,
+      "target_id": 304
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 539,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 304,
+      "target_id": 279
+    },
+    {
+      "delta_z_m": 0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 540,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 280,
+      "target_id": 305
+    },
+    {
+      "delta_z_m": -0.8000000000000003,
+      "horizontal_length_m": 0.0,
+      "id": 541,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 305,
+      "target_id": 280
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 542,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 281,
+      "target_id": 282
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 543,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 282,
+      "target_id": 281
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 544,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 281,
+      "target_id": 286
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 545,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 286,
+      "target_id": 281
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 546,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 282,
+      "target_id": 283
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 547,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 283,
+      "target_id": 282
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 548,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 282,
+      "target_id": 287
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 549,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 287,
+      "target_id": 282
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 550,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 283,
+      "target_id": 284
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 551,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 284,
+      "target_id": 283
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 552,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 283,
+      "target_id": 288
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 553,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 288,
+      "target_id": 283
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 554,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 284,
+      "target_id": 285
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 555,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 285,
+      "target_id": 284
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 556,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 284,
+      "target_id": 289
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 557,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 289,
+      "target_id": 284
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 558,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 285,
+      "target_id": 290
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 559,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 290,
+      "target_id": 285
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 560,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 286,
+      "target_id": 287
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 561,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 287,
+      "target_id": 286
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 562,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 286,
+      "target_id": 291
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 563,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 291,
+      "target_id": 286
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 564,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 287,
+      "target_id": 288
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 565,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 288,
+      "target_id": 287
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 566,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 287,
+      "target_id": 292
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 567,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 292,
+      "target_id": 287
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 568,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 288,
+      "target_id": 289
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 569,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 289,
+      "target_id": 288
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 570,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 288,
+      "target_id": 293
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 571,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 293,
+      "target_id": 288
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 572,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 289,
+      "target_id": 290
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 573,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 290,
+      "target_id": 289
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 574,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 289,
+      "target_id": 294
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 575,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 294,
+      "target_id": 289
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 576,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 290,
+      "target_id": 295
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 577,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 295,
+      "target_id": 290
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 578,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 291,
+      "target_id": 292
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 579,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 292,
+      "target_id": 291
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 580,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 291,
+      "target_id": 296
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 581,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 296,
+      "target_id": 291
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 582,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 292,
+      "target_id": 293
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 583,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 293,
+      "target_id": 292
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 584,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 292,
+      "target_id": 297
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 585,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 297,
+      "target_id": 292
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 586,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 293,
+      "target_id": 294
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 587,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 294,
+      "target_id": 293
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 588,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 293,
+      "target_id": 298
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 589,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 298,
+      "target_id": 293
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 590,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 294,
+      "target_id": 295
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 591,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 295,
+      "target_id": 294
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 592,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 294,
+      "target_id": 299
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 593,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 299,
+      "target_id": 294
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 594,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 295,
+      "target_id": 300
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 595,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 300,
+      "target_id": 295
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 596,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 296,
+      "target_id": 297
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 597,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 297,
+      "target_id": 296
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 598,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 296,
+      "target_id": 301
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 599,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 301,
+      "target_id": 296
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 600,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 297,
+      "target_id": 298
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 601,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 298,
+      "target_id": 297
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 602,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 297,
+      "target_id": 302
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 603,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 302,
+      "target_id": 297
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 604,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 298,
+      "target_id": 299
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 605,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 299,
+      "target_id": 298
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 606,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 298,
+      "target_id": 303
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 607,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 303,
+      "target_id": 298
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 608,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 299,
+      "target_id": 300
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 609,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 300,
+      "target_id": 299
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 610,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 299,
+      "target_id": 304
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 611,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 304,
+      "target_id": 299
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 612,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 300,
+      "target_id": 305
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 613,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 305,
+      "target_id": 300
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 614,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 301,
+      "target_id": 302
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000002,
+      "id": 615,
+      "length_m": 0.8000000000000002,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 302,
+      "target_id": 301
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 616,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 302,
+      "target_id": 303
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 617,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 303,
+      "target_id": 302
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 618,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 303,
+      "target_id": 304
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.8000000000000003,
+      "id": 619,
+      "length_m": 0.8000000000000003,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 304,
+      "target_id": 303
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 620,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 304,
+      "target_id": 305
+    },
+    {
+      "delta_z_m": 0.0,
+      "horizontal_length_m": 0.7999999999999998,
+      "id": 621,
+      "length_m": 0.7999999999999998,
+      "movement_type": "FLY",
+      "slope_rad": 0.0,
+      "source_id": 305,
+      "target_id": 304
+    },
+    {
+      "delta_z_m": 0.9,
+      "horizontal_length_m": 0.0,
+      "id": 622,
+      "length_m": 0.9,
+      "movement_type": "TAKEOFF",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 68,
+      "target_id": 225
+    },
+    {
+      "delta_z_m": -0.9,
+      "horizontal_length_m": 0.0,
+      "id": 623,
+      "length_m": 0.9,
+      "movement_type": "LAND",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 225,
+      "target_id": 68
+    },
+    {
+      "delta_z_m": 0.9,
+      "horizontal_length_m": 0.0,
+      "id": 624,
+      "length_m": 0.9,
+      "movement_type": "TAKEOFF",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 76,
+      "target_id": 226
+    },
+    {
+      "delta_z_m": -0.9,
+      "horizontal_length_m": 0.0,
+      "id": 625,
+      "length_m": 0.9,
+      "movement_type": "LAND",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 226,
+      "target_id": 76
+    },
+    {
+      "delta_z_m": 0.9,
+      "horizontal_length_m": 0.0,
+      "id": 626,
+      "length_m": 0.9,
+      "movement_type": "TAKEOFF",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 132,
+      "target_id": 227
+    },
+    {
+      "delta_z_m": -0.9,
+      "horizontal_length_m": 0.0,
+      "id": 627,
+      "length_m": 0.9,
+      "movement_type": "LAND",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 227,
+      "target_id": 132
+    },
+    {
+      "delta_z_m": 0.9,
+      "horizontal_length_m": 0.0,
+      "id": 628,
+      "length_m": 0.9,
+      "movement_type": "TAKEOFF",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 140,
+      "target_id": 228
+    },
+    {
+      "delta_z_m": -0.9,
+      "horizontal_length_m": 0.0,
+      "id": 629,
+      "length_m": 0.9,
+      "movement_type": "LAND",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 228,
+      "target_id": 140
+    },
+    {
+      "delta_z_m": 0.9,
+      "horizontal_length_m": 0.0,
+      "id": 630,
+      "length_m": 0.9,
+      "movement_type": "TAKEOFF",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 196,
+      "target_id": 229
+    },
+    {
+      "delta_z_m": -0.9,
+      "horizontal_length_m": 0.0,
+      "id": 631,
+      "length_m": 0.9,
+      "movement_type": "LAND",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 229,
+      "target_id": 196
+    },
+    {
+      "delta_z_m": 0.9,
+      "horizontal_length_m": 0.0,
+      "id": 632,
+      "length_m": 0.9,
+      "movement_type": "TAKEOFF",
+      "slope_rad": 1.5707963267948966,
+      "source_id": 204,
+      "target_id": 230
+    },
+    {
+      "delta_z_m": -0.9,
+      "horizontal_length_m": 0.0,
+      "id": 633,
+      "length_m": 0.9,
+      "movement_type": "LAND",
+      "slope_rad": -1.5707963267948966,
+      "source_id": 230,
+      "target_id": 204
+    }
+  ],
+  "graph_revision": 1,
+  "map_id": "solid_wall",
+  "map_revision": 1,
+  "nodes": [
+    {
+      "id": 0,
+      "mode": "WALK",
+      "x_m": 0.125,
+      "y_m": 0.125,
+      "z_m": 0.0
+    },
+    {
+      "id": 4,
+      "mode": "WALK",
+      "x_m": 1.125,
+      "y_m": 0.125,
+      "z_m": 0.0
+    },
+    {
+      "id": 8,
+      "mode": "WALK",
+      "x_m": 2.125,
+      "y_m": 0.125,
+      "z_m": 0.0
+    },
+    {
+      "id": 12,
+      "mode": "WALK",
+      "x_m": 3.125,
+      "y_m": 0.125,
+      "z_m": 0.0
+    },
+    {
+      "id": 64,
+      "mode": "WALK",
+      "x_m": 0.125,
+      "y_m": 1.125,
+      "z_m": 0.0
+    },
+    {
+      "id": 68,
+      "mode": "WALK",
+      "x_m": 1.125,
+      "y_m": 1.125,
+      "z_m": 0.0
+    },
+    {
+      "id": 72,
+      "mode": "WALK",
+      "x_m": 2.125,
+      "y_m": 1.125,
+      "z_m": 0.0
+    },
+    {
+      "id": 76,
+      "mode": "WALK",
+      "x_m": 3.125,
+      "y_m": 1.125,
+      "z_m": 0.0
+    },
+    {
+      "id": 128,
+      "mode": "WALK",
+      "x_m": 0.125,
+      "y_m": 2.125,
+      "z_m": 0.0
+    },
+    {
+      "id": 132,
+      "mode": "WALK",
+      "x_m": 1.125,
+      "y_m": 2.125,
+      "z_m": 0.0
+    },
+    {
+      "id": 136,
+      "mode": "WALK",
+      "x_m": 2.125,
+      "y_m": 2.125,
+      "z_m": 0.0
+    },
+    {
+      "id": 140,
+      "mode": "WALK",
+      "x_m": 3.125,
+      "y_m": 2.125,
+      "z_m": 0.0
+    },
+    {
+      "id": 192,
+      "mode": "WALK",
+      "x_m": 0.125,
+      "y_m": 3.125,
+      "z_m": 0.0
+    },
+    {
+      "id": 196,
+      "mode": "WALK",
+      "x_m": 1.125,
+      "y_m": 3.125,
+      "z_m": 0.0
+    },
+    {
+      "id": 200,
+      "mode": "WALK",
+      "x_m": 2.125,
+      "y_m": 3.125,
+      "z_m": 0.0
+    },
+    {
+      "id": 204,
+      "mode": "WALK",
+      "x_m": 3.125,
+      "y_m": 3.125,
+      "z_m": 0.0
+    },
+    {
+      "id": 205,
+      "mode": "FLY",
+      "x_m": 0.4,
+      "y_m": 0.4,
+      "z_m": 0.4
+    },
+    {
+      "id": 206,
+      "mode": "FLY",
+      "x_m": 1.2000000000000002,
+      "y_m": 0.4,
+      "z_m": 0.4
+    },
+    {
+      "id": 207,
+      "mode": "FLY",
+      "x_m": 2.8000000000000003,
+      "y_m": 0.4,
+      "z_m": 0.4
+    },
+    {
+      "id": 208,
+      "mode": "FLY",
+      "x_m": 3.6,
+      "y_m": 0.4,
+      "z_m": 0.4
+    },
+    {
+      "id": 209,
+      "mode": "FLY",
+      "x_m": 0.4,
+      "y_m": 1.2000000000000002,
+      "z_m": 0.4
+    },
+    {
+      "id": 210,
+      "mode": "FLY",
+      "x_m": 1.2000000000000002,
+      "y_m": 1.2000000000000002,
+      "z_m": 0.4
+    },
+    {
+      "id": 211,
+      "mode": "FLY",
+      "x_m": 2.8000000000000003,
+      "y_m": 1.2000000000000002,
+      "z_m": 0.4
+    },
+    {
+      "id": 212,
+      "mode": "FLY",
+      "x_m": 3.6,
+      "y_m": 1.2000000000000002,
+      "z_m": 0.4
+    },
+    {
+      "id": 213,
+      "mode": "FLY",
+      "x_m": 0.4,
+      "y_m": 2.0,
+      "z_m": 0.4
+    },
+    {
+      "id": 214,
+      "mode": "FLY",
+      "x_m": 1.2000000000000002,
+      "y_m": 2.0,
+      "z_m": 0.4
+    },
+    {
+      "id": 215,
+      "mode": "FLY",
+      "x_m": 2.8000000000000003,
+      "y_m": 2.0,
+      "z_m": 0.4
+    },
+    {
+      "id": 216,
+      "mode": "FLY",
+      "x_m": 3.6,
+      "y_m": 2.0,
+      "z_m": 0.4
+    },
+    {
+      "id": 217,
+      "mode": "FLY",
+      "x_m": 0.4,
+      "y_m": 2.8000000000000003,
+      "z_m": 0.4
+    },
+    {
+      "id": 218,
+      "mode": "FLY",
+      "x_m": 1.2000000000000002,
+      "y_m": 2.8000000000000003,
+      "z_m": 0.4
+    },
+    {
+      "id": 219,
+      "mode": "FLY",
+      "x_m": 2.8000000000000003,
+      "y_m": 2.8000000000000003,
+      "z_m": 0.4
+    },
+    {
+      "id": 220,
+      "mode": "FLY",
+      "x_m": 3.6,
+      "y_m": 2.8000000000000003,
+      "z_m": 0.4
+    },
+    {
+      "id": 221,
+      "mode": "FLY",
+      "x_m": 0.4,
+      "y_m": 3.6,
+      "z_m": 0.4
+    },
+    {
+      "id": 222,
+      "mode": "FLY",
+      "x_m": 1.2000000000000002,
+      "y_m": 3.6,
+      "z_m": 0.4
+    },
+    {
+      "id": 223,
+      "mode": "FLY",
+      "x_m": 2.8000000000000003,
+      "y_m": 3.6,
+      "z_m": 0.4
+    },
+    {
+      "id": 224,
+      "mode": "FLY",
+      "x_m": 3.6,
+      "y_m": 3.6,
+      "z_m": 0.4
+    },
+    {
+      "id": 225,
+      "mode": "FLY",
+      "x_m": 1.125,
+      "y_m": 1.125,
+      "z_m": 0.9
+    },
+    {
+      "id": 226,
+      "mode": "FLY",
+      "x_m": 3.125,
+      "y_m": 1.125,
+      "z_m": 0.9
+    },
+    {
+      "id": 227,
+      "mode": "FLY",
+      "x_m": 1.125,
+      "y_m": 2.125,
+      "z_m": 0.9
+    },
+    {
+      "id": 228,
+      "mode": "FLY",
+      "x_m": 3.125,
+      "y_m": 2.125,
+      "z_m": 0.9
+    },
+    {
+      "id": 229,
+      "mode": "FLY",
+      "x_m": 1.125,
+      "y_m": 3.125,
+      "z_m": 0.9
+    },
+    {
+      "id": 230,
+      "mode": "FLY",
+      "x_m": 3.125,
+      "y_m": 3.125,
+      "z_m": 0.9
+    },
+    {
+      "id": 231,
+      "mode": "FLY",
+      "x_m": 0.4,
+      "y_m": 0.4,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 232,
+      "mode": "FLY",
+      "x_m": 1.2000000000000002,
+      "y_m": 0.4,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 233,
+      "mode": "FLY",
+      "x_m": 2.0,
+      "y_m": 0.4,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 234,
+      "mode": "FLY",
+      "x_m": 2.8000000000000003,
+      "y_m": 0.4,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 235,
+      "mode": "FLY",
+      "x_m": 3.6,
+      "y_m": 0.4,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 236,
+      "mode": "FLY",
+      "x_m": 0.4,
+      "y_m": 1.2000000000000002,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 237,
+      "mode": "FLY",
+      "x_m": 1.2000000000000002,
+      "y_m": 1.2000000000000002,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 238,
+      "mode": "FLY",
+      "x_m": 2.0,
+      "y_m": 1.2000000000000002,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 239,
+      "mode": "FLY",
+      "x_m": 2.8000000000000003,
+      "y_m": 1.2000000000000002,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 240,
+      "mode": "FLY",
+      "x_m": 3.6,
+      "y_m": 1.2000000000000002,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 241,
+      "mode": "FLY",
+      "x_m": 0.4,
+      "y_m": 2.0,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 242,
+      "mode": "FLY",
+      "x_m": 1.2000000000000002,
+      "y_m": 2.0,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 243,
+      "mode": "FLY",
+      "x_m": 2.0,
+      "y_m": 2.0,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 244,
+      "mode": "FLY",
+      "x_m": 2.8000000000000003,
+      "y_m": 2.0,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 245,
+      "mode": "FLY",
+      "x_m": 3.6,
+      "y_m": 2.0,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 246,
+      "mode": "FLY",
+      "x_m": 0.4,
+      "y_m": 2.8000000000000003,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 247,
+      "mode": "FLY",
+      "x_m": 1.2000000000000002,
+      "y_m": 2.8000000000000003,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 248,
+      "mode": "FLY",
+      "x_m": 2.0,
+      "y_m": 2.8000000000000003,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 249,
+      "mode": "FLY",
+      "x_m": 2.8000000000000003,
+      "y_m": 2.8000000000000003,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 250,
+      "mode": "FLY",
+      "x_m": 3.6,
+      "y_m": 2.8000000000000003,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 251,
+      "mode": "FLY",
+      "x_m": 0.4,
+      "y_m": 3.6,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 252,
+      "mode": "FLY",
+      "x_m": 1.2000000000000002,
+      "y_m": 3.6,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 253,
+      "mode": "FLY",
+      "x_m": 2.0,
+      "y_m": 3.6,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 254,
+      "mode": "FLY",
+      "x_m": 2.8000000000000003,
+      "y_m": 3.6,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 255,
+      "mode": "FLY",
+      "x_m": 3.6,
+      "y_m": 3.6,
+      "z_m": 1.2000000000000002
+    },
+    {
+      "id": 256,
+      "mode": "FLY",
+      "x_m": 0.4,
+      "y_m": 0.4,
+      "z_m": 2.0
+    },
+    {
+      "id": 257,
+      "mode": "FLY",
+      "x_m": 1.2000000000000002,
+      "y_m": 0.4,
+      "z_m": 2.0
+    },
+    {
+      "id": 258,
+      "mode": "FLY",
+      "x_m": 2.0,
+      "y_m": 0.4,
+      "z_m": 2.0
+    },
+    {
+      "id": 259,
+      "mode": "FLY",
+      "x_m": 2.8000000000000003,
+      "y_m": 0.4,
+      "z_m": 2.0
+    },
+    {
+      "id": 260,
+      "mode": "FLY",
+      "x_m": 3.6,
+      "y_m": 0.4,
+      "z_m": 2.0
+    },
+    {
+      "id": 261,
+      "mode": "FLY",
+      "x_m": 0.4,
+      "y_m": 1.2000000000000002,
+      "z_m": 2.0
+    },
+    {
+      "id": 262,
+      "mode": "FLY",
+      "x_m": 1.2000000000000002,
+      "y_m": 1.2000000000000002,
+      "z_m": 2.0
+    },
+    {
+      "id": 263,
+      "mode": "FLY",
+      "x_m": 2.0,
+      "y_m": 1.2000000000000002,
+      "z_m": 2.0
+    },
+    {
+      "id": 264,
+      "mode": "FLY",
+      "x_m": 2.8000000000000003,
+      "y_m": 1.2000000000000002,
+      "z_m": 2.0
+    },
+    {
+      "id": 265,
+      "mode": "FLY",
+      "x_m": 3.6,
+      "y_m": 1.2000000000000002,
+      "z_m": 2.0
+    },
+    {
+      "id": 266,
+      "mode": "FLY",
+      "x_m": 0.4,
+      "y_m": 2.0,
+      "z_m": 2.0
+    },
+    {
+      "id": 267,
+      "mode": "FLY",
+      "x_m": 1.2000000000000002,
+      "y_m": 2.0,
+      "z_m": 2.0
+    },
+    {
+      "id": 268,
+      "mode": "FLY",
+      "x_m": 2.0,
+      "y_m": 2.0,
+      "z_m": 2.0
+    },
+    {
+      "id": 269,
+      "mode": "FLY",
+      "x_m": 2.8000000000000003,
+      "y_m": 2.0,
+      "z_m": 2.0
+    },
+    {
+      "id": 270,
+      "mode": "FLY",
+      "x_m": 3.6,
+      "y_m": 2.0,
+      "z_m": 2.0
+    },
+    {
+      "id": 271,
+      "mode": "FLY",
+      "x_m": 0.4,
+      "y_m": 2.8000000000000003,
+      "z_m": 2.0
+    },
+    {
+      "id": 272,
+      "mode": "FLY",
+      "x_m": 1.2000000000000002,
+      "y_m": 2.8000000000000003,
+      "z_m": 2.0
+    },
+    {
+      "id": 273,
+      "mode": "FLY",
+      "x_m": 2.0,
+      "y_m": 2.8000000000000003,
+      "z_m": 2.0
+    },
+    {
+      "id": 274,
+      "mode": "FLY",
+      "x_m": 2.8000000000000003,
+      "y_m": 2.8000000000000003,
+      "z_m": 2.0
+    },
+    {
+      "id": 275,
+      "mode": "FLY",
+      "x_m": 3.6,
+      "y_m": 2.8000000000000003,
+      "z_m": 2.0
+    },
+    {
+      "id": 276,
+      "mode": "FLY",
+      "x_m": 0.4,
+      "y_m": 3.6,
+      "z_m": 2.0
+    },
+    {
+      "id": 277,
+      "mode": "FLY",
+      "x_m": 1.2000000000000002,
+      "y_m": 3.6,
+      "z_m": 2.0
+    },
+    {
+      "id": 278,
+      "mode": "FLY",
+      "x_m": 2.0,
+      "y_m": 3.6,
+      "z_m": 2.0
+    },
+    {
+      "id": 279,
+      "mode": "FLY",
+      "x_m": 2.8000000000000003,
+      "y_m": 3.6,
+      "z_m": 2.0
+    },
+    {
+      "id": 280,
+      "mode": "FLY",
+      "x_m": 3.6,
+      "y_m": 3.6,
+      "z_m": 2.0
+    },
+    {
+      "id": 281,
+      "mode": "FLY",
+      "x_m": 0.4,
+      "y_m": 0.4,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 282,
+      "mode": "FLY",
+      "x_m": 1.2000000000000002,
+      "y_m": 0.4,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 283,
+      "mode": "FLY",
+      "x_m": 2.0,
+      "y_m": 0.4,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 284,
+      "mode": "FLY",
+      "x_m": 2.8000000000000003,
+      "y_m": 0.4,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 285,
+      "mode": "FLY",
+      "x_m": 3.6,
+      "y_m": 0.4,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 286,
+      "mode": "FLY",
+      "x_m": 0.4,
+      "y_m": 1.2000000000000002,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 287,
+      "mode": "FLY",
+      "x_m": 1.2000000000000002,
+      "y_m": 1.2000000000000002,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 288,
+      "mode": "FLY",
+      "x_m": 2.0,
+      "y_m": 1.2000000000000002,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 289,
+      "mode": "FLY",
+      "x_m": 2.8000000000000003,
+      "y_m": 1.2000000000000002,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 290,
+      "mode": "FLY",
+      "x_m": 3.6,
+      "y_m": 1.2000000000000002,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 291,
+      "mode": "FLY",
+      "x_m": 0.4,
+      "y_m": 2.0,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 292,
+      "mode": "FLY",
+      "x_m": 1.2000000000000002,
+      "y_m": 2.0,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 293,
+      "mode": "FLY",
+      "x_m": 2.0,
+      "y_m": 2.0,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 294,
+      "mode": "FLY",
+      "x_m": 2.8000000000000003,
+      "y_m": 2.0,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 295,
+      "mode": "FLY",
+      "x_m": 3.6,
+      "y_m": 2.0,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 296,
+      "mode": "FLY",
+      "x_m": 0.4,
+      "y_m": 2.8000000000000003,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 297,
+      "mode": "FLY",
+      "x_m": 1.2000000000000002,
+      "y_m": 2.8000000000000003,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 298,
+      "mode": "FLY",
+      "x_m": 2.0,
+      "y_m": 2.8000000000000003,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 299,
+      "mode": "FLY",
+      "x_m": 2.8000000000000003,
+      "y_m": 2.8000000000000003,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 300,
+      "mode": "FLY",
+      "x_m": 3.6,
+      "y_m": 2.8000000000000003,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 301,
+      "mode": "FLY",
+      "x_m": 0.4,
+      "y_m": 3.6,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 302,
+      "mode": "FLY",
+      "x_m": 1.2000000000000002,
+      "y_m": 3.6,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 303,
+      "mode": "FLY",
+      "x_m": 2.0,
+      "y_m": 3.6,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 304,
+      "mode": "FLY",
+      "x_m": 2.8000000000000003,
+      "y_m": 3.6,
+      "z_m": 2.8000000000000003
+    },
+    {
+      "id": 305,
+      "mode": "FLY",
+      "x_m": 3.6,
+      "y_m": 3.6,
+      "z_m": 2.8000000000000003
+    }
+  ],
+  "schema_version": 1,
+  "settings": {
+    "airspace_grid": {
+      "frame_id": "synthetic_world",
+      "origin_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "resolution_m": 0.1,
+      "shape_zyx": [
+        30,
+        40,
+        40
+      ]
+    },
+    "config": {
+      "fly_clearance_m": 0.15,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_spacing_m": 0.8,
+      "land": {
+        "clearance_m": 0.15,
+        "contact_body_height_m": 0.3,
+        "contact_radius_m": 0.18,
+        "lift_gap_m": 0.02,
+        "max_slope_rad": 0.1,
+        "max_step_height_m": 0.05,
+        "max_support_variation_m": 0.3,
+        "min_staging_height_m": 0.55,
+        "support_radius_m": 0.2
+      },
+      "staging_height_m": 0.9,
+      "takeoff": {
+        "clearance_m": 0.15,
+        "contact_body_height_m": 0.3,
+        "contact_radius_m": 0.18,
+        "lift_gap_m": 0.02,
+        "max_slope_rad": 0.1,
+        "max_step_height_m": 0.05,
+        "max_support_variation_m": 0.3,
+        "min_staging_height_m": 0.55,
+        "support_radius_m": 0.2
+      },
+      "walk": {
+        "footprint_radius_m": 0.1,
+        "max_step_height_m": 0.08,
+        "max_support_variation_m": 0.03,
+        "node_stride_cells": 4
+      }
+    },
+    "fly_available": true,
+    "fly_lattice_anchor": "origin_plus_half_spacing",
+    "frame_id": "synthetic_world",
+    "ground_grid": {
+      "origin_xy_m": [
+        0.0,
+        0.0
+      ],
+      "resolution_m": 0.25,
+      "shape_yx": [
+        16,
+        16
+      ]
+    },
+    "transition_path": "vertical"
+  }
+}

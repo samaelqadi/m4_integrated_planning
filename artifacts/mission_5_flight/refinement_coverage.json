@@ -1,0 +1,2732 @@
+[
+  {
+    "method": "halton_backfill",
+    "strategy": "adaptive",
+    "profile_id": "2394e9eebaccb7edcb64485dca42b0ead4481edd3d8dcdcfe69bc46a1fb4b031",
+    "profile": {
+      "spacing": 0.65,
+      "degree": 8,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 6,
+      "budget": 12
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.7349921550831016,
+        "ascent_m": 0.5220686986891201,
+        "descent_m": 0.5220686986891201,
+        "actions": 5
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.3136432025202085,
+        "ascent_m": 0.5576918464960973,
+        "descent_m": 0.5576918464960973,
+        "actions": 5
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.7304581699959614,
+        "ascent_m": 0.81793130131088,
+        "descent_m": 0.81793130131088,
+        "actions": 6
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 4.302220736859095,
+        "ascent_m": 0.7463081535039032,
+        "descent_m": 0.7463081535039032,
+        "actions": 6
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.4390827075465245,
+        "ascent_m": 0.5640000000000001,
+        "descent_m": 0.5640000000000001,
+        "actions": 5
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.756979412760347,
+        "ascent_m": 0.7800000000000002,
+        "descent_m": 0.7800000000000002,
+        "actions": 6
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.040721893999999814,
+        "bytes": 131952,
+        "checks": 228
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.02373161100000054,
+        "bytes": 136360,
+        "checks": 224
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.014857312999999372,
+        "bytes": 157480,
+        "checks": 250
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.020829176999999532,
+        "bytes": 163836,
+        "checks": 267
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.02170369999999977,
+        "bytes": 148408,
+        "checks": 230
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.029592932999999988,
+        "bytes": 153432,
+        "checks": 242
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.022717655500000156,
+    "median_bytes": 150920.0,
+    "median_checks": 236.0
+  },
+  {
+    "method": "halton_backfill",
+    "strategy": "adaptive",
+    "profile_id": "c0f18830a9679d882463913fc878851ef653bd48af251a2434144dc1b1598e64",
+    "profile": {
+      "spacing": 0.65,
+      "degree": 10,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 6,
+      "budget": 18
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.7349921550831016,
+        "ascent_m": 0.5220686986891201,
+        "descent_m": 0.5220686986891201,
+        "actions": 5
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.3136432025202085,
+        "ascent_m": 0.5576918464960973,
+        "descent_m": 0.5576918464960973,
+        "actions": 5
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.7304581699959614,
+        "ascent_m": 0.81793130131088,
+        "descent_m": 0.81793130131088,
+        "actions": 6
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 4.302220736859095,
+        "ascent_m": 0.7463081535039032,
+        "descent_m": 0.7463081535039032,
+        "actions": 6
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.4390827075465245,
+        "ascent_m": 0.5640000000000001,
+        "descent_m": 0.5640000000000001,
+        "actions": 5
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.756979412760347,
+        "ascent_m": 0.7800000000000002,
+        "descent_m": 0.7800000000000002,
+        "actions": 6
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.04834738400000038,
+        "bytes": 140068,
+        "checks": 245
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.0319371180000001,
+        "bytes": 143240,
+        "checks": 242
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.016039348999999703,
+        "bytes": 165788,
+        "checks": 268
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.024199685000000137,
+        "bytes": 169272,
+        "checks": 279
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.021677117999999496,
+        "bytes": 156512,
+        "checks": 248
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.03339081799999999,
+        "bytes": 161020,
+        "checks": 260
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.028068401500000117,
+    "median_bytes": 158766.0,
+    "median_checks": 254.0
+  },
+  {
+    "method": "halton_backfill",
+    "strategy": "fixed",
+    "profile_id": "39c7ca80acdda6fd349018bd91f0f2a637516e51b8c65dce93b2b2eac91129d2",
+    "profile": {
+      "n": 128,
+      "radius": 0.9500000000000001,
+      "attempt_cap": 640,
+      "k": 12,
+      "budget": 36
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.1052494832529995,
+        "ascent_m": 0.5387313013108801,
+        "descent_m": 0.5387313013108801,
+        "actions": 5
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.3136432025202085,
+        "ascent_m": 0.5576918464960973,
+        "descent_m": 0.5576918464960973,
+        "actions": 5
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.180871149172925,
+        "ascent_m": 0.69073130131088,
+        "descent_m": 0.69073130131088,
+        "actions": 6
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 3.1373086805442623,
+        "ascent_m": 0.5447081535039031,
+        "descent_m": 0.5447081535039031,
+        "actions": 6
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.09971987084946,
+        "ascent_m": 0.54373130131088,
+        "descent_m": 0.54373130131088,
+        "actions": 5
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.3447768734428633,
+        "ascent_m": 0.7049081535039035,
+        "descent_m": 0.7049081535039035,
+        "actions": 5
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.1790898470000002,
+        "bytes": 765876,
+        "checks": 1518
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.18195700799999948,
+        "bytes": 757876,
+        "checks": 1508
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.09812635200000042,
+        "bytes": 773960,
+        "checks": 1512
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.08734699599999995,
+        "bytes": 775308,
+        "checks": 1532
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.10563886799999977,
+        "bytes": 778164,
+        "checks": 1504
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.13330162600000062,
+        "bytes": 781356,
+        "checks": 1534
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.1194702470000002,
+    "median_bytes": 774634.0,
+    "median_checks": 1515.0
+  },
+  {
+    "method": "halton_backfill",
+    "strategy": "fixed",
+    "profile_id": "ffb8234c95ce815baf4c66e159a470e1503cc730a9b7f3c2d4803158e082d7d3",
+    "profile": {
+      "n": 96,
+      "radius": 0.8,
+      "attempt_cap": 640,
+      "k": 12,
+      "budget": 36
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.496310008343274,
+        "ascent_m": 0.5819313013108798,
+        "descent_m": 0.5819313013108798,
+        "actions": 5
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.3136432025202085,
+        "ascent_m": 0.5576918464960973,
+        "descent_m": 0.5576918464960973,
+        "actions": 5
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.309300395258986,
+        "ascent_m": 0.69073130131088,
+        "descent_m": 0.69073130131088,
+        "actions": 6
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 3.436926206803317,
+        "ascent_m": 0.8303081535039032,
+        "descent_m": 0.8303081535039032,
+        "actions": 6
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 2.9843752179024245,
+        "ascent_m": 0.44293130131088,
+        "descent_m": 0.44293130131088,
+        "actions": 5
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.3447768734428633,
+        "ascent_m": 0.7049081535039035,
+        "descent_m": 0.7049081535039035,
+        "actions": 5
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.0910993600000003,
+        "bytes": 437076,
+        "checks": 818
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.09376827299999935,
+        "bytes": 464564,
+        "checks": 857
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.045821816000000126,
+        "bytes": 458720,
+        "checks": 846
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.08265434700000007,
+        "bytes": 466916,
+        "checks": 849
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.060048022000000145,
+        "bytes": 464876,
+        "checks": 851
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.08207054100000022,
+        "bytes": 477184,
+        "checks": 888
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.08236244400000015,
+    "median_bytes": 464720.0,
+    "median_checks": 850.0
+  },
+  {
+    "method": "halton_knn",
+    "strategy": "adaptive",
+    "profile_id": "2e9a4711a72e9727cc84f316910d4f6a7b0c6543f385ec4f2c8814f5326adb6b",
+    "profile": {
+      "spacing": 0.65,
+      "degree": 8,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 6
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 4.273276529007203,
+        "ascent_m": 0.5220686986891201,
+        "descent_m": 0.5220686986891201,
+        "actions": 6
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.3136432025202085,
+        "ascent_m": 0.5576918464960973,
+        "descent_m": 0.5576918464960973,
+        "actions": 5
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.7304581699959614,
+        "ascent_m": 0.81793130131088,
+        "descent_m": 0.81793130131088,
+        "actions": 6
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 4.452114292129219,
+        "ascent_m": 0.9623081535039031,
+        "descent_m": 0.9623081535039031,
+        "actions": 7
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.4390827075465245,
+        "ascent_m": 0.5640000000000001,
+        "descent_m": 0.5640000000000001,
+        "actions": 5
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.756979412760347,
+        "ascent_m": 0.7800000000000002,
+        "descent_m": 0.7800000000000002,
+        "actions": 6
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.03763823199999994,
+        "bytes": 130412,
+        "checks": 221
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.025201515000000008,
+        "bytes": 136360,
+        "checks": 224
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.014661375999999393,
+        "bytes": 157172,
+        "checks": 249
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.019767818000000048,
+        "bytes": 161580,
+        "checks": 263
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.020939009999999314,
+        "bytes": 148408,
+        "checks": 230
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.0279189569999998,
+        "bytes": 153124,
+        "checks": 241
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.02307026249999966,
+    "median_bytes": 150766.0,
+    "median_checks": 235.5
+  },
+  {
+    "method": "halton_knn",
+    "strategy": "adaptive",
+    "profile_id": "c22f1cfc9f9ca986ee88103336b518fb74245efaf139614df837cac689531815",
+    "profile": {
+      "spacing": 0.65,
+      "degree": 10,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 8
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.7349921550831016,
+        "ascent_m": 0.5220686986891201,
+        "descent_m": 0.5220686986891201,
+        "actions": 5
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.3136432025202085,
+        "ascent_m": 0.5576918464960973,
+        "descent_m": 0.5576918464960973,
+        "actions": 5
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.4943530177138236,
+        "ascent_m": 0.6139313013108798,
+        "descent_m": 0.6139313013108798,
+        "actions": 5
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 3.7621351229814577,
+        "ascent_m": 0.9623081535039031,
+        "descent_m": 0.9623081535039031,
+        "actions": 6
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.216494354267103,
+        "ascent_m": 0.2759999999999998,
+        "descent_m": 0.2759999999999998,
+        "actions": 5
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.5455562206597877,
+        "ascent_m": 0.8640000000000003,
+        "descent_m": 0.8640000000000003,
+        "actions": 5
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.05078264800000021,
+        "bytes": 158372,
+        "checks": 301
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.037718102000000364,
+        "bytes": 164820,
+        "checks": 299
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.01963860200000056,
+        "bytes": 190932,
+        "checks": 339
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.027045666000000246,
+        "bytes": 191336,
+        "checks": 340
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.029142702000000575,
+        "bytes": 179604,
+        "checks": 313
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.04241616500000056,
+        "bytes": 178880,
+        "checks": 319
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.03343040200000047,
+    "median_bytes": 179242.0,
+    "median_checks": 316.0
+  },
+  {
+    "method": "halton_knn",
+    "strategy": "fixed",
+    "profile_id": "486f81b6ee606e4cc65c776adf1e23f09cac643cf6d7bfb0be5b524c91b68092",
+    "profile": {
+      "n": 96,
+      "radius": 0.8,
+      "attempt_cap": 640,
+      "k": 12
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.496310008343274,
+        "ascent_m": 0.5819313013108798,
+        "descent_m": 0.5819313013108798,
+        "actions": 5
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.3136432025202085,
+        "ascent_m": 0.5576918464960973,
+        "descent_m": 0.5576918464960973,
+        "actions": 5
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.309300395258986,
+        "ascent_m": 0.69073130131088,
+        "descent_m": 0.69073130131088,
+        "actions": 6
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 3.436926206803317,
+        "ascent_m": 0.8303081535039032,
+        "descent_m": 0.8303081535039032,
+        "actions": 6
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 2.9843752179024245,
+        "ascent_m": 0.44293130131088,
+        "descent_m": 0.44293130131088,
+        "actions": 5
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.3447768734428633,
+        "ascent_m": 0.7049081535039035,
+        "descent_m": 0.7049081535039035,
+        "actions": 5
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.09042539999999999,
+        "bytes": 436768,
+        "checks": 817
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.09423364599999928,
+        "bytes": 463948,
+        "checks": 855
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.04471538399999986,
+        "bytes": 458412,
+        "checks": 845
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.0487741930000003,
+        "bytes": 466608,
+        "checks": 848
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.0906562760000007,
+        "bytes": 464876,
+        "checks": 851
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.07834165299999984,
+        "bytes": 476260,
+        "checks": 884
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.08438352649999992,
+    "median_bytes": 464412.0,
+    "median_checks": 849.5
+  },
+  {
+    "method": "halton_knn",
+    "strategy": "fixed",
+    "profile_id": "8cd9a69212f2803728d5befe80770bf74a94c016b672499950bbb9fd9d8c61e8",
+    "profile": {
+      "n": 128,
+      "radius": 0.9500000000000001,
+      "attempt_cap": 640,
+      "k": 12
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.1052494832529995,
+        "ascent_m": 0.5387313013108801,
+        "descent_m": 0.5387313013108801,
+        "actions": 5
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.3136432025202085,
+        "ascent_m": 0.5576918464960973,
+        "descent_m": 0.5576918464960973,
+        "actions": 5
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.180871149172925,
+        "ascent_m": 0.69073130131088,
+        "descent_m": 0.69073130131088,
+        "actions": 6
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 3.1373086805442623,
+        "ascent_m": 0.5447081535039031,
+        "descent_m": 0.5447081535039031,
+        "actions": 6
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.09971987084946,
+        "ascent_m": 0.54373130131088,
+        "descent_m": 0.54373130131088,
+        "actions": 5
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.3447768734428633,
+        "ascent_m": 0.7049081535039035,
+        "descent_m": 0.7049081535039035,
+        "actions": 5
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.16326195200000004,
+        "bytes": 758828,
+        "checks": 1491
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.17429569499999964,
+        "bytes": 752056,
+        "checks": 1484
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.09056964,
+        "bytes": 766880,
+        "checks": 1490
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.08175930899999972,
+        "bytes": 768948,
+        "checks": 1512
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.10439978399999994,
+        "bytes": 776316,
+        "checks": 1498
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.1171411830000002,
+        "bytes": 775200,
+        "checks": 1516
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.11077048350000007,
+    "median_bytes": 767914.0,
+    "median_checks": 1494.5
+  },
+  {
+    "method": "halton_radius",
+    "strategy": "adaptive",
+    "profile_id": "10030ee29b64119e757cdd7007817df3886f830d544f0242454098f321779875",
+    "profile": {
+      "spacing": 0.65,
+      "degree": 10,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape"
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.7067926298311034,
+        "ascent_m": 0.5220686986891201,
+        "descent_m": 0.5220686986891201,
+        "actions": 5
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.3136432025202085,
+        "ascent_m": 0.5576918464960973,
+        "descent_m": 0.5576918464960973,
+        "actions": 5
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.322985992792502,
+        "ascent_m": 0.6139313013108798,
+        "descent_m": 0.6139313013108798,
+        "actions": 5
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 3.353712343498685,
+        "ascent_m": 0.5543081535039031,
+        "descent_m": 0.5543081535039031,
+        "actions": 5
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.0734147504138547,
+        "ascent_m": 0.2759999999999998,
+        "descent_m": 0.2759999999999998,
+        "actions": 5
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.227227735701791,
+        "ascent_m": 0.5040000000000003,
+        "descent_m": 0.5040000000000003,
+        "actions": 5
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.0691881040000002,
+        "bytes": 199424,
+        "checks": 396
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.04824755400000047,
+        "bytes": 202288,
+        "checks": 388
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.02485305800000015,
+        "bytes": 235552,
+        "checks": 446
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.035655360999999886,
+        "bytes": 222408,
+        "checks": 412
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.039141287000000524,
+        "bytes": 224944,
+        "checks": 422
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.06121996200000002,
+        "bytes": 207488,
+        "checks": 386
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.0436944205000005,
+    "median_bytes": 214948.0,
+    "median_checks": 404.0
+  },
+  {
+    "method": "halton_radius",
+    "strategy": "adaptive",
+    "profile_id": "2bccf24df0ea3d889afbd6e3a3e08feb2d077a2f132a20216edc5497255fcc99",
+    "profile": {
+      "spacing": 0.65,
+      "degree": 8,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape"
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.7067926298311034,
+        "ascent_m": 0.5220686986891201,
+        "descent_m": 0.5220686986891201,
+        "actions": 5
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.3136432025202085,
+        "ascent_m": 0.5576918464960973,
+        "descent_m": 0.5576918464960973,
+        "actions": 5
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.322985992792502,
+        "ascent_m": 0.6139313013108798,
+        "descent_m": 0.6139313013108798,
+        "actions": 5
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 3.7621351229814577,
+        "ascent_m": 0.9623081535039031,
+        "descent_m": 0.9623081535039031,
+        "actions": 6
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.0734147504138547,
+        "ascent_m": 0.2759999999999998,
+        "descent_m": 0.2759999999999998,
+        "actions": 5
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.227227735701791,
+        "ascent_m": 0.5040000000000003,
+        "descent_m": 0.5040000000000003,
+        "actions": 5
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.04905019899999985,
+        "bytes": 159968,
+        "checks": 308
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.0304420900000002,
+        "bytes": 165712,
+        "checks": 306
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.0192698990000002,
+        "bytes": 190424,
+        "checks": 342
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.023632351000000273,
+        "bytes": 187952,
+        "checks": 334
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.03356923100000042,
+        "bytes": 182280,
+        "checks": 330
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.034322815999999534,
+        "bytes": 177136,
+        "checks": 306
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.03200566050000031,
+    "median_bytes": 179708.0,
+    "median_checks": 319.0
+  },
+  {
+    "method": "halton_radius",
+    "strategy": "fixed",
+    "profile_id": "0afc011bdb61fd590801220263e70cb558b390ea5dad60e73826ce28b218a887",
+    "profile": {
+      "n": 64,
+      "radius": 1.0,
+      "attempt_cap": 384
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.3585245220797417,
+        "ascent_m": 0.56993130131088,
+        "descent_m": 0.56993130131088,
+        "actions": 5
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.3136432025202085,
+        "ascent_m": 0.5576918464960973,
+        "descent_m": 0.5576918464960973,
+        "actions": 5
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.268729958792209,
+        "ascent_m": 0.6139313013108798,
+        "descent_m": 0.6139313013108798,
+        "actions": 5
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 3.751038747966723,
+        "ascent_m": 0.8183081535039032,
+        "descent_m": 0.8183081535039032,
+        "actions": 6
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.0734147504138547,
+        "ascent_m": 0.2759999999999998,
+        "descent_m": 0.2759999999999998,
+        "actions": 5
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.1776695459697737,
+        "ascent_m": 0.5273081535039033,
+        "descent_m": 0.5273081535039033,
+        "actions": 4
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.08828612800000002,
+        "bytes": 322616,
+        "checks": 662
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.09133803400000051,
+        "bytes": 364856,
+        "checks": 708
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.036553661000000126,
+        "bytes": 330000,
+        "checks": 654
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.052430225000000164,
+        "bytes": 342928,
+        "checks": 708
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.0855880029999998,
+        "bytes": 358712,
+        "checks": 690
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.07034082999999969,
+        "bytes": 362192,
+        "checks": 702
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.07796441649999974,
+    "median_bytes": 350820.0,
+    "median_checks": 696.0
+  },
+  {
+    "method": "halton_radius",
+    "strategy": "fixed",
+    "profile_id": "61e28e447dd3d29ec525db0acde937b0625eb24f4d0d8ba2671f5095a02a6c5b",
+    "profile": {
+      "n": 96,
+      "radius": 1.15,
+      "attempt_cap": 384
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.235666432676121,
+        "ascent_m": 0.5580686986891201,
+        "descent_m": 0.5580686986891201,
+        "actions": 5
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.227492852177771,
+        "ascent_m": 0.5552918464960972,
+        "descent_m": 0.5552918464960972,
+        "actions": 5
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.0700632834536603,
+        "ascent_m": 0.30193130131088,
+        "descent_m": 0.30193130131088,
+        "actions": 5
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 3.0703279866523228,
+        "ascent_m": 0.3743081535039028,
+        "descent_m": 0.3743081535039028,
+        "actions": 5
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 2.9228957986490807,
+        "ascent_m": 0.31573130131088,
+        "descent_m": 0.31573130131088,
+        "actions": 4
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.1776695459697737,
+        "ascent_m": 0.5273081535039033,
+        "descent_m": 0.5273081535039033,
+        "actions": 4
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.30121795900000015,
+        "bytes": 1013560,
+        "checks": 2060
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.29892167700000005,
+        "bytes": 1066072,
+        "checks": 2148
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.14957002799999985,
+        "bytes": 1138392,
+        "checks": 2220
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.1758072770000001,
+        "bytes": 1115024,
+        "checks": 2226
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.21658939799999954,
+        "bytes": 1112528,
+        "checks": 2146
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.291653148,
+        "bytes": 1118080,
+        "checks": 2226
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.25412127299999976,
+    "median_bytes": 1113776.0,
+    "median_checks": 2184.0
+  },
+  {
+    "method": "local_lattice",
+    "strategy": "adaptive",
+    "profile_id": "4305a9643fb8c49b10abc285377896ae6d496eb00f2bf865a6b05d8a95d834df",
+    "profile": {
+      "max_spacing": 0.5,
+      "span_factor": 1.25,
+      "ratio": 1.75
+    },
+    "records": 3,
+    "safe": true,
+    "reached": 3,
+    "feasible": 3,
+    "reach_cases": [
+      "overhead_obstacle_development/7",
+      "progressive_window_development/7",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.1770509831248424,
+        "ascent_m": 0.5,
+        "descent_m": 0.5,
+        "actions": 5
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.1770509831248424,
+        "ascent_m": 0.5,
+        "descent_m": 0.5,
+        "actions": 5
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.2835199561360104,
+        "ascent_m": 0.625,
+        "descent_m": 0.625,
+        "actions": 5
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.21300118099999998,
+        "bytes": 847640,
+        "checks": 1820
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.07850679299999996,
+        "bytes": 995336,
+        "checks": 2012
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.07058817900000014,
+        "bytes": 836792,
+        "checks": 1640
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.07850679299999996,
+    "median_bytes": 847640,
+    "median_checks": 1820
+  },
+  {
+    "method": "local_lattice",
+    "strategy": "adaptive",
+    "profile_id": "fefacd9b60fb06fc2eb69fc91565631b3cd0f8ebbf022fb2efa78028602a1e34",
+    "profile": {
+      "max_spacing": 0.5,
+      "span_factor": 1.0,
+      "ratio": 1.5
+    },
+    "records": 3,
+    "safe": true,
+    "reached": 3,
+    "feasible": 3,
+    "reach_cases": [
+      "overhead_obstacle_development/7",
+      "progressive_window_development/7",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.1770509831248424,
+        "ascent_m": 0.5,
+        "descent_m": 0.5,
+        "actions": 5
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.1770509831248424,
+        "ascent_m": 0.5,
+        "descent_m": 0.5,
+        "actions": 5
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.2835199561360104,
+        "ascent_m": 0.625,
+        "descent_m": 0.625,
+        "actions": 5
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.23202091200000008,
+        "bytes": 724488,
+        "checks": 1420
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.10293778499999995,
+        "bytes": 773776,
+        "checks": 1532
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.04330963099999996,
+        "bytes": 639912,
+        "checks": 1280
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.10293778499999995,
+    "median_bytes": 724488,
+    "median_checks": 1420
+  },
+  {
+    "method": "local_lattice",
+    "strategy": "fixed",
+    "profile_id": "7828e2ca79fc260a140b7d123ec20eda7cc7cafa3837b25ccdda04fdcf58a02c",
+    "profile": {
+      "spacing": 0.375,
+      "ratio": 1.5
+    },
+    "records": 3,
+    "safe": true,
+    "reached": 3,
+    "feasible": 3,
+    "reach_cases": [
+      "overhead_obstacle_development/7",
+      "progressive_window_development/7",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.1693914526309332,
+        "ascent_m": 0.5625,
+        "descent_m": 0.5625,
+        "actions": 6
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 2.9483565557970213,
+        "ascent_m": 0.3125,
+        "descent_m": 0.3125,
+        "actions": 6
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 2.9483565557970213,
+        "ascent_m": 0.3125,
+        "descent_m": 0.3125,
+        "actions": 6
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.11303998500000001,
+        "bytes": 1594508,
+        "checks": 3176
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.19079451700000002,
+        "bytes": 1950404,
+        "checks": 4150
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.15461017299999996,
+        "bytes": 1768652,
+        "checks": 3672
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.15461017299999996,
+    "median_bytes": 1768652,
+    "median_checks": 3672
+  },
+  {
+    "method": "local_lattice",
+    "strategy": "fixed",
+    "profile_id": "7b30c288feb98c6bb47169fb82d74ebbc3c9f720069de7a1ace1accc7677d4ba",
+    "profile": {
+      "spacing": 0.65,
+      "ratio": 1.75
+    },
+    "records": 3,
+    "safe": true,
+    "reached": 3,
+    "feasible": 3,
+    "reach_cases": [
+      "overhead_obstacle_development/7",
+      "progressive_window_development/7",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.146046036547565,
+        "ascent_m": 0.425,
+        "descent_m": 0.425,
+        "actions": 5
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.340643601498214,
+        "ascent_m": 0.7250000000000001,
+        "descent_m": 0.7250000000000001,
+        "actions": 5
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.044145322912991,
+        "ascent_m": 0.3500000000000001,
+        "descent_m": 0.3500000000000001,
+        "actions": 5
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.043968968000000164,
+        "bytes": 198136,
+        "checks": 400
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.05104474000000003,
+        "bytes": 240560,
+        "checks": 486
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.047181958999999996,
+        "bytes": 210480,
+        "checks": 400
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.047181958999999996,
+    "median_bytes": 210480,
+    "median_checks": 400
+  },
+  {
+    "method": "uniform_backfill",
+    "strategy": "adaptive",
+    "profile_id": "2394e9eebaccb7edcb64485dca42b0ead4481edd3d8dcdcfe69bc46a1fb4b031",
+    "profile": {
+      "spacing": 0.65,
+      "degree": 8,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 6,
+      "budget": 12
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 5.539674975783198,
+        "ascent_m": 0.9658535850497479,
+        "descent_m": 0.9658535850497479,
+        "actions": 7
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.8590704311719497,
+        "ascent_m": 0.5283085844926596,
+        "descent_m": 0.5283085844926596,
+        "actions": 6
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 5.5800398559741025,
+        "ascent_m": 1.1553403914722131,
+        "descent_m": 1.1553403914722131,
+        "actions": 8
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 3.7977789033490903,
+        "ascent_m": 0.9621834850706483,
+        "descent_m": 0.9621834850706483,
+        "actions": 6
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.530720633923032,
+        "ascent_m": 0.7822493271382848,
+        "descent_m": 0.7822493271382848,
+        "actions": 5
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.9113612610940587,
+        "ascent_m": 0.6409039512973977,
+        "descent_m": 0.6409039512973977,
+        "actions": 6
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.02639535500000001,
+        "bytes": 139540,
+        "checks": 230
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.041068167000000155,
+        "bytes": 140772,
+        "checks": 243
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.009674268000000374,
+        "bytes": 155636,
+        "checks": 249
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.012457992000000306,
+        "bytes": 164764,
+        "checks": 268
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.026823281999999615,
+        "bytes": 147488,
+        "checks": 234
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.0211605210000001,
+        "bytes": 155692,
+        "checks": 252
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.023777938000000054,
+    "median_bytes": 151562.0,
+    "median_checks": 246.0
+  },
+  {
+    "method": "uniform_backfill",
+    "strategy": "adaptive",
+    "profile_id": "c0f18830a9679d882463913fc878851ef653bd48af251a2434144dc1b1598e64",
+    "profile": {
+      "spacing": 0.65,
+      "degree": 10,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 6,
+      "budget": 18
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 5.498604879844143,
+        "ascent_m": 0.8002271271102236,
+        "descent_m": 0.8002271271102236,
+        "actions": 7
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.8590704311719497,
+        "ascent_m": 0.5283085844926596,
+        "descent_m": 0.5283085844926596,
+        "actions": 6
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 5.289353337410274,
+        "ascent_m": 0.6896122007649889,
+        "descent_m": 0.6896122007649889,
+        "actions": 7
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 3.7977789033490903,
+        "ascent_m": 0.9621834850706483,
+        "descent_m": 0.9621834850706483,
+        "actions": 6
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.530720633923032,
+        "ascent_m": 0.7822493271382848,
+        "descent_m": 0.7822493271382848,
+        "actions": 5
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.9113612610940587,
+        "ascent_m": 0.6409039512973977,
+        "descent_m": 0.6409039512973977,
+        "actions": 6
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.02980834599999982,
+        "bytes": 145496,
+        "checks": 241
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.047454726000000225,
+        "bytes": 141184,
+        "checks": 252
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.011925966999999815,
+        "bytes": 172040,
+        "checks": 274
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.013553574999999984,
+        "bytes": 169276,
+        "checks": 276
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.03264527400000006,
+        "bytes": 157948,
+        "checks": 258
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.02693312900000011,
+        "bytes": 159180,
+        "checks": 261
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.028370737499999965,
+    "median_bytes": 158564.0,
+    "median_checks": 259.5
+  },
+  {
+    "method": "uniform_backfill",
+    "strategy": "fixed",
+    "profile_id": "3e0e9650dee6cc88530258b7d2b4018bccb50f01ac63e290dff161fc4c0a42da",
+    "profile": {
+      "n": 96,
+      "radius": 1.15,
+      "attempt_cap": 384,
+      "k": 8,
+      "budget": 24
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.097237943844924,
+        "ascent_m": 0.5326237747499225,
+        "descent_m": 0.5326237747499225,
+        "actions": 5
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.4653446296903363,
+        "ascent_m": 0.4959252886458059,
+        "descent_m": 0.4959252886458059,
+        "actions": 6
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.1118342798636105,
+        "ascent_m": 0.3758360228629065,
+        "descent_m": 0.3758360228629065,
+        "actions": 5
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 3.7888077820482544,
+        "ascent_m": 0.9621962031748221,
+        "descent_m": 0.9621962031748221,
+        "actions": 7
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.178434311304956,
+        "ascent_m": 0.5001477930568563,
+        "descent_m": 0.5001477930568563,
+        "actions": 5
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.4747780373099446,
+        "ascent_m": 0.7511914965999889,
+        "descent_m": 0.7511914965999889,
+        "actions": 7
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.09780245399999998,
+        "bytes": 439644,
+        "checks": 804
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.13558673200000015,
+        "bytes": 431128,
+        "checks": 826
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.04814308299999981,
+        "bytes": 445064,
+        "checks": 770
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.047028923000000056,
+        "bytes": 440552,
+        "checks": 771
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.057028129999999955,
+        "bytes": 444552,
+        "checks": 770
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.07979869399999995,
+        "bytes": 440244,
+        "checks": 770
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.06841341199999995,
+    "median_bytes": 440398.0,
+    "median_checks": 770.5
+  },
+  {
+    "method": "uniform_backfill",
+    "strategy": "fixed",
+    "profile_id": "e195c8e766d6177a4a154a654f4c7649996e74debe3f97f399789b85f3cdb9c2",
+    "profile": {
+      "n": 64,
+      "radius": 1.0,
+      "attempt_cap": 384,
+      "k": 8,
+      "budget": 16
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.302820929211949,
+        "ascent_m": 0.47122076883849884,
+        "descent_m": 0.47122076883849884,
+        "actions": 4
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.777718358919538,
+        "ascent_m": 0.5159039512973977,
+        "descent_m": 0.5159039512973977,
+        "actions": 6
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.804131228817071,
+        "ascent_m": 0.6448250068533043,
+        "descent_m": 0.6448250068533043,
+        "actions": 6
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 3.9467053751472947,
+        "ascent_m": 0.9621834850706483,
+        "descent_m": 0.9621834850706483,
+        "actions": 6
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.148738399237146,
+        "ascent_m": 0.5490155856118779,
+        "descent_m": 0.5490155856118779,
+        "actions": 4
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.5708918353314045,
+        "ascent_m": 0.6714134717334237,
+        "descent_m": 0.6714134717334237,
+        "actions": 6
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.05679588899999999,
+        "bytes": 264004,
+        "checks": 483
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.0644907429999999,
+        "bytes": 255904,
+        "checks": 480
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.02656707600000008,
+        "bytes": 271628,
+        "checks": 479
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.02524541400000002,
+        "bytes": 276852,
+        "checks": 491
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.045381772000000264,
+        "bytes": 274704,
+        "checks": 483
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.03772876699999994,
+        "bytes": 275004,
+        "checks": 486
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.0415552695000001,
+    "median_bytes": 273166.0,
+    "median_checks": 483.0
+  },
+  {
+    "method": "uniform_knn",
+    "strategy": "adaptive",
+    "profile_id": "2e9a4711a72e9727cc84f316910d4f6a7b0c6543f385ec4f2c8814f5326adb6b",
+    "profile": {
+      "spacing": 0.65,
+      "degree": 8,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 6
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 5,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 5.539674975783198,
+        "ascent_m": 0.9658535850497479,
+        "descent_m": 0.9658535850497479,
+        "actions": 7
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.8590704311719497,
+        "ascent_m": 0.5283085844926596,
+        "descent_m": 0.5283085844926596,
+        "actions": 6
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 5.5800398559741025,
+        "ascent_m": 1.1553403914722131,
+        "descent_m": 1.1553403914722131,
+        "actions": 8
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 3.7977789033490903,
+        "ascent_m": 0.9621834850706483,
+        "descent_m": 0.9621834850706483,
+        "actions": 6
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.9113612610940587,
+        "ascent_m": 0.6409039512973977,
+        "descent_m": 0.6409039512973977,
+        "actions": 6
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.027211540000000145,
+        "bytes": 139548,
+        "checks": 230
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.03636454599999972,
+        "bytes": 136876,
+        "checks": 236
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.009022537999999969,
+        "bytes": 155700,
+        "checks": 249
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.04811655899999989,
+        "bytes": 164512,
+        "checks": 267
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.025373952000000255,
+        "bytes": 146936,
+        "checks": 232
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.019874353999999705,
+        "bytes": 155132,
+        "checks": 249
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.0262927460000002,
+    "median_bytes": 151034.0,
+    "median_checks": 242.5
+  },
+  {
+    "method": "uniform_knn",
+    "strategy": "adaptive",
+    "profile_id": "c22f1cfc9f9ca986ee88103336b518fb74245efaf139614df837cac689531815",
+    "profile": {
+      "spacing": 0.65,
+      "degree": 10,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 8
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.6745332044534664,
+        "ascent_m": 0.534968602351285,
+        "descent_m": 0.5349686023512848,
+        "actions": 5
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.8590704311719497,
+        "ascent_m": 0.5283085844926596,
+        "descent_m": 0.5283085844926596,
+        "actions": 6
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.5157901758241445,
+        "ascent_m": 0.6448250068533043,
+        "descent_m": 0.6448250068533043,
+        "actions": 5
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 3.537432484124141,
+        "ascent_m": 0.7208750103392545,
+        "descent_m": 0.7208750103392545,
+        "actions": 6
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.530720633923032,
+        "ascent_m": 0.7822493271382848,
+        "descent_m": 0.7822493271382848,
+        "actions": 5
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.8294374571631984,
+        "ascent_m": 0.6543767466725772,
+        "descent_m": 0.6543767466725772,
+        "actions": 6
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.034263065000000203,
+        "bytes": 168824,
+        "checks": 307
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.04983395700000015,
+        "bytes": 162768,
+        "checks": 309
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.016856000000000204,
+        "bytes": 205828,
+        "checks": 347
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.016568745999999912,
+        "bytes": 207568,
+        "checks": 358
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.049943836999999824,
+        "bytes": 179444,
+        "checks": 326
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.028421962999999995,
+        "bytes": 183648,
+        "checks": 332
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.0313425140000001,
+    "median_bytes": 181546.0,
+    "median_checks": 329.0
+  },
+  {
+    "method": "uniform_knn",
+    "strategy": "fixed",
+    "profile_id": "a11bdb322bbc1f2f65318baee65d705bcf9bbc8f39600e5df8d17da7707b749f",
+    "profile": {
+      "n": 64,
+      "radius": 1.0,
+      "attempt_cap": 384,
+      "k": 8
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.302820929211949,
+        "ascent_m": 0.47122076883849884,
+        "descent_m": 0.47122076883849884,
+        "actions": 4
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.777718358919538,
+        "ascent_m": 0.5159039512973977,
+        "descent_m": 0.5159039512973977,
+        "actions": 6
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.804131228817071,
+        "ascent_m": 0.6448250068533043,
+        "descent_m": 0.6448250068533043,
+        "actions": 6
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 3.9467053751472947,
+        "ascent_m": 0.9621834850706483,
+        "descent_m": 0.9621834850706483,
+        "actions": 6
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.148738399237146,
+        "ascent_m": 0.5490155856118779,
+        "descent_m": 0.5490155856118779,
+        "actions": 4
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.5708918353314045,
+        "ascent_m": 0.6714134717334237,
+        "descent_m": 0.6714134717334237,
+        "actions": 6
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.05391569900000004,
+        "bytes": 261376,
+        "checks": 474
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.061059591999999885,
+        "bytes": 253780,
+        "checks": 469
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.025590031000000124,
+        "bytes": 270564,
+        "checks": 477
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.027305552000000066,
+        "bytes": 276608,
+        "checks": 489
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.043607557000000075,
+        "bytes": 273948,
+        "checks": 481
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.036296010000000045,
+        "bytes": 273528,
+        "checks": 481
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.03995178350000006,
+    "median_bytes": 272046.0,
+    "median_checks": 479.0
+  },
+  {
+    "method": "uniform_knn",
+    "strategy": "fixed",
+    "profile_id": "fd8bcddd4d82be886e4c1d404aad534b9db06852bf4c94c242d0767c788748cc",
+    "profile": {
+      "n": 96,
+      "radius": 1.15,
+      "attempt_cap": 384,
+      "k": 10
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.0953088928600545,
+        "ascent_m": 0.5326237747499225,
+        "descent_m": 0.5326237747499225,
+        "actions": 4
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.461839260615789,
+        "ascent_m": 0.4959252886458059,
+        "descent_m": 0.4959252886458059,
+        "actions": 6
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.1118342798636105,
+        "ascent_m": 0.3758360228629065,
+        "descent_m": 0.3758360228629065,
+        "actions": 5
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 3.7075094211239548,
+        "ascent_m": 0.9187507525181728,
+        "descent_m": 0.9187507525181728,
+        "actions": 6
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.178434311304956,
+        "ascent_m": 0.5001477930568563,
+        "descent_m": 0.5001477930568563,
+        "actions": 5
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.3934796763856445,
+        "ascent_m": 0.7077460459433396,
+        "descent_m": 0.7077460459433396,
+        "actions": 6
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.18496691900000028,
+        "bytes": 492844,
+        "checks": 956
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.12157180099999998,
+        "bytes": 486780,
+        "checks": 956
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.05658132800000004,
+        "bytes": 502000,
+        "checks": 950
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.041583647999999584,
+        "bytes": 507632,
+        "checks": 957
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.07667854699999976,
+        "bytes": 501796,
+        "checks": 951
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.06688857100000023,
+        "bytes": 504248,
+        "checks": 957
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.071783559,
+    "median_bytes": 501898.0,
+    "median_checks": 956.0
+  },
+  {
+    "method": "uniform_radius",
+    "strategy": "adaptive",
+    "profile_id": "54af6aea13f6aaa16cf64944e03b5c092a8a7f8ca8aac65fc0317d91185ee824",
+    "profile": {
+      "spacing": 0.5,
+      "degree": 6,
+      "cap": 1.35,
+      "attempt_cap": 640,
+      "model": "shape"
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 5,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.4653446296903363,
+        "ascent_m": 0.4959252886458059,
+        "descent_m": 0.4959252886458059,
+        "actions": 6
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.1118342798636105,
+        "ascent_m": 0.3758360228629065,
+        "descent_m": 0.3758360228629065,
+        "actions": 5
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 3.970865721474872,
+        "ascent_m": 1.0320525767664135,
+        "descent_m": 1.0320525767664135,
+        "actions": 7
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.269429458727645,
+        "ascent_m": 0.6930636912444719,
+        "descent_m": 0.6930636912444719,
+        "actions": 5
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.5225384853038455,
+        "ascent_m": 0.6570525767664135,
+        "descent_m": 0.6570525767664135,
+        "actions": 7
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.050946358999999664,
+        "bytes": 308688,
+        "checks": 514
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.06254965400000012,
+        "bytes": 330456,
+        "checks": 594
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.03821045699999992,
+        "bytes": 371288,
+        "checks": 646
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.02666979799999991,
+        "bytes": 369440,
+        "checks": 654
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.0466694099999998,
+        "bytes": 343288,
+        "checks": 582
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.03355691400000005,
+        "bytes": 366480,
+        "checks": 650
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.04243993349999986,
+    "median_bytes": 354884.0,
+    "median_checks": 620.0
+  },
+  {
+    "method": "uniform_radius",
+    "strategy": "adaptive",
+    "profile_id": "c72574ea916e6dcf6454e59d0c7983fb5a94d0a04a0758a472aa107e9653f094",
+    "profile": {
+      "spacing": 0.5,
+      "degree": 8,
+      "cap": 1.35,
+      "attempt_cap": 640,
+      "model": "shape"
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.254677793074211,
+        "ascent_m": 0.5431685969233517,
+        "descent_m": 0.5431685969233517,
+        "actions": 5
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.461839260615789,
+        "ascent_m": 0.4959252886458059,
+        "descent_m": 0.4959252886458059,
+        "actions": 6
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.1118342798636105,
+        "ascent_m": 0.3758360228629065,
+        "descent_m": 0.3758360228629065,
+        "actions": 5
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 3.61059121969146,
+        "ascent_m": 0.8197924898313147,
+        "descent_m": 0.8197924898313147,
+        "actions": 6
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.2078374232528417,
+        "ascent_m": 0.4918089514435917,
+        "descent_m": 0.4918089514435917,
+        "actions": 5
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 3.2595429490242926,
+        "ascent_m": 0.6087877832564814,
+        "descent_m": 0.6087877832564814,
+        "actions": 6
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.0677521430000001,
+        "bytes": 368920,
+        "checks": 692
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.08733240100000006,
+        "bytes": 416512,
+        "checks": 788
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.049211162999999836,
+        "bytes": 469544,
+        "checks": 856
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.044926416000000025,
+        "bytes": 474888,
+        "checks": 890
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.06213501600000004,
+        "bytes": 435192,
+        "checks": 784
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.05541762200000022,
+        "bytes": 466392,
+        "checks": 882
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.05877631900000013,
+    "median_bytes": 450792.0,
+    "median_checks": 822.0
+  },
+  {
+    "method": "uniform_radius",
+    "strategy": "fixed",
+    "profile_id": "0afc011bdb61fd590801220263e70cb558b390ea5dad60e73826ce28b218a887",
+    "profile": {
+      "n": 64,
+      "radius": 1.0,
+      "attempt_cap": 384
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.301530775358191,
+        "ascent_m": 0.47122076883849884,
+        "descent_m": 0.47122076883849884,
+        "actions": 4
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.7170910320248463,
+        "ascent_m": 0.5159039512973977,
+        "descent_m": 0.5159039512973977,
+        "actions": 6
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 3.290626194939221,
+        "ascent_m": 0.7205117273106143,
+        "descent_m": 0.7205117273106143,
+        "actions": 4
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 3.336463100307885,
+        "ascent_m": 0.8197924898313147,
+        "descent_m": 0.8197924898313147,
+        "actions": 4
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 3.0613316597763256,
+        "ascent_m": 0.4640553700922707,
+        "descent_m": 0.4640553700922707,
+        "actions": 4
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 2.931175348677129,
+        "ascent_m": 0.4447924898313147,
+        "descent_m": 0.4447924898313147,
+        "actions": 4
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.06854089299999999,
+        "bytes": 312488,
+        "checks": 638
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.09238503699999989,
+        "bytes": 364592,
+        "checks": 756
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.04585315899999998,
+        "bytes": 373016,
+        "checks": 710
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.037045459,
+        "bytes": 419176,
+        "checks": 822
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.07963631800000015,
+        "bytes": 350256,
+        "checks": 700
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.06489169299999986,
+        "bytes": 412608,
+        "checks": 806
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.06671629299999993,
+    "median_bytes": 368804.0,
+    "median_checks": 733.0
+  },
+  {
+    "method": "uniform_radius",
+    "strategy": "fixed",
+    "profile_id": "61e28e447dd3d29ec525db0acde937b0625eb24f4d0d8ba2671f5095a02a6c5b",
+    "profile": {
+      "n": 96,
+      "radius": 1.15,
+      "attempt_cap": 384
+    },
+    "records": 6,
+    "safe": true,
+    "reached": 6,
+    "feasible": 6,
+    "reach_cases": [
+      "overhead_obstacle_development/19",
+      "overhead_obstacle_development/7",
+      "progressive_window_development/19",
+      "progressive_window_development/7",
+      "vertical_detour_development/19",
+      "vertical_detour_development/7"
+    ],
+    "route": {
+      "overhead_obstacle_development/7": {
+        "reachable": true,
+        "distance_m": 3.0953088928600545,
+        "ascent_m": 0.5326237747499225,
+        "descent_m": 0.5326237747499225,
+        "actions": 4
+      },
+      "overhead_obstacle_development/19": {
+        "reachable": true,
+        "distance_m": 3.044829599852344,
+        "ascent_m": 0.5320525767664135,
+        "descent_m": 0.5320525767664135,
+        "actions": 4
+      },
+      "vertical_detour_development/7": {
+        "reachable": true,
+        "distance_m": 2.957959696085466,
+        "ascent_m": 0.3219279225396161,
+        "descent_m": 0.3219279225396161,
+        "actions": 4
+      },
+      "vertical_detour_development/19": {
+        "reachable": true,
+        "distance_m": 3.2454889213795104,
+        "ascent_m": 0.8197924898313147,
+        "descent_m": 0.8197924898313147,
+        "actions": 4
+      },
+      "progressive_window_development/7": {
+        "reachable": true,
+        "distance_m": 2.968583005277016,
+        "ascent_m": 0.3455117273106143,
+        "descent_m": 0.3455117273106143,
+        "actions": 4
+      },
+      "progressive_window_development/19": {
+        "reachable": true,
+        "distance_m": 2.917206978238498,
+        "ascent_m": 0.4447924898313147,
+        "descent_m": 0.4447924898313147,
+        "actions": 4
+      }
+    },
+    "resources": {
+      "overhead_obstacle_development/7": {
+        "cpu_s": 0.26174780599999997,
+        "bytes": 1089336,
+        "checks": 2198
+      },
+      "overhead_obstacle_development/19": {
+        "cpu_s": 0.395192874,
+        "bytes": 1096552,
+        "checks": 2338
+      },
+      "vertical_detour_development/7": {
+        "cpu_s": 0.19895989199999997,
+        "bytes": 1205632,
+        "checks": 2366
+      },
+      "vertical_detour_development/19": {
+        "cpu_s": 0.18339487499999985,
+        "bytes": 1214296,
+        "checks": 2458
+      },
+      "progressive_window_development/7": {
+        "cpu_s": 0.35389454899999984,
+        "bytes": 1186552,
+        "checks": 2382
+      },
+      "progressive_window_development/19": {
+        "cpu_s": 0.2723337819999998,
+        "bytes": 1233968,
+        "checks": 2492
+      }
+    },
+    "shortfalls": 0,
+    "median_cpu_s": 0.2670407939999999,
+    "median_bytes": 1196092.0,
+    "median_checks": 2374.0
+  }
+]

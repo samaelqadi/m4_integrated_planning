@@ -1,0 +1,9 @@
+Command: .venv/bin/python mission7_closure_package/verify_saved_results.py
+Frozen configurations, source hashes, operation ledger, native and composition audit records,
+the J corridor miss, 60 replay matches, ten no-ops, and four cold plus four peak jobs verified.
+{"part": "A", "candidates": 9, "static_pairing_rows": 702, "native_measured": 222, "static_equivalent_aliases": 471, "replay_pairs": 54, "cold_peak_records": 6, "attempts": 360, "safety_findings": 0, "fixture_notes": 0, "checkpoint_records": 39}
+{"part": "B", "candidates": 1, "static_pairing_rows": 78, "native_measured": 88, "static_equivalent_aliases": 0, "replay_pairs": 6, "cold_peak_records": 2, "attempts": 105, "safety_findings": 0, "fixture_notes": 0, "checkpoint_records": 39}
+{"part": "A", "candidates": 9, "static_pairing_rows": 702, "native_measured": 222, "static_equivalent_aliases": 471, "replay_pairs": 54, "cold_peak_records": 6, "attempts": 360, "safety_findings": 0, "fixture_notes": 0, "checkpoint_records": 39}
+{"part": "B", "candidates": 1, "static_pairing_rows": 78, "native_measured": 88, "static_equivalent_aliases": 0, "replay_pairs": 6, "cold_peak_records": 2, "attempts": 105, "safety_findings": 0, "fixture_notes": 0, "checkpoint_records": 39}
+All three saved table sets reproduced byte-for-byte. Both historical package checksums passed.
+Preserved regression transcript reports 270 passed. No graph operations or tests were rerun.

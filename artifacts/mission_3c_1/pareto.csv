@@ -1,0 +1,17 @@
+algorithm,strategy,audit_clean,paired_feasible,paired_reached,common_success_cases,common_distance_median,common_rotation_median,paired_cpu_median,paired_retained_median,front,dominated_by
+h4,fixed,True,22,22,18,3.7556701271484076,0.36263954880298044,1.5015334870000001,2578864.0,True,
+h4,adaptive,True,22,22,18,3.7559833809281002,0.4026342167492815,1.1905057169999935,2227016.0,True,
+h8,fixed,True,22,22,18,3.7556701271484076,0.36263954880298044,3.51971536,5113872.0,False,h4/fixed
+h8,adaptive,True,22,22,18,3.7559833809281002,0.4026342167492815,2.3856648239999885,4403160.0,False,"h4/fixed, h4/adaptive"
+heading_uniform_radius,fixed,True,22,21,18,3.7985205605062524,1.1152307735829243,4.041501910000001,3061616.0,False,"h4/fixed, h4/adaptive, heading_halton_radius/fixed"
+heading_uniform_radius,adaptive,True,22,20,18,3.831319065276745,1.873469091089124,2.491481932500001,2012160.0,False,heading_halton_radius/adaptive
+heading_uniform_knn,fixed,True,22,20,18,4.0002308624595475,3.0728281968871656,1.3216895304999952,1369008.0,False,"heading_halton_knn/adaptive, heading_halton_backfill/adaptive"
+heading_uniform_knn,adaptive,True,22,18,18,4.023755912945802,3.2091682639981585,0.7930108829999938,790568.0,True,
+heading_uniform_backfill,fixed,True,22,20,18,3.9930836783951533,2.8885162919472602,1.3230741814999973,1377736.0,False,"heading_halton_knn/adaptive, heading_halton_backfill/adaptive"
+heading_uniform_backfill,adaptive,True,22,18,18,4.023755912945802,3.2091682639981585,0.7935787874999995,790568.0,False,heading_uniform_knn/adaptive
+heading_halton_radius,fixed,True,22,22,18,3.7853538627539676,1.0893410621870463,3.908450752500002,2993264.0,False,"h4/fixed, h4/adaptive"
+heading_halton_radius,adaptive,True,22,22,18,3.8179925943716437,1.5910645632242089,1.6598136519999969,1519020.0,True,
+heading_halton_knn,fixed,True,22,22,18,3.8446484122716655,2.090093249152357,1.2318979725000005,1479464.0,True,
+heading_halton_knn,adaptive,True,22,22,18,3.83152809561705,2.168808923962194,1.1135710065000097,1198034.0,False,heading_halton_backfill/adaptive
+heading_halton_backfill,fixed,True,22,22,18,3.8446484122716655,2.090093249152357,1.2395661259999997,1497264.0,False,heading_halton_knn/fixed
+heading_halton_backfill,adaptive,True,22,22,18,3.83152809561705,2.168808923962194,1.1021205354999992,1198034.0,True,

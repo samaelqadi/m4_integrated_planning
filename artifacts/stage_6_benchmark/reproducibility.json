@@ -1,0 +1,44 @@
+{
+  "pilot_structural_rerun_matches": 9,
+  "pilot_excluded_volatile_fields": [
+    "baseline_process_rss_bytes",
+    "calibration_s",
+    "generation_s",
+    "peak_incremental_rss_bytes",
+    "peak_process_rss_bytes",
+    "profile_attributed_s",
+    "python_allocation_peak_bytes",
+    "total_s"
+  ],
+  "representative_snapshots_match_main_trials": {
+    "solid_wall_lattice_graph.json": "8b3f33ad59b841c2ea8d726d2c5e4354029e82d86d29b4356645550ab63c0a6d",
+    "solid_wall_uniform_graph.json": "3befa1bf12370fce95eaa2b20a1d2f1e6a632779e71daeb0a8b79c6ca420abf8",
+    "solid_wall_halton_graph.json": "10cc070e796783368b96dbd33b0466f21b3606456a16b8d8a911b278a1addffb"
+  },
+  "repeated_report_outputs_byte_identical": [
+    "audit_summary.json",
+    "coverage.png",
+    "graph_size.png",
+    "memory.png",
+    "reachability.png",
+    "route_references.json",
+    "runtime.png",
+    "solid_wall_3d.png",
+    "solid_wall_halton_graph.json",
+    "solid_wall_lattice_graph.json",
+    "solid_wall_plan.png",
+    "solid_wall_uniform_graph.json",
+    "summary.csv",
+    "summary.json"
+  ],
+  "stage_6_1_safety_gate_sha256": "672c821c62bcef507256f9e2a2e9a02022f80e47142f0f14c155133de019a26d",
+  "tests": {
+    "passed": 506,
+    "new": 7,
+    "failed": 0,
+    "xfail": 0,
+    "skipped": 0,
+    "warnings": 3,
+    "elapsed_s": 39.56
+  }
+}

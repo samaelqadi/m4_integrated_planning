@@ -1,0 +1,4791 @@
+{
+  "sources": {
+    "m4_planning_core/__init__.py": "1ad57e4ba26be2c7c5b7f8f3d3b07304039255bf6a445e93a1fba16abdd5f288",
+    "m4_planning_core/adapter.py": "8d7743c066f5898c7d21e6fbcebbd0f8e8e32550eb54d8c530ec0ee1ff11ba41",
+    "m4_planning_core/airspace.py": "48e5834d6c38cfb51b23f8c616318c252c6b471392ec657fbe4d7d301c52120f",
+    "m4_planning_core/analytic_geometry.py": "3a253100f80aaa0daf01a58ab962c62c479a86ce1682c9d19f7e814af0794843",
+    "m4_planning_core/capabilities.py": "f2388111faa62e83fe7455cf122091d6e4a5ce3c5967d0b4731908948c10ac1f",
+    "m4_planning_core/demo_graph_sampling.py": "6ec02119ea308d51f77ef67ad3b339b7b79f4000e9d7646472367fd76afdef70",
+    "m4_planning_core/fly_validation.py": "b8b639e0b3017f9969b509801c57d5bd5d062e04c3105051a4470c1302025be5",
+    "m4_planning_core/graph.py": "70904779f89a74708590ed4a5e5f94984a650bfc054983a59ae244b9e1ae841d",
+    "m4_planning_core/graph_snapshot.py": "f8630ca333c146135fdb36193d8116161cb6c5c18390db718ed2255a0f308172",
+    "m4_planning_core/heading_lattice.py": "9bb4bbf065ed7a8dc33407d24a232503bd7a79024568844ae74a75de01f8a19d",
+    "m4_planning_core/heading_prm.py": "a90a4a1d5be37e3a2482e4a378fb3592a49197ddeb010a332adef6370f4d9aec",
+    "m4_planning_core/heading_reference.py": "602cbbcb18db342feabe083f7e74d77ec86218d142bc60178b10b819533e7312",
+    "m4_planning_core/heading_validation.py": "3d0caf6eca81dd9b41373a9cbc5f0d4865ae048d673a6b806a1fdff471ea3336",
+    "m4_planning_core/incremental_ground.py": "578d365849cb5386e87e7b1b31ca6d8d78799f13efbfe6eb9408263579d08df4",
+    "m4_planning_core/mission1_environments.py": "1f40e94194c8ca1cd70942cad14fbaa1a06720b66aafbb58cdc9fb3a4516d7fe",
+    "m4_planning_core/mission1_oracle.py": "cf96ea90439963cad0e3f67e5d89bcefd16389a2840d11f3183e835ec10f096c",
+    "m4_planning_core/mission1_parameters.py": "f28b8cea67c96d2952cc2daf3450b71c21c18b354165dbb9a75c76d59241030f",
+    "m4_planning_core/multimodal.py": "c9906e6bb6971e2c94a3024ca507615b13bddeaa03ff4dfe0d6fe39a0598bfda",
+    "m4_planning_core/prm.py": "11ad3a24948dccc0f497360a63b205761078aa3b735f666d00988cdc9937e8cc",
+    "m4_planning_core/prm_calibration.py": "ddc2eb5ffbc6b70a25120f641a826f37c1a93cf3c2db235f44cc532fdddd358a",
+    "m4_planning_core/room.py": "425fa18db7cd4ce9499ebd8a623f15549fef329a578479a3d451a1d261034b79",
+    "m4_planning_core/stage4_fixtures.py": "7c4cc7c3f7176ddd42202f1a59de44b483b535b461fb2b8bafa511ddb019ad27",
+    "m4_planning_core/stage5_fixtures.py": "9a7ba3b123136d813695f483cbc7fdb99dbbeb2792621bbda7b69fb3a3408b6d",
+    "m4_planning_core/synthetic.py": "c1da278610347384b43d45acf7be703bae0532e76e48543197b2fbbb78d4336c",
+    "m4_planning_core/test_rooms.py": "242e8597e3a897eccdb5fad7d5eb1cc3a5202053ac66d9c3af546fc32b9b34bb",
+    "m4_planning_core/transition_fixtures.py": "9976d228ec181f163dd0df325e8b741d154e16a619ff37e66ef5d949e6aae3d8",
+    "m4_planning_core/transition_validation.py": "93b803bc221d733e419eaf3b4588b2235b91ba7162c9ed7cee9509a4ea19e730",
+    "m4_planning_core/visualization.py": "ded7cac90c2bc99afc6ba4517122da367afae9502626fa6b0892a3e360a156ea",
+    "m4_planning_core/walk_geometry_audit.py": "328705b5e188fa9d5a13e0c4ee346889a7c1fe4ab73e408f5d11f5cddbc2303c",
+    "m4_planning_core/walk_graph.py": "d2e64b44189bd444291a825e2f2a065ddf02d7252c7292bc4f734b01ae5036aa",
+    "m4_planning_core/walk_graph_conversion.py": "c1fbcffa4dc2a60f050dff31bfa23143a9e44b92fa28f7bcef4e931056f78cb5",
+    "m4_planning_core/walk_graph_visualization.py": "e0d02485c19da5770b5ab2229a31a68af4750cf774629bacf397020b882beda1",
+    "m4_planning_core/world.py": "70a3f1669c7769d2dd22ba616788a8f1107356c9dbe4eb45773592511103cd12",
+    "scripts/benchmark_incremental_ground.py": "5563099a1ee31dfde5afe6db6ae6aca7cdb097d3f3dc87b994073e4477c58751",
+    "scripts/benchmark_mission1.py": "55f8d20430c5dda48072b416977f7819cfc801eaa3e02cb57f55378b463d23df",
+    "scripts/optimize_ground_mission3b.py": "c27b14eb1d4a25c6731d403b181e91cd52005b493bfb9ca9930957d4b2cfdb16",
+    "scripts/benchmark_stage8_knn.py": "9760325e3e0ce1438a8c87fcce4065dafc20f946d08c977b7b787678e9e5723b",
+    "scripts/benchmark_mission3a.py": "c69c10189d4730f2caf7e613509163fa20bed8fceab060323b9b3ae651a1c3c2",
+    "scripts/benchmark_stage6_analysis.py": "ebe9fe2b7136342a1254551d8b232901d57ed32e1ce7ea8bface9c48c57fd113"
+  },
+  "selected": "a153df2506a3f6ab246c37b7f7b303d04b5b1f04522d42530ea236069d25d618",
+  "snapshots": {
+    "progressive_discovery": [
+      {
+        "fixture": "progressive_discovery_0_development",
+        "world": "c1a8c7c2247be2082d0c5a807d9e6fd86b16c2f665ece5ceb92f520a8e3fd0b1",
+        "oracle": "38e863a02d407bcb1bb458b78af808e79d82352a6e22ef3bd509fafddf4116d5",
+        "split": "development"
+      },
+      {
+        "fixture": "progressive_discovery_1_development",
+        "world": "9e36b106d4868380ae37edabc71ec2f7643e52bb041d29cc9dd8c08425149820",
+        "oracle": "11a4b29c473906f2658cf9bf831d373b6e5e52eff79277647bd4edab617fd006",
+        "split": "development"
+      },
+      {
+        "fixture": "progressive_discovery_2_development",
+        "world": "c0500c7f8667a2965218b2b0a5e92fe6696283860a4e271cb6c634e8c393fbcd",
+        "oracle": "52a5ef4038228fcdd1cdaa08ab9140537d45576355e43e75292630fcb021c6ca",
+        "split": "development"
+      }
+    ],
+    "blocked_reopened": [
+      {
+        "fixture": "blocked_reopened_0_development",
+        "world": "c0500c7f8667a2965218b2b0a5e92fe6696283860a4e271cb6c634e8c393fbcd",
+        "oracle": "49e61e1650879129a740670a9a40dd5e11ff932cab648b8b66d73d2f2ff1c102",
+        "split": "development"
+      },
+      {
+        "fixture": "blocked_reopened_1_development",
+        "world": "07b722d2e54ed975f357a84e36f2c421b39ac20b8082bcfc5f28f5a8ebe905ff",
+        "oracle": "b92deb3f5fb722914ed13f4b9e279433b5c5b0da3323a470d7c3c8c85379da7a",
+        "split": "development"
+      },
+      {
+        "fixture": "blocked_reopened_2_development",
+        "world": "c0500c7f8667a2965218b2b0a5e92fe6696283860a4e271cb6c634e8c393fbcd",
+        "oracle": "a5172b6571b51f8d3a5f1c31a23da024dcce49f957c5208301ee506a196663ae",
+        "split": "development"
+      }
+    ],
+    "dynamic_obstacle": [
+      {
+        "fixture": "dynamic_obstacle_0_development",
+        "world": "c0500c7f8667a2965218b2b0a5e92fe6696283860a4e271cb6c634e8c393fbcd",
+        "oracle": "4580b7d1e48221ddfd733e0c1d7590ff9e14dbf5c055ea34f054439e04d149db",
+        "split": "development"
+      },
+      {
+        "fixture": "dynamic_obstacle_1_development",
+        "world": "4b3ab2a898fb0668e40b2b2a05999bb5a2cf531fbec39fe9275d557935a72d78",
+        "oracle": "81c3c77f4d7d37829a40aa19d4f2150ccbb257fe6e34c01995e024eb28b15e0d",
+        "split": "development"
+      },
+      {
+        "fixture": "dynamic_obstacle_2_development",
+        "world": "96526e45cd930e03a75c11ef9e195510db2d000b87eb928012bb69f77fa4a4b2",
+        "oracle": "42130047cdd9cac28c50a7445200f914c6efeb3db57444c51ffb2ee73a451058",
+        "split": "development"
+      }
+    ],
+    "elevation_noop": [
+      {
+        "fixture": "elevation_clear_development",
+        "world": "c0500c7f8667a2965218b2b0a5e92fe6696283860a4e271cb6c634e8c393fbcd",
+        "oracle": "1e1740e5821ef1f490788dc158d8f97732eb2f442f6880a2304804d9ab8342e9",
+        "split": "development"
+      },
+      {
+        "fixture": "uneven_surface_development",
+        "world": "cb38e7bfd3eefd7c5e5ed3790d3448d001f59d2278812e0be2316286827f67a5",
+        "oracle": "a7e94bd718780fa99f6fcc99695cf1785953ea8a3a1a48912bd223db65d620ca",
+        "split": "development"
+      },
+      {
+        "fixture": "elevation_clear_development",
+        "world": "c0500c7f8667a2965218b2b0a5e92fe6696283860a4e271cb6c634e8c393fbcd",
+        "oracle": "1e1740e5821ef1f490788dc158d8f97732eb2f442f6880a2304804d9ab8342e9",
+        "split": "development"
+      },
+      {
+        "fixture": "elevation_clear_development",
+        "world": "c0500c7f8667a2965218b2b0a5e92fe6696283860a4e271cb6c634e8c393fbcd",
+        "oracle": "1e1740e5821ef1f490788dc158d8f97732eb2f442f6880a2304804d9ab8342e9",
+        "split": "development"
+      }
+    ]
+  },
+  "jobs": [
+    {
+      "id": "2674342962fc9b5994b864de15d309e4f507616b314db5d8cb563b1a5453f4b5",
+      "method": "h4",
+      "seed": 7,
+      "policy": {
+        "stride": 1
+      },
+      "options": [
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "stride": 1
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "dad49293196de37e4bdd76e5c5ace4e6f21baf0e7cc7af2cadb4dc1abcf7d1f3",
+      "method": "h4",
+      "seed": 7,
+      "policy": {
+        "stride": 2,
+        "span_factor": 0.637
+      },
+      "options": [
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 2
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "stride": 2,
+            "span_factor": 0.637
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "ae8d08ce2eada1c26b4cabeb5ccba70f78bc26c3711dacdf3cb3003db51a7246",
+      "method": "h8",
+      "seed": 7,
+      "policy": {
+        "stride": 1
+      },
+      "options": [
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "stride": 1
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "08fefd27f916124823528f02db0bdb2b448a04a50ae7def37670044e3d1cc6f5",
+      "method": "h8",
+      "seed": 7,
+      "policy": {
+        "stride": 2,
+        "span_factor": 0.637
+      },
+      "options": [
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 2
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "stride": 2,
+            "span_factor": 0.637
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "54517adaa780143e4f3dd3e786e03bce763dab6500fd6130b28dfe84fd6e493b",
+      "method": "heading_uniform_radius",
+      "seed": 43,
+      "policy": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 384,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 284,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "314e560b406115e5185ba7c639504dfdc0e4572e962c28d0f4da4c27cba65e9e",
+      "method": "heading_uniform_radius",
+      "seed": 59,
+      "policy": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 384,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 284,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "45d8b7ce9bf500bec8730729b11d007a6b99f9212c1ca0be5cf3810d8fe0d542",
+      "method": "heading_uniform_radius",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 16,
+        "cap": 1.3
+      },
+      "options": [
+        {
+          "walk_target_positions": 29,
+          "walk_attempts": 163,
+          "walk_neighbor_radius_m": 1.1067473823344143
+        },
+        {
+          "walk_target_positions": 51,
+          "walk_attempts": 146,
+          "walk_neighbor_radius_m": 0.9467622863216895
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.8924763874588871
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 16,
+            "cap": 1.3
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "de2885e0b43ed60252b30eb3e95120a9875c30378e881dc46adbd07bddc690b7",
+      "method": "heading_uniform_radius",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 16,
+        "cap": 1.3
+      },
+      "options": [
+        {
+          "walk_target_positions": 29,
+          "walk_attempts": 163,
+          "walk_neighbor_radius_m": 1.1067473823344143
+        },
+        {
+          "walk_target_positions": 51,
+          "walk_attempts": 146,
+          "walk_neighbor_radius_m": 0.9467622863216895
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.8924763874588871
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 16,
+            "cap": 1.3
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "f12f815bf362263f339318cbc75cb307453bcc624d977c8c159b32eb525f25b9",
+      "method": "heading_uniform_knn",
+      "seed": 43,
+      "policy": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 384,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 264,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 96,
+            "radius": 1.0,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "8a63c6cbb155415d0fa7b178bbb36123281c7d1cdc55029985b0c12701088fdb",
+      "method": "heading_uniform_knn",
+      "seed": 59,
+      "policy": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 384,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 264,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 96,
+            "radius": 1.0,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "272ef02eed8e08573e8fbdf2b8379c74600545e80ebe7d89969b33f34e24dfbd",
+      "method": "heading_uniform_knn",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8
+      },
+      "options": [
+        {
+          "walk_target_positions": 22,
+          "walk_attempts": 128,
+          "walk_neighbor_radius_m": 1.1067473823344143,
+          "walk_max_candidate_neighbors": 8
+        },
+        {
+          "walk_target_positions": 39,
+          "walk_attempts": 115,
+          "walk_neighbor_radius_m": 0.9390367550463636,
+          "walk_max_candidate_neighbors": 8
+        },
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.4,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 8
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "799dbba51e98805d95a76df658ddd992cc2e1aec057b844dd8de7a422c923039",
+      "method": "heading_uniform_knn",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8
+      },
+      "options": [
+        {
+          "walk_target_positions": 22,
+          "walk_attempts": 128,
+          "walk_neighbor_radius_m": 1.1067473823344143,
+          "walk_max_candidate_neighbors": 8
+        },
+        {
+          "walk_target_positions": 39,
+          "walk_attempts": 115,
+          "walk_neighbor_radius_m": 0.9390367550463636,
+          "walk_max_candidate_neighbors": 8
+        },
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.4,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 8
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "da158682e4c3943ebd40295570395fa19752b0da7fadc082c4fb79416a9467a7",
+      "method": "heading_uniform_backfill",
+      "seed": 43,
+      "policy": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9,
+        "budget": 16
+      },
+      "options": [
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 384,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 264,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 96,
+            "radius": 1.0,
+            "k": 9,
+            "budget": 16
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "92531c12982b422b5cd54e8ef9cc3e2d36d390f56322584f52104c1628a39ad3",
+      "method": "heading_uniform_backfill",
+      "seed": 59,
+      "policy": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9,
+        "budget": 16
+      },
+      "options": [
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 384,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 264,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 96,
+            "radius": 1.0,
+            "k": 9,
+            "budget": 16
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "7c3b435bddb5300e2a26c995568f0778d940d028279889c73b81257063a41a77",
+      "method": "heading_uniform_backfill",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8,
+        "budget": 20
+      },
+      "options": [
+        {
+          "walk_target_positions": 22,
+          "walk_attempts": 128,
+          "walk_neighbor_radius_m": 1.1067473823344143,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        },
+        {
+          "walk_target_positions": 39,
+          "walk_attempts": 115,
+          "walk_neighbor_radius_m": 0.9390367550463636,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        },
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.4,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 8,
+            "budget": 20
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "b622aa046feed9ff1cd0af3dec889d29f9c0e7ae982d104c9aff8ab510e95b1e",
+      "method": "heading_uniform_backfill",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8,
+        "budget": 20
+      },
+      "options": [
+        {
+          "walk_target_positions": 22,
+          "walk_attempts": 128,
+          "walk_neighbor_radius_m": 1.1067473823344143,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        },
+        {
+          "walk_target_positions": 39,
+          "walk_attempts": 115,
+          "walk_neighbor_radius_m": 0.9390367550463636,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        },
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.4,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 8,
+            "budget": 20
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "1a866f6fdc94014f92f3f936e47ae315358e96e1165b59b36095fc5ba1dac52a",
+      "method": "heading_halton_radius",
+      "seed": 43,
+      "policy": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 384,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 284,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "652a9f4f06c76761f8debf1d8e9c8e23a539741564d846aa232fe18c5e1c4491",
+      "method": "heading_halton_radius",
+      "seed": 59,
+      "policy": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 384,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 284,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "74e45b634f73dc81ddfab090e5db7a226a0ee7c9db3702bdd05f39077386faf8",
+      "method": "heading_halton_radius",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3
+      },
+      "options": [
+        {
+          "walk_target_positions": 29,
+          "walk_attempts": 163,
+          "walk_neighbor_radius_m": 0.8810409250796819
+        },
+        {
+          "walk_target_positions": 51,
+          "walk_attempts": 146,
+          "walk_neighbor_radius_m": 0.7971866350291184
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "d749fce4e2d84392451aa8c6096a7f53b8486f0ab0e530bb67708b0684dafbab",
+      "method": "heading_halton_radius",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3
+      },
+      "options": [
+        {
+          "walk_target_positions": 29,
+          "walk_attempts": 163,
+          "walk_neighbor_radius_m": 0.8810409250796819
+        },
+        {
+          "walk_target_positions": 51,
+          "walk_attempts": 146,
+          "walk_neighbor_radius_m": 0.7971866350291184
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "6ee1cd26c431dc370818e554accbae511788eece47aa3e9daf23870169ee731d",
+      "method": "heading_halton_knn",
+      "seed": 43,
+      "policy": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 384,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 284,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "0a214156a1e1e16a7b71b4bff425f2e99be947c4ae069a336b2469f03048e6b4",
+      "method": "heading_halton_knn",
+      "seed": 59,
+      "policy": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 384,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 284,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "569b9a033bf02a5aac35f2afd43cff9b74e17b3f829272d08021fec44ca57a29",
+      "method": "heading_halton_knn",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 29,
+          "walk_attempts": 163,
+          "walk_neighbor_radius_m": 0.8810409250796819,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 51,
+          "walk_attempts": 146,
+          "walk_neighbor_radius_m": 0.7971866350291184,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "b86456d31c383ce685794679c7fa395b1446ce8635dd5522cfb8ab2af3d40fcd",
+      "method": "heading_halton_knn",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 29,
+          "walk_attempts": 163,
+          "walk_neighbor_radius_m": 0.8810409250796819,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 51,
+          "walk_attempts": 146,
+          "walk_neighbor_radius_m": 0.7971866350291184,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "ce13a17d6183969c4b088b8ca127026e277277e8e54b05386ed6ef50bbb606df",
+      "method": "heading_halton_backfill",
+      "seed": 43,
+      "policy": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9,
+        "budget": 18
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 384,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 284,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075,
+            "k": 9,
+            "budget": 18
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "4766ebfc7f48774089aa6bda4c216431901ad9311b4b56d80e4d6a93f4f9d90d",
+      "method": "heading_halton_backfill",
+      "seed": 59,
+      "policy": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9,
+        "budget": 18
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 384,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 284,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075,
+            "k": 9,
+            "budget": 18
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "86a8c3a956b7aca642929f22d37adfb780ecc8f41ad2cf58bcdceb828c77db5a",
+      "method": "heading_halton_backfill",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9,
+        "budget": 18
+      },
+      "options": [
+        {
+          "walk_target_positions": 29,
+          "walk_attempts": 163,
+          "walk_neighbor_radius_m": 0.8810409250796819,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 51,
+          "walk_attempts": 146,
+          "walk_neighbor_radius_m": 0.7971866350291184,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 9,
+            "budget": 18
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "5bd116dfeeb06e3150bbc1003d25bf3031885af9afe20bf4226288922284d5a3",
+      "method": "heading_halton_backfill",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9,
+        "budget": 18
+      },
+      "options": [
+        {
+          "walk_target_positions": 29,
+          "walk_attempts": 163,
+          "walk_neighbor_radius_m": 0.8810409250796819,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 51,
+          "walk_attempts": 146,
+          "walk_neighbor_radius_m": 0.7971866350291184,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 9,
+            "budget": 18
+          }
+        }
+      ],
+      "sequence": "progressive_discovery"
+    },
+    {
+      "id": "2674342962fc9b5994b864de15d309e4f507616b314db5d8cb563b1a5453f4b5",
+      "method": "h4",
+      "seed": 7,
+      "policy": {
+        "stride": 1
+      },
+      "options": [
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "stride": 1
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "e297cb321c02d0825c98be2c508207ba29f476057573d890b255465955241295",
+      "method": "h4",
+      "seed": 7,
+      "policy": {
+        "stride": 2,
+        "span_factor": 0.637
+      },
+      "options": [
+        {
+          "node_stride_cells": 2
+        },
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 2
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "stride": 2,
+            "span_factor": 0.637
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "ae8d08ce2eada1c26b4cabeb5ccba70f78bc26c3711dacdf3cb3003db51a7246",
+      "method": "h8",
+      "seed": 7,
+      "policy": {
+        "stride": 1
+      },
+      "options": [
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "stride": 1
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "df85fcfafa090f8e9a43ef1acea1278819a8231083d44e2b33a171404b4da568",
+      "method": "h8",
+      "seed": 7,
+      "policy": {
+        "stride": 2,
+        "span_factor": 0.637
+      },
+      "options": [
+        {
+          "node_stride_cells": 2
+        },
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 2
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "stride": 2,
+            "span_factor": 0.637
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "061db455e3e1f0722753a969c6887b05eae5f9cf422ada16e7e9f1649d2e9315",
+      "method": "heading_uniform_radius",
+      "seed": 43,
+      "policy": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 193,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "6feaaeeb8f561d0ea03c29b2c93180dceaeffb7297da133860dba5dbc69c6e54",
+      "method": "heading_uniform_radius",
+      "seed": 59,
+      "policy": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 193,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "1076fc2ccf9cd23a24d3917eb0418ad0464b69b893d97880ce814de33c7d17ee",
+      "method": "heading_uniform_radius",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 16,
+        "cap": 1.3
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.8924763874588871
+        },
+        {
+          "walk_target_positions": 73,
+          "walk_attempts": 138,
+          "walk_neighbor_radius_m": 0.9857352941031089
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.8924763874588871
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 16,
+            "cap": 1.3
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "2b1c137aab8ec1d2bb5ff3d8bb3fc60d55279b8ef335460bd88387af589adf6d",
+      "method": "heading_uniform_radius",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 16,
+        "cap": 1.3
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.8924763874588871
+        },
+        {
+          "walk_target_positions": 73,
+          "walk_attempts": 138,
+          "walk_neighbor_radius_m": 0.9857352941031089
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.8924763874588871
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 16,
+            "cap": 1.3
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "adfa57d5786bc02e8ce3a88ade88b6d8b1732dd70bbe46f3050680c0fba95b11",
+      "method": "heading_uniform_knn",
+      "seed": 43,
+      "policy": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 179,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 96,
+            "radius": 1.0,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "8735b66ac5ab02eaf79e376b0e1e295d3616dc3502e82d8bcdc5884059a3e25c",
+      "method": "heading_uniform_knn",
+      "seed": 59,
+      "policy": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 179,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 96,
+            "radius": 1.0,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "4185fb5210f66c37531406a170e93423f2ec10a19c2afa451e1decfd314cad8a",
+      "method": "heading_uniform_knn",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8
+      },
+      "options": [
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8
+        },
+        {
+          "walk_target_positions": 56,
+          "walk_attempts": 108,
+          "walk_neighbor_radius_m": 0.9765960002744107,
+          "walk_max_candidate_neighbors": 8
+        },
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.4,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 8
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "3a8f28a2a3081cccf5833854b6fc06809bd4b1106df26a75b430c4b59af7f5f8",
+      "method": "heading_uniform_knn",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8
+      },
+      "options": [
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8
+        },
+        {
+          "walk_target_positions": 56,
+          "walk_attempts": 108,
+          "walk_neighbor_radius_m": 0.9765960002744107,
+          "walk_max_candidate_neighbors": 8
+        },
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.4,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 8
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "7e7be2b72603f1206d7b7e062cbd250cb6eaa45dae783e6fcaba36476882effc",
+      "method": "heading_uniform_backfill",
+      "seed": 43,
+      "policy": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9,
+        "budget": 16
+      },
+      "options": [
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 179,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 96,
+            "radius": 1.0,
+            "k": 9,
+            "budget": 16
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "d9268fbc10a44ba96f757ce836ccd0c5232514e8959bc60bc74f0013a2c19b2c",
+      "method": "heading_uniform_backfill",
+      "seed": 59,
+      "policy": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9,
+        "budget": 16
+      },
+      "options": [
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 179,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 96,
+            "radius": 1.0,
+            "k": 9,
+            "budget": 16
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "18736b52754678dbf44379ca0c96b188385f9c7940ca64988fcbd834cfea409f",
+      "method": "heading_uniform_backfill",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8,
+        "budget": 20
+      },
+      "options": [
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        },
+        {
+          "walk_target_positions": 56,
+          "walk_attempts": 108,
+          "walk_neighbor_radius_m": 0.9765960002744107,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        },
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.4,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 8,
+            "budget": 20
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "c3eecd3162edcb757c20daf3a9f76dfdbe3089b5029b28b847a35a2512e83881",
+      "method": "heading_uniform_backfill",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8,
+        "budget": 20
+      },
+      "options": [
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        },
+        {
+          "walk_target_positions": 56,
+          "walk_attempts": 108,
+          "walk_neighbor_radius_m": 0.9765960002744107,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        },
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.4,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 8,
+            "budget": 20
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "5fe95ff77a6b422bf3dcc2ecb4062a9e8f36f1596df89b108fd9b19b4c6f32ff",
+      "method": "heading_halton_radius",
+      "seed": 43,
+      "policy": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 193,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "479b7e9142d5f7aaf4209593a621b8ce80ac3a0ce7e3b3c07865b9f44e372b07",
+      "method": "heading_halton_radius",
+      "seed": 59,
+      "policy": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 193,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "497c4cbf00d3f324b8905e7c83c53d8b99c55223ca44bf167640213ad4dcaea9",
+      "method": "heading_halton_radius",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191
+        },
+        {
+          "walk_target_positions": 73,
+          "walk_attempts": 138,
+          "walk_neighbor_radius_m": 0.8204700070323104
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "c17dbd478878eac2f91218e0ff298d844d85f272fa077b1a81fb85200319b872",
+      "method": "heading_halton_radius",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191
+        },
+        {
+          "walk_target_positions": 73,
+          "walk_attempts": 138,
+          "walk_neighbor_radius_m": 0.8204700070323104
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "f06f497bae691a04ffce7836b0242e9a6166f05f2ab23b3ab999ce92f8da2b47",
+      "method": "heading_halton_knn",
+      "seed": 43,
+      "policy": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 193,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "47fb2b19d9428d7ddc66c32d0181e072186c4bdaecbd974f3bb45039ad3a4363",
+      "method": "heading_halton_knn",
+      "seed": 59,
+      "policy": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 193,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "3dc9f9f9fe382dad91b0757e49247bc2a67e42d08ca361eb6f4ea74cb5ee8555",
+      "method": "heading_halton_knn",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 73,
+          "walk_attempts": 138,
+          "walk_neighbor_radius_m": 0.8204700070323104,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "9362881d110c1558b562551baf999de83ab59c614c0345a137da4ca42abf360c",
+      "method": "heading_halton_knn",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 73,
+          "walk_attempts": 138,
+          "walk_neighbor_radius_m": 0.8204700070323104,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "672d19f284f89370344e4534c4d3a9bb776c62a3bb8a1c06fcd82bcac7026ab2",
+      "method": "heading_halton_backfill",
+      "seed": 43,
+      "policy": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9,
+        "budget": 18
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 193,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075,
+            "k": 9,
+            "budget": 18
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "2d557cbef249aa2460afabb755287df3bd6b852fdfe66f0655c6c1e658efb40b",
+      "method": "heading_halton_backfill",
+      "seed": 59,
+      "policy": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9,
+        "budget": 18
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 193,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075,
+            "k": 9,
+            "budget": 18
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "9176f8248fc0173385b36b21cbe0cc0b354056c1d32768742fee0028a33e16ba",
+      "method": "heading_halton_backfill",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9,
+        "budget": 18
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 73,
+          "walk_attempts": 138,
+          "walk_neighbor_radius_m": 0.8204700070323104,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 9,
+            "budget": 18
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "284b71311737d1cd7610eca1873193268602e6ab30fbccd1f431d8fad47d8b72",
+      "method": "heading_halton_backfill",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9,
+        "budget": 18
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 73,
+          "walk_attempts": 138,
+          "walk_neighbor_radius_m": 0.8204700070323104,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 9,
+            "budget": 18
+          }
+        }
+      ],
+      "sequence": "blocked_reopened"
+    },
+    {
+      "id": "2674342962fc9b5994b864de15d309e4f507616b314db5d8cb563b1a5453f4b5",
+      "method": "h4",
+      "seed": 7,
+      "policy": {
+        "stride": 1
+      },
+      "options": [
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "stride": 1
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "311ee5ad2322d79202f32ef70863e0b932b0b759aa7f8b512a779b681eb1ccb9",
+      "method": "h4",
+      "seed": 7,
+      "policy": {
+        "stride": 2,
+        "span_factor": 0.637
+      },
+      "options": [
+        {
+          "node_stride_cells": 2
+        },
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "stride": 2,
+            "span_factor": 0.637
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "ae8d08ce2eada1c26b4cabeb5ccba70f78bc26c3711dacdf3cb3003db51a7246",
+      "method": "h8",
+      "seed": 7,
+      "policy": {
+        "stride": 1
+      },
+      "options": [
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "stride": 1
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "8efd576bf6732b8374df8455d09c39b73f1868de4556ffdf9f2193e27f23bf85",
+      "method": "h8",
+      "seed": 7,
+      "policy": {
+        "stride": 2,
+        "span_factor": 0.637
+      },
+      "options": [
+        {
+          "node_stride_cells": 2
+        },
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "stride": 2,
+            "span_factor": 0.637
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "26f75abfca2d47b338c34144f132e3de25cc2fbd232d46d58d2e72f79b6e4575",
+      "method": "heading_uniform_radius",
+      "seed": 43,
+      "policy": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 176,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 176,
+          "walk_neighbor_radius_m": 1.075
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "ef75cced76bca7184c55e9579fb8e00c6c88eed22686302497c837d1800136e3",
+      "method": "heading_uniform_radius",
+      "seed": 59,
+      "policy": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 176,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 176,
+          "walk_neighbor_radius_m": 1.075
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "576829a6e0bde28b45d6ba452a1bb6c20fe218dab929e7693e5254225b05f8f5",
+      "method": "heading_uniform_radius",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 16,
+        "cap": 1.3
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.8924763874588871
+        },
+        {
+          "walk_target_positions": 80,
+          "walk_attempts": 137,
+          "walk_neighbor_radius_m": 0.9428254333700186
+        },
+        {
+          "walk_target_positions": 80,
+          "walk_attempts": 137,
+          "walk_neighbor_radius_m": 0.9248765024277349
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 16,
+            "cap": 1.3
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "9460c58abf96d7a33ac868e7bdcf3f48b54e822e68c90bbf3a47142dfa7ef69c",
+      "method": "heading_uniform_radius",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 16,
+        "cap": 1.3
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.8924763874588871
+        },
+        {
+          "walk_target_positions": 80,
+          "walk_attempts": 137,
+          "walk_neighbor_radius_m": 0.9428254333700186
+        },
+        {
+          "walk_target_positions": 80,
+          "walk_attempts": 137,
+          "walk_neighbor_radius_m": 0.9248765024277349
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 16,
+            "cap": 1.3
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "c825fa74f9dff3ade35f8fce782aefbd2a1b98c1171c830ce8ae84a7dbb5a782",
+      "method": "heading_uniform_knn",
+      "seed": 43,
+      "policy": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 163,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 163,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 96,
+            "radius": 1.0,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "6fae573438464155d2f270bcced73afa2538c8f2dd2333734d6fcf7d62935e34",
+      "method": "heading_uniform_knn",
+      "seed": 59,
+      "policy": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 163,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 163,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 96,
+            "radius": 1.0,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "6a429b5de35226f87063d33ba9e3c253ec12d974ca632d04c5947fb37fa9a735",
+      "method": "heading_uniform_knn",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8
+      },
+      "options": [
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8
+        },
+        {
+          "walk_target_positions": 61,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.9379682642137623,
+          "walk_max_candidate_neighbors": 8
+        },
+        {
+          "walk_target_positions": 61,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.9145690926785118,
+          "walk_max_candidate_neighbors": 8
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.4,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 8
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "6cea364a53319c44c31bf6e0170a4f9749102f5785e19831a1116f1eee8cd8f4",
+      "method": "heading_uniform_knn",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8
+      },
+      "options": [
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8
+        },
+        {
+          "walk_target_positions": 61,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.9379682642137623,
+          "walk_max_candidate_neighbors": 8
+        },
+        {
+          "walk_target_positions": 61,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.9145690926785118,
+          "walk_max_candidate_neighbors": 8
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.4,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 8
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "ce3bb108e6a5b2ca83cf8be923819aed71d28a0885165251cf67e32849de49ba",
+      "method": "heading_uniform_backfill",
+      "seed": 43,
+      "policy": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9,
+        "budget": 16
+      },
+      "options": [
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 163,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 163,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 96,
+            "radius": 1.0,
+            "k": 9,
+            "budget": 16
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "5bc3f6388e276f83561e80dd21379c493ea09626fc5ce034f33460948eb17db8",
+      "method": "heading_uniform_backfill",
+      "seed": 59,
+      "policy": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9,
+        "budget": 16
+      },
+      "options": [
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 163,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 163,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 96,
+            "radius": 1.0,
+            "k": 9,
+            "budget": 16
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "4efa6125ea80019bccba311f7244d731f85940e51686cd3998116e59edab4767",
+      "method": "heading_uniform_backfill",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8,
+        "budget": 20
+      },
+      "options": [
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        },
+        {
+          "walk_target_positions": 61,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.9379682642137623,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        },
+        {
+          "walk_target_positions": 61,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.9145690926785118,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.4,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 8,
+            "budget": 20
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "ac766ad7dff733f9d0d073f8c595262d84b7097c11fdb4b7c3025aba2067cfd1",
+      "method": "heading_uniform_backfill",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8,
+        "budget": 20
+      },
+      "options": [
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        },
+        {
+          "walk_target_positions": 61,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.9379682642137623,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        },
+        {
+          "walk_target_positions": 61,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.9145690926785118,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.4,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 8,
+            "budget": 20
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "a086a754a301fda283512a11d44a47011836b83b6a37360bbdc784cfe8e3db2e",
+      "method": "heading_halton_radius",
+      "seed": 43,
+      "policy": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 176,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 176,
+          "walk_neighbor_radius_m": 1.075
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "b1a00057f91284572dcd77eb8c6fbd7da6aa0fbd687e50b768b10280936b1eb4",
+      "method": "heading_halton_radius",
+      "seed": 59,
+      "policy": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 176,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 176,
+          "walk_neighbor_radius_m": 1.075
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "de79a2052545b11377679b3027fc3753e94582156a64aa44dbc2a46e6d2ee776",
+      "method": "heading_halton_radius",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191
+        },
+        {
+          "walk_target_positions": 80,
+          "walk_attempts": 137,
+          "walk_neighbor_radius_m": 0.7960303778953252
+        },
+        {
+          "walk_target_positions": 80,
+          "walk_attempts": 137,
+          "walk_neighbor_radius_m": 0.7740328030620655
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "9b466bf47ffe02807263481e955bfbd64b1285a88214cbed0d05731e8c6cbfc7",
+      "method": "heading_halton_radius",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191
+        },
+        {
+          "walk_target_positions": 80,
+          "walk_attempts": 137,
+          "walk_neighbor_radius_m": 0.7960303778953252
+        },
+        {
+          "walk_target_positions": 80,
+          "walk_attempts": 137,
+          "walk_neighbor_radius_m": 0.7740328030620655
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "410c9af42c854cbce05113e273debf93897430886cc2a2a707f586720ef4582a",
+      "method": "heading_halton_knn",
+      "seed": 43,
+      "policy": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 176,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 176,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "3264911417b25a35741325623943434caf92736128ede426068d66be74a00f66",
+      "method": "heading_halton_knn",
+      "seed": 59,
+      "policy": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 176,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 176,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "a3c3aff5ecfa20d4a4131d552a38a26bec986d18b75798be1d5761f69b876e84",
+      "method": "heading_halton_knn",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 80,
+          "walk_attempts": 137,
+          "walk_neighbor_radius_m": 0.7960303778953252,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 80,
+          "walk_attempts": 137,
+          "walk_neighbor_radius_m": 0.7740328030620655,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "1b7d08d9d21bb95c55e1d5fb2333a14ea5caf7e16864585090e3962eb9ace14b",
+      "method": "heading_halton_knn",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 80,
+          "walk_attempts": 137,
+          "walk_neighbor_radius_m": 0.7960303778953252,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 80,
+          "walk_attempts": 137,
+          "walk_neighbor_radius_m": 0.7740328030620655,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "8ebe5d2a57922c9c31f42099c168b70f980f80873261329e85f5d860ce82e325",
+      "method": "heading_halton_backfill",
+      "seed": 43,
+      "policy": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9,
+        "budget": 18
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 176,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 176,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075,
+            "k": 9,
+            "budget": 18
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "33cefa9126a4e3deb39a13d04b15ef3c86a5948f66a7b1ab23ce366e8ae27b62",
+      "method": "heading_halton_backfill",
+      "seed": 59,
+      "policy": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9,
+        "budget": 18
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 176,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 176,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075,
+            "k": 9,
+            "budget": 18
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "3aec69fce792856599b8c71cd1e7cd22218f5332d0b7c174c6f53c07617d1681",
+      "method": "heading_halton_backfill",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9,
+        "budget": 18
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 80,
+          "walk_attempts": 137,
+          "walk_neighbor_radius_m": 0.7960303778953252,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 80,
+          "walk_attempts": 137,
+          "walk_neighbor_radius_m": 0.7740328030620655,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 9,
+            "budget": 18
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "16e48916c2288d5d3ce014b676e2da451acaa7e80e78fd2e53faab25859954cc",
+      "method": "heading_halton_backfill",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9,
+        "budget": 18
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 80,
+          "walk_attempts": 137,
+          "walk_neighbor_radius_m": 0.7960303778953252,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 80,
+          "walk_attempts": 137,
+          "walk_neighbor_radius_m": 0.7740328030620655,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 9,
+            "budget": 18
+          }
+        }
+      ],
+      "sequence": "dynamic_obstacle"
+    },
+    {
+      "id": "8c898035b0b71abe601d92089b5e9282a41bcde6f27ad4032689f8e29eb80d1a",
+      "method": "h4",
+      "seed": 7,
+      "policy": {
+        "stride": 1
+      },
+      "options": [
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "stride": 1
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "ddc08c939d2c44aef6e2cb0c4fb53f66051937fbc95aa8d66776ac2d4e1af4fd",
+      "method": "h4",
+      "seed": 7,
+      "policy": {
+        "stride": 2,
+        "span_factor": 0.637
+      },
+      "options": [
+        {
+          "node_stride_cells": 2
+        },
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 2
+        },
+        {
+          "node_stride_cells": 2
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "stride": 2,
+            "span_factor": 0.637
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "30fe31df915995af10d26b89e9d352ef7d89ecc72bd5684aa6b772fb32a14c87",
+      "method": "h8",
+      "seed": 7,
+      "policy": {
+        "stride": 1
+      },
+      "options": [
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 1
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "stride": 1
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "61efa2b5e5eb7080b23dfc7248e8425ffc186b8de2904d8b015d788764f79eb0",
+      "method": "h8",
+      "seed": 7,
+      "policy": {
+        "stride": 2,
+        "span_factor": 0.637
+      },
+      "options": [
+        {
+          "node_stride_cells": 2
+        },
+        {
+          "node_stride_cells": 1
+        },
+        {
+          "node_stride_cells": 2
+        },
+        {
+          "node_stride_cells": 2
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "stride": 2,
+            "span_factor": 0.637
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "99c0bd44d0ac43dac671bf86fbb0cba7003836ba760617be6b83585e6fd45a4c",
+      "method": "heading_uniform_radius",
+      "seed": 43,
+      "policy": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 186,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "7ebf918c327cf1e27dbf1f83c85bfda6ad3385a0babab46fdb4d345762d7d47f",
+      "method": "heading_uniform_radius",
+      "seed": 59,
+      "policy": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 186,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "23510eb583d425c4ccd02dc6bc76cd3b939972bffc17e3531281aea1a1585309",
+      "method": "heading_uniform_radius",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 16,
+        "cap": 1.3
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.8924763874588871
+        },
+        {
+          "walk_target_positions": 76,
+          "walk_attempts": 138,
+          "walk_neighbor_radius_m": 0.976631785076313
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.8924763874588871
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.8924763874588871
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 16,
+            "cap": 1.3
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "dbffbe84b88559d2d1d108c431795df30716eb9bd27ff0304b4f592f49b0502a",
+      "method": "heading_uniform_radius",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 16,
+        "cap": 1.3
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.8924763874588871
+        },
+        {
+          "walk_target_positions": 76,
+          "walk_attempts": 138,
+          "walk_neighbor_radius_m": 0.976631785076313
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.8924763874588871
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.8924763874588871
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 16,
+            "cap": 1.3
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "ec974e5aec70af7920b4c77b41a30e49716395016580f1e168066c281a599958",
+      "method": "heading_uniform_knn",
+      "seed": 43,
+      "policy": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 172,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 96,
+            "radius": 1.0,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "76573cad5bbf90298f08978289bcdbe62d5045e6e0b83a9988b7bf5db7491b34",
+      "method": "heading_uniform_knn",
+      "seed": 59,
+      "policy": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 172,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 96,
+            "radius": 1.0,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "30f14194d985fa7e8070a58f229fff5f28f6b1ca4258fdbf005a07469d3d5562",
+      "method": "heading_uniform_knn",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8
+      },
+      "options": [
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8
+        },
+        {
+          "walk_target_positions": 58,
+          "walk_attempts": 107,
+          "walk_neighbor_radius_m": 0.970208393151604,
+          "walk_max_candidate_neighbors": 8
+        },
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8
+        },
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.4,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 8
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "e08b74134cbbc48f15d6f82c78a7bf06d1aa937110fcded4099427f7e645cbef",
+      "method": "heading_uniform_knn",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8
+      },
+      "options": [
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8
+        },
+        {
+          "walk_target_positions": 58,
+          "walk_attempts": 107,
+          "walk_neighbor_radius_m": 0.970208393151604,
+          "walk_max_candidate_neighbors": 8
+        },
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8
+        },
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.4,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 8
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "16f78ae8401c12de0f49a85d2ac199c6bce5e214887daf7b9fd68c746c4f5c10",
+      "method": "heading_uniform_backfill",
+      "seed": 43,
+      "policy": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9,
+        "budget": 16
+      },
+      "options": [
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 172,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 96,
+            "radius": 1.0,
+            "k": 9,
+            "budget": 16
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "51c467eba036b85b6fcabd50d19213dc08e994d38a71dad06cec07f7cf201265",
+      "method": "heading_uniform_backfill",
+      "seed": 59,
+      "policy": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9,
+        "budget": 16
+      },
+      "options": [
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 172,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        },
+        {
+          "walk_target_positions": 96,
+          "walk_attempts": 153,
+          "walk_neighbor_radius_m": 1.0,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 16
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 96,
+            "radius": 1.0,
+            "k": 9,
+            "budget": 16
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "f0dd56692814bb266a648a1bb284c45bab337897c1f0735fe08d8c1d2db0a7de",
+      "method": "heading_uniform_backfill",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8,
+        "budget": 20
+      },
+      "options": [
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        },
+        {
+          "walk_target_positions": 58,
+          "walk_attempts": 107,
+          "walk_neighbor_radius_m": 0.970208393151604,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        },
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        },
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.4,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 8,
+            "budget": 20
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "934c537c17ac8631f0dabefb3238d81075910f8042db8216b297ff1bf2e3fd91",
+      "method": "heading_uniform_backfill",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8,
+        "budget": 20
+      },
+      "options": [
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        },
+        {
+          "walk_target_positions": 58,
+          "walk_attempts": 107,
+          "walk_neighbor_radius_m": 0.970208393151604,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        },
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        },
+        {
+          "walk_target_positions": 65,
+          "walk_attempts": 106,
+          "walk_neighbor_radius_m": 0.8873928308720833,
+          "walk_max_candidate_neighbors": 8,
+          "walk_candidate_check_budget": 20
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.4,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 8,
+            "budget": 20
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "436bce239cf187f8c9c5c90b29602ad6799e6e50d34505567c8782ce32781efa",
+      "method": "heading_halton_radius",
+      "seed": 43,
+      "policy": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 186,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "2ff1301952115b6ff7ed18f9c420c559bafe4b6ce92c9e113739e264d34124f0",
+      "method": "heading_halton_radius",
+      "seed": 59,
+      "policy": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 186,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "71a2eaa711815952a66d0b389f09f5975b451963abde743d02cf120ad1f64c18",
+      "method": "heading_halton_radius",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191
+        },
+        {
+          "walk_target_positions": 76,
+          "walk_attempts": 138,
+          "walk_neighbor_radius_m": 0.8145004451723497
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "13ec879123ff5f5e91b5e59b96cd97891f6f37a9925bde2ae9e316828657c95e",
+      "method": "heading_halton_radius",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191
+        },
+        {
+          "walk_target_positions": 76,
+          "walk_attempts": 138,
+          "walk_neighbor_radius_m": 0.8145004451723497
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "637af55129d3f9746e01be303862b8adf5d7f8e9b9f4f3b73a631a5925ffab4c",
+      "method": "heading_halton_knn",
+      "seed": 43,
+      "policy": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 186,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "7905206bc84596d04da4f2e7bf9733453969e49db1b2966f751d0bd036127d7b",
+      "method": "heading_halton_knn",
+      "seed": 59,
+      "policy": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 186,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "42df6863fc6f5c53593ef86d41c13a1b5b269d937da159c5e4bb256788a408fe",
+      "method": "heading_halton_knn",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 76,
+          "walk_attempts": 138,
+          "walk_neighbor_radius_m": 0.8145004451723497,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "31b22803170a71ecf8cae233c1d81975ec52a66c8a81b44e4729db40d1956058",
+      "method": "heading_halton_knn",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 76,
+          "walk_attempts": 138,
+          "walk_neighbor_radius_m": 0.8145004451723497,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 9
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "6486a2eac4aa08278b5d24af24e13d199ba9006a64babfe942ea1d7758dfdf89",
+      "method": "heading_halton_backfill",
+      "seed": 43,
+      "policy": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9,
+        "budget": 18
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 186,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075,
+            "k": 9,
+            "budget": 18
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "aed04a2c8d17b0e58f1ef4c2891e556282a338136edd895bc479ece327b47311",
+      "method": "heading_halton_backfill",
+      "seed": 59,
+      "policy": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9,
+        "budget": 18
+      },
+      "options": [
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 186,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 104,
+          "walk_attempts": 165,
+          "walk_neighbor_radius_m": 1.075,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "profile": {
+            "n": 104,
+            "radius": 1.075,
+            "k": 9,
+            "budget": 18
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "376b268c729a43d0da2f669b2bfda6496e72d32245bc1e910f48b994339305f8",
+      "method": "heading_halton_backfill",
+      "seed": 43,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9,
+        "budget": 18
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 76,
+          "walk_attempts": 138,
+          "walk_neighbor_radius_m": 0.8145004451723497,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 9,
+            "budget": 18
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    },
+    {
+      "id": "84f875bb5ba5f9e250bfefa198dc6c4931a832ac38c55c45d7a6abe434d19e6f",
+      "method": "heading_halton_backfill",
+      "seed": 59,
+      "policy": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9,
+        "budget": 18
+      },
+      "options": [
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 76,
+          "walk_attempts": 138,
+          "walk_neighbor_radius_m": 0.8145004451723497,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        },
+        {
+          "walk_target_positions": 85,
+          "walk_attempts": 136,
+          "walk_neighbor_radius_m": 0.7573102447333191,
+          "walk_max_candidate_neighbors": 9,
+          "walk_candidate_check_budget": 18
+        }
+      ],
+      "strategies": [
+        {
+          "strategy": "adaptive",
+          "profile": {
+            "spacing": 0.35,
+            "degree": 12,
+            "cap": 1.3,
+            "k": 9,
+            "budget": 18
+          }
+        }
+      ],
+      "sequence": "elevation_noop"
+    }
+  ],
+  "full_builds": 184,
+  "maintenance_operations": 306,
+  "timed_ceiling": 490,
+  "budget": 500,
+  "slots": 364
+}

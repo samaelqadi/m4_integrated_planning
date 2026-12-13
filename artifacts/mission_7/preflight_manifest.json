@@ -1,0 +1,96 @@
+{
+  "split": "development",
+  "seed": 43,
+  "ground": {
+    "h4": {
+      "stride": 1
+    },
+    "heading_halton_radius": {
+      "spacing": 0.35,
+      "degree": 12,
+      "cap": 1.3
+    },
+    "heading_halton_backfill": {
+      "spacing": 0.35,
+      "degree": 12,
+      "cap": 1.3,
+      "k": 9,
+      "budget": 18
+    }
+  },
+  "flight": {
+    "local_lattice": {
+      "max_spacing": 0.5,
+      "span_factor": 1.25,
+      "ratio": 1.75
+    },
+    "halton_radius": {
+      "spacing": 0.65,
+      "degree": 8,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape"
+    },
+    "halton_backfill": {
+      "spacing": 0.65,
+      "degree": 8,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 6,
+      "budget": 12
+    }
+  },
+  "transition": {
+    "tile_m": 0.55,
+    "height_m": 0.625,
+    "attachment_m": 0.75,
+    "checks": 4
+  },
+  "fixture": "flight_assisted_development",
+  "timed_operations": 24,
+  "hard_limit": 900,
+  "source_hashes": {
+    "artifacts/mission_3b_ground/selected.json": "a153df2506a3f6ab246c37b7f7b303d04b5b1f04522d42530ea236069d25d618",
+    "artifacts/mission_5_flight/selected.json": "93ee9ca595247c31a8358b900e4b6d0998d053e479960c47f60d561dfdfb8ee9",
+    "artifacts/mission_6/selected.json": "fd8c0d7c18a2d380774b601b830ba8e9cd67dbcde5065bd6f54a37b9bc74c52a"
+  },
+  "combinations": [
+    [
+      "h4",
+      "local_lattice"
+    ],
+    [
+      "h4",
+      "halton_radius"
+    ],
+    [
+      "h4",
+      "halton_backfill"
+    ],
+    [
+      "heading_halton_radius",
+      "local_lattice"
+    ],
+    [
+      "heading_halton_radius",
+      "halton_radius"
+    ],
+    [
+      "heading_halton_radius",
+      "halton_backfill"
+    ],
+    [
+      "heading_halton_backfill",
+      "local_lattice"
+    ],
+    [
+      "heading_halton_backfill",
+      "halton_radius"
+    ],
+    [
+      "heading_halton_backfill",
+      "halton_backfill"
+    ]
+  ]
+}

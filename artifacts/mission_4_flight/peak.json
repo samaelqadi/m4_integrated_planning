@@ -1,0 +1,12 @@
+[
+  {
+    "fixture": "open_air_development",
+    "method": "local_lattice",
+    "peak_python_bytes": 1571812
+  },
+  {
+    "fixture": "open_air_development",
+    "method": "halton_backfill",
+    "peak_python_bytes": 541592
+  }
+]

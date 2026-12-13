@@ -1,0 +1,18 @@
+{
+  "incremental": {
+    "1": {
+      "baseline_bytes": 7884886,
+      "peak_bytes": 13540463,
+      "peak_growth_bytes": 5655577,
+      "end_bytes": 6517747
+    }
+  },
+  "full": {
+    "1": {
+      "baseline_bytes": 4228825,
+      "peak_bytes": 8441767,
+      "peak_growth_bytes": 4212942,
+      "end_bytes": 4059275
+    }
+  }
+}

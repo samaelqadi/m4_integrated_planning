@@ -1,0 +1,2704 @@
+{
+  "passed": true,
+  "envelope": "synthetic test sphere",
+  "audits": [
+    {
+      "room": "overhead_obstacle",
+      "fixture": {
+        "name": "overhead_obstacle",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0,
+              3.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "hanging box",
+              "box": {
+                "lower": [
+                  1.3,
+                  1.2,
+                  1.5
+                ],
+                "upper": [
+                  2.4,
+                  2.8,
+                  2.4
+                ]
+              }
+            },
+            {
+              "name": "vertical wall",
+              "box": {
+                "lower": [
+                  2.8,
+                  0.0,
+                  0.0
+                ],
+                "upper": [
+                  3.0,
+                  4.0,
+                  2.6
+                ]
+              }
+            }
+          ],
+          "unknown": [
+            {
+              "name": "unobserved volume",
+              "box": {
+                "lower": [
+                  0.3,
+                  2.9,
+                  0.8
+                ],
+                "upper": [
+                  0.8,
+                  3.5,
+                  2.2
+                ]
+              }
+            }
+          ]
+        },
+        "clearance_m": 0.15,
+        "probes": [
+          {
+            "name": "free air",
+            "start": [
+              0.5,
+              0.5,
+              1.0
+            ],
+            "end": [
+              2.5,
+              0.5,
+              1.0
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "below hanging box",
+            "start": [
+              0.5,
+              2.0,
+              1.0
+            ],
+            "end": [
+              2.5,
+              2.0,
+              1.0
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "through hanging box",
+            "start": [
+              0.5,
+              2.0,
+              2.0
+            ],
+            "end": [
+              2.5,
+              2.0,
+              2.0
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          {
+            "name": "through wall",
+            "start": [
+              2.5,
+              3.5,
+              1.25
+            ],
+            "end": [
+              3.5,
+              3.5,
+              1.25
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          {
+            "name": "too close to ceiling",
+            "start": [
+              0.5,
+              0.5,
+              2.9
+            ],
+            "end": [
+              2.5,
+              0.5,
+              2.9
+            ],
+            "expected": "outside_bounds",
+            "clearance_m": null
+          },
+          {
+            "name": "through unknown volume",
+            "start": [
+              0.5,
+              2.6,
+              1.4
+            ],
+            "end": [
+              0.5,
+              3.8,
+              1.4
+            ],
+            "expected": "unknown",
+            "clearance_m": null
+          }
+        ]
+      },
+      "voxel_geometry": {
+        "shape_zyx": [
+          60,
+          80,
+          80
+        ],
+        "resolution_m": 0.05,
+        "origin_xyz_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "frame_id": "synthetic_world"
+      },
+      "voxel_counts": {
+        "UNKNOWN": 4004,
+        "FREE": 346128,
+        "OCCUPIED": 33868
+      },
+      "summary": {
+        "position": {
+          "checked": 12,
+          "false_accepts": 0,
+          "false_rejects": 0
+        },
+        "motion": {
+          "checked": 12,
+          "false_accepts": 0,
+          "false_rejects": 0
+        }
+      },
+      "positions": [
+        {
+          "xyz_m": [
+            0.5,
+            0.5,
+            1.0
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            2.5,
+            0.5,
+            1.0
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            0.5,
+            2.0,
+            1.0
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            2.5,
+            2.0,
+            1.0
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            0.5,
+            2.0,
+            2.0
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            2.5,
+            2.0,
+            2.0
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": "obstacle",
+            "region": "hanging box",
+            "distance_m": 0.10000000000000009
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              37,
+              38,
+              47
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            2.5,
+            3.5,
+            1.25
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            3.5,
+            3.5,
+            1.25
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            0.5,
+            0.5,
+            2.9
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": "outside_bounds",
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": "outside_bounds",
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            2.5,
+            0.5,
+            2.9
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": "outside_bounds",
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": "outside_bounds",
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            0.5,
+            2.6,
+            1.4
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            0.5,
+            3.8,
+            1.4
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        }
+      ],
+      "motions": [
+        {
+          "probe": "free air",
+          "direction": "forward",
+          "start_xyz_m": [
+            0.5,
+            0.5,
+            1.0
+          ],
+          "end_xyz_m": [
+            2.5,
+            0.5,
+            1.0
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "free air",
+          "direction": "reverse",
+          "start_xyz_m": [
+            2.5,
+            0.5,
+            1.0
+          ],
+          "end_xyz_m": [
+            0.5,
+            0.5,
+            1.0
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "below hanging box",
+          "direction": "forward",
+          "start_xyz_m": [
+            0.5,
+            2.0,
+            1.0
+          ],
+          "end_xyz_m": [
+            2.5,
+            2.0,
+            1.0
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "below hanging box",
+          "direction": "reverse",
+          "start_xyz_m": [
+            2.5,
+            2.0,
+            1.0
+          ],
+          "end_xyz_m": [
+            0.5,
+            2.0,
+            1.0
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "through hanging box",
+          "direction": "forward",
+          "start_xyz_m": [
+            0.5,
+            2.0,
+            2.0
+          ],
+          "end_xyz_m": [
+            2.5,
+            2.0,
+            2.0
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "obstacle",
+            "region": "hanging box",
+            "distance_m": 0.0
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              36,
+              39,
+              26
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "through hanging box",
+          "direction": "reverse",
+          "start_xyz_m": [
+            2.5,
+            2.0,
+            2.0
+          ],
+          "end_xyz_m": [
+            0.5,
+            2.0,
+            2.0
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "obstacle",
+            "region": "hanging box",
+            "distance_m": 0.0
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              36,
+              39,
+              26
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "through wall",
+          "direction": "forward",
+          "start_xyz_m": [
+            2.5,
+            3.5,
+            1.25
+          ],
+          "end_xyz_m": [
+            3.5,
+            3.5,
+            1.25
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "obstacle",
+            "region": "vertical wall",
+            "distance_m": 0.0
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              21,
+              69,
+              55
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "through wall",
+          "direction": "reverse",
+          "start_xyz_m": [
+            3.5,
+            3.5,
+            1.25
+          ],
+          "end_xyz_m": [
+            2.5,
+            3.5,
+            1.25
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "obstacle",
+            "region": "vertical wall",
+            "distance_m": 0.0
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              21,
+              69,
+              55
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "too close to ceiling",
+          "direction": "forward",
+          "start_xyz_m": [
+            0.5,
+            0.5,
+            2.9
+          ],
+          "end_xyz_m": [
+            2.5,
+            0.5,
+            2.9
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "outside_bounds",
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": "outside_bounds",
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "too close to ceiling",
+          "direction": "reverse",
+          "start_xyz_m": [
+            2.5,
+            0.5,
+            2.9
+          ],
+          "end_xyz_m": [
+            0.5,
+            0.5,
+            2.9
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "outside_bounds",
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": "outside_bounds",
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "through unknown volume",
+          "direction": "forward",
+          "start_xyz_m": [
+            0.5,
+            2.6,
+            1.4
+          ],
+          "end_xyz_m": [
+            0.5,
+            3.8,
+            1.4
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "unknown",
+            "region": "unobserved volume",
+            "distance_m": 0.0
+          },
+          "production": {
+            "reason": "unknown",
+            "blocking_voxel_zyx": [
+              24,
+              57,
+              9
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "through unknown volume",
+          "direction": "reverse",
+          "start_xyz_m": [
+            0.5,
+            3.8,
+            1.4
+          ],
+          "end_xyz_m": [
+            0.5,
+            2.6,
+            1.4
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "unknown",
+            "region": "unobserved volume",
+            "distance_m": 0.0
+          },
+          "production": {
+            "reason": "unknown",
+            "blocking_voxel_zyx": [
+              24,
+              57,
+              9
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        }
+      ]
+    },
+    {
+      "room": "landing_zone",
+      "fixture": {
+        "name": "landing_zone",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0,
+              3.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "pad west rim",
+              "box": {
+                "lower": [
+                  0.5,
+                  0.5,
+                  0.0
+                ],
+                "upper": [
+                  0.75,
+                  1.5,
+                  0.3
+                ]
+              }
+            },
+            {
+              "name": "pad east rim",
+              "box": {
+                "lower": [
+                  1.25,
+                  0.5,
+                  0.0
+                ],
+                "upper": [
+                  1.5,
+                  1.5,
+                  0.3
+                ]
+              }
+            },
+            {
+              "name": "pad south rim",
+              "box": {
+                "lower": [
+                  0.75,
+                  0.5,
+                  0.0
+                ],
+                "upper": [
+                  1.25,
+                  0.75,
+                  0.3
+                ]
+              }
+            },
+            {
+              "name": "pad north rim",
+              "box": {
+                "lower": [
+                  0.75,
+                  1.25,
+                  0.0
+                ],
+                "upper": [
+                  1.25,
+                  1.5,
+                  0.3
+                ]
+              }
+            },
+            {
+              "name": "blocked column shelf",
+              "box": {
+                "lower": [
+                  2.3,
+                  1.8,
+                  0.9
+                ],
+                "upper": [
+                  3.2,
+                  2.7,
+                  1.2
+                ]
+              }
+            }
+          ],
+          "unknown": []
+        },
+        "clearance_m": 0.15,
+        "probes": [
+          {
+            "name": "clear vertical takeoff column",
+            "start": [
+              1.0,
+              1.0,
+              0.16
+            ],
+            "end": [
+              1.0,
+              1.0,
+              2.5
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "clear vertical landing column",
+            "start": [
+              1.0,
+              1.0,
+              2.5
+            ],
+            "end": [
+              1.0,
+              1.0,
+              0.16
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "blocked vertical column",
+            "start": [
+              2.75,
+              2.25,
+              2.5
+            ],
+            "end": [
+              2.75,
+              2.25,
+              0.16
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          {
+            "name": "near pad rim",
+            "start": [
+              1.19,
+              1.0,
+              0.9
+            ],
+            "end": [
+              1.19,
+              1.0,
+              0.16
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          }
+        ]
+      },
+      "voxel_geometry": {
+        "shape_zyx": [
+          60,
+          80,
+          80
+        ],
+        "resolution_m": 0.05,
+        "origin_xyz_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "frame_id": "synthetic_world"
+      },
+      "voxel_counts": {
+        "UNKNOWN": 0,
+        "FREE": 380148,
+        "OCCUPIED": 3852
+      },
+      "summary": {
+        "position": {
+          "checked": 6,
+          "false_accepts": 0,
+          "false_rejects": 0
+        },
+        "motion": {
+          "checked": 8,
+          "false_accepts": 0,
+          "false_rejects": 0
+        }
+      },
+      "positions": [
+        {
+          "xyz_m": [
+            1.0,
+            1.0,
+            0.16
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            1.0,
+            1.0,
+            2.5
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            2.75,
+            2.25,
+            2.5
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            2.75,
+            2.25,
+            0.16
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            1.19,
+            1.0,
+            0.9
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            1.19,
+            1.0,
+            0.16
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": "obstacle",
+            "region": "pad east rim",
+            "distance_m": 0.06000000000000005
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              0,
+              18,
+              25
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        }
+      ],
+      "motions": [
+        {
+          "probe": "clear vertical takeoff column",
+          "direction": "forward",
+          "start_xyz_m": [
+            1.0,
+            1.0,
+            0.16
+          ],
+          "end_xyz_m": [
+            1.0,
+            1.0,
+            2.5
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "clear vertical takeoff column",
+          "direction": "reverse",
+          "start_xyz_m": [
+            1.0,
+            1.0,
+            2.5
+          ],
+          "end_xyz_m": [
+            1.0,
+            1.0,
+            0.16
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "clear vertical landing column",
+          "direction": "forward",
+          "start_xyz_m": [
+            1.0,
+            1.0,
+            2.5
+          ],
+          "end_xyz_m": [
+            1.0,
+            1.0,
+            0.16
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "clear vertical landing column",
+          "direction": "reverse",
+          "start_xyz_m": [
+            1.0,
+            1.0,
+            0.16
+          ],
+          "end_xyz_m": [
+            1.0,
+            1.0,
+            2.5
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "blocked vertical column",
+          "direction": "forward",
+          "start_xyz_m": [
+            2.75,
+            2.25,
+            2.5
+          ],
+          "end_xyz_m": [
+            2.75,
+            2.25,
+            0.16
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "obstacle",
+            "region": "blocked column shelf",
+            "distance_m": 0.0
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              18,
+              41,
+              54
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "blocked vertical column",
+          "direction": "reverse",
+          "start_xyz_m": [
+            2.75,
+            2.25,
+            0.16
+          ],
+          "end_xyz_m": [
+            2.75,
+            2.25,
+            2.5
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "obstacle",
+            "region": "blocked column shelf",
+            "distance_m": 0.0
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              18,
+              41,
+              54
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "near pad rim",
+          "direction": "forward",
+          "start_xyz_m": [
+            1.19,
+            1.0,
+            0.9
+          ],
+          "end_xyz_m": [
+            1.19,
+            1.0,
+            0.16
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "obstacle",
+            "region": "pad east rim",
+            "distance_m": 0.06000000000000005
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              0,
+              18,
+              25
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "near pad rim",
+          "direction": "reverse",
+          "start_xyz_m": [
+            1.19,
+            1.0,
+            0.16
+          ],
+          "end_xyz_m": [
+            1.19,
+            1.0,
+            0.9
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "obstacle",
+            "region": "pad east rim",
+            "distance_m": 0.06000000000000005
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              0,
+              18,
+              25
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        }
+      ]
+    },
+    {
+      "room": "overhead_obstacle",
+      "fixture": {
+        "name": "overhead_obstacle",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0,
+              3.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "hanging box",
+              "box": {
+                "lower": [
+                  1.3,
+                  1.2,
+                  1.5
+                ],
+                "upper": [
+                  2.4,
+                  2.8,
+                  2.4
+                ]
+              }
+            },
+            {
+              "name": "vertical wall",
+              "box": {
+                "lower": [
+                  2.8,
+                  0.0,
+                  0.0
+                ],
+                "upper": [
+                  3.0,
+                  4.0,
+                  2.6
+                ]
+              }
+            }
+          ],
+          "unknown": [
+            {
+              "name": "unobserved volume",
+              "box": {
+                "lower": [
+                  0.3,
+                  2.9,
+                  0.8
+                ],
+                "upper": [
+                  0.8,
+                  3.5,
+                  2.2
+                ]
+              }
+            }
+          ]
+        },
+        "clearance_m": 0.15,
+        "probes": [
+          {
+            "name": "free air",
+            "start": [
+              0.5,
+              0.5,
+              1.0
+            ],
+            "end": [
+              2.5,
+              0.5,
+              1.0
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "below hanging box",
+            "start": [
+              0.5,
+              2.0,
+              1.0
+            ],
+            "end": [
+              2.5,
+              2.0,
+              1.0
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "through hanging box",
+            "start": [
+              0.5,
+              2.0,
+              2.0
+            ],
+            "end": [
+              2.5,
+              2.0,
+              2.0
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          {
+            "name": "through wall",
+            "start": [
+              2.5,
+              3.5,
+              1.25
+            ],
+            "end": [
+              3.5,
+              3.5,
+              1.25
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          {
+            "name": "too close to ceiling",
+            "start": [
+              0.5,
+              0.5,
+              2.9
+            ],
+            "end": [
+              2.5,
+              0.5,
+              2.9
+            ],
+            "expected": "outside_bounds",
+            "clearance_m": null
+          },
+          {
+            "name": "through unknown volume",
+            "start": [
+              0.5,
+              2.6,
+              1.4
+            ],
+            "end": [
+              0.5,
+              3.8,
+              1.4
+            ],
+            "expected": "unknown",
+            "clearance_m": null
+          }
+        ]
+      },
+      "voxel_geometry": {
+        "shape_zyx": [
+          6,
+          8,
+          8
+        ],
+        "resolution_m": 0.5,
+        "origin_xyz_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "frame_id": "synthetic_world"
+      },
+      "voxel_counts": {
+        "UNKNOWN": 16,
+        "FREE": 296,
+        "OCCUPIED": 72
+      },
+      "summary": {
+        "position": {
+          "checked": 12,
+          "false_accepts": 0,
+          "false_rejects": 4
+        },
+        "motion": {
+          "checked": 12,
+          "false_accepts": 0,
+          "false_rejects": 4
+        }
+      },
+      "positions": [
+        {
+          "xyz_m": [
+            0.5,
+            0.5,
+            1.0
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            2.5,
+            0.5,
+            1.0
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              1,
+              0,
+              5
+            ]
+          },
+          "false_accept": false,
+          "false_reject": true
+        },
+        {
+          "xyz_m": [
+            0.5,
+            2.0,
+            1.0
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            2.5,
+            2.0,
+            1.0
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              1,
+              3,
+              5
+            ]
+          },
+          "false_accept": false,
+          "false_reject": true
+        },
+        {
+          "xyz_m": [
+            0.5,
+            2.0,
+            2.0
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            2.5,
+            2.0,
+            2.0
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": "obstacle",
+            "region": "hanging box",
+            "distance_m": 0.10000000000000009
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              3,
+              3,
+              4
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            2.5,
+            3.5,
+            1.25
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              2,
+              6,
+              5
+            ]
+          },
+          "false_accept": false,
+          "false_reject": true
+        },
+        {
+          "xyz_m": [
+            3.5,
+            3.5,
+            1.25
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            0.5,
+            0.5,
+            2.9
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": "outside_bounds",
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": "outside_bounds",
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            2.5,
+            0.5,
+            2.9
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": "outside_bounds",
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": "outside_bounds",
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            0.5,
+            2.6,
+            1.4
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": "unknown",
+            "blocking_voxel_zyx": [
+              2,
+              5,
+              0
+            ]
+          },
+          "false_accept": false,
+          "false_reject": true
+        },
+        {
+          "xyz_m": [
+            0.5,
+            3.8,
+            1.4
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        }
+      ],
+      "motions": [
+        {
+          "probe": "free air",
+          "direction": "forward",
+          "start_xyz_m": [
+            0.5,
+            0.5,
+            1.0
+          ],
+          "end_xyz_m": [
+            2.5,
+            0.5,
+            1.0
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              1,
+              0,
+              5
+            ]
+          },
+          "false_accept": false,
+          "false_reject": true
+        },
+        {
+          "probe": "free air",
+          "direction": "reverse",
+          "start_xyz_m": [
+            2.5,
+            0.5,
+            1.0
+          ],
+          "end_xyz_m": [
+            0.5,
+            0.5,
+            1.0
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              1,
+              0,
+              5
+            ]
+          },
+          "false_accept": false,
+          "false_reject": true
+        },
+        {
+          "probe": "below hanging box",
+          "direction": "forward",
+          "start_xyz_m": [
+            0.5,
+            2.0,
+            1.0
+          ],
+          "end_xyz_m": [
+            2.5,
+            2.0,
+            1.0
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              1,
+              3,
+              5
+            ]
+          },
+          "false_accept": false,
+          "false_reject": true
+        },
+        {
+          "probe": "below hanging box",
+          "direction": "reverse",
+          "start_xyz_m": [
+            2.5,
+            2.0,
+            1.0
+          ],
+          "end_xyz_m": [
+            0.5,
+            2.0,
+            1.0
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              1,
+              3,
+              5
+            ]
+          },
+          "false_accept": false,
+          "false_reject": true
+        },
+        {
+          "probe": "through hanging box",
+          "direction": "forward",
+          "start_xyz_m": [
+            0.5,
+            2.0,
+            2.0
+          ],
+          "end_xyz_m": [
+            2.5,
+            2.0,
+            2.0
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "obstacle",
+            "region": "hanging box",
+            "distance_m": 0.0
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              3,
+              3,
+              2
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "through hanging box",
+          "direction": "reverse",
+          "start_xyz_m": [
+            2.5,
+            2.0,
+            2.0
+          ],
+          "end_xyz_m": [
+            0.5,
+            2.0,
+            2.0
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "obstacle",
+            "region": "hanging box",
+            "distance_m": 0.0
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              3,
+              3,
+              2
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "through wall",
+          "direction": "forward",
+          "start_xyz_m": [
+            2.5,
+            3.5,
+            1.25
+          ],
+          "end_xyz_m": [
+            3.5,
+            3.5,
+            1.25
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "obstacle",
+            "region": "vertical wall",
+            "distance_m": 0.0
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              2,
+              6,
+              5
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "through wall",
+          "direction": "reverse",
+          "start_xyz_m": [
+            3.5,
+            3.5,
+            1.25
+          ],
+          "end_xyz_m": [
+            2.5,
+            3.5,
+            1.25
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "obstacle",
+            "region": "vertical wall",
+            "distance_m": 0.0
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              2,
+              6,
+              5
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "too close to ceiling",
+          "direction": "forward",
+          "start_xyz_m": [
+            0.5,
+            0.5,
+            2.9
+          ],
+          "end_xyz_m": [
+            2.5,
+            0.5,
+            2.9
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "outside_bounds",
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": "outside_bounds",
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "too close to ceiling",
+          "direction": "reverse",
+          "start_xyz_m": [
+            2.5,
+            0.5,
+            2.9
+          ],
+          "end_xyz_m": [
+            0.5,
+            0.5,
+            2.9
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "outside_bounds",
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": "outside_bounds",
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "through unknown volume",
+          "direction": "forward",
+          "start_xyz_m": [
+            0.5,
+            2.6,
+            1.4
+          ],
+          "end_xyz_m": [
+            0.5,
+            3.8,
+            1.4
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "unknown",
+            "region": "unobserved volume",
+            "distance_m": 0.0
+          },
+          "production": {
+            "reason": "unknown",
+            "blocking_voxel_zyx": [
+              2,
+              5,
+              0
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "through unknown volume",
+          "direction": "reverse",
+          "start_xyz_m": [
+            0.5,
+            3.8,
+            1.4
+          ],
+          "end_xyz_m": [
+            0.5,
+            2.6,
+            1.4
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "unknown",
+            "region": "unobserved volume",
+            "distance_m": 0.0
+          },
+          "production": {
+            "reason": "unknown",
+            "blocking_voxel_zyx": [
+              2,
+              5,
+              0
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        }
+      ]
+    },
+    {
+      "room": "landing_zone",
+      "fixture": {
+        "name": "landing_zone",
+        "space": {
+          "bounds": {
+            "lower": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "upper": [
+              4.0,
+              4.0,
+              3.0
+            ]
+          },
+          "obstacles": [
+            {
+              "name": "pad west rim",
+              "box": {
+                "lower": [
+                  0.5,
+                  0.5,
+                  0.0
+                ],
+                "upper": [
+                  0.75,
+                  1.5,
+                  0.3
+                ]
+              }
+            },
+            {
+              "name": "pad east rim",
+              "box": {
+                "lower": [
+                  1.25,
+                  0.5,
+                  0.0
+                ],
+                "upper": [
+                  1.5,
+                  1.5,
+                  0.3
+                ]
+              }
+            },
+            {
+              "name": "pad south rim",
+              "box": {
+                "lower": [
+                  0.75,
+                  0.5,
+                  0.0
+                ],
+                "upper": [
+                  1.25,
+                  0.75,
+                  0.3
+                ]
+              }
+            },
+            {
+              "name": "pad north rim",
+              "box": {
+                "lower": [
+                  0.75,
+                  1.25,
+                  0.0
+                ],
+                "upper": [
+                  1.25,
+                  1.5,
+                  0.3
+                ]
+              }
+            },
+            {
+              "name": "blocked column shelf",
+              "box": {
+                "lower": [
+                  2.3,
+                  1.8,
+                  0.9
+                ],
+                "upper": [
+                  3.2,
+                  2.7,
+                  1.2
+                ]
+              }
+            }
+          ],
+          "unknown": []
+        },
+        "clearance_m": 0.15,
+        "probes": [
+          {
+            "name": "clear vertical takeoff column",
+            "start": [
+              1.0,
+              1.0,
+              0.16
+            ],
+            "end": [
+              1.0,
+              1.0,
+              2.5
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "clear vertical landing column",
+            "start": [
+              1.0,
+              1.0,
+              2.5
+            ],
+            "end": [
+              1.0,
+              1.0,
+              0.16
+            ],
+            "expected": null,
+            "clearance_m": null
+          },
+          {
+            "name": "blocked vertical column",
+            "start": [
+              2.75,
+              2.25,
+              2.5
+            ],
+            "end": [
+              2.75,
+              2.25,
+              0.16
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          },
+          {
+            "name": "near pad rim",
+            "start": [
+              1.19,
+              1.0,
+              0.9
+            ],
+            "end": [
+              1.19,
+              1.0,
+              0.16
+            ],
+            "expected": "obstacle",
+            "clearance_m": null
+          }
+        ]
+      },
+      "voxel_geometry": {
+        "shape_zyx": [
+          6,
+          8,
+          8
+        ],
+        "resolution_m": 0.5,
+        "origin_xyz_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "frame_id": "synthetic_world"
+      },
+      "voxel_counts": {
+        "UNKNOWN": 0,
+        "FREE": 362,
+        "OCCUPIED": 22
+      },
+      "summary": {
+        "position": {
+          "checked": 6,
+          "false_accepts": 0,
+          "false_rejects": 1
+        },
+        "motion": {
+          "checked": 8,
+          "false_accepts": 0,
+          "false_rejects": 4
+        }
+      },
+      "positions": [
+        {
+          "xyz_m": [
+            1.0,
+            1.0,
+            0.16
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              0,
+              1,
+              1
+            ]
+          },
+          "false_accept": false,
+          "false_reject": true
+        },
+        {
+          "xyz_m": [
+            1.0,
+            1.0,
+            2.5
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            2.75,
+            2.25,
+            2.5
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            2.75,
+            2.25,
+            0.16
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            1.19,
+            1.0,
+            0.9
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": null,
+            "blocking_voxel_zyx": null
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "xyz_m": [
+            1.19,
+            1.0,
+            0.16
+          ],
+          "clearance_m": 0.15,
+          "analytic": {
+            "reason": "obstacle",
+            "region": "pad east rim",
+            "distance_m": 0.06000000000000005
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              0,
+              1,
+              2
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        }
+      ],
+      "motions": [
+        {
+          "probe": "clear vertical takeoff column",
+          "direction": "forward",
+          "start_xyz_m": [
+            1.0,
+            1.0,
+            0.16
+          ],
+          "end_xyz_m": [
+            1.0,
+            1.0,
+            2.5
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              0,
+              1,
+              1
+            ]
+          },
+          "false_accept": false,
+          "false_reject": true
+        },
+        {
+          "probe": "clear vertical takeoff column",
+          "direction": "reverse",
+          "start_xyz_m": [
+            1.0,
+            1.0,
+            2.5
+          ],
+          "end_xyz_m": [
+            1.0,
+            1.0,
+            0.16
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              0,
+              1,
+              1
+            ]
+          },
+          "false_accept": false,
+          "false_reject": true
+        },
+        {
+          "probe": "clear vertical landing column",
+          "direction": "forward",
+          "start_xyz_m": [
+            1.0,
+            1.0,
+            2.5
+          ],
+          "end_xyz_m": [
+            1.0,
+            1.0,
+            0.16
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              0,
+              1,
+              1
+            ]
+          },
+          "false_accept": false,
+          "false_reject": true
+        },
+        {
+          "probe": "clear vertical landing column",
+          "direction": "reverse",
+          "start_xyz_m": [
+            1.0,
+            1.0,
+            0.16
+          ],
+          "end_xyz_m": [
+            1.0,
+            1.0,
+            2.5
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": null,
+            "region": null,
+            "distance_m": null
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              0,
+              1,
+              1
+            ]
+          },
+          "false_accept": false,
+          "false_reject": true
+        },
+        {
+          "probe": "blocked vertical column",
+          "direction": "forward",
+          "start_xyz_m": [
+            2.75,
+            2.25,
+            2.5
+          ],
+          "end_xyz_m": [
+            2.75,
+            2.25,
+            0.16
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "obstacle",
+            "region": "blocked column shelf",
+            "distance_m": 0.0
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              1,
+              4,
+              5
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "blocked vertical column",
+          "direction": "reverse",
+          "start_xyz_m": [
+            2.75,
+            2.25,
+            0.16
+          ],
+          "end_xyz_m": [
+            2.75,
+            2.25,
+            2.5
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "obstacle",
+            "region": "blocked column shelf",
+            "distance_m": 0.0
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              1,
+              4,
+              5
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "near pad rim",
+          "direction": "forward",
+          "start_xyz_m": [
+            1.19,
+            1.0,
+            0.9
+          ],
+          "end_xyz_m": [
+            1.19,
+            1.0,
+            0.16
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "obstacle",
+            "region": "pad east rim",
+            "distance_m": 0.06000000000000005
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              0,
+              1,
+              2
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        },
+        {
+          "probe": "near pad rim",
+          "direction": "reverse",
+          "start_xyz_m": [
+            1.19,
+            1.0,
+            0.16
+          ],
+          "end_xyz_m": [
+            1.19,
+            1.0,
+            0.9
+          ],
+          "clearance_m": 0.15,
+          "fixture_expectation_matches": true,
+          "analytic": {
+            "reason": "obstacle",
+            "region": "pad east rim",
+            "distance_m": 0.06000000000000005
+          },
+          "production": {
+            "reason": "occupied",
+            "blocking_voxel_zyx": [
+              0,
+              1,
+              2
+            ]
+          },
+          "false_accept": false,
+          "false_reject": false
+        }
+      ]
+    }
+  ]
+}

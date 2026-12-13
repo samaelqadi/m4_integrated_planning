@@ -1,0 +1,300 @@
+[
+  [
+    "local_lattice",
+    "fixed",
+    {
+      "spacing": 0.375,
+      "ratio": 1.5
+    }
+  ],
+  [
+    "local_lattice",
+    "fixed",
+    {
+      "spacing": 0.65,
+      "ratio": 1.75
+    }
+  ],
+  [
+    "local_lattice",
+    "adaptive",
+    {
+      "max_spacing": 0.5,
+      "span_factor": 1.0,
+      "ratio": 1.5
+    }
+  ],
+  [
+    "local_lattice",
+    "adaptive",
+    {
+      "max_spacing": 0.5,
+      "span_factor": 1.25,
+      "ratio": 1.75
+    }
+  ],
+  [
+    "uniform_radius",
+    "fixed",
+    {
+      "n": 64,
+      "radius": 1.0,
+      "attempt_cap": 384
+    }
+  ],
+  [
+    "uniform_radius",
+    "fixed",
+    {
+      "n": 96,
+      "radius": 1.15,
+      "attempt_cap": 384
+    }
+  ],
+  [
+    "uniform_radius",
+    "adaptive",
+    {
+      "spacing": 0.5,
+      "degree": 6,
+      "cap": 1.35,
+      "attempt_cap": 640,
+      "model": "shape"
+    }
+  ],
+  [
+    "uniform_radius",
+    "adaptive",
+    {
+      "spacing": 0.5,
+      "degree": 8,
+      "cap": 1.35,
+      "attempt_cap": 640,
+      "model": "shape"
+    }
+  ],
+  [
+    "uniform_knn",
+    "fixed",
+    {
+      "n": 64,
+      "radius": 1.0,
+      "attempt_cap": 384,
+      "k": 8
+    }
+  ],
+  [
+    "uniform_knn",
+    "fixed",
+    {
+      "n": 96,
+      "radius": 1.15,
+      "attempt_cap": 384,
+      "k": 10
+    }
+  ],
+  [
+    "uniform_knn",
+    "adaptive",
+    {
+      "spacing": 0.65,
+      "degree": 8,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 6
+    }
+  ],
+  [
+    "uniform_knn",
+    "adaptive",
+    {
+      "spacing": 0.65,
+      "degree": 10,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 8
+    }
+  ],
+  [
+    "uniform_backfill",
+    "fixed",
+    {
+      "n": 64,
+      "radius": 1.0,
+      "attempt_cap": 384,
+      "k": 8,
+      "budget": 16
+    }
+  ],
+  [
+    "uniform_backfill",
+    "fixed",
+    {
+      "n": 96,
+      "radius": 1.15,
+      "attempt_cap": 384,
+      "k": 8,
+      "budget": 24
+    }
+  ],
+  [
+    "uniform_backfill",
+    "adaptive",
+    {
+      "spacing": 0.65,
+      "degree": 8,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 6,
+      "budget": 12
+    }
+  ],
+  [
+    "uniform_backfill",
+    "adaptive",
+    {
+      "spacing": 0.65,
+      "degree": 10,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 6,
+      "budget": 18
+    }
+  ],
+  [
+    "halton_radius",
+    "fixed",
+    {
+      "n": 64,
+      "radius": 1.0,
+      "attempt_cap": 384
+    }
+  ],
+  [
+    "halton_radius",
+    "fixed",
+    {
+      "n": 96,
+      "radius": 1.15,
+      "attempt_cap": 384
+    }
+  ],
+  [
+    "halton_radius",
+    "adaptive",
+    {
+      "spacing": 0.65,
+      "degree": 8,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape"
+    }
+  ],
+  [
+    "halton_radius",
+    "adaptive",
+    {
+      "spacing": 0.65,
+      "degree": 10,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape"
+    }
+  ],
+  [
+    "halton_knn",
+    "fixed",
+    {
+      "n": 96,
+      "radius": 0.8,
+      "attempt_cap": 640,
+      "k": 12
+    }
+  ],
+  [
+    "halton_knn",
+    "fixed",
+    {
+      "n": 128,
+      "radius": 0.9500000000000001,
+      "attempt_cap": 640,
+      "k": 12
+    }
+  ],
+  [
+    "halton_knn",
+    "adaptive",
+    {
+      "spacing": 0.65,
+      "degree": 8,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 6
+    }
+  ],
+  [
+    "halton_knn",
+    "adaptive",
+    {
+      "spacing": 0.65,
+      "degree": 10,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 8
+    }
+  ],
+  [
+    "halton_backfill",
+    "fixed",
+    {
+      "n": 96,
+      "radius": 0.8,
+      "attempt_cap": 640,
+      "k": 12,
+      "budget": 36
+    }
+  ],
+  [
+    "halton_backfill",
+    "fixed",
+    {
+      "n": 128,
+      "radius": 0.9500000000000001,
+      "attempt_cap": 640,
+      "k": 12,
+      "budget": 36
+    }
+  ],
+  [
+    "halton_backfill",
+    "adaptive",
+    {
+      "spacing": 0.65,
+      "degree": 8,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 6,
+      "budget": 12
+    }
+  ],
+  [
+    "halton_backfill",
+    "adaptive",
+    {
+      "spacing": 0.65,
+      "degree": 10,
+      "cap": 1.35,
+      "attempt_cap": 384,
+      "model": "shape",
+      "k": 6,
+      "budget": 18
+    }
+  ]
+]

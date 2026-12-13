@@ -1,0 +1,172 @@
+{
+  "fixture": {
+    "name": "vertical_detour_development",
+    "family": "vertical_detour",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "wall",
+          "box": {
+            "lower": [
+              1.875,
+              0
+            ],
+            "upper": [
+              2.125,
+              3
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "over_low_wall",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.25
+          ],
+          [
+            0.625,
+            1.5,
+            0.75
+          ],
+          [
+            3.375,
+            1.5,
+            0.75
+          ],
+          [
+            3.375,
+            1.5,
+            0.25
+          ]
+        ],
+        "moves": [
+          "FLY",
+          "FLY",
+          "FLY"
+        ],
+        "expected": "feasible",
+        "justification": "Existing flight-assisted wall, flight only."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3,
+          1.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "low partition",
+          "box": {
+            "lower": [
+              1.875,
+              0,
+              0
+            ],
+            "upper": [
+              2.125,
+              3,
+              0.375
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  "seeds": [
+    43,
+    59
+  ],
+  "profiles": [
+    {
+      "ground": "h4",
+      "flight": "local_lattice",
+      "policy": {
+        "tile_m": 0.55,
+        "height_m": 0.625,
+        "attachment_m": 0.75,
+        "checks": 4
+      }
+    },
+    {
+      "ground": "heading_halton_backfill",
+      "flight": "local_lattice",
+      "policy": {
+        "tile_m": 0.55,
+        "height_m": 0.625,
+        "attachment_m": 0.75,
+        "checks": 4
+      }
+    }
+  ],
+  "phase": "vertical",
+  "planned": 4
+}

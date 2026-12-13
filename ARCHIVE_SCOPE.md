@@ -1,0 +1,94 @@
+# Handover archive scope
+
+The review checkout is a curated snapshot of the approved standalone repository. The original WSL checkout retains the complete history, larger journals, generated figures and earlier review bundles. This checkout preserves production and test sources, synthetic fixtures, result tables and the complete Mission 7 input journals required to reproduce the final comparison. Both Mission 7 review packages are retained because the closure verification checks their original SHA-256 manifests.
+
+The Mission 5 and 6 review package mirrors are retained in the original checkout. Their source, selected results and reports are available at the top level and under artifacts here. Older verifiers that require omitted campaign journals must run in the full original checkout. The Mission 7 saved-result verifier can run here. No campaigns or tests were executed to prepare this export.
+
+## Paths retained only in the original archive
+
+- artifacts/mission_3b_ground/coarse_clutter_optimization.jsonl
+- artifacts/mission_3b_ground/coarse_doorway_above_development.jsonl
+- artifacts/mission_3b_ground/coarse_maze_bottleneck_dead_end_optimization.jsonl
+- artifacts/mission_3b_ground/coarse_open_room_development.jsonl
+- artifacts/mission_3b_ground/coarse_partial_room_optimization.jsonl
+- artifacts/mission_3b_ground/coarse_ramp_slope_development.jsonl
+- artifacts/mission_3b_ground/final_targeted/control_maze_bottleneck_dead_end_development.jsonl
+- artifacts/mission_3b_ground/final_targeted/corridor_control_corridor_above_development.jsonl
+- artifacts/mission_3b_ground/final_targeted/tuned_corridor_above_development.jsonl
+- artifacts/mission_3b_ground/final_targeted/tuned_multiroom_optimization.jsonl
+- artifacts/mission_3b_ground/final_targeted/tuned_uneven_surface_development.jsonl
+- artifacts/mission_3b_ground/final_targeted/validation_corridor_above_development.jsonl
+- artifacts/mission_3b_ground/final_targeted/validation_multiroom_optimization.jsonl
+- artifacts/mission_3b_ground/final_targeted/validation_uneven_surface_development.jsonl
+- artifacts/mission_3b_ground/interaction_corridor_above_optimization.jsonl
+- artifacts/mission_3b_ground/interaction_maze_bottleneck_dead_end_optimization.jsonl
+- artifacts/mission_3b_ground/profile_clutter_optimization.jsonl
+- artifacts/mission_3b_ground/refinement_corridor_above_optimization.jsonl
+- artifacts/mission_3b_ground/refinement_maze_bottleneck_dead_end_development.jsonl
+- artifacts/mission_3b_ground/refinement_multiroom_development.jsonl
+- artifacts/mission_3b_ground/refinement_open_room_optimization.jsonl
+- artifacts/mission_3b_ground/refinement_solid_wall_optimization.jsonl
+- artifacts/mission_3b_ground/refinement_uneven_surface_optimization.jsonl
+- artifacts/mission_3c_1/peak_corridor_above_development.jsonl
+- artifacts/mission_3c_1/trial_blocked_reopened_1_development.jsonl
+- artifacts/mission_3c_1/trial_clutter_development.jsonl
+- artifacts/mission_3c_1/trial_corridor_above_development.jsonl
+- artifacts/mission_3c_1/trial_corridor_at_optimization.jsonl
+- artifacts/mission_3c_1/trial_disconnected_optimization.jsonl
+- artifacts/mission_3c_1/trial_doorway_above_optimization.jsonl
+- artifacts/mission_3c_1/trial_dynamic_obstacle_1_optimization.jsonl
+- artifacts/mission_3c_1/trial_expanding_mapped_area_2_optimization.jsonl
+- artifacts/mission_3c_1/trial_flight_assisted_optimization.jsonl
+- artifacts/mission_3c_1/trial_maze_bottleneck_dead_end_development.jsonl
+- artifacts/mission_3c_1/trial_maze_bottleneck_dead_end_optimization.jsonl
+- artifacts/mission_3c_1/trial_multiroom_optimization.jsonl
+- artifacts/mission_3c_1/trial_open_room_optimization.jsonl
+- artifacts/mission_3c_1/trial_partial_room_development.jsonl
+- artifacts/mission_3c_1/trial_progressive_discovery_1_optimization.jsonl
+- artifacts/mission_3c_1/trial_raised_platform_optimization.jsonl
+- artifacts/mission_3c_1/trial_ramp_slope_development.jsonl
+- artifacts/mission_3c_1/trial_ramp_slope_steep_optimization.jsonl
+- artifacts/mission_3c_1/trial_solid_wall_development.jsonl
+- artifacts/mission_3c_1/trial_steps_rough_optimization.jsonl
+- artifacts/mission_3c_1/trial_uneven_surface_development.jsonl
+- artifacts/mission_5_flight/air_partition_development.jsonl
+- artifacts/mission_5_flight/ceiling_height_development.jsonl
+- artifacts/mission_5_flight/ceiling_height_optimization.jsonl
+- artifacts/mission_5_flight/low_ceiling_optimization.jsonl
+- artifacts/mission_5_flight/open_air_development.jsonl
+- artifacts/mission_5_flight/open_air_optimization.jsonl
+- artifacts/mission_5_flight/overhead_obstacle_development.jsonl
+- artifacts/mission_5_flight/progressive_window_development.jsonl
+- artifacts/mission_5_flight/restricted_air_development.jsonl
+- artifacts/mission_5_flight/restricted_air_optimization.jsonl
+- artifacts/mission_5_flight/unknown_air_development.jsonl
+- artifacts/mission_5_flight/vertical_detour_development.jsonl
+- artifacts/mission_5_flight/vertical_detour_optimization.jsonl
+- artifacts/stage_2/clearance_gap.png
+- artifacts/stage_2/doorway.png
+- artifacts/stage_2/empty.png
+- artifacts/stage_2/narrow_corridor.png
+- artifacts/stage_2/raised_platform.png
+- artifacts/stage_2/ramp.png
+- artifacts/stage_2/solid_wall.png
+- artifacts/stage_2/thin_wall.png
+- artifacts/stage_2/unknown_ground.png
+- artifacts/stage_2_1/clearance_gap.png
+- artifacts/stage_2_1/doorway.png
+- artifacts/stage_2_1/empty.png
+- artifacts/stage_2_1/landing_zone.png
+- artifacts/stage_2_1/narrow_corridor.png
+- artifacts/stage_2_1/overhead_obstacle.png
+- artifacts/stage_2_1/raised_platform.png
+- artifacts/stage_2_1/ramp.png
+- artifacts/stage_2_1/solid_wall.png
+- artifacts/stage_2_1/thin_wall.png
+- artifacts/stage_2_1/unknown_ground.png
+- artifacts/stage_6_benchmark/corridor_sensitivity/runs.jsonl
+- artifacts/stage_6_benchmark/pilot_run.log
+- artifacts/stage_7_1_calibration/pilot/corridor_queries.png
+- artifacts/stage_7_1_calibration/pilot/degree_calibration.png
+- artifacts/stage_7_1_calibration/pilot_refined/corridor_queries.png
+- artifacts/stage_7_1_calibration/pilot_refined/degree_calibration.png
+- artifacts/stage_8_knn_benchmark/pilot/reachability_edges.png
+- artifacts/stage_8_knn_benchmark/pilot/time_memory.png

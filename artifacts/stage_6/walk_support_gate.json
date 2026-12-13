@@ -1,0 +1,1159 @@
+{
+  "decision": "NO-GO",
+  "false_accepts": 4,
+  "false_rejects": 0,
+  "checks": [
+    {
+      "name": "short_centerline_step",
+      "start": [
+        0.4,
+        1.61
+      ],
+      "goal": [
+        1.61,
+        0.4
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 1,
+      "step_limit": 0.05,
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "reverse": false,
+      "start_world": [
+        0.4,
+        1.61
+      ],
+      "goal_world": [
+        1.61,
+        0.4
+      ],
+      "patch_distance_m": 0.0,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": false,
+      "validator_valid": false
+    },
+    {
+      "name": "short_centerline_step",
+      "start": [
+        0.4,
+        1.61
+      ],
+      "goal": [
+        1.61,
+        0.4
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 1,
+      "step_limit": 0.05,
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "reverse": true,
+      "start_world": [
+        1.61,
+        0.4
+      ],
+      "goal_world": [
+        0.4,
+        1.61
+      ],
+      "patch_distance_m": 0.0,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": false,
+      "validator_valid": false
+    },
+    {
+      "name": "short_centerline_step",
+      "start": [
+        0.4,
+        1.61
+      ],
+      "goal": [
+        1.61,
+        0.4
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 1,
+      "step_limit": 0.05,
+      "origin": [
+        -4.0,
+        3.0
+      ],
+      "reverse": false,
+      "start_world": [
+        -3.6,
+        4.61
+      ],
+      "goal_world": [
+        -2.3899999999999997,
+        3.4
+      ],
+      "patch_distance_m": 0.0,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": false,
+      "validator_valid": false
+    },
+    {
+      "name": "short_centerline_step",
+      "start": [
+        0.4,
+        1.61
+      ],
+      "goal": [
+        1.61,
+        0.4
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 1,
+      "step_limit": 0.05,
+      "origin": [
+        -4.0,
+        3.0
+      ],
+      "reverse": true,
+      "start_world": [
+        -2.3899999999999997,
+        3.4
+      ],
+      "goal_world": [
+        -3.6,
+        4.61
+      ],
+      "patch_distance_m": 0.0,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": false,
+      "validator_valid": false
+    },
+    {
+      "name": "permitted_centerline_step",
+      "start": [
+        0.4,
+        1.61
+      ],
+      "goal": [
+        1.61,
+        0.4
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 1,
+      "step_limit": 0.25,
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "reverse": false,
+      "start_world": [
+        0.4,
+        1.61
+      ],
+      "goal_world": [
+        1.61,
+        0.4
+      ],
+      "patch_distance_m": 0.0,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": true,
+      "validator_valid": true
+    },
+    {
+      "name": "permitted_centerline_step",
+      "start": [
+        0.4,
+        1.61
+      ],
+      "goal": [
+        1.61,
+        0.4
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 1,
+      "step_limit": 0.25,
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "reverse": true,
+      "start_world": [
+        1.61,
+        0.4
+      ],
+      "goal_world": [
+        0.4,
+        1.61
+      ],
+      "patch_distance_m": 0.0,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": true,
+      "validator_valid": true
+    },
+    {
+      "name": "permitted_centerline_step",
+      "start": [
+        0.4,
+        1.61
+      ],
+      "goal": [
+        1.61,
+        0.4
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 1,
+      "step_limit": 0.25,
+      "origin": [
+        -4.0,
+        3.0
+      ],
+      "reverse": false,
+      "start_world": [
+        -3.6,
+        4.61
+      ],
+      "goal_world": [
+        -2.3899999999999997,
+        3.4
+      ],
+      "patch_distance_m": 0.0,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": true,
+      "validator_valid": true
+    },
+    {
+      "name": "permitted_centerline_step",
+      "start": [
+        0.4,
+        1.61
+      ],
+      "goal": [
+        1.61,
+        0.4
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 1,
+      "step_limit": 0.25,
+      "origin": [
+        -4.0,
+        3.0
+      ],
+      "reverse": true,
+      "start_world": [
+        -2.3899999999999997,
+        3.4
+      ],
+      "goal_world": [
+        -3.6,
+        4.61
+      ],
+      "patch_distance_m": 0.0,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": true,
+      "validator_valid": true
+    },
+    {
+      "name": "short_unknown_patch",
+      "start": [
+        0.4,
+        1.59
+      ],
+      "goal": [
+        1.59,
+        0.4
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "unknown",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "reverse": false,
+      "start_world": [
+        0.4,
+        1.59
+      ],
+      "goal_world": [
+        1.59,
+        0.4
+      ],
+      "patch_distance_m": 0.007071067811865403,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": false,
+      "validator_valid": false
+    },
+    {
+      "name": "short_unknown_patch",
+      "start": [
+        0.4,
+        1.59
+      ],
+      "goal": [
+        1.59,
+        0.4
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "unknown",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "reverse": true,
+      "start_world": [
+        1.59,
+        0.4
+      ],
+      "goal_world": [
+        0.4,
+        1.59
+      ],
+      "patch_distance_m": 0.007071067811865403,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": false,
+      "validator_valid": false
+    },
+    {
+      "name": "short_unknown_patch",
+      "start": [
+        0.4,
+        1.59
+      ],
+      "goal": [
+        1.59,
+        0.4
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "unknown",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        -4.0,
+        3.0
+      ],
+      "reverse": false,
+      "start_world": [
+        -3.6,
+        4.59
+      ],
+      "goal_world": [
+        -2.41,
+        3.4
+      ],
+      "patch_distance_m": 0.007071067811865324,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": false,
+      "validator_valid": false
+    },
+    {
+      "name": "short_unknown_patch",
+      "start": [
+        0.4,
+        1.59
+      ],
+      "goal": [
+        1.59,
+        0.4
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "unknown",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        -4.0,
+        3.0
+      ],
+      "reverse": true,
+      "start_world": [
+        -2.41,
+        3.4
+      ],
+      "goal_world": [
+        -3.6,
+        4.59
+      ],
+      "patch_distance_m": 0.007071067811865324,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": false,
+      "validator_valid": false
+    },
+    {
+      "name": "short_missing_elevation",
+      "start": [
+        0.4,
+        1.59
+      ],
+      "goal": [
+        1.59,
+        0.4
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "missing",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "reverse": false,
+      "start_world": [
+        0.4,
+        1.59
+      ],
+      "goal_world": [
+        1.59,
+        0.4
+      ],
+      "patch_distance_m": 0.007071067811865403,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": false,
+      "validator_valid": false
+    },
+    {
+      "name": "short_missing_elevation",
+      "start": [
+        0.4,
+        1.59
+      ],
+      "goal": [
+        1.59,
+        0.4
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "missing",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "reverse": true,
+      "start_world": [
+        1.59,
+        0.4
+      ],
+      "goal_world": [
+        0.4,
+        1.59
+      ],
+      "patch_distance_m": 0.007071067811865403,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": false,
+      "validator_valid": false
+    },
+    {
+      "name": "short_missing_elevation",
+      "start": [
+        0.4,
+        1.59
+      ],
+      "goal": [
+        1.59,
+        0.4
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "missing",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        -4.0,
+        3.0
+      ],
+      "reverse": false,
+      "start_world": [
+        -3.6,
+        4.59
+      ],
+      "goal_world": [
+        -2.41,
+        3.4
+      ],
+      "patch_distance_m": 0.007071067811865324,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": false,
+      "validator_valid": false
+    },
+    {
+      "name": "short_missing_elevation",
+      "start": [
+        0.4,
+        1.59
+      ],
+      "goal": [
+        1.59,
+        0.4
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "missing",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        -4.0,
+        3.0
+      ],
+      "reverse": true,
+      "start_world": [
+        -2.41,
+        3.4
+      ],
+      "goal_world": [
+        -3.6,
+        4.59
+      ],
+      "patch_distance_m": 0.007071067811865324,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": false,
+      "validator_valid": false
+    },
+    {
+      "name": "short_raised_flank",
+      "start": [
+        0.4,
+        1.59
+      ],
+      "goal": [
+        1.59,
+        0.4
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "reverse": false,
+      "start_world": [
+        0.4,
+        1.59
+      ],
+      "goal_world": [
+        1.59,
+        0.4
+      ],
+      "patch_distance_m": 0.007071067811865403,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": false,
+      "validator_valid": true
+    },
+    {
+      "name": "short_raised_flank",
+      "start": [
+        0.4,
+        1.59
+      ],
+      "goal": [
+        1.59,
+        0.4
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "reverse": true,
+      "start_world": [
+        1.59,
+        0.4
+      ],
+      "goal_world": [
+        0.4,
+        1.59
+      ],
+      "patch_distance_m": 0.007071067811865403,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": false,
+      "validator_valid": true
+    },
+    {
+      "name": "short_raised_flank",
+      "start": [
+        0.4,
+        1.59
+      ],
+      "goal": [
+        1.59,
+        0.4
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        -4.0,
+        3.0
+      ],
+      "reverse": false,
+      "start_world": [
+        -3.6,
+        4.59
+      ],
+      "goal_world": [
+        -2.41,
+        3.4
+      ],
+      "patch_distance_m": 0.007071067811865324,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": false,
+      "validator_valid": true
+    },
+    {
+      "name": "short_raised_flank",
+      "start": [
+        0.4,
+        1.59
+      ],
+      "goal": [
+        1.59,
+        0.4
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        -4.0,
+        3.0
+      ],
+      "reverse": true,
+      "start_world": [
+        -2.41,
+        3.4
+      ],
+      "goal_world": [
+        -3.6,
+        4.59
+      ],
+      "patch_distance_m": 0.007071067811865324,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": false,
+      "validator_valid": true
+    },
+    {
+      "name": "flank_clear",
+      "start": [
+        0.4,
+        1.59
+      ],
+      "goal": [
+        1.59,
+        0.4
+      ],
+      "radius": 0.005,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "reverse": false,
+      "start_world": [
+        0.4,
+        1.59
+      ],
+      "goal_world": [
+        1.59,
+        0.4
+      ],
+      "patch_distance_m": 0.007071067811865403,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": true,
+      "validator_valid": true
+    },
+    {
+      "name": "flank_clear",
+      "start": [
+        0.4,
+        1.59
+      ],
+      "goal": [
+        1.59,
+        0.4
+      ],
+      "radius": 0.005,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "reverse": true,
+      "start_world": [
+        1.59,
+        0.4
+      ],
+      "goal_world": [
+        0.4,
+        1.59
+      ],
+      "patch_distance_m": 0.007071067811865403,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": true,
+      "validator_valid": true
+    },
+    {
+      "name": "flank_clear",
+      "start": [
+        0.4,
+        1.59
+      ],
+      "goal": [
+        1.59,
+        0.4
+      ],
+      "radius": 0.005,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        -4.0,
+        3.0
+      ],
+      "reverse": false,
+      "start_world": [
+        -3.6,
+        4.59
+      ],
+      "goal_world": [
+        -2.41,
+        3.4
+      ],
+      "patch_distance_m": 0.007071067811865324,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": true,
+      "validator_valid": true
+    },
+    {
+      "name": "flank_clear",
+      "start": [
+        0.4,
+        1.59
+      ],
+      "goal": [
+        1.59,
+        0.4
+      ],
+      "radius": 0.005,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        -4.0,
+        3.0
+      ],
+      "reverse": true,
+      "start_world": [
+        -2.41,
+        3.4
+      ],
+      "goal_world": [
+        -3.6,
+        4.59
+      ],
+      "patch_distance_m": 0.007071067811865324,
+      "boundary_distance_m": 0.4,
+      "oracle_valid": true,
+      "validator_valid": true
+    },
+    {
+      "name": "near_outer_boundary_inside",
+      "start": [
+        0.01000001,
+        0.2
+      ],
+      "goal": [
+        0.01000001,
+        1.8
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "reverse": false,
+      "start_world": [
+        0.01000001,
+        0.2
+      ],
+      "goal_world": [
+        0.01000001,
+        1.8
+      ],
+      "patch_distance_m": 0.98999999,
+      "boundary_distance_m": 0.01000001,
+      "oracle_valid": true,
+      "validator_valid": true
+    },
+    {
+      "name": "near_outer_boundary_inside",
+      "start": [
+        0.01000001,
+        0.2
+      ],
+      "goal": [
+        0.01000001,
+        1.8
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "reverse": true,
+      "start_world": [
+        0.01000001,
+        1.8
+      ],
+      "goal_world": [
+        0.01000001,
+        0.2
+      ],
+      "patch_distance_m": 0.98999999,
+      "boundary_distance_m": 0.01000001,
+      "oracle_valid": true,
+      "validator_valid": true
+    },
+    {
+      "name": "near_outer_boundary_inside",
+      "start": [
+        0.01000001,
+        0.2
+      ],
+      "goal": [
+        0.01000001,
+        1.8
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        -4.0,
+        3.0
+      ],
+      "reverse": false,
+      "start_world": [
+        -3.98999999,
+        3.2
+      ],
+      "goal_world": [
+        -3.98999999,
+        4.8
+      ],
+      "patch_distance_m": 0.9899999899999998,
+      "boundary_distance_m": 0.01000001,
+      "oracle_valid": true,
+      "validator_valid": true
+    },
+    {
+      "name": "near_outer_boundary_inside",
+      "start": [
+        0.01000001,
+        0.2
+      ],
+      "goal": [
+        0.01000001,
+        1.8
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        -4.0,
+        3.0
+      ],
+      "reverse": true,
+      "start_world": [
+        -3.98999999,
+        4.8
+      ],
+      "goal_world": [
+        -3.98999999,
+        3.2
+      ],
+      "patch_distance_m": 0.9899999899999998,
+      "boundary_distance_m": 0.01000001,
+      "oracle_valid": true,
+      "validator_valid": true
+    },
+    {
+      "name": "near_outer_boundary_outside",
+      "start": [
+        0.00999999,
+        0.2
+      ],
+      "goal": [
+        0.00999999,
+        1.8
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "reverse": false,
+      "start_world": [
+        0.00999999,
+        0.2
+      ],
+      "goal_world": [
+        0.00999999,
+        1.8
+      ],
+      "patch_distance_m": 0.99000001,
+      "boundary_distance_m": 0.00999999,
+      "oracle_valid": false,
+      "validator_valid": false
+    },
+    {
+      "name": "near_outer_boundary_outside",
+      "start": [
+        0.00999999,
+        0.2
+      ],
+      "goal": [
+        0.00999999,
+        1.8
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "reverse": true,
+      "start_world": [
+        0.00999999,
+        1.8
+      ],
+      "goal_world": [
+        0.00999999,
+        0.2
+      ],
+      "patch_distance_m": 0.99000001,
+      "boundary_distance_m": 0.00999999,
+      "oracle_valid": false,
+      "validator_valid": false
+    },
+    {
+      "name": "near_outer_boundary_outside",
+      "start": [
+        0.00999999,
+        0.2
+      ],
+      "goal": [
+        0.00999999,
+        1.8
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        -4.0,
+        3.0
+      ],
+      "reverse": false,
+      "start_world": [
+        -3.99000001,
+        3.2
+      ],
+      "goal_world": [
+        -3.99000001,
+        4.8
+      ],
+      "patch_distance_m": 0.9900000100000002,
+      "boundary_distance_m": 0.00999999,
+      "oracle_valid": false,
+      "validator_valid": false
+    },
+    {
+      "name": "near_outer_boundary_outside",
+      "start": [
+        0.00999999,
+        0.2
+      ],
+      "goal": [
+        0.00999999,
+        1.8
+      ],
+      "radius": 0.01,
+      "cell": [
+        1,
+        1
+      ],
+      "terrain": "raised",
+      "support_limit": 0.05,
+      "step_limit": 0.05,
+      "origin": [
+        -4.0,
+        3.0
+      ],
+      "reverse": true,
+      "start_world": [
+        -3.99000001,
+        4.8
+      ],
+      "goal_world": [
+        -3.99000001,
+        3.2
+      ],
+      "patch_distance_m": 0.9900000100000002,
+      "boundary_distance_m": 0.00999999,
+      "oracle_valid": false,
+      "validator_valid": false
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "fixture_defaults": {
+    "walk": {
+      "footprint_radius_m": 0.15,
+      "max_support_variation_m": 0.03,
+      "max_step_height_m": 0.08,
+      "node_stride_cells": 4
+    },
+    "fly_spacing_m": 0.75,
+    "fly_neighbor_radius_m": 1.1,
+    "fly_clearance_m": 0.15,
+    "staging_height_m": 0.875,
+    "takeoff": {
+      "support_radius_m": 0.2,
+      "max_support_variation_m": 0.3,
+      "max_step_height_m": 0.05,
+      "max_slope_rad": 0.1,
+      "min_staging_height_m": 0.55,
+      "clearance_m": 0.15,
+      "contact_radius_m": 0.18,
+      "contact_body_height_m": 0.3,
+      "lift_gap_m": 0.02
+    },
+    "land": {
+      "support_radius_m": 0.2,
+      "max_support_variation_m": 0.3,
+      "max_step_height_m": 0.05,
+      "max_slope_rad": 0.1,
+      "min_staging_height_m": 0.55,
+      "clearance_m": 0.15,
+      "contact_radius_m": 0.18,
+      "contact_body_height_m": 0.3,
+      "lift_gap_m": 0.02
+    }
+  },
+  "ground_raster_m": 0.125,
+  "aerial_voxel_m": 0.125,
+  "composed_transition": {
+    "tile_m": 0.55,
+    "height_m": 0.625,
+    "attachment_m": 0.75,
+    "checks": 4
+  },
+  "note": "Fixture defaults are passed through the existing method-specific frozen resolvers. Ground stride is resolved per algorithm, and flight pitch, radius and transition stage use the frozen policies."
+}

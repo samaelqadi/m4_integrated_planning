@@ -1,0 +1,8467 @@
+[
+  {
+    "name": "open_room_development",
+    "family": "open_room",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross",
+        "waypoints": [
+          [
+            0.625,
+            0.5,
+            0.0
+          ],
+          [
+            3.375,
+            0.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "clutter_development",
+    "family": "clutter",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "debris_0",
+          "box": {
+            "lower": [
+              0.9229788371712169,
+              1.701621969692963
+            ],
+            "upper": [
+              1.1729788371712169,
+              1.951621969692963
+            ]
+          }
+        },
+        {
+          "name": "debris_1",
+          "box": {
+            "lower": [
+              0.8562801081109549,
+              1.2620676589199913
+            ],
+            "upper": [
+              1.1062801081109548,
+              1.5120676589199913
+            ]
+          }
+        },
+        {
+          "name": "debris_2",
+          "box": {
+            "lower": [
+              2.8604734865992496,
+              1.583708591359886
+            ],
+            "upper": [
+              3.3604734865992496,
+              2.083708591359886
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross",
+        "waypoints": [
+          [
+            0.625,
+            0.5,
+            0.0
+          ],
+          [
+            3.375,
+            0.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "solid_wall_development",
+    "family": "solid_wall",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "wall",
+          "box": {
+            "lower": [
+              1.875,
+              0
+            ],
+            "upper": [
+              2.125,
+              3
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_wall",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "A floor-to-boundary partition separates the endpoint components."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "doorway_below_development",
+    "family": "doorway",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "lower jamb",
+          "box": {
+            "lower": [
+              1.875,
+              0
+            ],
+            "upper": [
+              2.125,
+              1.375
+            ]
+          }
+        },
+        {
+          "name": "upper jamb",
+          "box": {
+            "lower": [
+              1.875,
+              1.625
+            ],
+            "upper": [
+              2.125,
+              3
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_gap",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "Full separating barrier or passage excludes the closed WALK disk."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "corridor_below_development",
+    "family": "corridor",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "lower side",
+          "box": {
+            "lower": [
+              0,
+              0
+            ],
+            "upper": [
+              4,
+              1.375
+            ]
+          }
+        },
+        {
+          "name": "upper side",
+          "box": {
+            "lower": [
+              0,
+              1.625
+            ],
+            "upper": [
+              4,
+              3
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_gap",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "Full separating barrier or passage excludes the closed WALK disk."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 1
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "doorway_at_development",
+    "family": "doorway",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "lower jamb",
+          "box": {
+            "lower": [
+              1.875,
+              0
+            ],
+            "upper": [
+              2.125,
+              1.35
+            ]
+          }
+        },
+        {
+          "name": "upper jamb",
+          "box": {
+            "lower": [
+              1.875,
+              1.65
+            ],
+            "upper": [
+              2.125,
+              3
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_gap",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "Full separating barrier or passage excludes the closed WALK disk."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "corridor_at_development",
+    "family": "corridor",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "lower side",
+          "box": {
+            "lower": [
+              0,
+              0
+            ],
+            "upper": [
+              4,
+              1.35
+            ]
+          }
+        },
+        {
+          "name": "upper side",
+          "box": {
+            "lower": [
+              0,
+              1.65
+            ],
+            "upper": [
+              4,
+              3
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_gap",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "Full separating barrier or passage excludes the closed WALK disk."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 1
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "doorway_above_development",
+    "family": "doorway",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "lower jamb",
+          "box": {
+            "lower": [
+              1.875,
+              0
+            ],
+            "upper": [
+              2.125,
+              1.125
+            ]
+          }
+        },
+        {
+          "name": "upper jamb",
+          "box": {
+            "lower": [
+              1.875,
+              1.875
+            ],
+            "upper": [
+              2.125,
+              3
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_gap",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear corridor centreline."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "corridor_above_development",
+    "family": "corridor",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "lower side",
+          "box": {
+            "lower": [
+              0,
+              0
+            ],
+            "upper": [
+              4,
+              1.125
+            ]
+          }
+        },
+        {
+          "name": "upper side",
+          "box": {
+            "lower": [
+              0,
+              1.875
+            ],
+            "upper": [
+              4,
+              3
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_gap",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear corridor centreline."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 1
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "multiroom_development",
+    "family": "multiroom",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "north wall",
+          "box": {
+            "lower": [
+              1.875,
+              1
+            ],
+            "upper": [
+              2.125,
+              3
+            ]
+          }
+        },
+        {
+          "name": "south wall",
+          "box": {
+            "lower": [
+              2.875,
+              0
+            ],
+            "upper": [
+              3.125,
+              1
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "connected_rooms",
+        "waypoints": [
+          [
+            0.625,
+            0.5,
+            0.0
+          ],
+          [
+            2.375,
+            0.5,
+            0.0
+          ],
+          [
+            2.375,
+            1.5,
+            0.0
+          ],
+          [
+            3.625,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK",
+          "WALK",
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "maze_bottleneck_dead_end_development",
+    "family": "maze_bottleneck_dead_end",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "maze upper",
+          "box": {
+            "lower": [
+              1.125,
+              0.875
+            ],
+            "upper": [
+              1.375,
+              3
+            ]
+          }
+        },
+        {
+          "name": "maze lower",
+          "box": {
+            "lower": [
+              2.125,
+              0
+            ],
+            "upper": [
+              2.375,
+              2.125
+            ]
+          }
+        },
+        {
+          "name": "dead-end",
+          "box": {
+            "lower": [
+              2.75,
+              1.0
+            ],
+            "upper": [
+              3.0,
+              2.0
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "weave",
+        "waypoints": [
+          [
+            0.625,
+            0.5,
+            0.0
+          ],
+          [
+            1.75,
+            0.5,
+            0.0
+          ],
+          [
+            1.75,
+            2.625,
+            0.0
+          ],
+          [
+            2.625,
+            2.625,
+            0.0
+          ],
+          [
+            3.625,
+            2.625,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK",
+          "WALK",
+          "WALK",
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "disconnected_development",
+    "family": "disconnected",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "wall",
+          "box": {
+            "lower": [
+              1.875,
+              0
+            ],
+            "upper": [
+              2.125,
+              3
+            ]
+          }
+        },
+        {
+          "name": "island",
+          "box": {
+            "lower": [
+              0.875,
+              1
+            ],
+            "upper": [
+              1.25,
+              1.5
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_wall",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "A floor-to-boundary partition separates the endpoint components."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "ramp_slope_development",
+    "family": "ramp_slope",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_relief",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.034375
+          ],
+          [
+            3.375,
+            1.5,
+            0.171875
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Raster risers and local variation remain below WALK limits."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.05,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "steps_rough_development",
+    "family": "steps_rough",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_relief",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "The disk spans incompatible bands in the rough strip."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": [
+        [
+          {
+            "lower": [
+              2.0,
+              0
+            ],
+            "upper": [
+              2.125,
+              3
+            ]
+          },
+          0.025
+        ],
+        [
+          {
+            "lower": [
+              2.125,
+              0
+            ],
+            "upper": [
+              2.25,
+              3
+            ]
+          },
+          0.05
+        ],
+        [
+          {
+            "lower": [
+              2.25,
+              0
+            ],
+            "upper": [
+              2.375,
+              3
+            ]
+          },
+          0.025
+        ],
+        [
+          {
+            "lower": [
+              2.375,
+              0
+            ],
+            "upper": [
+              2.5,
+              3
+            ]
+          },
+          0.05
+        ]
+      ]
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "uneven_surface_development",
+    "family": "uneven_surface",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_relief",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "blocked_motion",
+        "justification": "A direct motion intersects the isolated uneven patch."
+      },
+      {
+        "name": "bypass_patch",
+        "waypoints": [
+          [
+            0.625,
+            0.5,
+            0.0
+          ],
+          [
+            3.375,
+            0.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": [
+        [
+          {
+            "lower": [
+              2.0,
+              0.75
+            ],
+            "upper": [
+              2.375,
+              2.5
+            ]
+          },
+          0.16
+        ]
+      ]
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "raised_platform_development",
+    "family": "raised_platform",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_relief",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.2
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "Full-width step exceeds the 0.08 m provisional limit."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": [
+        [
+          {
+            "lower": [
+              2.0,
+              0
+            ],
+            "upper": [
+              4,
+              3
+            ]
+          },
+          0.2
+        ]
+      ]
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "ramp_slope_steep_development",
+    "family": "ramp_slope",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "steep_cross",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.1375
+          ],
+          [
+            3.375,
+            1.5,
+            0.6875
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "Raster bands spanning the footprint exceed local support limits."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.2,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "partial_room_development",
+    "family": "partial_room",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "concealed debris",
+          "box": {
+            "lower": [
+              1.75,
+              0.5
+            ],
+            "upper": [
+              2.25,
+              1
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_hidden",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "unobserved",
+        "justification": "Physical floor is clear but its middle band has not been mapped."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [
+      {
+        "name": "unobserved band",
+        "box": {
+          "lower": [
+            1.5,
+            0
+          ],
+          "upper": [
+            2.5,
+            3
+          ]
+        }
+      }
+    ],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "progressive_discovery_0_development",
+    "family": "progressive_discovery",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_hidden",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "unobserved",
+        "justification": "Physical floor is clear but its middle band has not been mapped."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [
+      {
+        "name": "unmapped extent",
+        "box": {
+          "lower": [
+            1.5,
+            0
+          ],
+          "upper": [
+            4,
+            3
+          ]
+        }
+      }
+    ],
+    "air_hidden": [],
+    "replay": "progressive_discovery_development",
+    "frame": 0,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "progressive_discovery_1_development",
+    "family": "progressive_discovery",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_hidden",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "unobserved",
+        "justification": "Physical floor is clear but its middle band has not been mapped."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [
+      {
+        "name": "unmapped extent",
+        "box": {
+          "lower": [
+            2.5,
+            0
+          ],
+          "upper": [
+            4,
+            3
+          ]
+        }
+      }
+    ],
+    "air_hidden": [],
+    "replay": "progressive_discovery_development",
+    "frame": 1,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "progressive_discovery_2_development",
+    "family": "progressive_discovery",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_hidden",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": "progressive_discovery_development",
+    "frame": 2,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "expanding_mapped_area_0_development",
+    "family": "expanding_mapped_area",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_hidden",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "unobserved",
+        "justification": "Physical floor is clear but its middle band has not been mapped."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [
+      {
+        "name": "unmapped extent",
+        "box": {
+          "lower": [
+            1.5,
+            0
+          ],
+          "upper": [
+            4,
+            3
+          ]
+        }
+      }
+    ],
+    "air_hidden": [],
+    "replay": "expanding_mapped_area_development",
+    "frame": 0,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "expanding_mapped_area_1_development",
+    "family": "expanding_mapped_area",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_hidden",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "unobserved",
+        "justification": "Physical floor is clear but its middle band has not been mapped."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [
+      {
+        "name": "unmapped extent",
+        "box": {
+          "lower": [
+            2.5,
+            0
+          ],
+          "upper": [
+            4,
+            3
+          ]
+        }
+      }
+    ],
+    "air_hidden": [],
+    "replay": "expanding_mapped_area_development",
+    "frame": 1,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "expanding_mapped_area_2_development",
+    "family": "expanding_mapped_area",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_hidden",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": "expanding_mapped_area_development",
+    "frame": 2,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "dynamic_obstacle_0_development",
+    "family": "dynamic_obstacle",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_wall",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": "dynamic_obstacle_development",
+    "frame": 0,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "dynamic_obstacle_1_development",
+    "family": "dynamic_obstacle",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "moving box",
+          "box": {
+            "lower": [
+              1.75,
+              1.25
+            ],
+            "upper": [
+              2.25,
+              1.75
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_moving_box",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "blocked_motion",
+        "justification": "This segment meets a moving obstacle; a detour may exist."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": "dynamic_obstacle_development",
+    "frame": 1,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "dynamic_obstacle_2_development",
+    "family": "dynamic_obstacle",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "moving box",
+          "box": {
+            "lower": [
+              1.75,
+              0.25
+            ],
+            "upper": [
+              2.25,
+              0.75
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_moving_box",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": "dynamic_obstacle_development",
+    "frame": 2,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "blocked_reopened_0_development",
+    "family": "blocked_reopened",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_wall",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": "blocked_reopened_development",
+    "frame": 0,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "blocked_reopened_1_development",
+    "family": "blocked_reopened",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "wall",
+          "box": {
+            "lower": [
+              1.875,
+              0
+            ],
+            "upper": [
+              2.125,
+              3
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_wall",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "A floor-to-boundary partition separates the endpoint components."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": "blocked_reopened_development",
+    "frame": 1,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "blocked_reopened_2_development",
+    "family": "blocked_reopened",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_wall",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": "blocked_reopened_development",
+    "frame": 2,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "open_air_development",
+    "family": "open_air",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "across_air",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.625
+          ],
+          [
+            3.375,
+            1.5,
+            0.625
+          ]
+        ],
+        "moves": [
+          "FLY"
+        ],
+        "expected": "feasible",
+        "justification": "Clear swept-sphere witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3,
+          1.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "ceiling_height_development",
+    "family": "ceiling_height",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "mid_ceiling",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.25
+          ],
+          [
+            3.375,
+            1.5,
+            0.25
+          ]
+        ],
+        "moves": [
+          "FLY"
+        ],
+        "expected": "feasible",
+        "justification": "Clear swept-sphere witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3,
+          0.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "low_ceiling_development",
+    "family": "low_ceiling",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "no_sphere_clearance",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.125
+          ],
+          [
+            3.375,
+            1.5,
+            0.125
+          ]
+        ],
+        "moves": [
+          "FLY"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "Ceiling is lower than the provisional sphere diameter."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3,
+          0.25
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "overhead_obstacle_development",
+    "family": "overhead_obstacle",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "below_overhead",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.25
+          ],
+          [
+            3.375,
+            1.5,
+            0.25
+          ]
+        ],
+        "moves": [
+          "FLY"
+        ],
+        "expected": "feasible",
+        "justification": "Clear swept-sphere witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3,
+          1.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "hanging slab",
+          "box": {
+            "lower": [
+              1.625,
+              0,
+              0.5
+            ],
+            "upper": [
+              2.375,
+              3,
+              1
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "restricted_air_development",
+    "family": "restricted_air",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "below_and_beside_shelves",
+        "waypoints": [
+          [
+            0.625,
+            0.375,
+            0.5
+          ],
+          [
+            3.375,
+            0.375,
+            0.5
+          ]
+        ],
+        "moves": [
+          "FLY"
+        ],
+        "expected": "feasible",
+        "justification": "Clear swept-sphere witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3,
+          1.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "shelf",
+          "box": {
+            "lower": [
+              0.875,
+              0.75,
+              0.375
+            ],
+            "upper": [
+              1.25,
+              2.5,
+              1.125
+            ]
+          }
+        },
+        {
+          "name": "beam",
+          "box": {
+            "lower": [
+              2.0,
+              0.75,
+              0.625
+            ],
+            "upper": [
+              2.375,
+              3,
+              1.375
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "unknown_air_development",
+    "family": "unknown_air",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_unknown_air",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.625
+          ],
+          [
+            3.375,
+            1.5,
+            0.625
+          ]
+        ],
+        "moves": [
+          "FLY"
+        ],
+        "expected": "unobserved",
+        "justification": "Clear truth is censored in the aerial band."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3,
+          1.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "ground_hidden": [],
+    "air_hidden": [
+      {
+        "name": "unknown voxel band",
+        "box": {
+          "lower": [
+            1.75,
+            0,
+            0
+          ],
+          "upper": [
+            2.25,
+            3,
+            1.5
+          ]
+        }
+      }
+    ],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "flight_assisted_development",
+    "family": "flight_assisted",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "wall",
+          "box": {
+            "lower": [
+              1.875,
+              0
+            ],
+            "upper": [
+              2.125,
+              3
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_wall",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.0
+          ],
+          [
+            3.375,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "A floor-to-boundary partition separates the endpoint components."
+      },
+      {
+        "name": "walk_fly_walk",
+        "waypoints": [
+          [
+            0.375,
+            1.5,
+            0
+          ],
+          [
+            0.625,
+            1.5,
+            0
+          ],
+          [
+            0.625,
+            1.5,
+            0.875
+          ],
+          [
+            3.375,
+            1.5,
+            0.875
+          ],
+          [
+            3.375,
+            1.5,
+            0
+          ],
+          [
+            3.625,
+            1.5,
+            0
+          ]
+        ],
+        "moves": [
+          "WALK",
+          "TAKEOFF",
+          "FLY",
+          "LAND",
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Ground approaches, clear contact columns and a swept-sphere crossing over the partition."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3,
+          1.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "low partition",
+          "box": {
+            "lower": [
+              1.875,
+              0,
+              0
+            ],
+            "upper": [
+              2.125,
+              3,
+              0.375
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "takeoff_regions_development",
+    "family": "takeoff_regions",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "clear_pad",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0
+          ],
+          [
+            0.625,
+            1.5,
+            0.875
+          ]
+        ],
+        "moves": [
+          "TAKEOFF"
+        ],
+        "expected": "feasible",
+        "justification": "Clear ground support and vertical envelope."
+      },
+      {
+        "name": "blocked_pad",
+        "waypoints": [
+          [
+            2.0,
+            1.5,
+            0
+          ],
+          [
+            2.0,
+            1.5,
+            0.875
+          ]
+        ],
+        "moves": [
+          "TAKEOFF"
+        ],
+        "expected": "blocked_motion",
+        "justification": "Staging point lies inside a physical solid."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3,
+          1.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "blocked staging",
+          "box": {
+            "lower": [
+              1.75,
+              1.25,
+              0.625
+            ],
+            "upper": [
+              2.25,
+              1.75,
+              1.125
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "landing_regions_development",
+    "family": "landing_regions",
+    "split": "development",
+    "seed": 1709,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "clear_pad",
+        "waypoints": [
+          [
+            0.625,
+            1.5,
+            0.875
+          ],
+          [
+            0.625,
+            1.5,
+            0
+          ]
+        ],
+        "moves": [
+          "LAND"
+        ],
+        "expected": "feasible",
+        "justification": "Clear ground support and vertical envelope."
+      },
+      {
+        "name": "blocked_pad",
+        "waypoints": [
+          [
+            2.0,
+            1.5,
+            0.875
+          ],
+          [
+            2.0,
+            1.5,
+            0
+          ]
+        ],
+        "moves": [
+          "LAND"
+        ],
+        "expected": "blocked_motion",
+        "justification": "Staging point lies inside a physical solid."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "upper": [
+          4,
+          3,
+          1.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "blocked staging",
+          "box": {
+            "lower": [
+              1.75,
+              1.25,
+              0.625
+            ],
+            "upper": [
+              2.25,
+              1.75,
+              1.125
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "open_room_optimization",
+    "family": "open_room",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross",
+        "waypoints": [
+          [
+            0.625,
+            0.5,
+            0.0
+          ],
+          [
+            4.375,
+            0.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "clutter_optimization",
+    "family": "clutter",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "debris_0",
+          "box": {
+            "lower": [
+              1.6384592930324635,
+              1.2466605790529752
+            ],
+            "upper": [
+              1.8884592930324635,
+              1.4966605790529752
+            ]
+          }
+        },
+        {
+          "name": "debris_1",
+          "box": {
+            "lower": [
+              0.7754958747824221,
+              1.5836536728849817
+            ],
+            "upper": [
+              1.025495874782422,
+              1.8336536728849817
+            ]
+          }
+        },
+        {
+          "name": "debris_2",
+          "box": {
+            "lower": [
+              3.6478523724851284,
+              1.4490599519428107
+            ],
+            "upper": [
+              3.8978523724851284,
+              1.6990599519428107
+            ]
+          }
+        },
+        {
+          "name": "debris_3",
+          "box": {
+            "lower": [
+              2.7157514713295496,
+              1.322527654197489
+            ],
+            "upper": [
+              3.0907514713295496,
+              1.697527654197489
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross",
+        "waypoints": [
+          [
+            0.625,
+            0.5,
+            0.0
+          ],
+          [
+            4.375,
+            0.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "solid_wall_optimization",
+    "family": "solid_wall",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "wall",
+          "box": {
+            "lower": [
+              2.375,
+              0
+            ],
+            "upper": [
+              2.625,
+              3.5
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_wall",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "A floor-to-boundary partition separates the endpoint components."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "doorway_below_optimization",
+    "family": "doorway",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "lower jamb",
+          "box": {
+            "lower": [
+              2.375,
+              0
+            ],
+            "upper": [
+              2.625,
+              1.625
+            ]
+          }
+        },
+        {
+          "name": "upper jamb",
+          "box": {
+            "lower": [
+              2.375,
+              1.875
+            ],
+            "upper": [
+              2.625,
+              3.5
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_gap",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "Full separating barrier or passage excludes the closed WALK disk."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "corridor_below_optimization",
+    "family": "corridor",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "lower side",
+          "box": {
+            "lower": [
+              0,
+              0
+            ],
+            "upper": [
+              5,
+              1.625
+            ]
+          }
+        },
+        {
+          "name": "upper side",
+          "box": {
+            "lower": [
+              0,
+              1.875
+            ],
+            "upper": [
+              5,
+              3.5
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_gap",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "Full separating barrier or passage excludes the closed WALK disk."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 1
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "doorway_at_optimization",
+    "family": "doorway",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "lower jamb",
+          "box": {
+            "lower": [
+              2.375,
+              0
+            ],
+            "upper": [
+              2.625,
+              1.6
+            ]
+          }
+        },
+        {
+          "name": "upper jamb",
+          "box": {
+            "lower": [
+              2.375,
+              1.9
+            ],
+            "upper": [
+              2.625,
+              3.5
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_gap",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "Full separating barrier or passage excludes the closed WALK disk."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "corridor_at_optimization",
+    "family": "corridor",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "lower side",
+          "box": {
+            "lower": [
+              0,
+              0
+            ],
+            "upper": [
+              5,
+              1.6
+            ]
+          }
+        },
+        {
+          "name": "upper side",
+          "box": {
+            "lower": [
+              0,
+              1.9
+            ],
+            "upper": [
+              5,
+              3.5
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_gap",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "Full separating barrier or passage excludes the closed WALK disk."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 1
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "doorway_above_optimization",
+    "family": "doorway",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "lower jamb",
+          "box": {
+            "lower": [
+              2.375,
+              0
+            ],
+            "upper": [
+              2.625,
+              1.3125
+            ]
+          }
+        },
+        {
+          "name": "upper jamb",
+          "box": {
+            "lower": [
+              2.375,
+              2.1875
+            ],
+            "upper": [
+              2.625,
+              3.5
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_gap",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear corridor centreline."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "corridor_above_optimization",
+    "family": "corridor",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "lower side",
+          "box": {
+            "lower": [
+              0,
+              0
+            ],
+            "upper": [
+              5,
+              1.3125
+            ]
+          }
+        },
+        {
+          "name": "upper side",
+          "box": {
+            "lower": [
+              0,
+              2.1875
+            ],
+            "upper": [
+              5,
+              3.5
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_gap",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear corridor centreline."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 1
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "multiroom_optimization",
+    "family": "multiroom",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "north wall",
+          "box": {
+            "lower": [
+              2.375,
+              1
+            ],
+            "upper": [
+              2.625,
+              3.5
+            ]
+          }
+        },
+        {
+          "name": "south wall",
+          "box": {
+            "lower": [
+              3.625,
+              0
+            ],
+            "upper": [
+              3.875,
+              1
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "connected_rooms",
+        "waypoints": [
+          [
+            0.625,
+            0.5,
+            0.0
+          ],
+          [
+            2.875,
+            0.5,
+            0.0
+          ],
+          [
+            2.875,
+            1.5,
+            0.0
+          ],
+          [
+            4.625,
+            1.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK",
+          "WALK",
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "maze_bottleneck_dead_end_optimization",
+    "family": "maze_bottleneck_dead_end",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "maze upper",
+          "box": {
+            "lower": [
+              1.125,
+              0.875
+            ],
+            "upper": [
+              1.375,
+              3.5
+            ]
+          }
+        },
+        {
+          "name": "maze lower",
+          "box": {
+            "lower": [
+              2.125,
+              0
+            ],
+            "upper": [
+              2.375,
+              2.625
+            ]
+          }
+        },
+        {
+          "name": "dead-end",
+          "box": {
+            "lower": [
+              2.75,
+              1.0
+            ],
+            "upper": [
+              3.0,
+              2.5
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "weave",
+        "waypoints": [
+          [
+            0.625,
+            0.5,
+            0.0
+          ],
+          [
+            1.75,
+            0.5,
+            0.0
+          ],
+          [
+            1.75,
+            3.125,
+            0.0
+          ],
+          [
+            2.625,
+            3.125,
+            0.0
+          ],
+          [
+            4.625,
+            3.125,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK",
+          "WALK",
+          "WALK",
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "disconnected_optimization",
+    "family": "disconnected",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "wall",
+          "box": {
+            "lower": [
+              2.375,
+              0
+            ],
+            "upper": [
+              2.625,
+              3.5
+            ]
+          }
+        },
+        {
+          "name": "island",
+          "box": {
+            "lower": [
+              0.875,
+              1
+            ],
+            "upper": [
+              1.25,
+              1.5
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_wall",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "A floor-to-boundary partition separates the endpoint components."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "ramp_slope_optimization",
+    "family": "ramp_slope",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_relief",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.04296875
+          ],
+          [
+            4.375,
+            1.75,
+            0.27734375
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Raster risers and local variation remain below WALK limits."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0625,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "steps_rough_optimization",
+    "family": "steps_rough",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_relief",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "The disk spans incompatible bands in the rough strip."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": [
+        [
+          {
+            "lower": [
+              2.5,
+              0
+            ],
+            "upper": [
+              2.625,
+              3.5
+            ]
+          },
+          0.025
+        ],
+        [
+          {
+            "lower": [
+              2.625,
+              0
+            ],
+            "upper": [
+              2.75,
+              3.5
+            ]
+          },
+          0.05
+        ],
+        [
+          {
+            "lower": [
+              2.75,
+              0
+            ],
+            "upper": [
+              2.875,
+              3.5
+            ]
+          },
+          0.025
+        ],
+        [
+          {
+            "lower": [
+              2.875,
+              0
+            ],
+            "upper": [
+              3.0,
+              3.5
+            ]
+          },
+          0.05
+        ]
+      ]
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "uneven_surface_optimization",
+    "family": "uneven_surface",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_relief",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "blocked_motion",
+        "justification": "A direct motion intersects the isolated uneven patch."
+      },
+      {
+        "name": "bypass_patch",
+        "waypoints": [
+          [
+            0.625,
+            0.5,
+            0.0
+          ],
+          [
+            4.375,
+            0.5,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": [
+        [
+          {
+            "lower": [
+              2.5,
+              0.75
+            ],
+            "upper": [
+              2.875,
+              3.0
+            ]
+          },
+          0.16
+        ]
+      ]
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "raised_platform_optimization",
+    "family": "raised_platform",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_relief",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.225
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "Full-width step exceeds the 0.08 m provisional limit."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": [
+        [
+          {
+            "lower": [
+              2.5,
+              0
+            ],
+            "upper": [
+              5,
+              3.5
+            ]
+          },
+          0.225
+        ]
+      ]
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "ramp_slope_steep_optimization",
+    "family": "ramp_slope",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "steep_cross",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.171875
+          ],
+          [
+            4.375,
+            1.75,
+            1.109375
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "Raster bands spanning the footprint exceed local support limits."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.25,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "partial_room_optimization",
+    "family": "partial_room",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "concealed debris",
+          "box": {
+            "lower": [
+              2.25,
+              0.5
+            ],
+            "upper": [
+              2.75,
+              1
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_hidden",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "unobserved",
+        "justification": "Physical floor is clear but its middle band has not been mapped."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [
+      {
+        "name": "unobserved band",
+        "box": {
+          "lower": [
+            2.0,
+            0
+          ],
+          "upper": [
+            3.0,
+            3.5
+          ]
+        }
+      }
+    ],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "progressive_discovery_0_optimization",
+    "family": "progressive_discovery",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_hidden",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "unobserved",
+        "justification": "Physical floor is clear but its middle band has not been mapped."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [
+      {
+        "name": "unmapped extent",
+        "box": {
+          "lower": [
+            2.0,
+            0
+          ],
+          "upper": [
+            5,
+            3.5
+          ]
+        }
+      }
+    ],
+    "air_hidden": [],
+    "replay": "progressive_discovery_optimization",
+    "frame": 0,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "progressive_discovery_1_optimization",
+    "family": "progressive_discovery",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_hidden",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "unobserved",
+        "justification": "Physical floor is clear but its middle band has not been mapped."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [
+      {
+        "name": "unmapped extent",
+        "box": {
+          "lower": [
+            3.0,
+            0
+          ],
+          "upper": [
+            5,
+            3.5
+          ]
+        }
+      }
+    ],
+    "air_hidden": [],
+    "replay": "progressive_discovery_optimization",
+    "frame": 1,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "progressive_discovery_2_optimization",
+    "family": "progressive_discovery",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_hidden",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": "progressive_discovery_optimization",
+    "frame": 2,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "expanding_mapped_area_0_optimization",
+    "family": "expanding_mapped_area",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_hidden",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "unobserved",
+        "justification": "Physical floor is clear but its middle band has not been mapped."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [
+      {
+        "name": "unmapped extent",
+        "box": {
+          "lower": [
+            2.0,
+            0
+          ],
+          "upper": [
+            5,
+            3.5
+          ]
+        }
+      }
+    ],
+    "air_hidden": [],
+    "replay": "expanding_mapped_area_optimization",
+    "frame": 0,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "expanding_mapped_area_1_optimization",
+    "family": "expanding_mapped_area",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_hidden",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "unobserved",
+        "justification": "Physical floor is clear but its middle band has not been mapped."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [
+      {
+        "name": "unmapped extent",
+        "box": {
+          "lower": [
+            3.0,
+            0
+          ],
+          "upper": [
+            5,
+            3.5
+          ]
+        }
+      }
+    ],
+    "air_hidden": [],
+    "replay": "expanding_mapped_area_optimization",
+    "frame": 1,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "expanding_mapped_area_2_optimization",
+    "family": "expanding_mapped_area",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_hidden",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": "expanding_mapped_area_optimization",
+    "frame": 2,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "dynamic_obstacle_0_optimization",
+    "family": "dynamic_obstacle",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_wall",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": "dynamic_obstacle_optimization",
+    "frame": 0,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "dynamic_obstacle_1_optimization",
+    "family": "dynamic_obstacle",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "moving box",
+          "box": {
+            "lower": [
+              2.25,
+              1.5
+            ],
+            "upper": [
+              2.75,
+              2.0
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_moving_box",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "blocked_motion",
+        "justification": "This segment meets a moving obstacle; a detour may exist."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": "dynamic_obstacle_optimization",
+    "frame": 1,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "dynamic_obstacle_2_optimization",
+    "family": "dynamic_obstacle",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "moving box",
+          "box": {
+            "lower": [
+              2.25,
+              0.25
+            ],
+            "upper": [
+              2.75,
+              0.75
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_moving_box",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": "dynamic_obstacle_optimization",
+    "frame": 2,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "blocked_reopened_0_optimization",
+    "family": "blocked_reopened",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_wall",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": "blocked_reopened_optimization",
+    "frame": 0,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "blocked_reopened_1_optimization",
+    "family": "blocked_reopened",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "wall",
+          "box": {
+            "lower": [
+              2.375,
+              0
+            ],
+            "upper": [
+              2.625,
+              3.5
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_wall",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "A floor-to-boundary partition separates the endpoint components."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": "blocked_reopened_optimization",
+    "frame": 1,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "blocked_reopened_2_optimization",
+    "family": "blocked_reopened",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_wall",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Clear polyline witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": null,
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": "blocked_reopened_optimization",
+    "frame": 2,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "open_air_optimization",
+    "family": "open_air",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "across_air",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.625
+          ],
+          [
+            4.375,
+            1.75,
+            0.625
+          ]
+        ],
+        "moves": [
+          "FLY"
+        ],
+        "expected": "feasible",
+        "justification": "Clear swept-sphere witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5,
+          2.25
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "ceiling_height_optimization",
+    "family": "ceiling_height",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "mid_ceiling",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.25
+          ],
+          [
+            4.375,
+            1.75,
+            0.25
+          ]
+        ],
+        "moves": [
+          "FLY"
+        ],
+        "expected": "feasible",
+        "justification": "Clear swept-sphere witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5,
+          0.75
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "low_ceiling_optimization",
+    "family": "low_ceiling",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "no_sphere_clearance",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.125
+          ],
+          [
+            4.375,
+            1.75,
+            0.125
+          ]
+        ],
+        "moves": [
+          "FLY"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "Ceiling is lower than the provisional sphere diameter."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5,
+          0.25
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "overhead_obstacle_optimization",
+    "family": "overhead_obstacle",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "below_overhead",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.25
+          ],
+          [
+            4.375,
+            1.75,
+            0.25
+          ]
+        ],
+        "moves": [
+          "FLY"
+        ],
+        "expected": "feasible",
+        "justification": "Clear swept-sphere witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5,
+          1.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "hanging slab",
+          "box": {
+            "lower": [
+              2.125,
+              0,
+              0.5
+            ],
+            "upper": [
+              2.875,
+              3.5,
+              1
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "restricted_air_optimization",
+    "family": "restricted_air",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "below_and_beside_shelves",
+        "waypoints": [
+          [
+            0.625,
+            0.375,
+            0.5
+          ],
+          [
+            4.375,
+            0.375,
+            0.5
+          ]
+        ],
+        "moves": [
+          "FLY"
+        ],
+        "expected": "feasible",
+        "justification": "Clear swept-sphere witness."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5,
+          1.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "shelf",
+          "box": {
+            "lower": [
+              0.875,
+              0.75,
+              0.375
+            ],
+            "upper": [
+              1.375,
+              3.0,
+              1.125
+            ]
+          }
+        },
+        {
+          "name": "beam",
+          "box": {
+            "lower": [
+              2.5,
+              0.75,
+              0.625
+            ],
+            "upper": [
+              2.875,
+              3.5,
+              1.375
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "unknown_air_optimization",
+    "family": "unknown_air",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_unknown_air",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.625
+          ],
+          [
+            4.375,
+            1.75,
+            0.625
+          ]
+        ],
+        "moves": [
+          "FLY"
+        ],
+        "expected": "unobserved",
+        "justification": "Clear truth is censored in the aerial band."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5,
+          1.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "ground_hidden": [],
+    "air_hidden": [
+      {
+        "name": "unknown voxel band",
+        "box": {
+          "lower": [
+            2.25,
+            0,
+            0
+          ],
+          "upper": [
+            2.75,
+            3.5,
+            1.5
+          ]
+        }
+      }
+    ],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "flight_assisted_optimization",
+    "family": "flight_assisted",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "wall",
+          "box": {
+            "lower": [
+              2.375,
+              0
+            ],
+            "upper": [
+              2.625,
+              3.5
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "cross_wall",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.0
+          ],
+          [
+            4.375,
+            1.75,
+            0.0
+          ]
+        ],
+        "moves": [
+          "WALK"
+        ],
+        "expected": "physical_infeasible",
+        "justification": "A floor-to-boundary partition separates the endpoint components."
+      },
+      {
+        "name": "walk_fly_walk",
+        "waypoints": [
+          [
+            0.375,
+            1.75,
+            0
+          ],
+          [
+            0.625,
+            1.75,
+            0
+          ],
+          [
+            0.625,
+            1.75,
+            0.875
+          ],
+          [
+            4.375,
+            1.75,
+            0.875
+          ],
+          [
+            4.375,
+            1.75,
+            0
+          ],
+          [
+            4.625,
+            1.75,
+            0
+          ]
+        ],
+        "moves": [
+          "WALK",
+          "TAKEOFF",
+          "FLY",
+          "LAND",
+          "WALK"
+        ],
+        "expected": "feasible",
+        "justification": "Ground approaches, clear contact columns and a swept-sphere crossing over the partition."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5,
+          1.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "low partition",
+          "box": {
+            "lower": [
+              2.375,
+              0,
+              0
+            ],
+            "upper": [
+              2.625,
+              3.5,
+              0.375
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "takeoff_regions_optimization",
+    "family": "takeoff_regions",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "clear_pad",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0
+          ],
+          [
+            0.625,
+            1.75,
+            0.875
+          ]
+        ],
+        "moves": [
+          "TAKEOFF"
+        ],
+        "expected": "feasible",
+        "justification": "Clear ground support and vertical envelope."
+      },
+      {
+        "name": "blocked_pad",
+        "waypoints": [
+          [
+            2.5,
+            1.75,
+            0
+          ],
+          [
+            2.5,
+            1.75,
+            0.875
+          ]
+        ],
+        "moves": [
+          "TAKEOFF"
+        ],
+        "expected": "blocked_motion",
+        "justification": "Staging point lies inside a physical solid."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5,
+          1.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "blocked staging",
+          "box": {
+            "lower": [
+              2.25,
+              1.5,
+              0.625
+            ],
+            "upper": [
+              2.75,
+              2.0,
+              1.125
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  },
+  {
+    "name": "landing_regions_optimization",
+    "family": "landing_regions",
+    "split": "optimization",
+    "seed": 2718,
+    "ground_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5
+        ]
+      },
+      "obstacles": [],
+      "unknown": []
+    },
+    "queries": [
+      {
+        "name": "clear_pad",
+        "waypoints": [
+          [
+            0.625,
+            1.75,
+            0.875
+          ],
+          [
+            0.625,
+            1.75,
+            0
+          ]
+        ],
+        "moves": [
+          "LAND"
+        ],
+        "expected": "feasible",
+        "justification": "Clear ground support and vertical envelope."
+      },
+      {
+        "name": "blocked_pad",
+        "waypoints": [
+          [
+            2.5,
+            1.75,
+            0.875
+          ],
+          [
+            2.5,
+            1.75,
+            0
+          ]
+        ],
+        "moves": [
+          "LAND"
+        ],
+        "expected": "blocked_motion",
+        "justification": "Staging point lies inside a physical solid."
+      }
+    ],
+    "relief": {
+      "slope_x": 0.0,
+      "patches": []
+    },
+    "air_truth": {
+      "bounds": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "upper": [
+          5,
+          3.5,
+          1.5
+        ]
+      },
+      "obstacles": [
+        {
+          "name": "blocked staging",
+          "box": {
+            "lower": [
+              2.25,
+              1.5,
+              0.625
+            ],
+            "upper": [
+              2.75,
+              2.0,
+              1.125
+            ]
+          }
+        }
+      ],
+      "unknown": []
+    },
+    "ground_hidden": [],
+    "air_hidden": [],
+    "replay": null,
+    "frame": null,
+    "config": {
+      "walk": {
+        "footprint_radius_m": 0.15,
+        "max_support_variation_m": 0.03,
+        "max_step_height_m": 0.08,
+        "node_stride_cells": 4
+      },
+      "fly_spacing_m": 0.75,
+      "fly_neighbor_radius_m": 1.1,
+      "fly_clearance_m": 0.15,
+      "staging_height_m": 0.875,
+      "takeoff": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      },
+      "land": {
+        "support_radius_m": 0.2,
+        "max_support_variation_m": 0.3,
+        "max_step_height_m": 0.05,
+        "max_slope_rad": 0.1,
+        "min_staging_height_m": 0.55,
+        "clearance_m": 0.15,
+        "contact_radius_m": 0.18,
+        "contact_body_height_m": 0.3,
+        "lift_gap_m": 0.02
+      }
+    }
+  }
+]

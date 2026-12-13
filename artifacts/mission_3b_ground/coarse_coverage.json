@@ -1,0 +1,2459 @@
+[
+  {
+    "algorithm": "h4",
+    "strategy": "adaptive",
+    "profile_id": "3677ce2114d36ffb",
+    "profile": {
+      "stride": 3,
+      "span_factor": 1.0
+    },
+    "runs": 6,
+    "safe": true,
+    "passed_runs": 6,
+    "feasible_queries": 5,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.7597401297200337,
+    "rotation_median": 0.4026342167492815,
+    "cpu_median": 0.2737018035000003,
+    "bytes_median": 273000.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "h4",
+    "strategy": "adaptive",
+    "profile_id": "5b0214674c86493c",
+    "profile": {
+      "stride": 2,
+      "span_factor": 0.75
+    },
+    "runs": 6,
+    "safe": true,
+    "passed_runs": 6,
+    "feasible_queries": 5,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.7597395025473412,
+    "rotation_median": 0.4026342167492815,
+    "cpu_median": 0.5646870214999999,
+    "bytes_median": 689748.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "h4",
+    "strategy": "adaptive",
+    "profile_id": "9386ea2652652fc1",
+    "profile": {
+      "stride": 4,
+      "span_factor": 0.75
+    },
+    "runs": 6,
+    "safe": true,
+    "passed_runs": 6,
+    "feasible_queries": 5,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.7597401297200337,
+    "rotation_median": 0.4026342167492815,
+    "cpu_median": 0.5228711549999998,
+    "bytes_median": 654216.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "h4",
+    "strategy": "adaptive",
+    "profile_id": "e2ba3a83f36d671c",
+    "profile": {
+      "stride": 4,
+      "span_factor": 1.5
+    },
+    "runs": 6,
+    "safe": true,
+    "passed_runs": 6,
+    "feasible_queries": 5,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.7640775661586443,
+    "rotation_median": 0.6785852289080894,
+    "cpu_median": 0.15793149200000034,
+    "bytes_median": 135724.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "h4",
+    "strategy": "fixed",
+    "profile_id": "222825377f28d9b5",
+    "profile": {
+      "stride": 2
+    },
+    "runs": 6,
+    "safe": true,
+    "passed_runs": 6,
+    "feasible_queries": 5,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.7597395025473412,
+    "rotation_median": 0.4026342167492815,
+    "cpu_median": 0.5344987419999998,
+    "bytes_median": 689748.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "h4",
+    "strategy": "fixed",
+    "profile_id": "3015c239feabebb6",
+    "profile": {
+      "stride": 1
+    },
+    "runs": 6,
+    "safe": true,
+    "passed_runs": 6,
+    "feasible_queries": 5,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.75911252968242,
+    "rotation_median": 0.36263954880298044,
+    "cpu_median": 1.409916175,
+    "bytes_median": 2777048.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "h4",
+    "strategy": "fixed",
+    "profile_id": "92bcbcf6dc344301",
+    "profile": {
+      "stride": 4
+    },
+    "runs": 6,
+    "safe": true,
+    "passed_runs": 6,
+    "feasible_queries": 5,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.7640775661586443,
+    "rotation_median": 0.6785852289080894,
+    "cpu_median": 0.15793149200000034,
+    "bytes_median": 135724.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "h4",
+    "strategy": "fixed",
+    "profile_id": "caefc23d5d4c6fc5",
+    "profile": {
+      "stride": 3
+    },
+    "runs": 6,
+    "safe": true,
+    "passed_runs": 6,
+    "feasible_queries": 5,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.7597401297200337,
+    "rotation_median": 0.4026342167492815,
+    "cpu_median": 0.2566489565000003,
+    "bytes_median": 273000.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "h8",
+    "strategy": "adaptive",
+    "profile_id": "3677ce2114d36ffb",
+    "profile": {
+      "stride": 3,
+      "span_factor": 1.0
+    },
+    "runs": 6,
+    "safe": true,
+    "passed_runs": 6,
+    "feasible_queries": 5,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.7597401297200337,
+    "rotation_median": 0.4026342167492815,
+    "cpu_median": 0.5698420059999973,
+    "bytes_median": 534328.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "h8",
+    "strategy": "adaptive",
+    "profile_id": "5b0214674c86493c",
+    "profile": {
+      "stride": 2,
+      "span_factor": 0.75
+    },
+    "runs": 6,
+    "safe": true,
+    "passed_runs": 6,
+    "feasible_queries": 5,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.7597395025473412,
+    "rotation_median": 0.4026342167492815,
+    "cpu_median": 1.1688017329999996,
+    "bytes_median": 1354036.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "h8",
+    "strategy": "adaptive",
+    "profile_id": "9386ea2652652fc1",
+    "profile": {
+      "stride": 4,
+      "span_factor": 0.75
+    },
+    "runs": 6,
+    "safe": true,
+    "passed_runs": 6,
+    "feasible_queries": 5,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.7597401297200337,
+    "rotation_median": 0.4026342167492815,
+    "cpu_median": 1.0782268259999999,
+    "bytes_median": 1281712.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "h8",
+    "strategy": "adaptive",
+    "profile_id": "e2ba3a83f36d671c",
+    "profile": {
+      "stride": 4,
+      "span_factor": 1.5
+    },
+    "runs": 6,
+    "safe": true,
+    "passed_runs": 6,
+    "feasible_queries": 5,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.7640775661586443,
+    "rotation_median": 0.6785852289080894,
+    "cpu_median": 0.30188011749999966,
+    "bytes_median": 263580.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "h8",
+    "strategy": "fixed",
+    "profile_id": "222825377f28d9b5",
+    "profile": {
+      "stride": 2
+    },
+    "runs": 6,
+    "safe": true,
+    "passed_runs": 6,
+    "feasible_queries": 5,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.7597395025473412,
+    "rotation_median": 0.4026342167492815,
+    "cpu_median": 1.1205976289999997,
+    "bytes_median": 1354036.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "h8",
+    "strategy": "fixed",
+    "profile_id": "3015c239feabebb6",
+    "profile": {
+      "stride": 1
+    },
+    "runs": 6,
+    "safe": true,
+    "passed_runs": 6,
+    "feasible_queries": 5,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.75911252968242,
+    "rotation_median": 0.36263954880298044,
+    "cpu_median": 3.3275732410000005,
+    "bytes_median": 5495536.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "h8",
+    "strategy": "fixed",
+    "profile_id": "92bcbcf6dc344301",
+    "profile": {
+      "stride": 4
+    },
+    "runs": 6,
+    "safe": true,
+    "passed_runs": 6,
+    "feasible_queries": 5,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.7640775661586443,
+    "rotation_median": 0.6785852289080894,
+    "cpu_median": 0.28015370299999987,
+    "bytes_median": 263580.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "h8",
+    "strategy": "fixed",
+    "profile_id": "caefc23d5d4c6fc5",
+    "profile": {
+      "stride": 3
+    },
+    "runs": 6,
+    "safe": true,
+    "passed_runs": 6,
+    "feasible_queries": 5,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.7597401297200337,
+    "rotation_median": 0.4026342167492815,
+    "cpu_median": 0.4824162044999998,
+    "bytes_median": 534328.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_backfill",
+    "strategy": "adaptive",
+    "profile_id": "0c556a5f0f885239",
+    "profile": {
+      "spacing": 0.625,
+      "degree": 8,
+      "cap": 1.25,
+      "k": 6,
+      "budget": 18
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 8,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:19:weave",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.3657933110117164,
+    "rotation_median": 4.431295092174846,
+    "cpu_median": 0.281134686999998,
+    "bytes_median": 242900.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_backfill",
+    "strategy": "adaptive",
+    "profile_id": "30268751d4002140",
+    "profile": {
+      "spacing": 0.375,
+      "degree": 6,
+      "cap": 0.8,
+      "k": 4,
+      "budget": 12
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 6,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.3500230253843806,
+    "rotation_median": 4.840322088549334,
+    "cpu_median": 0.3672095725000091,
+    "bytes_median": 467090.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_backfill",
+    "strategy": "adaptive",
+    "profile_id": "a7d7ec2c4276d583",
+    "profile": {
+      "spacing": 0.5,
+      "degree": 8,
+      "cap": 1.25,
+      "k": 4,
+      "budget": 8
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 6,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.375197250263063,
+    "rotation_median": 4.137569759793195,
+    "cpu_median": 0.23574259199999403,
+    "bytes_median": 284984.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_backfill",
+    "strategy": "adaptive",
+    "profile_id": "ac230ab7932d33a5",
+    "profile": {
+      "spacing": 0.375,
+      "degree": 12,
+      "cap": 1.25,
+      "k": 8,
+      "budget": 16
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 9,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:19:cross_gap",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.9090491921879518,
+    "rotation_median": 1.5237955230386249,
+    "cpu_median": 0.8513867349999984,
+    "bytes_median": 943070.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_backfill",
+    "strategy": "adaptive",
+    "profile_id": "dba76086665e6308",
+    "profile": {
+      "spacing": 0.5,
+      "degree": 6,
+      "cap": 1.0,
+      "k": 6,
+      "budget": 6
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 7,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.3847442477636553,
+    "rotation_median": 4.1624311176143225,
+    "cpu_median": 0.3469327870000072,
+    "bytes_median": 353258.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_backfill",
+    "strategy": "adaptive",
+    "profile_id": "ec7ce6f8768ef7fd",
+    "profile": {
+      "spacing": 0.625,
+      "degree": 4,
+      "cap": 1.0,
+      "k": 3,
+      "budget": 3
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 3,
+    "reach_cases": [
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.288624926162908,
+    "rotation_median": 5.004217151965534,
+    "cpu_median": 0.11009683150000171,
+    "bytes_median": 123904.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_backfill",
+    "strategy": "fixed",
+    "profile_id": "2a0b0f0556dc89fd",
+    "profile": {
+      "n": 24,
+      "radius": 0.8,
+      "k": 3,
+      "budget": 3
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 2,
+    "reach_cases": [
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:7:cross"
+    ],
+    "distance_median": 3.7200585749898343,
+    "rotation_median": 6.643274286031838,
+    "cpu_median": 0.06808993450000855,
+    "bytes_median": 89280.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_backfill",
+    "strategy": "fixed",
+    "profile_id": "4253d91246af465c",
+    "profile": {
+      "n": 40,
+      "radius": 1.25,
+      "k": 6,
+      "budget": 18
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 8,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:19:weave",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.266893105007264,
+    "rotation_median": 3.4442324833452362,
+    "cpu_median": 0.3690919120000018,
+    "bytes_median": 383146.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_backfill",
+    "strategy": "fixed",
+    "profile_id": "5c1f42232871ba2f",
+    "profile": {
+      "n": 40,
+      "radius": 1.0,
+      "k": 4,
+      "budget": 8
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.1636484131326412,
+    "rotation_median": 4.112708401972067,
+    "cpu_median": 0.21812486699999667,
+    "bytes_median": 251464.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_backfill",
+    "strategy": "fixed",
+    "profile_id": "b87f9e5468592066",
+    "profile": {
+      "n": 96,
+      "radius": 1.0,
+      "k": 8,
+      "budget": 16
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 10,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:19:cross_gap",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:19:weave",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.896754655078624,
+    "rotation_median": 1.7077282917105732,
+    "cpu_median": 1.0088434640000017,
+    "bytes_median": 1261060.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_backfill",
+    "strategy": "fixed",
+    "profile_id": "d98f3d2938ac0392",
+    "profile": {
+      "n": 64,
+      "radius": 0.625,
+      "k": 4,
+      "budget": 12
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.1625480237191406,
+    "rotation_median": 4.578840146553722,
+    "cpu_median": 0.255920794000005,
+    "bytes_median": 386544.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_backfill",
+    "strategy": "fixed",
+    "profile_id": "e5040a4ce4dcf8eb",
+    "profile": {
+      "n": 64,
+      "radius": 0.8,
+      "k": 6,
+      "budget": 6
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 8,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:19:cross_gap",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.0184485011659463,
+    "rotation_median": 2.767072279084636,
+    "cpu_median": 0.46137364450000007,
+    "bytes_median": 608040.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_knn",
+    "strategy": "adaptive",
+    "profile_id": "0afb9f36c1d41d2b",
+    "profile": {
+      "spacing": 0.625,
+      "degree": 4,
+      "cap": 1.0,
+      "k": 3
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 3,
+    "reach_cases": [
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.288624926162908,
+    "rotation_median": 5.004217151965534,
+    "cpu_median": 0.11542470150000028,
+    "bytes_median": 123904.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_knn",
+    "strategy": "adaptive",
+    "profile_id": "0dcdf4f1433bee62",
+    "profile": {
+      "spacing": 0.5,
+      "degree": 6,
+      "cap": 1.0,
+      "k": 6
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 7,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.3847442477636553,
+    "rotation_median": 4.1624311176143225,
+    "cpu_median": 0.30664830299999224,
+    "bytes_median": 353258.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_knn",
+    "strategy": "adaptive",
+    "profile_id": "0fcb18713ce90fa9",
+    "profile": {
+      "spacing": 0.375,
+      "degree": 6,
+      "cap": 0.8,
+      "k": 4
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 6,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.3500230253843806,
+    "rotation_median": 4.840322088549334,
+    "cpu_median": 0.3505812619999986,
+    "bytes_median": 467090.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_knn",
+    "strategy": "adaptive",
+    "profile_id": "6fb9d03a7f08afca",
+    "profile": {
+      "spacing": 0.5,
+      "degree": 8,
+      "cap": 1.25,
+      "k": 4
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.12779026809683,
+    "rotation_median": 4.112708401972067,
+    "cpu_median": 0.22609146350000486,
+    "bytes_median": 281520.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_knn",
+    "strategy": "adaptive",
+    "profile_id": "b4ea69b00a93c901",
+    "profile": {
+      "spacing": 0.375,
+      "degree": 12,
+      "cap": 1.25,
+      "k": 8
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 9,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:19:cross_gap",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.9090491921879518,
+    "rotation_median": 1.5237955230386249,
+    "cpu_median": 0.8049871045000003,
+    "bytes_median": 937920.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_knn",
+    "strategy": "adaptive",
+    "profile_id": "d901141e530aaf20",
+    "profile": {
+      "spacing": 0.625,
+      "degree": 8,
+      "cap": 1.25,
+      "k": 6
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 8,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:19:weave",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.3657933110117164,
+    "rotation_median": 4.431295092174846,
+    "cpu_median": 0.2834551384999955,
+    "bytes_median": 241074.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_knn",
+    "strategy": "fixed",
+    "profile_id": "03aea70bb4a3ea4d",
+    "profile": {
+      "n": 96,
+      "radius": 1.0,
+      "k": 8
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 10,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:19:cross_gap",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:19:weave",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.896754655078624,
+    "rotation_median": 1.7077282917105732,
+    "cpu_median": 1.0097606429999928,
+    "bytes_median": 1256260.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_knn",
+    "strategy": "fixed",
+    "profile_id": "557d563456464341",
+    "profile": {
+      "n": 64,
+      "radius": 0.8,
+      "k": 6
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 8,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:19:cross_gap",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.0184485011659463,
+    "rotation_median": 2.767072279084636,
+    "cpu_median": 0.4921778754999977,
+    "bytes_median": 608040.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_knn",
+    "strategy": "fixed",
+    "profile_id": "77dbbd490bc65dd7",
+    "profile": {
+      "n": 40,
+      "radius": 1.25,
+      "k": 6
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 8,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:19:weave",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.266893105007264,
+    "rotation_median": 3.4442324833452362,
+    "cpu_median": 0.38575686299999745,
+    "bytes_median": 377450.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_knn",
+    "strategy": "fixed",
+    "profile_id": "83af60628035c534",
+    "profile": {
+      "n": 40,
+      "radius": 1.0,
+      "k": 4
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.1636484131326412,
+    "rotation_median": 4.112708401972067,
+    "cpu_median": 0.22129649249999872,
+    "bytes_median": 250040.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_knn",
+    "strategy": "fixed",
+    "profile_id": "8d555a400b6e4a78",
+    "profile": {
+      "n": 24,
+      "radius": 0.8,
+      "k": 3
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 2,
+    "reach_cases": [
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:7:cross"
+    ],
+    "distance_median": 3.7200585749898343,
+    "rotation_median": 6.643274286031838,
+    "cpu_median": 0.07250255750000889,
+    "bytes_median": 89280.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_knn",
+    "strategy": "fixed",
+    "profile_id": "a11ea5ecb136b375",
+    "profile": {
+      "n": 64,
+      "radius": 0.625,
+      "k": 4
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.1625480237191406,
+    "rotation_median": 4.578840146553722,
+    "cpu_median": 0.2667257224999986,
+    "bytes_median": 385832.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_radius",
+    "strategy": "adaptive",
+    "profile_id": "11d89eeec3b928d5",
+    "profile": {
+      "spacing": 0.625,
+      "degree": 8,
+      "cap": 1.25
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 9,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:19:cross_gap",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:19:weave",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.1528921442029896,
+    "rotation_median": 3.918606161312135,
+    "cpu_median": 0.3677158530000071,
+    "bytes_median": 328864.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_radius",
+    "strategy": "adaptive",
+    "profile_id": "3ab5d49b5a282914",
+    "profile": {
+      "spacing": 0.375,
+      "degree": 6,
+      "cap": 0.8
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 7,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.9455908434229876,
+    "rotation_median": 2.641486699800521,
+    "cpu_median": 0.530292965000001,
+    "bytes_median": 683350.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_radius",
+    "strategy": "adaptive",
+    "profile_id": "4f83e9121eb3b9fe",
+    "profile": {
+      "spacing": 0.375,
+      "degree": 12,
+      "cap": 1.25
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 9,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:19:cross_gap",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.8821904101193385,
+    "rotation_median": 1.3218133861525971,
+    "cpu_median": 1.3105411440000054,
+    "bytes_median": 1409698.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_radius",
+    "strategy": "adaptive",
+    "profile_id": "510145369694037f",
+    "profile": {
+      "spacing": 0.5,
+      "degree": 6,
+      "cap": 1.0
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 7,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.3847442477636553,
+    "rotation_median": 4.112708401972067,
+    "cpu_median": 0.34899803849999955,
+    "bytes_median": 378178.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_radius",
+    "strategy": "adaptive",
+    "profile_id": "5229289b36fee48a",
+    "profile": {
+      "spacing": 0.5,
+      "degree": 8,
+      "cap": 1.25
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 8,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.176612548301674,
+    "rotation_median": 3.0705438144372112,
+    "cpu_median": 0.5621065535000049,
+    "bytes_median": 523996.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_radius",
+    "strategy": "adaptive",
+    "profile_id": "df8f807153959c9e",
+    "profile": {
+      "spacing": 0.625,
+      "degree": 4,
+      "cap": 1.0
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 4,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.286993434305148,
+    "rotation_median": 4.90489856355209,
+    "cpu_median": 0.15444033899999,
+    "bytes_median": 168006.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_radius",
+    "strategy": "fixed",
+    "profile_id": "4268d9e93415c39d",
+    "profile": {
+      "n": 96,
+      "radius": 1.0
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 10,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:19:cross_gap",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:19:weave",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.7753186002563144,
+    "rotation_median": 0.8979971996913144,
+    "cpu_median": 3.0792356015000024,
+    "bytes_median": 2942364.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_radius",
+    "strategy": "fixed",
+    "profile_id": "69e84cb073f53445",
+    "profile": {
+      "n": 64,
+      "radius": 0.8
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 8,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:19:cross_gap",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.8810031559873055,
+    "rotation_median": 2.138155502321915,
+    "cpu_median": 0.6893160865000034,
+    "bytes_median": 823156.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_radius",
+    "strategy": "fixed",
+    "profile_id": "6af7e2e14c7d2483",
+    "profile": {
+      "n": 64,
+      "radius": 0.625
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 6,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.933887284175652,
+    "rotation_median": 2.1739468554505432,
+    "cpu_median": 0.4561296924999887,
+    "bytes_median": 548280.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_radius",
+    "strategy": "fixed",
+    "profile_id": "b21477f47db925b1",
+    "profile": {
+      "n": 40,
+      "radius": 1.25
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 9,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:19:cross_gap",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:19:weave",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.964561567740117,
+    "rotation_median": 2.599850659275008,
+    "cpu_median": 0.848254286999989,
+    "bytes_median": 664644.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_radius",
+    "strategy": "fixed",
+    "profile_id": "d2b53b8131597d41",
+    "profile": {
+      "n": 24,
+      "radius": 0.8
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 2,
+    "reach_cases": [
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:7:cross"
+    ],
+    "distance_median": 3.250051463980099,
+    "rotation_median": 4.224198823297916,
+    "cpu_median": 0.0843632175000053,
+    "bytes_median": 93552.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_halton_radius",
+    "strategy": "fixed",
+    "profile_id": "e330b8d3e59d40c7",
+    "profile": {
+      "n": 40,
+      "radius": 1.0
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 7,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.017375302755094,
+    "rotation_median": 3.1558370444205712,
+    "cpu_median": 0.48800460549999514,
+    "bytes_median": 467472.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_backfill",
+    "strategy": "adaptive",
+    "profile_id": "0c556a5f0f885239",
+    "profile": {
+      "spacing": 0.625,
+      "degree": 8,
+      "cap": 1.25,
+      "k": 6,
+      "budget": 18
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 7,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.6754121577062335,
+    "rotation_median": 6.560642463149333,
+    "cpu_median": 0.256131697499999,
+    "bytes_median": 234824.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_backfill",
+    "strategy": "adaptive",
+    "profile_id": "30268751d4002140",
+    "profile": {
+      "spacing": 0.375,
+      "degree": 6,
+      "cap": 0.8,
+      "k": 4,
+      "budget": 12
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.908925131496881,
+    "rotation_median": 6.699070746462676,
+    "cpu_median": 0.3248218900000026,
+    "bytes_median": 456008.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_backfill",
+    "strategy": "adaptive",
+    "profile_id": "a7d7ec2c4276d583",
+    "profile": {
+      "spacing": 0.5,
+      "degree": 8,
+      "cap": 1.25,
+      "k": 4,
+      "budget": 8
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 6,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 4.160009595726802,
+    "rotation_median": 6.072337219015839,
+    "cpu_median": 0.25759110200000634,
+    "bytes_median": 280934.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_backfill",
+    "strategy": "adaptive",
+    "profile_id": "ac230ab7932d33a5",
+    "profile": {
+      "spacing": 0.375,
+      "degree": 12,
+      "cap": 1.25,
+      "k": 8,
+      "budget": 16
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 8,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:19:cross_gap",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.9689512434726395,
+    "rotation_median": 2.1553991158072696,
+    "cpu_median": 0.8159163280000001,
+    "bytes_median": 931896.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_backfill",
+    "strategy": "adaptive",
+    "profile_id": "dba76086665e6308",
+    "profile": {
+      "spacing": 0.5,
+      "degree": 6,
+      "cap": 1.0,
+      "k": 6,
+      "budget": 6
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 4,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.745515318870911,
+    "rotation_median": 6.212011337016747,
+    "cpu_median": 0.2944164795000006,
+    "bytes_median": 352416.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_backfill",
+    "strategy": "adaptive",
+    "profile_id": "ec7ce6f8768ef7fd",
+    "profile": {
+      "spacing": 0.625,
+      "degree": 4,
+      "cap": 1.0,
+      "k": 3,
+      "budget": 3
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 0,
+    "reach_cases": [],
+    "distance_median": null,
+    "rotation_median": null,
+    "cpu_median": 0.1055428000000056,
+    "bytes_median": 117524.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_backfill",
+    "strategy": "fixed",
+    "profile_id": "2a0b0f0556dc89fd",
+    "profile": {
+      "n": 24,
+      "radius": 0.8,
+      "k": 3,
+      "budget": 3
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 0,
+    "reach_cases": [],
+    "distance_median": null,
+    "rotation_median": null,
+    "cpu_median": 0.06429040500000127,
+    "bytes_median": 90336.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_backfill",
+    "strategy": "fixed",
+    "profile_id": "4253d91246af465c",
+    "profile": {
+      "n": 40,
+      "radius": 1.25,
+      "k": 6,
+      "budget": 18
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 7,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.3891804210650687,
+    "rotation_median": 5.218566662781269,
+    "cpu_median": 0.3931496119999984,
+    "bytes_median": 379184.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_backfill",
+    "strategy": "fixed",
+    "profile_id": "5c1f42232871ba2f",
+    "profile": {
+      "n": 40,
+      "radius": 1.0,
+      "k": 4,
+      "budget": 8
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "ramp_slope_development:19:cross_relief"
+    ],
+    "distance_median": 4.23813522898517,
+    "rotation_median": 5.495906860898698,
+    "cpu_median": 0.1978763344999983,
+    "bytes_median": 247318.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_backfill",
+    "strategy": "fixed",
+    "profile_id": "b87f9e5468592066",
+    "profile": {
+      "n": 96,
+      "radius": 1.0,
+      "k": 8,
+      "budget": 16
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 9,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:19:cross_gap",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.8739494352780066,
+    "rotation_median": 1.7767797465454305,
+    "cpu_median": 1.0506580469999953,
+    "bytes_median": 1258832.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_backfill",
+    "strategy": "fixed",
+    "profile_id": "d98f3d2938ac0392",
+    "profile": {
+      "n": 64,
+      "radius": 0.625,
+      "k": 4,
+      "budget": 12
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 4.201739608212059,
+    "rotation_median": 6.096344187880952,
+    "cpu_median": 0.2785125110000024,
+    "bytes_median": 383488.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_backfill",
+    "strategy": "fixed",
+    "profile_id": "e5040a4ce4dcf8eb",
+    "profile": {
+      "n": 64,
+      "radius": 0.8,
+      "k": 6,
+      "budget": 6
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 8,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:19:cross_gap",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.0317746889189623,
+    "rotation_median": 2.992884686738007,
+    "cpu_median": 0.45284404250000065,
+    "bytes_median": 604824.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_knn",
+    "strategy": "adaptive",
+    "profile_id": "0afb9f36c1d41d2b",
+    "profile": {
+      "spacing": 0.625,
+      "degree": 4,
+      "cap": 1.0,
+      "k": 3
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 0,
+    "reach_cases": [],
+    "distance_median": null,
+    "rotation_median": null,
+    "cpu_median": 0.09427174049999465,
+    "bytes_median": 117524.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_knn",
+    "strategy": "adaptive",
+    "profile_id": "0dcdf4f1433bee62",
+    "profile": {
+      "spacing": 0.5,
+      "degree": 6,
+      "cap": 1.0,
+      "k": 6
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 4,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.745515318870911,
+    "rotation_median": 6.212011337016747,
+    "cpu_median": 0.28570344450000107,
+    "bytes_median": 352416.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_knn",
+    "strategy": "adaptive",
+    "profile_id": "0fcb18713ce90fa9",
+    "profile": {
+      "spacing": 0.375,
+      "degree": 6,
+      "cap": 0.8,
+      "k": 4
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.908925131496881,
+    "rotation_median": 6.699070746462676,
+    "cpu_median": 0.32561585950000094,
+    "bytes_median": 456008.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_knn",
+    "strategy": "adaptive",
+    "profile_id": "6fb9d03a7f08afca",
+    "profile": {
+      "spacing": 0.5,
+      "degree": 8,
+      "cap": 1.25,
+      "k": 4
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 6,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 4.160009595726802,
+    "rotation_median": 6.148497847125617,
+    "cpu_median": 0.23354319999999618,
+    "bytes_median": 280934.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_knn",
+    "strategy": "adaptive",
+    "profile_id": "b4ea69b00a93c901",
+    "profile": {
+      "spacing": 0.375,
+      "degree": 12,
+      "cap": 1.25,
+      "k": 8
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 8,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:19:cross_gap",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.9689512434726395,
+    "rotation_median": 2.1553991158072696,
+    "cpu_median": 0.8063671224999993,
+    "bytes_median": 929318.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_knn",
+    "strategy": "adaptive",
+    "profile_id": "d901141e530aaf20",
+    "profile": {
+      "spacing": 0.625,
+      "degree": 8,
+      "cap": 1.25,
+      "k": 6
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 7,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.6754121577062335,
+    "rotation_median": 6.560642463149333,
+    "cpu_median": 0.24349051149999923,
+    "bytes_median": 233168.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_knn",
+    "strategy": "fixed",
+    "profile_id": "03aea70bb4a3ea4d",
+    "profile": {
+      "n": 96,
+      "radius": 1.0,
+      "k": 8
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 9,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:19:cross_gap",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.8739494352780066,
+    "rotation_median": 1.7767797465454305,
+    "cpu_median": 1.0884053624999979,
+    "bytes_median": 1250288.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_knn",
+    "strategy": "fixed",
+    "profile_id": "557d563456464341",
+    "profile": {
+      "n": 64,
+      "radius": 0.8,
+      "k": 6
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 8,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:19:cross_gap",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.0317746889189623,
+    "rotation_median": 2.992884686738007,
+    "cpu_median": 0.4771895265000019,
+    "bytes_median": 604824.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_knn",
+    "strategy": "fixed",
+    "profile_id": "77dbbd490bc65dd7",
+    "profile": {
+      "n": 40,
+      "radius": 1.25,
+      "k": 6
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 7,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.3891804210650687,
+    "rotation_median": 5.242728913248212,
+    "cpu_median": 0.4111761699999974,
+    "bytes_median": 379184.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_knn",
+    "strategy": "fixed",
+    "profile_id": "83af60628035c534",
+    "profile": {
+      "n": 40,
+      "radius": 1.0,
+      "k": 4
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "ramp_slope_development:19:cross_relief"
+    ],
+    "distance_median": 4.23813522898517,
+    "rotation_median": 5.495906860898698,
+    "cpu_median": 0.2031395804999967,
+    "bytes_median": 246456.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_knn",
+    "strategy": "fixed",
+    "profile_id": "8d555a400b6e4a78",
+    "profile": {
+      "n": 24,
+      "radius": 0.8,
+      "k": 3
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 0,
+    "reach_cases": [],
+    "distance_median": null,
+    "rotation_median": null,
+    "cpu_median": 0.06679495050000384,
+    "bytes_median": 90336.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_knn",
+    "strategy": "fixed",
+    "profile_id": "a11ea5ecb136b375",
+    "profile": {
+      "n": 64,
+      "radius": 0.625,
+      "k": 4
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 4.201739608212059,
+    "rotation_median": 6.096344187880952,
+    "cpu_median": 0.26205711849999247,
+    "bytes_median": 383488.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_radius",
+    "strategy": "adaptive",
+    "profile_id": "11d89eeec3b928d5",
+    "profile": {
+      "spacing": 0.625,
+      "degree": 8,
+      "cap": 1.25
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 7,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.6754121577062335,
+    "rotation_median": 5.471805536787484,
+    "cpu_median": 0.34354663999999957,
+    "bytes_median": 303616.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_radius",
+    "strategy": "adaptive",
+    "profile_id": "3ab5d49b5a282914",
+    "profile": {
+      "spacing": 0.375,
+      "degree": 6,
+      "cap": 0.8
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 6,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.811093429513561,
+    "rotation_median": 5.052736865985647,
+    "cpu_median": 0.6546357215,
+    "bytes_median": 742296.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_radius",
+    "strategy": "adaptive",
+    "profile_id": "4f83e9121eb3b9fe",
+    "profile": {
+      "spacing": 0.375,
+      "degree": 12,
+      "cap": 1.25
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 8,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:19:cross_gap",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.9490869412696066,
+    "rotation_median": 1.7301901962165966,
+    "cpu_median": 1.4993495264999996,
+    "bytes_median": 1463424.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_radius",
+    "strategy": "adaptive",
+    "profile_id": "510145369694037f",
+    "profile": {
+      "spacing": 0.5,
+      "degree": 6,
+      "cap": 1.0
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 4,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:7:cross",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.6869119557454244,
+    "rotation_median": 5.569434173684584,
+    "cpu_median": 0.38741115050000197,
+    "bytes_median": 421440.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_radius",
+    "strategy": "adaptive",
+    "profile_id": "5229289b36fee48a",
+    "profile": {
+      "spacing": 0.5,
+      "degree": 8,
+      "cap": 1.25
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 7,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 4.088556456486423,
+    "rotation_median": 4.896337095986287,
+    "cpu_median": 0.5515689854999977,
+    "bytes_median": 581360.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_radius",
+    "strategy": "adaptive",
+    "profile_id": "df8f807153959c9e",
+    "profile": {
+      "spacing": 0.625,
+      "degree": 4,
+      "cap": 1.0
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 0,
+    "reach_cases": [],
+    "distance_median": null,
+    "rotation_median": null,
+    "cpu_median": 0.1370824719999959,
+    "bytes_median": 162096.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_radius",
+    "strategy": "fixed",
+    "profile_id": "4268d9e93415c39d",
+    "profile": {
+      "n": 96,
+      "radius": 1.0
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 9,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:19:cross_gap",
+      "doorway_above_development:7:cross_gap",
+      "maze_bottleneck_dead_end_optimization:7:weave",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 2.84247081894393,
+    "rotation_median": 1.4018096528925654,
+    "cpu_median": 2.8530448495000016,
+    "bytes_median": 2877296.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_radius",
+    "strategy": "fixed",
+    "profile_id": "69e84cb073f53445",
+    "profile": {
+      "n": 64,
+      "radius": 0.8
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 8,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:19:cross_gap",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.0015284339403667,
+    "rotation_median": 2.818937085037766,
+    "cpu_median": 0.7357216235000053,
+    "bytes_median": 887672.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_radius",
+    "strategy": "fixed",
+    "profile_id": "6af7e2e14c7d2483",
+    "profile": {
+      "n": 64,
+      "radius": 0.625
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 6,
+    "reach_cases": [
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.817421160037653,
+    "rotation_median": 4.817558231976219,
+    "cpu_median": 0.43217683500000703,
+    "bytes_median": 622440.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_radius",
+    "strategy": "fixed",
+    "profile_id": "b21477f47db925b1",
+    "profile": {
+      "n": 40,
+      "radius": 1.25
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 8,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:19:cross_gap",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "open_room_development:7:cross",
+      "ramp_slope_development:19:cross_relief",
+      "ramp_slope_development:7:cross_relief"
+    ],
+    "distance_median": 3.1286258442733734,
+    "rotation_median": 4.045697496442955,
+    "cpu_median": 0.6754895440000013,
+    "bytes_median": 643904.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_radius",
+    "strategy": "fixed",
+    "profile_id": "d2b53b8131597d41",
+    "profile": {
+      "n": 24,
+      "radius": 0.8
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 0,
+    "reach_cases": [],
+    "distance_median": null,
+    "rotation_median": null,
+    "cpu_median": 0.0844712139999988,
+    "bytes_median": 97582.0,
+    "shortfall_runs": 0
+  },
+  {
+    "algorithm": "heading_uniform_radius",
+    "strategy": "fixed",
+    "profile_id": "e330b8d3e59d40c7",
+    "profile": {
+      "n": 40,
+      "radius": 1.0
+    },
+    "runs": 12,
+    "safe": true,
+    "passed_runs": 12,
+    "feasible_queries": 10,
+    "reached": 5,
+    "reach_cases": [
+      "clutter_optimization:19:cross",
+      "clutter_optimization:7:cross",
+      "doorway_above_development:7:cross_gap",
+      "open_room_development:19:cross",
+      "ramp_slope_development:19:cross_relief"
+    ],
+    "distance_median": 4.23813522898517,
+    "rotation_median": 5.495906860898698,
+    "cpu_median": 0.45262934949999334,
+    "bytes_median": 433296.0,
+    "shortfall_runs": 0
+  }
+]

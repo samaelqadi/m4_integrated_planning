@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/tmp/m4_v5_baseline_samehost/planner_correction/test_contract.py", line 64, in <module>
+    check()
+    ~~~~~^^
+  File "/tmp/m4_v5_baseline_samehost/planner_correction/test_contract.py", line 27, in check
+    assert s.attest_complete(s.id,1) and s.next()['status']=='COMPLETE'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit_code=1

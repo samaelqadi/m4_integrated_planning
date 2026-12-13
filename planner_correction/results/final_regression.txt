@@ -1,0 +1,51 @@
+heading_exploration,PASS
+randomized_heading_graphs=400, reversible=200, directed=200, choices=697, confirmed_steps=856
+randomized_headings,PASS
+primitives_ids,PASS
+zero_cycles,PASS
+revisions,PASS
+cancellation_anchor,PASS
+changed_edge_failure,PASS
+reset_fence,PASS
+confirmation,PASS
+validation_overflow,PASS
+trap,PASS
+complex_trap,PASS
+lost_return,PASS
+failure_rebuild,PASS
+randomized_graphs=2500, exact_state_space_cases=500, fresh_decisions=18708
+randomized,PASS
+no_unnecessary_return,PASS
+large_sparse,PASS
+heading_exploration,PASS
+randomized_heading_graphs=400, reversible=200, directed=200, choices=697, confirmed_steps=856
+randomized_headings,PASS
+primitives_ids,PASS
+zero_cycles,PASS
+revisions,PASS
+cancellation_anchor,PASS
+changed_edge_failure,PASS
+reset_fence,PASS
+confirmation,PASS
+validation_overflow,PASS
+trap,PASS
+complex_trap,PASS
+lost_return,PASS
+failure_rebuild,PASS
+randomized_graphs=2500, exact_state_space_cases=500, fresh_decisions=18708
+randomized,PASS
+no_unnecessary_return,PASS
+large_sparse,PASS
+
+200000-edge recovery wire size: 42572930 bytes; incorrect weights: 0
+PASS cost 41
+PASS generation 4
+PASS directed transition authorization, removal, cancellation, restoration, completion
+PASS incremental, cache parity, rotation, feedback, failure, stale commands, removal, recovery
+PASS confirmed heading retention, validated directed turn and unknown rejection
+PASS V5 source identity, coefficients, signed turns, direction, choice, price revision and recovery
+PASS trusted completion with deferred headings, stale proof invalidation, pending guard
+PASS F/I/A anchored rotation-free crawl/takeoff/fly/land interface fixtures
+PASS no heading sweep, missing anchor, independent proof at cap, no-op proof expiry
+PASS F/I/A exact off-grid no-turn launch, failure suppression, remap and unknown withdrawal
+PASS last-action completion beats budget

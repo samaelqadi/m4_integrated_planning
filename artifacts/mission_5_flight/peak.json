@@ -1,0 +1,30 @@
+[
+  {
+    "method": "local_lattice",
+    "strategy": "adaptive",
+    "fixture": "vertical_detour_optimization",
+    "peak_python_bytes": 2119388,
+    "retained_graph_bytes": 1585480
+  },
+  {
+    "method": "halton_radius",
+    "strategy": "adaptive",
+    "fixture": "vertical_detour_optimization",
+    "peak_python_bytes": 420328,
+    "retained_graph_bytes": 290800
+  },
+  {
+    "method": "uniform_backfill",
+    "strategy": "adaptive",
+    "fixture": "vertical_detour_optimization",
+    "peak_python_bytes": 360628,
+    "retained_graph_bytes": 245736
+  },
+  {
+    "method": "halton_radius",
+    "strategy": "fixed",
+    "fixture": "vertical_detour_optimization",
+    "peak_python_bytes": 1125700,
+    "retained_graph_bytes": 798840
+  }
+]

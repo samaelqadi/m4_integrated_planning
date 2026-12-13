@@ -1,0 +1,18 @@
+...........................................................sssssss...... [ 12%]
+........................................................................ [ 24%]
+........................................................................ [ 36%]
+........................................................................ [ 49%]
+........................................................................ [ 61%]
+............................sss.ss...................................... [ 73%]
+........................................................................ [ 86%]
+........................................................................ [ 98%]
+.........                                                                [100%]
+=============================== warnings summary ===============================
+test/test_visualization.py::test_observations_are_placed_in_metric_coordinates
+test/test_visualization.py::test_all_unknown_elevation_can_be_plotted
+test/test_visualization.py::test_constant_elevation_legend_shows_only_observed_value
+  /home/amr/projects/m4_graph_generation/m4_planning_core/visualization.py:33: PendingDeprecationWarning: The set_bad function will be deprecated in a future version. Use cmap.with_extremes(bad=...) or Colormap(bad=...) instead.
+    elevation_cmap.set_bad('lightgray')
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+573 passed, 12 skipped, 3 warnings in 45.05s

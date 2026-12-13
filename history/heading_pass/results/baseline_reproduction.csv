@@ -1,0 +1,7 @@
+family,profile,saved_fields_match,old_coverage,new_coverage,old_turns,new_turns,old_search_edges,new_search_edges,old_peak_KiB,new_peak_KiB
+flight_assisted,A,True,50.0,100.0,147,80,9990,33650,177380,205364
+flight_assisted,F,True,49.779411764705884,100.0,1454,1136,16195,606964,177788,193228
+flight_assisted,I,True,50.0,100.0,1393,1093,21828,400646,175012,187284
+open_room,A,True,100.0,100.0,115,86,3532,33598,189304,189644
+open_room,F,True,79.65277777777777,100.0,1456,1316,11319,68976,181640,186044
+open_room,I,True,98.75,100.0,1398,1253,8991,39801,177016,178760

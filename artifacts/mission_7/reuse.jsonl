@@ -1,0 +1,14 @@
+{"part": "A", "scope": "A/replay/1", "source": "A/static/flight_assisted_held_out", "reason": "identical complete snapshot and constraints"}
+{"part": "A", "scope": "A/replay/3", "mode": "ground", "method": "h4", "seed": 0, "reason": "identical native layer in replay"}
+{"part": "A", "scope": "A/replay/3", "mode": "flight", "method": "local_lattice", "seed": 0, "reason": "identical native layer in replay"}
+{"part": "A", "scope": "A/replay/3", "mode": "flight", "method": "halton_radius", "seed": 73, "reason": "identical native layer in replay"}
+{"part": "A", "scope": "A/replay/3", "mode": "flight", "method": "halton_backfill", "seed": 73, "reason": "identical native layer in replay"}
+{"part": "A", "scope": "A/replay/3", "mode": "ground", "method": "heading_halton_radius", "seed": 73, "reason": "identical native layer in replay"}
+{"part": "A", "scope": "A/replay/3", "mode": "ground", "method": "heading_halton_backfill", "seed": 73, "reason": "identical native layer in replay"}
+{"part": "A", "scope": "A/replay/4", "source": "A/static/flight_assisted_held_out", "reason": "identical complete snapshot and constraints"}
+{"part": "A", "scope": "A/replay/5", "source": "A/static/flight_assisted_held_out", "reason": "identical complete snapshot and constraints"}
+{"part": "B", "scope": "B/replay/1", "source": "B/static/flight_assisted_held_out", "reason": "identical complete snapshot and constraints"}
+{"part": "B", "scope": "B/replay/3", "mode": "ground", "method": "heading_uniform_radius", "seed": 73, "reason": "identical native layer in replay"}
+{"part": "B", "scope": "B/replay/3", "mode": "flight", "method": "uniform_radius", "seed": 73, "reason": "identical native layer in replay"}
+{"part": "B", "scope": "B/replay/4", "source": "B/static/flight_assisted_held_out", "reason": "identical complete snapshot and constraints"}
+{"part": "B", "scope": "B/replay/5", "source": "B/static/flight_assisted_held_out", "reason": "identical complete snapshot and constraints"}

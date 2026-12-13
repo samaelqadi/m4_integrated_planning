@@ -1,0 +1,41 @@
+{
+  "empty": {
+    "label": "APPROXIMATE analytic reference roadmap",
+    "walk_spacing_m": 0.2,
+    "fly_spacing_m": 0.35,
+    "walk_neighbor_m": 0.45,
+    "fly_neighbor_m": 0.65,
+    "nodes": 1616,
+    "edges": 52188,
+    "lengths_m": {
+      "ground_0": 2.8284271247461903,
+      "ground_1": 2.8284271247461903
+    }
+  },
+  "solid_wall": {
+    "label": "APPROXIMATE analytic reference roadmap",
+    "walk_spacing_m": 0.2,
+    "fly_spacing_m": 0.35,
+    "walk_neighbor_m": 0.45,
+    "fly_neighbor_m": 0.65,
+    "nodes": 1556,
+    "edges": 45552,
+    "lengths_m": {
+      "ground_0": 3.8288964059673796,
+      "ground_1": 3.8126659921863792
+    }
+  },
+  "ground_only": {
+    "label": "APPROXIMATE analytic reference roadmap",
+    "walk_spacing_m": 0.2,
+    "fly_spacing_m": 0.35,
+    "walk_neighbor_m": 0.45,
+    "fly_neighbor_m": 0.65,
+    "nodes": 473,
+    "edges": 8092,
+    "lengths_m": {
+      "ground_0": 2.5999999999999996,
+      "ground_1": 3.8357863829426484
+    }
+  }
+}

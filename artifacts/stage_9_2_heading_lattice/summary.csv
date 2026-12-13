@@ -1,0 +1,7 @@
+room,headings,stride_cells,physical_positions,heading_states,translation_edges,rotation_edges,start_pose_xyz_yaw,goal_pose_xyz_yaw,start_attachments,goal_attachments,reachable,route_lattice_translations,route_lattice_rotations,generation_ms,feasibility_violations,violation_details
+empty,4,2,49,196,168,392,"(0.35, 0.625, 0.0, 0.0)","(3.125, 3.45, 0.0, 1.5707963267948966)",1,1,True,10,1,83.96266199997626,0,[]
+empty,8,2,49,392,312,784,"(0.35, 0.625, 0.0, 0.0)","(3.125, 3.45, 0.0, 1.5707963267948966)",1,1,True,5,2,172.2507399999813,0,[]
+ground_only,4,5,73,292,240,584,"(1.1, 2.55, 0.0, 0.0)","(3.9, 2.55, 0.0, 0.0)",1,1,True,4,0,285.0707100001273,0,[]
+ground_only,8,5,73,584,432,1168,"(1.1, 2.55, 0.0, 0.0)","(3.9, 2.55, 0.0, 0.0)",1,1,True,4,0,587.6471139999921,0,[]
+narrow_corridor,4,1,14,56,26,112,"(1.875, 0.65, 0.0, 1.5707963267948966)","(1.875, 3.35, 0.0, 1.5707963267948966)",2,2,True,7,0,12.96554800001104,0,[]
+narrow_corridor,8,1,14,112,26,224,"(1.875, 0.65, 0.0, 1.5707963267948966)","(1.875, 3.35, 0.0, 1.5707963267948966)",2,2,True,7,0,16.4651430000049,0,[]

@@ -1,0 +1,861 @@
+candidate,mode,fixture,seed,query,expected,outcome,distance,rotation,equivalent_to
+A,ground,open_room_held_out,73,cross,feasible,reached,3.2556701271484076,0.36263954880298044,
+A,ground,open_room_held_out,101,cross,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+A,ground,clutter_held_out,73,cross,feasible,reached,3.2556701271484076,0.36263954880298044,
+A,ground,clutter_held_out,101,cross,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+A,ground,solid_wall_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,
+A,ground,solid_wall_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,"['A', 73]"
+A,ground,doorway_below_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,
+A,ground,doorway_below_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['A', 73]"
+A,ground,corridor_below_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,
+A,ground,corridor_below_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['A', 73]"
+A,ground,doorway_at_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,
+A,ground,doorway_at_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['A', 73]"
+A,ground,corridor_at_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,
+A,ground,corridor_at_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['A', 73]"
+A,ground,doorway_above_held_out,73,cross_gap,feasible,reached,3.2556701271484076,0.36263954880298044,
+A,ground,doorway_above_held_out,101,cross_gap,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+A,ground,corridor_above_held_out,73,cross_gap,feasible,reached,3.2556701271484076,0.36263954880298044,
+A,ground,corridor_above_held_out,101,cross_gap,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+A,ground,multiroom_held_out,73,connected_rooms,feasible,reached,4.0103807466993215,3.5042322023927737,
+A,ground,multiroom_held_out,101,connected_rooms,feasible,reached,4.0103807466993215,3.5042322023927737,"['A', 73]"
+A,ground,maze_bottleneck_dead_end_held_out,73,weave,feasible,reached,7.217800014036622,3.5042322023927737,
+A,ground,maze_bottleneck_dead_end_held_out,101,weave,feasible,reached,7.217800014036622,3.5042322023927737,"['A', 73]"
+A,ground,disconnected_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,
+A,ground,disconnected_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,"['A', 73]"
+A,ground,ramp_slope_held_out,73,cross_relief,feasible,reached,3.2648136829567287,0.36263954880298044,
+A,ground,ramp_slope_held_out,101,cross_relief,feasible,reached,3.2648136829567287,0.36263954880298044,"['A', 73]"
+A,ground,steps_rough_held_out,73,cross_relief,physical_infeasible,physical_infeasible,,,
+A,ground,steps_rough_held_out,101,cross_relief,physical_infeasible,physical_infeasible,,,"['A', 73]"
+A,ground,uneven_surface_held_out,73,cross_relief,blocked_motion,reached,6.465990257669732,6.283185307179586,
+A,ground,uneven_surface_held_out,73,bypass_patch,feasible,reached,3.2556701271484076,0.36263954880298044,
+A,ground,uneven_surface_held_out,101,cross_relief,blocked_motion,reached,6.465990257669732,6.283185307179586,"['A', 73]"
+A,ground,uneven_surface_held_out,101,bypass_patch,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+A,ground,raised_platform_held_out,73,cross_relief,physical_infeasible,physical_infeasible,,,
+A,ground,raised_platform_held_out,101,cross_relief,physical_infeasible,physical_infeasible,,,"['A', 73]"
+A,ground,ramp_slope_steep_held_out,73,steep_cross,physical_infeasible,physical_infeasible,,,
+A,ground,ramp_slope_steep_held_out,101,steep_cross,physical_infeasible,physical_infeasible,,,"['A', 73]"
+A,ground,partial_room_held_out,73,cross_hidden,unobserved,unobserved,,,
+A,ground,partial_room_held_out,101,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+A,ground,progressive_discovery_0_held_out,73,cross_hidden,unobserved,unobserved,,,
+A,ground,progressive_discovery_0_held_out,101,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+A,ground,progressive_discovery_1_held_out,73,cross_hidden,unobserved,unobserved,,,
+A,ground,progressive_discovery_1_held_out,101,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+A,ground,progressive_discovery_2_held_out,73,cross_hidden,feasible,reached,3.2556701271484076,0.36263954880298044,
+A,ground,progressive_discovery_2_held_out,101,cross_hidden,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+A,ground,expanding_mapped_area_0_held_out,73,cross_hidden,unobserved,unobserved,,,
+A,ground,expanding_mapped_area_0_held_out,101,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+A,ground,expanding_mapped_area_1_held_out,73,cross_hidden,unobserved,unobserved,,,
+A,ground,expanding_mapped_area_1_held_out,101,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+A,ground,expanding_mapped_area_2_held_out,73,cross_hidden,feasible,reached,3.2556701271484076,0.36263954880298044,
+A,ground,expanding_mapped_area_2_held_out,101,cross_hidden,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+A,ground,dynamic_obstacle_0_held_out,73,cross_wall,feasible,reached,3.2556701271484076,0.36263954880298044,
+A,ground,dynamic_obstacle_0_held_out,101,cross_wall,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+A,ground,dynamic_obstacle_1_held_out,73,cross_moving_box,blocked_motion,reached,3.5502192813739226,2.6441726754027477,
+A,ground,dynamic_obstacle_1_held_out,101,cross_moving_box,blocked_motion,reached,3.5502192813739226,2.6441726754027477,"['A', 73]"
+A,ground,dynamic_obstacle_2_held_out,73,cross_moving_box,feasible,reached,3.2556701271484076,0.36263954880298044,
+A,ground,dynamic_obstacle_2_held_out,101,cross_moving_box,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+A,ground,blocked_reopened_0_held_out,73,cross_wall,feasible,reached,3.2556701271484076,0.36263954880298044,
+A,ground,blocked_reopened_0_held_out,101,cross_wall,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+A,ground,blocked_reopened_1_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,
+A,ground,blocked_reopened_1_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,"['A', 73]"
+A,ground,blocked_reopened_2_held_out,73,cross_wall,feasible,reached,3.2556701271484076,0.36263954880298044,
+A,ground,blocked_reopened_2_held_out,101,cross_wall,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,open_room_held_out,73,cross,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,open_room_held_out,101,cross,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,clutter_held_out,73,cross,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,clutter_held_out,101,cross,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,solid_wall_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,"['A', 73]"
+B,ground,solid_wall_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,"['A', 73]"
+B,ground,doorway_below_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['A', 73]"
+B,ground,doorway_below_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['A', 73]"
+B,ground,corridor_below_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['A', 73]"
+B,ground,corridor_below_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['A', 73]"
+B,ground,doorway_at_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['A', 73]"
+B,ground,doorway_at_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['A', 73]"
+B,ground,corridor_at_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['A', 73]"
+B,ground,corridor_at_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['A', 73]"
+B,ground,doorway_above_held_out,73,cross_gap,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,doorway_above_held_out,101,cross_gap,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,corridor_above_held_out,73,cross_gap,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,corridor_above_held_out,101,cross_gap,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,multiroom_held_out,73,connected_rooms,feasible,reached,4.0103807466993215,3.5042322023927737,"['A', 73]"
+B,ground,multiroom_held_out,101,connected_rooms,feasible,reached,4.0103807466993215,3.5042322023927737,"['A', 73]"
+B,ground,maze_bottleneck_dead_end_held_out,73,weave,feasible,reached,7.217800014036622,3.5042322023927737,"['A', 73]"
+B,ground,maze_bottleneck_dead_end_held_out,101,weave,feasible,reached,7.217800014036622,3.5042322023927737,"['A', 73]"
+B,ground,disconnected_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,"['A', 73]"
+B,ground,disconnected_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,"['A', 73]"
+B,ground,ramp_slope_held_out,73,cross_relief,feasible,reached,3.2648136829567287,0.36263954880298044,"['A', 73]"
+B,ground,ramp_slope_held_out,101,cross_relief,feasible,reached,3.2648136829567287,0.36263954880298044,"['A', 73]"
+B,ground,steps_rough_held_out,73,cross_relief,physical_infeasible,physical_infeasible,,,"['A', 73]"
+B,ground,steps_rough_held_out,101,cross_relief,physical_infeasible,physical_infeasible,,,"['A', 73]"
+B,ground,uneven_surface_held_out,73,cross_relief,blocked_motion,reached,6.465990257669732,6.283185307179586,"['A', 73]"
+B,ground,uneven_surface_held_out,73,bypass_patch,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,uneven_surface_held_out,101,cross_relief,blocked_motion,reached,6.465990257669732,6.283185307179586,"['A', 73]"
+B,ground,uneven_surface_held_out,101,bypass_patch,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,raised_platform_held_out,73,cross_relief,physical_infeasible,physical_infeasible,,,"['A', 73]"
+B,ground,raised_platform_held_out,101,cross_relief,physical_infeasible,physical_infeasible,,,"['A', 73]"
+B,ground,ramp_slope_steep_held_out,73,steep_cross,physical_infeasible,physical_infeasible,,,"['A', 73]"
+B,ground,ramp_slope_steep_held_out,101,steep_cross,physical_infeasible,physical_infeasible,,,"['A', 73]"
+B,ground,partial_room_held_out,73,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+B,ground,partial_room_held_out,101,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+B,ground,progressive_discovery_0_held_out,73,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+B,ground,progressive_discovery_0_held_out,101,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+B,ground,progressive_discovery_1_held_out,73,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+B,ground,progressive_discovery_1_held_out,101,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+B,ground,progressive_discovery_2_held_out,73,cross_hidden,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,progressive_discovery_2_held_out,101,cross_hidden,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,expanding_mapped_area_0_held_out,73,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+B,ground,expanding_mapped_area_0_held_out,101,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+B,ground,expanding_mapped_area_1_held_out,73,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+B,ground,expanding_mapped_area_1_held_out,101,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+B,ground,expanding_mapped_area_2_held_out,73,cross_hidden,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,expanding_mapped_area_2_held_out,101,cross_hidden,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,dynamic_obstacle_0_held_out,73,cross_wall,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,dynamic_obstacle_0_held_out,101,cross_wall,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,dynamic_obstacle_1_held_out,73,cross_moving_box,blocked_motion,reached,3.5502192813739226,2.6441726754027477,"['A', 73]"
+B,ground,dynamic_obstacle_1_held_out,101,cross_moving_box,blocked_motion,reached,3.5502192813739226,2.6441726754027477,"['A', 73]"
+B,ground,dynamic_obstacle_2_held_out,73,cross_moving_box,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,dynamic_obstacle_2_held_out,101,cross_moving_box,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,blocked_reopened_0_held_out,73,cross_wall,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,blocked_reopened_0_held_out,101,cross_wall,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,blocked_reopened_1_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,"['A', 73]"
+B,ground,blocked_reopened_1_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,"['A', 73]"
+B,ground,blocked_reopened_2_held_out,73,cross_wall,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+B,ground,blocked_reopened_2_held_out,101,cross_wall,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,open_room_held_out,73,cross,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,open_room_held_out,101,cross,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,clutter_held_out,73,cross,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,clutter_held_out,101,cross,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,solid_wall_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,"['A', 73]"
+C,ground,solid_wall_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,"['A', 73]"
+C,ground,doorway_below_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['A', 73]"
+C,ground,doorway_below_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['A', 73]"
+C,ground,corridor_below_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['A', 73]"
+C,ground,corridor_below_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['A', 73]"
+C,ground,doorway_at_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['A', 73]"
+C,ground,doorway_at_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['A', 73]"
+C,ground,corridor_at_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['A', 73]"
+C,ground,corridor_at_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['A', 73]"
+C,ground,doorway_above_held_out,73,cross_gap,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,doorway_above_held_out,101,cross_gap,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,corridor_above_held_out,73,cross_gap,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,corridor_above_held_out,101,cross_gap,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,multiroom_held_out,73,connected_rooms,feasible,reached,4.0103807466993215,3.5042322023927737,"['A', 73]"
+C,ground,multiroom_held_out,101,connected_rooms,feasible,reached,4.0103807466993215,3.5042322023927737,"['A', 73]"
+C,ground,maze_bottleneck_dead_end_held_out,73,weave,feasible,reached,7.217800014036622,3.5042322023927737,"['A', 73]"
+C,ground,maze_bottleneck_dead_end_held_out,101,weave,feasible,reached,7.217800014036622,3.5042322023927737,"['A', 73]"
+C,ground,disconnected_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,"['A', 73]"
+C,ground,disconnected_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,"['A', 73]"
+C,ground,ramp_slope_held_out,73,cross_relief,feasible,reached,3.2648136829567287,0.36263954880298044,"['A', 73]"
+C,ground,ramp_slope_held_out,101,cross_relief,feasible,reached,3.2648136829567287,0.36263954880298044,"['A', 73]"
+C,ground,steps_rough_held_out,73,cross_relief,physical_infeasible,physical_infeasible,,,"['A', 73]"
+C,ground,steps_rough_held_out,101,cross_relief,physical_infeasible,physical_infeasible,,,"['A', 73]"
+C,ground,uneven_surface_held_out,73,cross_relief,blocked_motion,reached,6.465990257669732,6.283185307179586,"['A', 73]"
+C,ground,uneven_surface_held_out,73,bypass_patch,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,uneven_surface_held_out,101,cross_relief,blocked_motion,reached,6.465990257669732,6.283185307179586,"['A', 73]"
+C,ground,uneven_surface_held_out,101,bypass_patch,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,raised_platform_held_out,73,cross_relief,physical_infeasible,physical_infeasible,,,"['A', 73]"
+C,ground,raised_platform_held_out,101,cross_relief,physical_infeasible,physical_infeasible,,,"['A', 73]"
+C,ground,ramp_slope_steep_held_out,73,steep_cross,physical_infeasible,physical_infeasible,,,"['A', 73]"
+C,ground,ramp_slope_steep_held_out,101,steep_cross,physical_infeasible,physical_infeasible,,,"['A', 73]"
+C,ground,partial_room_held_out,73,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+C,ground,partial_room_held_out,101,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+C,ground,progressive_discovery_0_held_out,73,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+C,ground,progressive_discovery_0_held_out,101,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+C,ground,progressive_discovery_1_held_out,73,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+C,ground,progressive_discovery_1_held_out,101,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+C,ground,progressive_discovery_2_held_out,73,cross_hidden,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,progressive_discovery_2_held_out,101,cross_hidden,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,expanding_mapped_area_0_held_out,73,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+C,ground,expanding_mapped_area_0_held_out,101,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+C,ground,expanding_mapped_area_1_held_out,73,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+C,ground,expanding_mapped_area_1_held_out,101,cross_hidden,unobserved,unobserved,,,"['A', 73]"
+C,ground,expanding_mapped_area_2_held_out,73,cross_hidden,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,expanding_mapped_area_2_held_out,101,cross_hidden,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,dynamic_obstacle_0_held_out,73,cross_wall,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,dynamic_obstacle_0_held_out,101,cross_wall,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,dynamic_obstacle_1_held_out,73,cross_moving_box,blocked_motion,reached,3.5502192813739226,2.6441726754027477,"['A', 73]"
+C,ground,dynamic_obstacle_1_held_out,101,cross_moving_box,blocked_motion,reached,3.5502192813739226,2.6441726754027477,"['A', 73]"
+C,ground,dynamic_obstacle_2_held_out,73,cross_moving_box,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,dynamic_obstacle_2_held_out,101,cross_moving_box,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,blocked_reopened_0_held_out,73,cross_wall,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,blocked_reopened_0_held_out,101,cross_wall,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,blocked_reopened_1_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,"['A', 73]"
+C,ground,blocked_reopened_1_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,"['A', 73]"
+C,ground,blocked_reopened_2_held_out,73,cross_wall,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+C,ground,blocked_reopened_2_held_out,101,cross_wall,feasible,reached,3.2556701271484076,0.36263954880298044,"['A', 73]"
+D,ground,open_room_held_out,73,cross,feasible,reached,3.347015153003887,1.6728774901174854,
+D,ground,open_room_held_out,101,cross,feasible,reached,3.4777545240640837,2.882930752856027,
+D,ground,clutter_held_out,73,cross,feasible,reached,3.300450920794906,0.8929136062525116,
+D,ground,clutter_held_out,101,cross,feasible,reached,3.4398128474728735,2.882930752856027,
+D,ground,solid_wall_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,
+D,ground,solid_wall_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,
+D,ground,doorway_below_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,
+D,ground,doorway_below_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,
+D,ground,corridor_below_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,
+D,ground,corridor_below_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,
+D,ground,doorway_at_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,
+D,ground,doorway_at_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,
+D,ground,corridor_at_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,
+D,ground,corridor_at_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,
+D,ground,doorway_above_held_out,73,cross_gap,feasible,reached,3.3357173741326367,1.9764746216368032,
+D,ground,doorway_above_held_out,101,cross_gap,feasible,reached,3.28590969911375,0.8294555824274781,
+D,ground,corridor_above_held_out,73,cross_gap,feasible,reached,3.2669859799145446,0.5930591447605339,
+D,ground,corridor_above_held_out,101,cross_gap,feasible,reached,3.258381759647253,0.5023143790905489,
+D,ground,multiroom_held_out,73,connected_rooms,feasible,reached,3.921391245040251,2.9573230232657095,
+D,ground,multiroom_held_out,101,connected_rooms,feasible,reached,3.9146902025309354,3.5384274907507467,
+D,ground,maze_bottleneck_dead_end_held_out,73,weave,feasible,reached,7.0212387400007,3.657686506094339,
+D,ground,maze_bottleneck_dead_end_held_out,101,weave,feasible,reached,7.248769653130104,5.512294340794467,
+D,ground,disconnected_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,
+D,ground,disconnected_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,
+D,ground,ramp_slope_held_out,73,cross_relief,feasible,reached,3.3446826091051913,1.9591103941847874,
+D,ground,ramp_slope_held_out,101,cross_relief,feasible,reached,3.2950584392591695,0.8294555824274781,
+D,ground,steps_rough_held_out,73,cross_relief,physical_infeasible,physical_infeasible,,,
+D,ground,steps_rough_held_out,101,cross_relief,physical_infeasible,physical_infeasible,,,
+D,ground,uneven_surface_held_out,73,cross_relief,blocked_motion,reached,5.853980419090562,5.4525946211482825,
+D,ground,uneven_surface_held_out,73,bypass_patch,feasible,reached,3.351004653750812,2.187608748331411,
+D,ground,uneven_surface_held_out,101,cross_relief,blocked_motion,reached,5.511149628952578,5.187732982354636,
+D,ground,uneven_surface_held_out,101,bypass_patch,feasible,reached,3.4436656220733406,3.408910397857632,
+D,ground,raised_platform_held_out,73,cross_relief,physical_infeasible,physical_infeasible,,,
+D,ground,raised_platform_held_out,101,cross_relief,physical_infeasible,physical_infeasible,,,
+D,ground,ramp_slope_steep_held_out,73,steep_cross,physical_infeasible,physical_infeasible,,,
+D,ground,ramp_slope_steep_held_out,101,steep_cross,physical_infeasible,physical_infeasible,,,
+D,ground,partial_room_held_out,73,cross_hidden,unobserved,unobserved,,,
+D,ground,partial_room_held_out,101,cross_hidden,unobserved,unobserved,,,
+D,ground,progressive_discovery_0_held_out,73,cross_hidden,unobserved,unobserved,,,
+D,ground,progressive_discovery_0_held_out,101,cross_hidden,unobserved,unobserved,,,
+D,ground,progressive_discovery_1_held_out,73,cross_hidden,unobserved,unobserved,,,
+D,ground,progressive_discovery_1_held_out,101,cross_hidden,unobserved,unobserved,,,
+D,ground,progressive_discovery_2_held_out,73,cross_hidden,feasible,reached,3.3357173741326367,1.9591103941847874,
+D,ground,progressive_discovery_2_held_out,101,cross_hidden,feasible,reached,3.28590969911375,0.8294555824274781,
+D,ground,expanding_mapped_area_0_held_out,73,cross_hidden,unobserved,unobserved,,,
+D,ground,expanding_mapped_area_0_held_out,101,cross_hidden,unobserved,unobserved,,,
+D,ground,expanding_mapped_area_1_held_out,73,cross_hidden,unobserved,unobserved,,,
+D,ground,expanding_mapped_area_1_held_out,101,cross_hidden,unobserved,unobserved,,,
+D,ground,expanding_mapped_area_2_held_out,73,cross_hidden,feasible,reached,3.3357173741326367,1.9591103941847874,
+D,ground,expanding_mapped_area_2_held_out,101,cross_hidden,feasible,reached,3.28590969911375,0.8294555824274781,
+D,ground,dynamic_obstacle_0_held_out,73,cross_wall,feasible,reached,3.3357173741326367,1.9591103941847874,
+D,ground,dynamic_obstacle_0_held_out,101,cross_wall,feasible,reached,3.28590969911375,0.8294555824274781,
+D,ground,dynamic_obstacle_1_held_out,73,cross_moving_box,blocked_motion,reached,3.529325479188945,1.9591103941847874,
+D,ground,dynamic_obstacle_1_held_out,101,cross_moving_box,blocked_motion,reached,3.448091055203786,1.7702759023473367,
+D,ground,dynamic_obstacle_2_held_out,73,cross_moving_box,feasible,reached,3.3357173741326367,1.9591103941847874,
+D,ground,dynamic_obstacle_2_held_out,101,cross_moving_box,feasible,reached,3.28590969911375,0.8294555824274781,
+D,ground,blocked_reopened_0_held_out,73,cross_wall,feasible,reached,3.3357173741326367,1.9591103941847874,
+D,ground,blocked_reopened_0_held_out,101,cross_wall,feasible,reached,3.28590969911375,0.8294555824274781,
+D,ground,blocked_reopened_1_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,
+D,ground,blocked_reopened_1_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,
+D,ground,blocked_reopened_2_held_out,73,cross_wall,feasible,reached,3.3357173741326367,1.9591103941847874,
+D,ground,blocked_reopened_2_held_out,101,cross_wall,feasible,reached,3.28590969911375,0.8294555824274781,
+E,ground,open_room_held_out,73,cross,feasible,reached,3.347015153003887,1.6728774901174854,"['D', 73]"
+E,ground,open_room_held_out,101,cross,feasible,reached,3.4777545240640837,2.882930752856027,"['D', 101]"
+E,ground,clutter_held_out,73,cross,feasible,reached,3.300450920794906,0.8929136062525116,"['D', 73]"
+E,ground,clutter_held_out,101,cross,feasible,reached,3.4398128474728735,2.882930752856027,"['D', 101]"
+E,ground,solid_wall_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,"['D', 73]"
+E,ground,solid_wall_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,"['D', 101]"
+E,ground,doorway_below_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['D', 73]"
+E,ground,doorway_below_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['D', 101]"
+E,ground,corridor_below_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['D', 73]"
+E,ground,corridor_below_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['D', 101]"
+E,ground,doorway_at_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['D', 73]"
+E,ground,doorway_at_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['D', 101]"
+E,ground,corridor_at_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['D', 73]"
+E,ground,corridor_at_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['D', 101]"
+E,ground,doorway_above_held_out,73,cross_gap,feasible,reached,3.3357173741326367,1.9764746216368032,"['D', 73]"
+E,ground,doorway_above_held_out,101,cross_gap,feasible,reached,3.28590969911375,0.8294555824274781,"['D', 101]"
+E,ground,corridor_above_held_out,73,cross_gap,feasible,reached,3.2669859799145446,0.5930591447605339,"['D', 73]"
+E,ground,corridor_above_held_out,101,cross_gap,feasible,reached,3.258381759647253,0.5023143790905489,"['D', 101]"
+E,ground,multiroom_held_out,73,connected_rooms,feasible,reached,3.921391245040251,2.9573230232657095,"['D', 73]"
+E,ground,multiroom_held_out,101,connected_rooms,feasible,reached,3.9146902025309354,3.5384274907507467,"['D', 101]"
+E,ground,maze_bottleneck_dead_end_held_out,73,weave,feasible,reached,7.0212387400007,3.657686506094339,"['D', 73]"
+E,ground,maze_bottleneck_dead_end_held_out,101,weave,feasible,reached,7.248769653130104,5.512294340794467,"['D', 101]"
+E,ground,disconnected_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,"['D', 73]"
+E,ground,disconnected_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,"['D', 101]"
+E,ground,ramp_slope_held_out,73,cross_relief,feasible,reached,3.3446826091051913,1.9591103941847874,"['D', 73]"
+E,ground,ramp_slope_held_out,101,cross_relief,feasible,reached,3.2950584392591695,0.8294555824274781,"['D', 101]"
+E,ground,steps_rough_held_out,73,cross_relief,physical_infeasible,physical_infeasible,,,"['D', 73]"
+E,ground,steps_rough_held_out,101,cross_relief,physical_infeasible,physical_infeasible,,,"['D', 101]"
+E,ground,uneven_surface_held_out,73,cross_relief,blocked_motion,reached,5.853980419090562,5.4525946211482825,"['D', 73]"
+E,ground,uneven_surface_held_out,73,bypass_patch,feasible,reached,3.351004653750812,2.187608748331411,"['D', 73]"
+E,ground,uneven_surface_held_out,101,cross_relief,blocked_motion,reached,5.511149628952578,5.187732982354636,"['D', 101]"
+E,ground,uneven_surface_held_out,101,bypass_patch,feasible,reached,3.4436656220733406,3.408910397857632,"['D', 101]"
+E,ground,raised_platform_held_out,73,cross_relief,physical_infeasible,physical_infeasible,,,"['D', 73]"
+E,ground,raised_platform_held_out,101,cross_relief,physical_infeasible,physical_infeasible,,,"['D', 101]"
+E,ground,ramp_slope_steep_held_out,73,steep_cross,physical_infeasible,physical_infeasible,,,"['D', 73]"
+E,ground,ramp_slope_steep_held_out,101,steep_cross,physical_infeasible,physical_infeasible,,,"['D', 101]"
+E,ground,partial_room_held_out,73,cross_hidden,unobserved,unobserved,,,"['D', 73]"
+E,ground,partial_room_held_out,101,cross_hidden,unobserved,unobserved,,,"['D', 101]"
+E,ground,progressive_discovery_0_held_out,73,cross_hidden,unobserved,unobserved,,,"['D', 73]"
+E,ground,progressive_discovery_0_held_out,101,cross_hidden,unobserved,unobserved,,,"['D', 101]"
+E,ground,progressive_discovery_1_held_out,73,cross_hidden,unobserved,unobserved,,,"['D', 73]"
+E,ground,progressive_discovery_1_held_out,101,cross_hidden,unobserved,unobserved,,,"['D', 101]"
+E,ground,progressive_discovery_2_held_out,73,cross_hidden,feasible,reached,3.3357173741326367,1.9591103941847874,"['D', 73]"
+E,ground,progressive_discovery_2_held_out,101,cross_hidden,feasible,reached,3.28590969911375,0.8294555824274781,"['D', 101]"
+E,ground,expanding_mapped_area_0_held_out,73,cross_hidden,unobserved,unobserved,,,"['D', 73]"
+E,ground,expanding_mapped_area_0_held_out,101,cross_hidden,unobserved,unobserved,,,"['D', 101]"
+E,ground,expanding_mapped_area_1_held_out,73,cross_hidden,unobserved,unobserved,,,"['D', 73]"
+E,ground,expanding_mapped_area_1_held_out,101,cross_hidden,unobserved,unobserved,,,"['D', 101]"
+E,ground,expanding_mapped_area_2_held_out,73,cross_hidden,feasible,reached,3.3357173741326367,1.9591103941847874,"['D', 73]"
+E,ground,expanding_mapped_area_2_held_out,101,cross_hidden,feasible,reached,3.28590969911375,0.8294555824274781,"['D', 101]"
+E,ground,dynamic_obstacle_0_held_out,73,cross_wall,feasible,reached,3.3357173741326367,1.9591103941847874,"['D', 73]"
+E,ground,dynamic_obstacle_0_held_out,101,cross_wall,feasible,reached,3.28590969911375,0.8294555824274781,"['D', 101]"
+E,ground,dynamic_obstacle_1_held_out,73,cross_moving_box,blocked_motion,reached,3.529325479188945,1.9591103941847874,"['D', 73]"
+E,ground,dynamic_obstacle_1_held_out,101,cross_moving_box,blocked_motion,reached,3.448091055203786,1.7702759023473367,"['D', 101]"
+E,ground,dynamic_obstacle_2_held_out,73,cross_moving_box,feasible,reached,3.3357173741326367,1.9591103941847874,"['D', 73]"
+E,ground,dynamic_obstacle_2_held_out,101,cross_moving_box,feasible,reached,3.28590969911375,0.8294555824274781,"['D', 101]"
+E,ground,blocked_reopened_0_held_out,73,cross_wall,feasible,reached,3.3357173741326367,1.9591103941847874,"['D', 73]"
+E,ground,blocked_reopened_0_held_out,101,cross_wall,feasible,reached,3.28590969911375,0.8294555824274781,"['D', 101]"
+E,ground,blocked_reopened_1_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,"['D', 73]"
+E,ground,blocked_reopened_1_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,"['D', 101]"
+E,ground,blocked_reopened_2_held_out,73,cross_wall,feasible,reached,3.3357173741326367,1.9591103941847874,"['D', 73]"
+E,ground,blocked_reopened_2_held_out,101,cross_wall,feasible,reached,3.28590969911375,0.8294555824274781,"['D', 101]"
+F,ground,open_room_held_out,73,cross,feasible,reached,3.347015153003887,1.6728774901174854,"['D', 73]"
+F,ground,open_room_held_out,101,cross,feasible,reached,3.4777545240640837,2.882930752856027,"['D', 101]"
+F,ground,clutter_held_out,73,cross,feasible,reached,3.300450920794906,0.8929136062525116,"['D', 73]"
+F,ground,clutter_held_out,101,cross,feasible,reached,3.4398128474728735,2.882930752856027,"['D', 101]"
+F,ground,solid_wall_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,"['D', 73]"
+F,ground,solid_wall_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,"['D', 101]"
+F,ground,doorway_below_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['D', 73]"
+F,ground,doorway_below_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['D', 101]"
+F,ground,corridor_below_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['D', 73]"
+F,ground,corridor_below_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['D', 101]"
+F,ground,doorway_at_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['D', 73]"
+F,ground,doorway_at_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['D', 101]"
+F,ground,corridor_at_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['D', 73]"
+F,ground,corridor_at_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['D', 101]"
+F,ground,doorway_above_held_out,73,cross_gap,feasible,reached,3.3357173741326367,1.9764746216368032,"['D', 73]"
+F,ground,doorway_above_held_out,101,cross_gap,feasible,reached,3.28590969911375,0.8294555824274781,"['D', 101]"
+F,ground,corridor_above_held_out,73,cross_gap,feasible,reached,3.2669859799145446,0.5930591447605339,"['D', 73]"
+F,ground,corridor_above_held_out,101,cross_gap,feasible,reached,3.258381759647253,0.5023143790905489,"['D', 101]"
+F,ground,multiroom_held_out,73,connected_rooms,feasible,reached,3.921391245040251,2.9573230232657095,"['D', 73]"
+F,ground,multiroom_held_out,101,connected_rooms,feasible,reached,3.9146902025309354,3.5384274907507467,"['D', 101]"
+F,ground,maze_bottleneck_dead_end_held_out,73,weave,feasible,reached,7.0212387400007,3.657686506094339,"['D', 73]"
+F,ground,maze_bottleneck_dead_end_held_out,101,weave,feasible,reached,7.248769653130104,5.512294340794467,"['D', 101]"
+F,ground,disconnected_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,"['D', 73]"
+F,ground,disconnected_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,"['D', 101]"
+F,ground,ramp_slope_held_out,73,cross_relief,feasible,reached,3.3446826091051913,1.9591103941847874,"['D', 73]"
+F,ground,ramp_slope_held_out,101,cross_relief,feasible,reached,3.2950584392591695,0.8294555824274781,"['D', 101]"
+F,ground,steps_rough_held_out,73,cross_relief,physical_infeasible,physical_infeasible,,,"['D', 73]"
+F,ground,steps_rough_held_out,101,cross_relief,physical_infeasible,physical_infeasible,,,"['D', 101]"
+F,ground,uneven_surface_held_out,73,cross_relief,blocked_motion,reached,5.853980419090562,5.4525946211482825,"['D', 73]"
+F,ground,uneven_surface_held_out,73,bypass_patch,feasible,reached,3.351004653750812,2.187608748331411,"['D', 73]"
+F,ground,uneven_surface_held_out,101,cross_relief,blocked_motion,reached,5.511149628952578,5.187732982354636,"['D', 101]"
+F,ground,uneven_surface_held_out,101,bypass_patch,feasible,reached,3.4436656220733406,3.408910397857632,"['D', 101]"
+F,ground,raised_platform_held_out,73,cross_relief,physical_infeasible,physical_infeasible,,,"['D', 73]"
+F,ground,raised_platform_held_out,101,cross_relief,physical_infeasible,physical_infeasible,,,"['D', 101]"
+F,ground,ramp_slope_steep_held_out,73,steep_cross,physical_infeasible,physical_infeasible,,,"['D', 73]"
+F,ground,ramp_slope_steep_held_out,101,steep_cross,physical_infeasible,physical_infeasible,,,"['D', 101]"
+F,ground,partial_room_held_out,73,cross_hidden,unobserved,unobserved,,,"['D', 73]"
+F,ground,partial_room_held_out,101,cross_hidden,unobserved,unobserved,,,"['D', 101]"
+F,ground,progressive_discovery_0_held_out,73,cross_hidden,unobserved,unobserved,,,"['D', 73]"
+F,ground,progressive_discovery_0_held_out,101,cross_hidden,unobserved,unobserved,,,"['D', 101]"
+F,ground,progressive_discovery_1_held_out,73,cross_hidden,unobserved,unobserved,,,"['D', 73]"
+F,ground,progressive_discovery_1_held_out,101,cross_hidden,unobserved,unobserved,,,"['D', 101]"
+F,ground,progressive_discovery_2_held_out,73,cross_hidden,feasible,reached,3.3357173741326367,1.9591103941847874,"['D', 73]"
+F,ground,progressive_discovery_2_held_out,101,cross_hidden,feasible,reached,3.28590969911375,0.8294555824274781,"['D', 101]"
+F,ground,expanding_mapped_area_0_held_out,73,cross_hidden,unobserved,unobserved,,,"['D', 73]"
+F,ground,expanding_mapped_area_0_held_out,101,cross_hidden,unobserved,unobserved,,,"['D', 101]"
+F,ground,expanding_mapped_area_1_held_out,73,cross_hidden,unobserved,unobserved,,,"['D', 73]"
+F,ground,expanding_mapped_area_1_held_out,101,cross_hidden,unobserved,unobserved,,,"['D', 101]"
+F,ground,expanding_mapped_area_2_held_out,73,cross_hidden,feasible,reached,3.3357173741326367,1.9591103941847874,"['D', 73]"
+F,ground,expanding_mapped_area_2_held_out,101,cross_hidden,feasible,reached,3.28590969911375,0.8294555824274781,"['D', 101]"
+F,ground,dynamic_obstacle_0_held_out,73,cross_wall,feasible,reached,3.3357173741326367,1.9591103941847874,"['D', 73]"
+F,ground,dynamic_obstacle_0_held_out,101,cross_wall,feasible,reached,3.28590969911375,0.8294555824274781,"['D', 101]"
+F,ground,dynamic_obstacle_1_held_out,73,cross_moving_box,blocked_motion,reached,3.529325479188945,1.9591103941847874,"['D', 73]"
+F,ground,dynamic_obstacle_1_held_out,101,cross_moving_box,blocked_motion,reached,3.448091055203786,1.7702759023473367,"['D', 101]"
+F,ground,dynamic_obstacle_2_held_out,73,cross_moving_box,feasible,reached,3.3357173741326367,1.9591103941847874,"['D', 73]"
+F,ground,dynamic_obstacle_2_held_out,101,cross_moving_box,feasible,reached,3.28590969911375,0.8294555824274781,"['D', 101]"
+F,ground,blocked_reopened_0_held_out,73,cross_wall,feasible,reached,3.3357173741326367,1.9591103941847874,"['D', 73]"
+F,ground,blocked_reopened_0_held_out,101,cross_wall,feasible,reached,3.28590969911375,0.8294555824274781,"['D', 101]"
+F,ground,blocked_reopened_1_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,"['D', 73]"
+F,ground,blocked_reopened_1_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,"['D', 101]"
+F,ground,blocked_reopened_2_held_out,73,cross_wall,feasible,reached,3.3357173741326367,1.9591103941847874,"['D', 73]"
+F,ground,blocked_reopened_2_held_out,101,cross_wall,feasible,reached,3.28590969911375,0.8294555824274781,"['D', 101]"
+G,ground,open_room_held_out,73,cross,feasible,reached,3.379695801333589,2.444780425778335,
+G,ground,open_room_held_out,101,cross,feasible,reached,3.535053054612505,4.070714212150179,
+G,ground,clutter_held_out,73,cross,feasible,reached,3.3795320925100016,2.4071425813446212,
+G,ground,clutter_held_out,101,cross,feasible,reached,3.497111378021295,3.745944468586756,
+G,ground,solid_wall_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,
+G,ground,solid_wall_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,
+G,ground,doorway_below_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,
+G,ground,doorway_below_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,
+G,ground,corridor_below_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,
+G,ground,corridor_below_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,
+G,ground,doorway_at_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,
+G,ground,doorway_at_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,
+G,ground,corridor_at_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,
+G,ground,corridor_at_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,
+G,ground,doorway_above_held_out,73,cross_gap,feasible,reached,3.405702085352108,2.4209256527128256,
+G,ground,doorway_above_held_out,101,cross_gap,feasible,reached,3.322304567570044,1.5676972829439566,
+G,ground,corridor_above_held_out,73,cross_gap,feasible,reached,3.302168735925915,1.3966059778269917,
+G,ground,corridor_above_held_out,101,cross_gap,feasible,reached,3.28590969911375,0.8294555824274781,
+G,ground,multiroom_held_out,73,connected_rooms,feasible,reached,3.994387931338815,3.7747719147000005,
+G,ground,multiroom_held_out,101,connected_rooms,feasible,reached,3.923607329211047,3.5384274907507467,
+G,ground,maze_bottleneck_dead_end_held_out,73,weave,feasible,reached,7.027268770601583,3.657686506094339,
+G,ground,maze_bottleneck_dead_end_held_out,101,weave,feasible,reached,7.248769653130104,5.512294340794467,
+G,ground,disconnected_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,
+G,ground,disconnected_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,
+G,ground,ramp_slope_held_out,73,cross_relief,feasible,reached,3.452927519390058,3.1729570758117958,
+G,ground,ramp_slope_held_out,101,cross_relief,feasible,reached,3.331382727825489,1.5676972829439566,
+G,ground,steps_rough_held_out,73,cross_relief,physical_infeasible,physical_infeasible,,,
+G,ground,steps_rough_held_out,101,cross_relief,physical_infeasible,physical_infeasible,,,
+G,ground,uneven_surface_held_out,73,cross_relief,blocked_motion,reached,5.902832367705952,5.905197491111735,
+G,ground,uneven_surface_held_out,73,bypass_patch,feasible,reached,3.3795320925100016,2.4071425813446212,
+G,ground,uneven_surface_held_out,101,cross_relief,blocked_motion,reached,5.7039874014994,6.090181976149035,
+G,ground,uneven_surface_held_out,101,bypass_patch,feasible,reached,3.4719925409820456,3.55348183974527,
+G,ground,raised_platform_held_out,73,cross_relief,physical_infeasible,physical_infeasible,,,
+G,ground,raised_platform_held_out,101,cross_relief,physical_infeasible,physical_infeasible,,,
+G,ground,ramp_slope_steep_held_out,73,steep_cross,physical_infeasible,physical_infeasible,,,
+G,ground,ramp_slope_steep_held_out,101,steep_cross,physical_infeasible,physical_infeasible,,,
+G,ground,partial_room_held_out,73,cross_hidden,unobserved,unobserved,,,
+G,ground,partial_room_held_out,101,cross_hidden,unobserved,unobserved,,,
+G,ground,progressive_discovery_0_held_out,73,cross_hidden,unobserved,unobserved,,,
+G,ground,progressive_discovery_0_held_out,101,cross_hidden,unobserved,unobserved,,,
+G,ground,progressive_discovery_1_held_out,73,cross_hidden,unobserved,unobserved,,,
+G,ground,progressive_discovery_1_held_out,101,cross_hidden,unobserved,unobserved,,,
+G,ground,progressive_discovery_2_held_out,73,cross_hidden,feasible,reached,3.4441498609199863,3.1729570758117958,
+G,ground,progressive_discovery_2_held_out,101,cross_hidden,feasible,reached,3.322304567570044,1.5676972829439566,
+G,ground,expanding_mapped_area_0_held_out,73,cross_hidden,unobserved,unobserved,,,
+G,ground,expanding_mapped_area_0_held_out,101,cross_hidden,unobserved,unobserved,,,
+G,ground,expanding_mapped_area_1_held_out,73,cross_hidden,unobserved,unobserved,,,
+G,ground,expanding_mapped_area_1_held_out,101,cross_hidden,unobserved,unobserved,,,
+G,ground,expanding_mapped_area_2_held_out,73,cross_hidden,feasible,reached,3.4441498609199863,3.1729570758117958,
+G,ground,expanding_mapped_area_2_held_out,101,cross_hidden,feasible,reached,3.322304567570044,1.5676972829439566,
+G,ground,dynamic_obstacle_0_held_out,73,cross_wall,feasible,reached,3.4441498609199863,3.1729570758117958,
+G,ground,dynamic_obstacle_0_held_out,101,cross_wall,feasible,reached,3.322304567570044,1.5676972829439566,
+G,ground,dynamic_obstacle_1_held_out,73,cross_moving_box,blocked_motion,reached,3.529325479188945,1.9591103941847874,
+G,ground,dynamic_obstacle_1_held_out,101,cross_moving_box,blocked_motion,reached,3.4747906992303053,1.7702759023473367,
+G,ground,dynamic_obstacle_2_held_out,73,cross_moving_box,feasible,reached,3.4441498609199863,3.1729570758117958,
+G,ground,dynamic_obstacle_2_held_out,101,cross_moving_box,feasible,reached,3.322304567570044,1.5676972829439566,
+G,ground,blocked_reopened_0_held_out,73,cross_wall,feasible,reached,3.4441498609199863,3.1729570758117958,
+G,ground,blocked_reopened_0_held_out,101,cross_wall,feasible,reached,3.322304567570044,1.5676972829439566,
+G,ground,blocked_reopened_1_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,
+G,ground,blocked_reopened_1_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,
+G,ground,blocked_reopened_2_held_out,73,cross_wall,feasible,reached,3.4441498609199863,3.1729570758117958,
+G,ground,blocked_reopened_2_held_out,101,cross_wall,feasible,reached,3.322304567570044,1.5676972829439566,
+H,ground,open_room_held_out,73,cross,feasible,reached,3.379695801333589,2.444780425778335,"['G', 73]"
+H,ground,open_room_held_out,101,cross,feasible,reached,3.535053054612505,4.070714212150179,"['G', 101]"
+H,ground,clutter_held_out,73,cross,feasible,reached,3.3795320925100016,2.4071425813446212,"['G', 73]"
+H,ground,clutter_held_out,101,cross,feasible,reached,3.497111378021295,3.745944468586756,"['G', 101]"
+H,ground,solid_wall_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,"['G', 73]"
+H,ground,solid_wall_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,"['G', 101]"
+H,ground,doorway_below_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['G', 73]"
+H,ground,doorway_below_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['G', 101]"
+H,ground,corridor_below_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['G', 73]"
+H,ground,corridor_below_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['G', 101]"
+H,ground,doorway_at_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['G', 73]"
+H,ground,doorway_at_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['G', 101]"
+H,ground,corridor_at_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['G', 73]"
+H,ground,corridor_at_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['G', 101]"
+H,ground,doorway_above_held_out,73,cross_gap,feasible,reached,3.405702085352108,2.4209256527128256,"['G', 73]"
+H,ground,doorway_above_held_out,101,cross_gap,feasible,reached,3.322304567570044,1.5676972829439566,"['G', 101]"
+H,ground,corridor_above_held_out,73,cross_gap,feasible,reached,3.302168735925915,1.3966059778269917,"['G', 73]"
+H,ground,corridor_above_held_out,101,cross_gap,feasible,reached,3.28590969911375,0.8294555824274781,"['G', 101]"
+H,ground,multiroom_held_out,73,connected_rooms,feasible,reached,3.994387931338815,3.7747719147000005,"['G', 73]"
+H,ground,multiroom_held_out,101,connected_rooms,feasible,reached,3.923607329211047,3.5384274907507467,"['G', 101]"
+H,ground,maze_bottleneck_dead_end_held_out,73,weave,feasible,reached,7.027268770601583,3.657686506094339,"['G', 73]"
+H,ground,maze_bottleneck_dead_end_held_out,101,weave,feasible,reached,7.248769653130104,5.512294340794467,"['G', 101]"
+H,ground,disconnected_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,"['G', 73]"
+H,ground,disconnected_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,"['G', 101]"
+H,ground,ramp_slope_held_out,73,cross_relief,feasible,reached,3.452927519390058,3.1729570758117958,"['G', 73]"
+H,ground,ramp_slope_held_out,101,cross_relief,feasible,reached,3.331382727825489,1.5676972829439566,"['G', 101]"
+H,ground,steps_rough_held_out,73,cross_relief,physical_infeasible,physical_infeasible,,,"['G', 73]"
+H,ground,steps_rough_held_out,101,cross_relief,physical_infeasible,physical_infeasible,,,"['G', 101]"
+H,ground,uneven_surface_held_out,73,cross_relief,blocked_motion,reached,5.902832367705952,5.905197491111735,"['G', 73]"
+H,ground,uneven_surface_held_out,73,bypass_patch,feasible,reached,3.3795320925100016,2.4071425813446212,"['G', 73]"
+H,ground,uneven_surface_held_out,101,cross_relief,blocked_motion,reached,5.7039874014994,6.090181976149035,"['G', 101]"
+H,ground,uneven_surface_held_out,101,bypass_patch,feasible,reached,3.4719925409820456,3.55348183974527,"['G', 101]"
+H,ground,raised_platform_held_out,73,cross_relief,physical_infeasible,physical_infeasible,,,"['G', 73]"
+H,ground,raised_platform_held_out,101,cross_relief,physical_infeasible,physical_infeasible,,,"['G', 101]"
+H,ground,ramp_slope_steep_held_out,73,steep_cross,physical_infeasible,physical_infeasible,,,"['G', 73]"
+H,ground,ramp_slope_steep_held_out,101,steep_cross,physical_infeasible,physical_infeasible,,,"['G', 101]"
+H,ground,partial_room_held_out,73,cross_hidden,unobserved,unobserved,,,"['G', 73]"
+H,ground,partial_room_held_out,101,cross_hidden,unobserved,unobserved,,,"['G', 101]"
+H,ground,progressive_discovery_0_held_out,73,cross_hidden,unobserved,unobserved,,,"['G', 73]"
+H,ground,progressive_discovery_0_held_out,101,cross_hidden,unobserved,unobserved,,,"['G', 101]"
+H,ground,progressive_discovery_1_held_out,73,cross_hidden,unobserved,unobserved,,,"['G', 73]"
+H,ground,progressive_discovery_1_held_out,101,cross_hidden,unobserved,unobserved,,,"['G', 101]"
+H,ground,progressive_discovery_2_held_out,73,cross_hidden,feasible,reached,3.4441498609199863,3.1729570758117958,"['G', 73]"
+H,ground,progressive_discovery_2_held_out,101,cross_hidden,feasible,reached,3.322304567570044,1.5676972829439566,"['G', 101]"
+H,ground,expanding_mapped_area_0_held_out,73,cross_hidden,unobserved,unobserved,,,"['G', 73]"
+H,ground,expanding_mapped_area_0_held_out,101,cross_hidden,unobserved,unobserved,,,"['G', 101]"
+H,ground,expanding_mapped_area_1_held_out,73,cross_hidden,unobserved,unobserved,,,"['G', 73]"
+H,ground,expanding_mapped_area_1_held_out,101,cross_hidden,unobserved,unobserved,,,"['G', 101]"
+H,ground,expanding_mapped_area_2_held_out,73,cross_hidden,feasible,reached,3.4441498609199863,3.1729570758117958,"['G', 73]"
+H,ground,expanding_mapped_area_2_held_out,101,cross_hidden,feasible,reached,3.322304567570044,1.5676972829439566,"['G', 101]"
+H,ground,dynamic_obstacle_0_held_out,73,cross_wall,feasible,reached,3.4441498609199863,3.1729570758117958,"['G', 73]"
+H,ground,dynamic_obstacle_0_held_out,101,cross_wall,feasible,reached,3.322304567570044,1.5676972829439566,"['G', 101]"
+H,ground,dynamic_obstacle_1_held_out,73,cross_moving_box,blocked_motion,reached,3.529325479188945,1.9591103941847874,"['G', 73]"
+H,ground,dynamic_obstacle_1_held_out,101,cross_moving_box,blocked_motion,reached,3.4747906992303053,1.7702759023473367,"['G', 101]"
+H,ground,dynamic_obstacle_2_held_out,73,cross_moving_box,feasible,reached,3.4441498609199863,3.1729570758117958,"['G', 73]"
+H,ground,dynamic_obstacle_2_held_out,101,cross_moving_box,feasible,reached,3.322304567570044,1.5676972829439566,"['G', 101]"
+H,ground,blocked_reopened_0_held_out,73,cross_wall,feasible,reached,3.4441498609199863,3.1729570758117958,"['G', 73]"
+H,ground,blocked_reopened_0_held_out,101,cross_wall,feasible,reached,3.322304567570044,1.5676972829439566,"['G', 101]"
+H,ground,blocked_reopened_1_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,"['G', 73]"
+H,ground,blocked_reopened_1_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,"['G', 101]"
+H,ground,blocked_reopened_2_held_out,73,cross_wall,feasible,reached,3.4441498609199863,3.1729570758117958,"['G', 73]"
+H,ground,blocked_reopened_2_held_out,101,cross_wall,feasible,reached,3.322304567570044,1.5676972829439566,"['G', 101]"
+I,ground,open_room_held_out,73,cross,feasible,reached,3.379695801333589,2.444780425778335,"['G', 73]"
+I,ground,open_room_held_out,101,cross,feasible,reached,3.535053054612505,4.070714212150179,"['G', 101]"
+I,ground,clutter_held_out,73,cross,feasible,reached,3.3795320925100016,2.4071425813446212,"['G', 73]"
+I,ground,clutter_held_out,101,cross,feasible,reached,3.497111378021295,3.745944468586756,"['G', 101]"
+I,ground,solid_wall_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,"['G', 73]"
+I,ground,solid_wall_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,"['G', 101]"
+I,ground,doorway_below_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['G', 73]"
+I,ground,doorway_below_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['G', 101]"
+I,ground,corridor_below_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['G', 73]"
+I,ground,corridor_below_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['G', 101]"
+I,ground,doorway_at_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['G', 73]"
+I,ground,doorway_at_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['G', 101]"
+I,ground,corridor_at_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,"['G', 73]"
+I,ground,corridor_at_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,"['G', 101]"
+I,ground,doorway_above_held_out,73,cross_gap,feasible,reached,3.405702085352108,2.4209256527128256,"['G', 73]"
+I,ground,doorway_above_held_out,101,cross_gap,feasible,reached,3.322304567570044,1.5676972829439566,"['G', 101]"
+I,ground,corridor_above_held_out,73,cross_gap,feasible,reached,3.302168735925915,1.3966059778269917,"['G', 73]"
+I,ground,corridor_above_held_out,101,cross_gap,feasible,reached,3.28590969911375,0.8294555824274781,"['G', 101]"
+I,ground,multiroom_held_out,73,connected_rooms,feasible,reached,3.994387931338815,3.7747719147000005,"['G', 73]"
+I,ground,multiroom_held_out,101,connected_rooms,feasible,reached,3.923607329211047,3.5384274907507467,"['G', 101]"
+I,ground,maze_bottleneck_dead_end_held_out,73,weave,feasible,reached,7.027268770601583,3.657686506094339,"['G', 73]"
+I,ground,maze_bottleneck_dead_end_held_out,101,weave,feasible,reached,7.248769653130104,5.512294340794467,"['G', 101]"
+I,ground,disconnected_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,"['G', 73]"
+I,ground,disconnected_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,"['G', 101]"
+I,ground,ramp_slope_held_out,73,cross_relief,feasible,reached,3.452927519390058,3.1729570758117958,"['G', 73]"
+I,ground,ramp_slope_held_out,101,cross_relief,feasible,reached,3.331382727825489,1.5676972829439566,"['G', 101]"
+I,ground,steps_rough_held_out,73,cross_relief,physical_infeasible,physical_infeasible,,,"['G', 73]"
+I,ground,steps_rough_held_out,101,cross_relief,physical_infeasible,physical_infeasible,,,"['G', 101]"
+I,ground,uneven_surface_held_out,73,cross_relief,blocked_motion,reached,5.902832367705952,5.905197491111735,"['G', 73]"
+I,ground,uneven_surface_held_out,73,bypass_patch,feasible,reached,3.3795320925100016,2.4071425813446212,"['G', 73]"
+I,ground,uneven_surface_held_out,101,cross_relief,blocked_motion,reached,5.7039874014994,6.090181976149035,"['G', 101]"
+I,ground,uneven_surface_held_out,101,bypass_patch,feasible,reached,3.4719925409820456,3.55348183974527,"['G', 101]"
+I,ground,raised_platform_held_out,73,cross_relief,physical_infeasible,physical_infeasible,,,"['G', 73]"
+I,ground,raised_platform_held_out,101,cross_relief,physical_infeasible,physical_infeasible,,,"['G', 101]"
+I,ground,ramp_slope_steep_held_out,73,steep_cross,physical_infeasible,physical_infeasible,,,"['G', 73]"
+I,ground,ramp_slope_steep_held_out,101,steep_cross,physical_infeasible,physical_infeasible,,,"['G', 101]"
+I,ground,partial_room_held_out,73,cross_hidden,unobserved,unobserved,,,"['G', 73]"
+I,ground,partial_room_held_out,101,cross_hidden,unobserved,unobserved,,,"['G', 101]"
+I,ground,progressive_discovery_0_held_out,73,cross_hidden,unobserved,unobserved,,,"['G', 73]"
+I,ground,progressive_discovery_0_held_out,101,cross_hidden,unobserved,unobserved,,,"['G', 101]"
+I,ground,progressive_discovery_1_held_out,73,cross_hidden,unobserved,unobserved,,,"['G', 73]"
+I,ground,progressive_discovery_1_held_out,101,cross_hidden,unobserved,unobserved,,,"['G', 101]"
+I,ground,progressive_discovery_2_held_out,73,cross_hidden,feasible,reached,3.4441498609199863,3.1729570758117958,"['G', 73]"
+I,ground,progressive_discovery_2_held_out,101,cross_hidden,feasible,reached,3.322304567570044,1.5676972829439566,"['G', 101]"
+I,ground,expanding_mapped_area_0_held_out,73,cross_hidden,unobserved,unobserved,,,"['G', 73]"
+I,ground,expanding_mapped_area_0_held_out,101,cross_hidden,unobserved,unobserved,,,"['G', 101]"
+I,ground,expanding_mapped_area_1_held_out,73,cross_hidden,unobserved,unobserved,,,"['G', 73]"
+I,ground,expanding_mapped_area_1_held_out,101,cross_hidden,unobserved,unobserved,,,"['G', 101]"
+I,ground,expanding_mapped_area_2_held_out,73,cross_hidden,feasible,reached,3.4441498609199863,3.1729570758117958,"['G', 73]"
+I,ground,expanding_mapped_area_2_held_out,101,cross_hidden,feasible,reached,3.322304567570044,1.5676972829439566,"['G', 101]"
+I,ground,dynamic_obstacle_0_held_out,73,cross_wall,feasible,reached,3.4441498609199863,3.1729570758117958,"['G', 73]"
+I,ground,dynamic_obstacle_0_held_out,101,cross_wall,feasible,reached,3.322304567570044,1.5676972829439566,"['G', 101]"
+I,ground,dynamic_obstacle_1_held_out,73,cross_moving_box,blocked_motion,reached,3.529325479188945,1.9591103941847874,"['G', 73]"
+I,ground,dynamic_obstacle_1_held_out,101,cross_moving_box,blocked_motion,reached,3.4747906992303053,1.7702759023473367,"['G', 101]"
+I,ground,dynamic_obstacle_2_held_out,73,cross_moving_box,feasible,reached,3.4441498609199863,3.1729570758117958,"['G', 73]"
+I,ground,dynamic_obstacle_2_held_out,101,cross_moving_box,feasible,reached,3.322304567570044,1.5676972829439566,"['G', 101]"
+I,ground,blocked_reopened_0_held_out,73,cross_wall,feasible,reached,3.4441498609199863,3.1729570758117958,"['G', 73]"
+I,ground,blocked_reopened_0_held_out,101,cross_wall,feasible,reached,3.322304567570044,1.5676972829439566,"['G', 101]"
+I,ground,blocked_reopened_1_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,"['G', 73]"
+I,ground,blocked_reopened_1_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,"['G', 101]"
+I,ground,blocked_reopened_2_held_out,73,cross_wall,feasible,reached,3.4441498609199863,3.1729570758117958,"['G', 73]"
+I,ground,blocked_reopened_2_held_out,101,cross_wall,feasible,reached,3.322304567570044,1.5676972829439566,"['G', 101]"
+J,ground,open_room_held_out,73,cross,feasible,reached,3.339259311680785,1.3357901568245987,
+J,ground,open_room_held_out,101,cross,feasible,reached,3.343793990910336,1.229959794224076,
+J,ground,clutter_held_out,73,cross,feasible,reached,3.3326220441712326,1.3357901568245987,
+J,ground,clutter_held_out,101,cross,feasible,reached,3.343793990910336,1.229959794224076,
+J,ground,solid_wall_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,
+J,ground,solid_wall_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,
+J,ground,doorway_below_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,
+J,ground,doorway_below_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,
+J,ground,corridor_below_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,
+J,ground,corridor_below_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,
+J,ground,doorway_at_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,
+J,ground,doorway_at_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,
+J,ground,corridor_at_held_out,73,cross_gap,physical_infeasible,physical_infeasible,,,
+J,ground,corridor_at_held_out,101,cross_gap,physical_infeasible,physical_infeasible,,,
+J,ground,doorway_above_held_out,73,cross_gap,feasible,reached,3.402349571079349,2.027560828115102,
+J,ground,doorway_above_held_out,101,cross_gap,feasible,reached,3.373163998604514,1.7227998969909748,
+J,ground,corridor_above_held_out,73,cross_gap,feasible,reached,3.3842701149173555,3.0644257366237206,
+J,ground,corridor_above_held_out,101,cross_gap,feasible,reached,3.267215606457036,0.7398744257456618,
+J,ground,multiroom_held_out,73,connected_rooms,feasible,reached,3.9348981049439407,2.7998735918107305,
+J,ground,multiroom_held_out,101,connected_rooms,feasible,reached,4.158040709541839,2.9015170747145214,
+J,ground,maze_bottleneck_dead_end_held_out,73,weave,feasible,reached,7.098116186915419,3.8107517974982907,
+J,ground,maze_bottleneck_dead_end_held_out,101,weave,feasible,reached,7.3230170976575035,4.837461271485674,
+J,ground,disconnected_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,
+J,ground,disconnected_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,
+J,ground,ramp_slope_held_out,73,cross_relief,feasible,reached,3.435098808187367,2.2080202764159154,
+J,ground,ramp_slope_held_out,101,cross_relief,feasible,reached,3.3820640263719106,1.6520347753254803,
+J,ground,steps_rough_held_out,73,cross_relief,physical_infeasible,physical_infeasible,,,
+J,ground,steps_rough_held_out,101,cross_relief,physical_infeasible,physical_infeasible,,,
+J,ground,uneven_surface_held_out,73,cross_relief,blocked_motion,reached,5.810731184906684,5.420354304790172,
+J,ground,uneven_surface_held_out,73,bypass_patch,feasible,reached,3.339259311680785,1.3357901568245987,
+J,ground,uneven_surface_held_out,101,cross_relief,blocked_motion,reached,5.821391146640098,5.05332826534927,
+J,ground,uneven_surface_held_out,101,bypass_patch,feasible,reached,3.343793990910336,1.229959794224076,
+J,ground,raised_platform_held_out,73,cross_relief,physical_infeasible,physical_infeasible,,,
+J,ground,raised_platform_held_out,101,cross_relief,physical_infeasible,physical_infeasible,,,
+J,ground,ramp_slope_steep_held_out,73,steep_cross,physical_infeasible,physical_infeasible,,,
+J,ground,ramp_slope_steep_held_out,101,steep_cross,physical_infeasible,physical_infeasible,,,
+J,ground,partial_room_held_out,73,cross_hidden,unobserved,unobserved,,,
+J,ground,partial_room_held_out,101,cross_hidden,unobserved,unobserved,,,
+J,ground,progressive_discovery_0_held_out,73,cross_hidden,unobserved,unobserved,,,
+J,ground,progressive_discovery_0_held_out,101,cross_hidden,unobserved,unobserved,,,
+J,ground,progressive_discovery_1_held_out,73,cross_hidden,unobserved,unobserved,,,
+J,ground,progressive_discovery_1_held_out,101,cross_hidden,unobserved,unobserved,,,
+J,ground,progressive_discovery_2_held_out,73,cross_hidden,feasible,reached,3.4259668944573076,2.2080202764159154,
+J,ground,progressive_discovery_2_held_out,101,cross_hidden,feasible,reached,3.373163998604514,1.6520347753254803,
+J,ground,expanding_mapped_area_0_held_out,73,cross_hidden,unobserved,unobserved,,,
+J,ground,expanding_mapped_area_0_held_out,101,cross_hidden,unobserved,unobserved,,,
+J,ground,expanding_mapped_area_1_held_out,73,cross_hidden,unobserved,unobserved,,,
+J,ground,expanding_mapped_area_1_held_out,101,cross_hidden,unobserved,unobserved,,,
+J,ground,expanding_mapped_area_2_held_out,73,cross_hidden,feasible,reached,3.4259668944573076,2.2080202764159154,
+J,ground,expanding_mapped_area_2_held_out,101,cross_hidden,feasible,reached,3.373163998604514,1.6520347753254803,
+J,ground,dynamic_obstacle_0_held_out,73,cross_wall,feasible,reached,3.4259668944573076,2.2080202764159154,
+J,ground,dynamic_obstacle_0_held_out,101,cross_wall,feasible,reached,3.373163998604514,1.6520347753254803,
+J,ground,dynamic_obstacle_1_held_out,73,cross_moving_box,blocked_motion,reached,3.636191257551555,2.8226022734521323,
+J,ground,dynamic_obstacle_1_held_out,101,cross_moving_box,blocked_motion,reached,3.532984599850104,2.344169078174673,
+J,ground,dynamic_obstacle_2_held_out,73,cross_moving_box,feasible,reached,3.4259668944573076,2.2080202764159154,
+J,ground,dynamic_obstacle_2_held_out,101,cross_moving_box,feasible,reached,3.373163998604514,1.6520347753254803,
+J,ground,blocked_reopened_0_held_out,73,cross_wall,feasible,reached,3.4259668944573076,2.2080202764159154,
+J,ground,blocked_reopened_0_held_out,101,cross_wall,feasible,reached,3.373163998604514,1.6520347753254803,
+J,ground,blocked_reopened_1_held_out,73,cross_wall,physical_infeasible,physical_infeasible,,,
+J,ground,blocked_reopened_1_held_out,101,cross_wall,physical_infeasible,physical_infeasible,,,
+J,ground,blocked_reopened_2_held_out,73,cross_wall,feasible,reached,3.4259668944573076,2.2080202764159154,
+J,ground,blocked_reopened_2_held_out,101,cross_wall,feasible,reached,3.373163998604514,1.6520347753254803,
+A,flight,open_air_held_out,73,across_air,feasible,reached,3.3693063937629155,0.0,
+A,flight,open_air_held_out,101,across_air,feasible,reached,3.3693063937629155,0.0,"['A', 73]"
+A,flight,ceiling_height_held_out,73,mid_ceiling,feasible,reached,3.346291201783626,0.0,
+A,flight,ceiling_height_held_out,101,mid_ceiling,feasible,reached,3.346291201783626,0.0,"['A', 73]"
+A,flight,low_ceiling_held_out,73,no_sphere_clearance,physical_infeasible,physical_infeasible,,,
+A,flight,low_ceiling_held_out,101,no_sphere_clearance,physical_infeasible,physical_infeasible,,,"['A', 73]"
+A,flight,overhead_obstacle_held_out,73,below_overhead,feasible,reached,3.346291201783626,0.0,
+A,flight,overhead_obstacle_held_out,101,below_overhead,feasible,reached,3.346291201783626,0.0,"['A', 73]"
+A,flight,restricted_air_held_out,73,below_and_beside_shelves,feasible,reached,3.379942190832012,0.0,
+A,flight,restricted_air_held_out,101,below_and_beside_shelves,feasible,reached,3.379942190832012,0.0,"['A', 73]"
+A,flight,unknown_air_held_out,73,cross_unknown_air,unobserved,unobserved,,,
+A,flight,unknown_air_held_out,101,cross_unknown_air,unobserved,unobserved,,,"['A', 73]"
+B,flight,open_air_held_out,73,across_air,feasible,reached,3.722136314259047,0.0,
+B,flight,open_air_held_out,101,across_air,feasible,reached,3.906482937221716,0.0,
+B,flight,ceiling_height_held_out,73,mid_ceiling,feasible,reached,3.765007947636529,0.0,
+B,flight,ceiling_height_held_out,101,mid_ceiling,feasible,reached,3.5950924372018553,0.0,
+B,flight,low_ceiling_held_out,73,no_sphere_clearance,physical_infeasible,physical_infeasible,,,
+B,flight,low_ceiling_held_out,101,no_sphere_clearance,physical_infeasible,physical_infeasible,,,
+B,flight,overhead_obstacle_held_out,73,below_overhead,feasible,reached,6.926202539073315,0.0,
+B,flight,overhead_obstacle_held_out,101,below_overhead,feasible,reached,4.167944491180803,0.0,
+B,flight,restricted_air_held_out,73,below_and_beside_shelves,feasible,reached,3.86837511338239,0.0,
+B,flight,restricted_air_held_out,101,below_and_beside_shelves,feasible,reached,3.854533375746579,0.0,
+B,flight,unknown_air_held_out,73,cross_unknown_air,unobserved,unobserved,,,
+B,flight,unknown_air_held_out,101,cross_unknown_air,unobserved,unobserved,,,
+C,flight,open_air_held_out,73,across_air,feasible,reached,4.503104127532132,0.0,
+C,flight,open_air_held_out,101,across_air,feasible,reached,3.906482937221716,0.0,
+C,flight,ceiling_height_held_out,73,mid_ceiling,feasible,reached,4.143768445351864,0.0,
+C,flight,ceiling_height_held_out,101,mid_ceiling,feasible,reached,3.606908791174403,0.0,
+C,flight,low_ceiling_held_out,73,no_sphere_clearance,physical_infeasible,physical_infeasible,,,
+C,flight,low_ceiling_held_out,101,no_sphere_clearance,physical_infeasible,physical_infeasible,,,
+C,flight,overhead_obstacle_held_out,73,below_overhead,feasible,reached,7.064226320916793,0.0,
+C,flight,overhead_obstacle_held_out,101,below_overhead,feasible,reached,4.193461190945002,0.0,
+C,flight,restricted_air_held_out,73,below_and_beside_shelves,feasible,reached,3.86837511338239,0.0,
+C,flight,restricted_air_held_out,101,below_and_beside_shelves,feasible,reached,3.854533375746579,0.0,
+C,flight,unknown_air_held_out,73,cross_unknown_air,unobserved,unobserved,,,
+C,flight,unknown_air_held_out,101,cross_unknown_air,unobserved,unobserved,,,
+D,flight,open_air_held_out,73,across_air,feasible,reached,3.3693063937629155,0.0,"['A', 73]"
+D,flight,open_air_held_out,101,across_air,feasible,reached,3.3693063937629155,0.0,"['A', 73]"
+D,flight,ceiling_height_held_out,73,mid_ceiling,feasible,reached,3.346291201783626,0.0,"['A', 73]"
+D,flight,ceiling_height_held_out,101,mid_ceiling,feasible,reached,3.346291201783626,0.0,"['A', 73]"
+D,flight,low_ceiling_held_out,73,no_sphere_clearance,physical_infeasible,physical_infeasible,,,"['A', 73]"
+D,flight,low_ceiling_held_out,101,no_sphere_clearance,physical_infeasible,physical_infeasible,,,"['A', 73]"
+D,flight,overhead_obstacle_held_out,73,below_overhead,feasible,reached,3.346291201783626,0.0,"['A', 73]"
+D,flight,overhead_obstacle_held_out,101,below_overhead,feasible,reached,3.346291201783626,0.0,"['A', 73]"
+D,flight,restricted_air_held_out,73,below_and_beside_shelves,feasible,reached,3.379942190832012,0.0,"['A', 73]"
+D,flight,restricted_air_held_out,101,below_and_beside_shelves,feasible,reached,3.379942190832012,0.0,"['A', 73]"
+D,flight,unknown_air_held_out,73,cross_unknown_air,unobserved,unobserved,,,"['A', 73]"
+D,flight,unknown_air_held_out,101,cross_unknown_air,unobserved,unobserved,,,"['A', 73]"
+E,flight,open_air_held_out,73,across_air,feasible,reached,3.722136314259047,0.0,"['B', 73]"
+E,flight,open_air_held_out,101,across_air,feasible,reached,3.906482937221716,0.0,"['B', 101]"
+E,flight,ceiling_height_held_out,73,mid_ceiling,feasible,reached,3.765007947636529,0.0,"['B', 73]"
+E,flight,ceiling_height_held_out,101,mid_ceiling,feasible,reached,3.5950924372018553,0.0,"['B', 101]"
+E,flight,low_ceiling_held_out,73,no_sphere_clearance,physical_infeasible,physical_infeasible,,,"['B', 73]"
+E,flight,low_ceiling_held_out,101,no_sphere_clearance,physical_infeasible,physical_infeasible,,,"['B', 101]"
+E,flight,overhead_obstacle_held_out,73,below_overhead,feasible,reached,6.926202539073315,0.0,"['B', 73]"
+E,flight,overhead_obstacle_held_out,101,below_overhead,feasible,reached,4.167944491180803,0.0,"['B', 101]"
+E,flight,restricted_air_held_out,73,below_and_beside_shelves,feasible,reached,3.86837511338239,0.0,"['B', 73]"
+E,flight,restricted_air_held_out,101,below_and_beside_shelves,feasible,reached,3.854533375746579,0.0,"['B', 101]"
+E,flight,unknown_air_held_out,73,cross_unknown_air,unobserved,unobserved,,,"['B', 73]"
+E,flight,unknown_air_held_out,101,cross_unknown_air,unobserved,unobserved,,,"['B', 101]"
+F,flight,open_air_held_out,73,across_air,feasible,reached,4.503104127532132,0.0,"['C', 73]"
+F,flight,open_air_held_out,101,across_air,feasible,reached,3.906482937221716,0.0,"['C', 101]"
+F,flight,ceiling_height_held_out,73,mid_ceiling,feasible,reached,4.143768445351864,0.0,"['C', 73]"
+F,flight,ceiling_height_held_out,101,mid_ceiling,feasible,reached,3.606908791174403,0.0,"['C', 101]"
+F,flight,low_ceiling_held_out,73,no_sphere_clearance,physical_infeasible,physical_infeasible,,,"['C', 73]"
+F,flight,low_ceiling_held_out,101,no_sphere_clearance,physical_infeasible,physical_infeasible,,,"['C', 101]"
+F,flight,overhead_obstacle_held_out,73,below_overhead,feasible,reached,7.064226320916793,0.0,"['C', 73]"
+F,flight,overhead_obstacle_held_out,101,below_overhead,feasible,reached,4.193461190945002,0.0,"['C', 101]"
+F,flight,restricted_air_held_out,73,below_and_beside_shelves,feasible,reached,3.86837511338239,0.0,"['C', 73]"
+F,flight,restricted_air_held_out,101,below_and_beside_shelves,feasible,reached,3.854533375746579,0.0,"['C', 101]"
+F,flight,unknown_air_held_out,73,cross_unknown_air,unobserved,unobserved,,,"['C', 73]"
+F,flight,unknown_air_held_out,101,cross_unknown_air,unobserved,unobserved,,,"['C', 101]"
+G,flight,open_air_held_out,73,across_air,feasible,reached,3.3693063937629155,0.0,"['A', 73]"
+G,flight,open_air_held_out,101,across_air,feasible,reached,3.3693063937629155,0.0,"['A', 73]"
+G,flight,ceiling_height_held_out,73,mid_ceiling,feasible,reached,3.346291201783626,0.0,"['A', 73]"
+G,flight,ceiling_height_held_out,101,mid_ceiling,feasible,reached,3.346291201783626,0.0,"['A', 73]"
+G,flight,low_ceiling_held_out,73,no_sphere_clearance,physical_infeasible,physical_infeasible,,,"['A', 73]"
+G,flight,low_ceiling_held_out,101,no_sphere_clearance,physical_infeasible,physical_infeasible,,,"['A', 73]"
+G,flight,overhead_obstacle_held_out,73,below_overhead,feasible,reached,3.346291201783626,0.0,"['A', 73]"
+G,flight,overhead_obstacle_held_out,101,below_overhead,feasible,reached,3.346291201783626,0.0,"['A', 73]"
+G,flight,restricted_air_held_out,73,below_and_beside_shelves,feasible,reached,3.379942190832012,0.0,"['A', 73]"
+G,flight,restricted_air_held_out,101,below_and_beside_shelves,feasible,reached,3.379942190832012,0.0,"['A', 73]"
+G,flight,unknown_air_held_out,73,cross_unknown_air,unobserved,unobserved,,,"['A', 73]"
+G,flight,unknown_air_held_out,101,cross_unknown_air,unobserved,unobserved,,,"['A', 73]"
+H,flight,open_air_held_out,73,across_air,feasible,reached,3.722136314259047,0.0,"['B', 73]"
+H,flight,open_air_held_out,101,across_air,feasible,reached,3.906482937221716,0.0,"['B', 101]"
+H,flight,ceiling_height_held_out,73,mid_ceiling,feasible,reached,3.765007947636529,0.0,"['B', 73]"
+H,flight,ceiling_height_held_out,101,mid_ceiling,feasible,reached,3.5950924372018553,0.0,"['B', 101]"
+H,flight,low_ceiling_held_out,73,no_sphere_clearance,physical_infeasible,physical_infeasible,,,"['B', 73]"
+H,flight,low_ceiling_held_out,101,no_sphere_clearance,physical_infeasible,physical_infeasible,,,"['B', 101]"
+H,flight,overhead_obstacle_held_out,73,below_overhead,feasible,reached,6.926202539073315,0.0,"['B', 73]"
+H,flight,overhead_obstacle_held_out,101,below_overhead,feasible,reached,4.167944491180803,0.0,"['B', 101]"
+H,flight,restricted_air_held_out,73,below_and_beside_shelves,feasible,reached,3.86837511338239,0.0,"['B', 73]"
+H,flight,restricted_air_held_out,101,below_and_beside_shelves,feasible,reached,3.854533375746579,0.0,"['B', 101]"
+H,flight,unknown_air_held_out,73,cross_unknown_air,unobserved,unobserved,,,"['B', 73]"
+H,flight,unknown_air_held_out,101,cross_unknown_air,unobserved,unobserved,,,"['B', 101]"
+I,flight,open_air_held_out,73,across_air,feasible,reached,4.503104127532132,0.0,"['C', 73]"
+I,flight,open_air_held_out,101,across_air,feasible,reached,3.906482937221716,0.0,"['C', 101]"
+I,flight,ceiling_height_held_out,73,mid_ceiling,feasible,reached,4.143768445351864,0.0,"['C', 73]"
+I,flight,ceiling_height_held_out,101,mid_ceiling,feasible,reached,3.606908791174403,0.0,"['C', 101]"
+I,flight,low_ceiling_held_out,73,no_sphere_clearance,physical_infeasible,physical_infeasible,,,"['C', 73]"
+I,flight,low_ceiling_held_out,101,no_sphere_clearance,physical_infeasible,physical_infeasible,,,"['C', 101]"
+I,flight,overhead_obstacle_held_out,73,below_overhead,feasible,reached,7.064226320916793,0.0,"['C', 73]"
+I,flight,overhead_obstacle_held_out,101,below_overhead,feasible,reached,4.193461190945002,0.0,"['C', 101]"
+I,flight,restricted_air_held_out,73,below_and_beside_shelves,feasible,reached,3.86837511338239,0.0,"['C', 73]"
+I,flight,restricted_air_held_out,101,below_and_beside_shelves,feasible,reached,3.854533375746579,0.0,"['C', 101]"
+I,flight,unknown_air_held_out,73,cross_unknown_air,unobserved,unobserved,,,"['C', 73]"
+I,flight,unknown_air_held_out,101,cross_unknown_air,unobserved,unobserved,,,"['C', 101]"
+J,flight,open_air_held_out,73,across_air,feasible,reached,3.493646085087464,0.0,
+J,flight,open_air_held_out,101,across_air,feasible,reached,3.9473722994045533,0.0,
+J,flight,ceiling_height_held_out,73,mid_ceiling,feasible,reached,4.5219911497329655,0.0,
+J,flight,ceiling_height_held_out,101,mid_ceiling,feasible,reached,3.449916990540207,0.0,
+J,flight,low_ceiling_held_out,73,no_sphere_clearance,physical_infeasible,physical_infeasible,,,
+J,flight,low_ceiling_held_out,101,no_sphere_clearance,physical_infeasible,physical_infeasible,,,
+J,flight,overhead_obstacle_held_out,73,below_overhead,feasible,reached,4.881118630158086,0.0,
+J,flight,overhead_obstacle_held_out,101,below_overhead,feasible,reached,5.353289475580465,0.0,
+J,flight,restricted_air_held_out,73,below_and_beside_shelves,feasible,roadmap_disconnected,,,
+J,flight,restricted_air_held_out,101,below_and_beside_shelves,feasible,reached,4.703165638966246,0.0,
+J,flight,unknown_air_held_out,73,cross_unknown_air,unobserved,unobserved,,,
+J,flight,unknown_air_held_out,101,cross_unknown_air,unobserved,unobserved,,,
+A,combined,flight_assisted_held_out,73,cross_wall,physical_infeasible,reached_alternate_mode,4.87479958900734,0.36263954880298044,
+A,combined,flight_assisted_held_out,73,walk_fly_walk,feasible,reached,5.37479958900734,0.36263954880298044,
+A,combined,flight_assisted_held_out,101,cross_wall,physical_infeasible,reached_alternate_mode,4.87479958900734,0.36263954880298044,"['A', 73]"
+A,combined,flight_assisted_held_out,101,walk_fly_walk,feasible,reached,5.37479958900734,0.36263954880298044,"['A', 73]"
+A,combined,takeoff_regions_held_out,73,clear_pad,feasible,reached,1.1413310733600728,0.18131977440149022,
+A,combined,takeoff_regions_held_out,73,blocked_pad,blocked_motion,blocked_motion,,,
+A,combined,takeoff_regions_held_out,101,clear_pad,feasible,reached,1.1413310733600728,0.18131977440149022,"['A', 73]"
+A,combined,takeoff_regions_held_out,101,blocked_pad,blocked_motion,blocked_motion,,,"['A', 73]"
+A,combined,landing_regions_held_out,73,clear_pad,feasible,reached,1.1413310733600728,0.3947911196997615,
+A,combined,landing_regions_held_out,73,blocked_pad,blocked_motion,blocked_motion,,,
+A,combined,landing_regions_held_out,101,clear_pad,feasible,reached,1.1413310733600728,0.3947911196997615,"['A', 73]"
+A,combined,landing_regions_held_out,101,blocked_pad,blocked_motion,blocked_motion,,,"['A', 73]"
+B,combined,flight_assisted_held_out,73,cross_wall,physical_infeasible,reached_alternate_mode,4.8799855575642725,0.36263954880298044,
+B,combined,flight_assisted_held_out,73,walk_fly_walk,feasible,reached,5.3799855575642725,0.36263954880298044,
+B,combined,flight_assisted_held_out,101,cross_wall,physical_infeasible,reached_alternate_mode,5.018168388336378,0.36263954880298044,
+B,combined,flight_assisted_held_out,101,walk_fly_walk,feasible,reached,5.517309040725117,0.36263954880298044,
+B,combined,takeoff_regions_held_out,73,clear_pad,feasible,reached,1.1413310733600728,0.18131977440149022,
+B,combined,takeoff_regions_held_out,73,blocked_pad,blocked_motion,blocked_motion,,,
+B,combined,takeoff_regions_held_out,101,clear_pad,feasible,reached,1.1413310733600728,0.18131977440149022,
+B,combined,takeoff_regions_held_out,101,blocked_pad,blocked_motion,blocked_motion,,,
+B,combined,landing_regions_held_out,73,clear_pad,feasible,reached,1.1413310733600728,0.3947911196997615,
+B,combined,landing_regions_held_out,73,blocked_pad,blocked_motion,blocked_motion,,,
+B,combined,landing_regions_held_out,101,clear_pad,feasible,reached,1.1413310733600728,0.3947911196997615,
+B,combined,landing_regions_held_out,101,blocked_pad,blocked_motion,blocked_motion,,,
+C,combined,flight_assisted_held_out,73,cross_wall,physical_infeasible,reached_alternate_mode,4.8799855575642725,0.36263954880298044,
+C,combined,flight_assisted_held_out,73,walk_fly_walk,feasible,reached,5.3799855575642725,0.36263954880298044,
+C,combined,flight_assisted_held_out,101,cross_wall,physical_infeasible,reached_alternate_mode,5.018168388336378,0.36263954880298044,
+C,combined,flight_assisted_held_out,101,walk_fly_walk,feasible,reached,5.517309040725117,0.36263954880298044,
+C,combined,takeoff_regions_held_out,73,clear_pad,feasible,reached,1.1413310733600728,0.18131977440149022,
+C,combined,takeoff_regions_held_out,73,blocked_pad,blocked_motion,blocked_motion,,,
+C,combined,takeoff_regions_held_out,101,clear_pad,feasible,reached,1.1413310733600728,0.18131977440149022,
+C,combined,takeoff_regions_held_out,101,blocked_pad,blocked_motion,blocked_motion,,,
+C,combined,landing_regions_held_out,73,clear_pad,feasible,reached,1.1413310733600728,0.3947911196997615,
+C,combined,landing_regions_held_out,73,blocked_pad,blocked_motion,blocked_motion,,,
+C,combined,landing_regions_held_out,101,clear_pad,feasible,reached,1.1413310733600728,0.3947911196997615,
+C,combined,landing_regions_held_out,101,blocked_pad,blocked_motion,blocked_motion,,,
+D,combined,flight_assisted_held_out,73,cross_wall,physical_infeasible,reached_alternate_mode,4.734862345361535,0.7937788588150696,
+D,combined,flight_assisted_held_out,73,walk_fly_walk,feasible,reached,5.2253903041058,0.5067876975945719,
+D,combined,flight_assisted_held_out,101,cross_wall,physical_infeasible,reached_alternate_mode,4.621277316587523,0.27730085304387464,
+D,combined,flight_assisted_held_out,101,walk_fly_walk,feasible,reached,5.122304627556012,0.30413580986615735,
+D,combined,takeoff_regions_held_out,73,clear_pad,feasible,reached,1.3040234510608661,0.359865466329825,
+D,combined,takeoff_regions_held_out,73,blocked_pad,blocked_motion,blocked_motion,,,
+D,combined,takeoff_regions_held_out,101,clear_pad,feasible,reached,1.2679823390214258,0.09723846859598274,
+D,combined,takeoff_regions_held_out,101,blocked_pad,blocked_motion,blocked_motion,,,
+D,combined,landing_regions_held_out,73,clear_pad,feasible,reached,1.3040234510608661,0.9103917784087062,
+D,combined,landing_regions_held_out,73,blocked_pad,blocked_motion,blocked_motion,,,
+D,combined,landing_regions_held_out,101,clear_pad,feasible,reached,1.2679823390214258,0.3143708964643205,
+D,combined,landing_regions_held_out,101,blocked_pad,blocked_motion,blocked_motion,,,
+E,combined,flight_assisted_held_out,73,cross_wall,physical_infeasible,reached_alternate_mode,4.967843051755105,0.7937788588150696,
+E,combined,flight_assisted_held_out,73,walk_fly_walk,feasible,reached,5.458371010499372,0.5067876975945719,
+E,combined,flight_assisted_held_out,101,cross_wall,physical_infeasible,reached_alternate_mode,5.0045536163387405,0.27730085304387464,
+E,combined,flight_assisted_held_out,101,walk_fly_walk,feasible,reached,5.51639599519795,0.30413580986615735,
+E,combined,takeoff_regions_held_out,73,clear_pad,feasible,reached,1.3040234510608661,0.359865466329825,
+E,combined,takeoff_regions_held_out,73,blocked_pad,blocked_motion,blocked_motion,,,
+E,combined,takeoff_regions_held_out,101,clear_pad,feasible,reached,1.2679823390214258,0.09723846859598274,
+E,combined,takeoff_regions_held_out,101,blocked_pad,blocked_motion,blocked_motion,,,
+E,combined,landing_regions_held_out,73,clear_pad,feasible,reached,1.3040234510608661,0.9103917784087062,
+E,combined,landing_regions_held_out,73,blocked_pad,blocked_motion,blocked_motion,,,
+E,combined,landing_regions_held_out,101,clear_pad,feasible,reached,1.2679823390214258,0.3143708964643205,
+E,combined,landing_regions_held_out,101,blocked_pad,blocked_motion,blocked_motion,,,
+F,combined,flight_assisted_held_out,73,cross_wall,physical_infeasible,reached_alternate_mode,4.967843051755105,0.7937788588150696,
+F,combined,flight_assisted_held_out,73,walk_fly_walk,feasible,reached,5.458371010499372,0.5067876975945719,
+F,combined,flight_assisted_held_out,101,cross_wall,physical_infeasible,reached_alternate_mode,5.021272352526351,0.27730085304387464,
+F,combined,flight_assisted_held_out,101,walk_fly_walk,feasible,reached,5.51639599519795,0.30413580986615735,
+F,combined,takeoff_regions_held_out,73,clear_pad,feasible,reached,1.3040234510608661,0.359865466329825,
+F,combined,takeoff_regions_held_out,73,blocked_pad,blocked_motion,blocked_motion,,,
+F,combined,takeoff_regions_held_out,101,clear_pad,feasible,reached,1.2679823390214258,0.09723846859598274,
+F,combined,takeoff_regions_held_out,101,blocked_pad,blocked_motion,blocked_motion,,,
+F,combined,landing_regions_held_out,73,clear_pad,feasible,reached,1.3040234510608661,0.9103917784087062,
+F,combined,landing_regions_held_out,73,blocked_pad,blocked_motion,blocked_motion,,,
+F,combined,landing_regions_held_out,101,clear_pad,feasible,reached,1.2679823390214258,0.3143708964643205,
+F,combined,landing_regions_held_out,101,blocked_pad,blocked_motion,blocked_motion,,,
+G,combined,flight_assisted_held_out,73,cross_wall,physical_infeasible,reached_alternate_mode,4.734862345361535,0.8576823177768411,
+G,combined,flight_assisted_held_out,73,walk_fly_walk,feasible,reached,5.232114994780046,0.7578292651282255,
+G,combined,flight_assisted_held_out,101,cross_wall,physical_infeasible,reached_alternate_mode,4.621277316587523,0.27730085304387464,
+G,combined,flight_assisted_held_out,101,walk_fly_walk,feasible,reached,5.122304627556012,0.30413580986615735,
+G,combined,takeoff_regions_held_out,73,clear_pad,feasible,reached,1.3040234510608661,0.359865466329825,
+G,combined,takeoff_regions_held_out,73,blocked_pad,blocked_motion,blocked_motion,,,
+G,combined,takeoff_regions_held_out,101,clear_pad,feasible,reached,1.2679823390214258,0.19267210957433323,
+G,combined,takeoff_regions_held_out,101,blocked_pad,blocked_motion,blocked_motion,,,
+G,combined,landing_regions_held_out,73,clear_pad,feasible,reached,1.3040234510608661,0.9103917784087062,
+G,combined,landing_regions_held_out,73,blocked_pad,blocked_motion,blocked_motion,,,
+G,combined,landing_regions_held_out,101,clear_pad,feasible,reached,1.2679823390214258,0.3143708964643205,
+G,combined,landing_regions_held_out,101,blocked_pad,blocked_motion,blocked_motion,,,
+H,combined,flight_assisted_held_out,73,cross_wall,physical_infeasible,reached_alternate_mode,4.967843051755105,0.8576823177768411,
+H,combined,flight_assisted_held_out,73,walk_fly_walk,feasible,reached,5.492926392862453,0.7578292651282255,
+H,combined,flight_assisted_held_out,101,cross_wall,physical_infeasible,reached_alternate_mode,5.0045536163387405,0.27730085304387464,
+H,combined,flight_assisted_held_out,101,walk_fly_walk,feasible,reached,5.562537810175801,0.30413580986615735,
+H,combined,takeoff_regions_held_out,73,clear_pad,feasible,reached,1.3040234510608661,0.359865466329825,
+H,combined,takeoff_regions_held_out,73,blocked_pad,blocked_motion,blocked_motion,,,
+H,combined,takeoff_regions_held_out,101,clear_pad,feasible,reached,1.2679823390214258,0.19267210957433323,
+H,combined,takeoff_regions_held_out,101,blocked_pad,blocked_motion,blocked_motion,,,
+H,combined,landing_regions_held_out,73,clear_pad,feasible,reached,1.3040234510608661,0.9103917784087062,
+H,combined,landing_regions_held_out,73,blocked_pad,blocked_motion,blocked_motion,,,
+H,combined,landing_regions_held_out,101,clear_pad,feasible,reached,1.2679823390214258,0.3143708964643205,
+H,combined,landing_regions_held_out,101,blocked_pad,blocked_motion,blocked_motion,,,
+I,combined,flight_assisted_held_out,73,cross_wall,physical_infeasible,reached_alternate_mode,4.967843051755105,0.8576823177768411,
+I,combined,flight_assisted_held_out,73,walk_fly_walk,feasible,reached,5.492926392862453,0.7578292651282255,
+I,combined,flight_assisted_held_out,101,cross_wall,physical_infeasible,reached_alternate_mode,5.079540544537273,0.27730085304387464,
+I,combined,flight_assisted_held_out,101,walk_fly_walk,feasible,reached,5.574664187208872,0.30413580986615735,
+I,combined,takeoff_regions_held_out,73,clear_pad,feasible,reached,1.3040234510608661,0.359865466329825,
+I,combined,takeoff_regions_held_out,73,blocked_pad,blocked_motion,blocked_motion,,,
+I,combined,takeoff_regions_held_out,101,clear_pad,feasible,reached,1.2679823390214258,0.19267210957433323,
+I,combined,takeoff_regions_held_out,101,blocked_pad,blocked_motion,blocked_motion,,,
+I,combined,landing_regions_held_out,73,clear_pad,feasible,reached,1.3040234510608661,0.9103917784087062,
+I,combined,landing_regions_held_out,73,blocked_pad,blocked_motion,blocked_motion,,,
+I,combined,landing_regions_held_out,101,clear_pad,feasible,reached,1.2679823390214258,0.3143708964643205,
+I,combined,landing_regions_held_out,101,blocked_pad,blocked_motion,blocked_motion,,,
+J,combined,flight_assisted_held_out,73,cross_wall,physical_infeasible,reached_alternate_mode,4.848495928167539,1.0274512500183484,
+J,combined,flight_assisted_held_out,73,walk_fly_walk,feasible,reached,5.259846259385766,0.8444808430371697,
+J,combined,flight_assisted_held_out,101,cross_wall,physical_infeasible,reached_alternate_mode,4.683634701108683,0.5434271842085632,
+J,combined,flight_assisted_held_out,101,walk_fly_walk,feasible,reached,5.18405643266455,0.5667730082326026,
+J,combined,takeoff_regions_held_out,73,clear_pad,feasible,reached,1.0812735389505597,0.7473429850089826,
+J,combined,takeoff_regions_held_out,73,blocked_pad,blocked_motion,blocked_motion,,,
+J,combined,takeoff_regions_held_out,101,clear_pad,feasible,reached,1.1337696352525346,0.47822993725013613,
+J,combined,takeoff_regions_held_out,101,blocked_pad,blocked_motion,blocked_motion,,,
+J,combined,landing_regions_held_out,73,clear_pad,feasible,reached,1.0812735389505597,0.9269265723342253,
+J,combined,landing_regions_held_out,73,blocked_pad,blocked_motion,blocked_motion,,,
+J,combined,landing_regions_held_out,101,clear_pad,feasible,reached,1.1337696352525346,0.7118740000213867,
+J,combined,landing_regions_held_out,101,blocked_pad,blocked_motion,blocked_motion,,,

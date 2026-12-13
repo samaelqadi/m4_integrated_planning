@@ -1,0 +1,42 @@
+{
+  "verified": {
+    "h4": {
+      "targets": [
+        38,
+        46
+      ],
+      "radii_m": [
+        1.089824624261567,
+        1.0058839200019525
+      ],
+      "feasible_reached": 1
+    },
+    "heading_halton_radius": {
+      "targets": [
+        38,
+        46
+      ],
+      "radii_m": [
+        1.089824624261567,
+        1.0058839200019525
+      ],
+      "feasible_reached": 1
+    },
+    "heading_halton_backfill": {
+      "targets": [
+        38,
+        46
+      ],
+      "radii_m": [
+        1.089824624261567,
+        1.0058839200019525
+      ],
+      "feasible_reached": 1
+    }
+  },
+  "normalized_equivalent_pairs": 6,
+  "no_ops": 3,
+  "independent_findings": 0,
+  "failed_publication_protected": true,
+  "attempted_operations": 26
+}

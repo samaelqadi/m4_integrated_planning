@@ -1,0 +1,16 @@
+primitives_ids,PASS
+zero_cycles,PASS
+revisions,PASS
+cancellation_anchor,PASS
+changed_edge_failure,PASS
+reset_fence,PASS
+confirmation,PASS
+validation_overflow,PASS
+trap,PASS
+complex_trap,PASS
+lost_return,PASS
+failure_rebuild,PASS
+randomized_graphs=2500, exact_state_space_cases=500, fresh_decisions=18708
+randomized,PASS
+no_unnecessary_return,PASS
+large_sparse,PASS

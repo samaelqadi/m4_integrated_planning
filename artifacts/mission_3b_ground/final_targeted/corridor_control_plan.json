@@ -1,0 +1,48 @@
+{
+  "panel": [
+    "corridor_above_development"
+  ],
+  "assignments": [
+    [
+      "heading_uniform_knn",
+      "fixed",
+      {
+        "n": 96,
+        "radius": 1.075,
+        "k": 8
+      }
+    ],
+    [
+      "heading_uniform_knn",
+      "fixed",
+      {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9
+      }
+    ],
+    [
+      "heading_uniform_backfill",
+      "fixed",
+      {
+        "n": 96,
+        "radius": 1.075,
+        "k": 8,
+        "budget": 16
+      }
+    ],
+    [
+      "heading_uniform_backfill",
+      "fixed",
+      {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9,
+        "budget": 16
+      }
+    ]
+  ],
+  "seeds": [
+    59
+  ]
+}

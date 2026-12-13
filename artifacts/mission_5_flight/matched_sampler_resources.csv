@@ -1,0 +1,7 @@
+policy,strategy,common_feasible_cases,within_25pct_retained_cases,halton_minus_uniform_nodes,halton_minus_uniform_candidate_checks,halton_minus_uniform_retained_graph_bytes,halton_minus_uniform_build_cpu_s,halton_minus_uniform_distance_m
+radius,fixed,8,8,0.0,-45.0,-7508.0,0.004724824500000335,-0.07141137537091691
+radius,adaptive,8,0,,,,,
+knn,fixed,8,0,,,,,
+knn,adaptive,8,8,0.0,-0.5,2000.0,0.0017881224999997114,-0.32203620478097106
+backfill,fixed,8,0,,,,,
+backfill,adaptive,8,8,0.0,-1.5,2322.0,0.008879769000000204,-0.47414075340589656

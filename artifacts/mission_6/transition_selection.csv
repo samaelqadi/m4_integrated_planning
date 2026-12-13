@@ -1,0 +1,11 @@
+phase,combination,tile_m,height_m,attachment_m,checks,builds,feasible,reached,ground_only,flight_applicable,flight_only,direct,grounded_preference,endpoint_misses,disconnected,no_transition,physical_controls,censored_controls,alternate_mode_controls,findings,median_distance,median_wall_ms
+confirm,h4 + local_lattice,0.55,0.625,0.75,4,4,4,4,0,0,0,0,0,0,0,0,2,0,2,0,3.4751852840589157,1010.7534360000159
+confirm,heading_halton_backfill + local_lattice,0.55,0.625,0.75,4,4,4,4,0,0,0,0,0,0,0,0,2,0,2,0,3.406963006742063,1123.269589500012
+refine,h4 + local_lattice,0.8,0.875,0.85,6,2,2,2,0,0,0,0,0,0,0,0,1,0,1,0,3.2874565722630975,1755.0529115000018
+refine,h4 + local_lattice,1.0,1.0,1.0,8,2,2,2,0,0,0,0,0,0,0,0,1,0,1,0,3.655878363715612,53.88579700002083
+refine,h4 + local_lattice,0.55,0.625,0.75,4,2,2,2,0,0,0,0,0,0,0,0,1,0,1,0,2.9308710817769468,98.46155299999282
+refine,heading_halton_backfill + local_lattice,0.8,0.875,0.85,6,2,2,2,0,0,0,0,0,0,0,0,1,0,1,0,3.4801102294923734,990.0521255000001
+refine,heading_halton_backfill + local_lattice,1.0,1.0,1.0,8,2,2,2,0,0,0,0,0,0,0,0,1,0,1,0,3.639420953016004,41.72003950000658
+refine,heading_halton_backfill + local_lattice,0.55,0.625,0.75,4,2,2,2,0,0,0,0,0,0,0,0,1,0,1,0,2.9350136141601224,80.71302450002804
+vertical,h4 + local_lattice,0.55,0.625,0.75,4,2,2,2,0,2,2,0,0,0,0,0,0,0,0,0,3.1030609887545877,596.2399925000454
+vertical,heading_halton_backfill + local_lattice,0.55,0.625,0.75,4,2,2,2,0,2,2,0,0,0,0,0,0,0,0,0,3.113285513203799,685.0534134999293

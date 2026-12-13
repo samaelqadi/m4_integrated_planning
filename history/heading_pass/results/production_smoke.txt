@@ -1,0 +1,7 @@
+PASS directed transition authorization, removal, cancellation, restoration, completion
+PASS incremental, cache parity, rotation, feedback, failure, stale commands, removal, recovery
+PASS confirmed heading retention, validated directed turn and unknown rejection
+PASS V5 source identity, coefficients, signed turns, direction, choice, price revision and recovery
+PASS trusted completion with deferred headings, stale proof invalidation, pending guard
+PASS F/I/A anchored rotation-free crawl/takeoff/fly/land interface fixtures
+PASS production operation counters disabled

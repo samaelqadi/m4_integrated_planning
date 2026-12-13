@@ -1,0 +1,105 @@
+[
+  {
+    "method": "h4",
+    "strategy": [
+      {
+        "strategy": "fixed",
+        "profile": {
+          "stride": 1
+        }
+      }
+    ],
+    "seed": 7,
+    "fixture": "blocked_reopened_1_development",
+    "update_peak_bytes": 5859078,
+    "full_peak_bytes": 9484414
+  },
+  {
+    "method": "h4",
+    "strategy": [
+      {
+        "strategy": "adaptive",
+        "profile": {
+          "stride": 2,
+          "span_factor": 0.637
+        }
+      }
+    ],
+    "seed": 7,
+    "fixture": "blocked_reopened_1_development",
+    "update_peak_bytes": 6818702,
+    "full_peak_bytes": 9559542
+  },
+  {
+    "method": "heading_uniform_knn",
+    "strategy": [
+      {
+        "strategy": "fixed",
+        "profile": {
+          "n": 96,
+          "radius": 1.0,
+          "k": 9
+        }
+      }
+    ],
+    "seed": 43,
+    "fixture": "blocked_reopened_1_development",
+    "update_peak_bytes": 4771432,
+    "full_peak_bytes": 7321191
+  },
+  {
+    "method": "heading_uniform_knn",
+    "strategy": [
+      {
+        "strategy": "adaptive",
+        "profile": {
+          "spacing": 0.4,
+          "degree": 12,
+          "cap": 1.3,
+          "k": 8
+        }
+      }
+    ],
+    "seed": 43,
+    "fixture": "blocked_reopened_1_development",
+    "update_peak_bytes": 2657114,
+    "full_peak_bytes": 2178154
+  },
+  {
+    "method": "heading_halton_backfill",
+    "strategy": [
+      {
+        "strategy": "fixed",
+        "profile": {
+          "n": 104,
+          "radius": 1.075,
+          "k": 9,
+          "budget": 18
+        }
+      }
+    ],
+    "seed": 43,
+    "fixture": "blocked_reopened_1_development",
+    "update_peak_bytes": 5110625,
+    "full_peak_bytes": 8186584
+  },
+  {
+    "method": "heading_halton_backfill",
+    "strategy": [
+      {
+        "strategy": "adaptive",
+        "profile": {
+          "spacing": 0.35,
+          "degree": 12,
+          "cap": 1.3,
+          "k": 9,
+          "budget": 18
+        }
+      }
+    ],
+    "seed": 43,
+    "fixture": "blocked_reopened_1_development",
+    "update_peak_bytes": 3305206,
+    "full_peak_bytes": 3201807
+  }
+]

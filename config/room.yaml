@@ -1,0 +1,17 @@
+# Synthetic development scenario, not measured robot/environment parameters.
+# Distances are metres. Bounds are world coordinates aligned to cell edges.
+width_m: 5.0
+height_m: 5.0
+resolution_m: 0.10  # Provisional MAP resolution, not WALK/FLY graph spacing.
+origin_x_m: 0.0
+origin_y_m: 0.0
+floor_elevation_m: 0.0
+
+# Wall footprint spans the full map in y, except for the doorway interval.
+# Wall height is a synthetic fixture assumption above the floor, not robot data.
+# No ceiling or general 3D flight free-space evidence is defined here.
+wall_height_m: 2.0
+wall_x_min_m: 2.4
+wall_x_max_m: 2.6
+doorway_y_min_m: 2.0
+doorway_y_max_m: 3.0

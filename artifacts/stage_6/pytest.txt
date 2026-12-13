@@ -1,0 +1,44 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/amr/projects/m4_graph_generation
+configfile: pyproject.toml
+collected 461 items
+
+test/test_adapter.py ...........                                         [  2%]
+test/test_airspace.py ...................                                [  6%]
+test/test_analytic_geometry.py ..................                        [ 10%]
+test/test_capabilities.py ....                                           [ 11%]
+test/test_demo_graph_sampling.py .....                                   [ 12%]
+test/test_fly_validation.py ..................                           [ 16%]
+test/test_graph.py ................................                      [ 23%]
+test/test_graph_snapshot.py ...........                                  [ 25%]
+test/test_multimodal.py .................................                [ 32%]
+test/test_prm.py ...................................                     [ 40%]
+test/test_room.py .........................                              [ 45%]
+test/test_stage2_rooms.py ...........................                    [ 51%]
+test/test_stage6_support_gate.py ................xxxx............        [ 58%]
+test/test_standalone.py .                                                [ 58%]
+test/test_transition_validation.py ..................................... [ 66%]
+................                                                         [ 70%]
+test/test_visualization.py ...                                           [ 70%]
+test/test_walk_boundaries.py ........................................... [ 80%]
+.............................................                            [ 90%]
+test/test_walk_clearance.py .........                                    [ 91%]
+test/test_walk_graph.py ............                                     [ 94%]
+test/test_walk_graph_conversion.py ......                                [ 95%]
+test/test_world.py ...................                                   [100%]
+
+=============================== warnings summary ===============================
+test/test_visualization.py::test_observations_are_placed_in_metric_coordinates
+test/test_visualization.py::test_all_unknown_elevation_can_be_plotted
+test/test_visualization.py::test_constant_elevation_legend_shows_only_observed_value
+  /home/amr/projects/m4_graph_generation/m4_planning_core/visualization.py:33: PendingDeprecationWarning: The set_bad function will be deprecated in a future version. Use cmap.with_extremes(bad=...) or Colormap(bad=...) instead.
+    elevation_cmap.set_bad('lightgray')
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+XFAIL test/test_stage6_support_gate.py::test_walk_motion_against_independent_support_check[short_raised_flank-forward-origin0] - Stage 6 blocker: sampled WALK support misses a short raised flank
+XFAIL test/test_stage6_support_gate.py::test_walk_motion_against_independent_support_check[short_raised_flank-forward-origin1] - Stage 6 blocker: sampled WALK support misses a short raised flank
+XFAIL test/test_stage6_support_gate.py::test_walk_motion_against_independent_support_check[short_raised_flank-reverse-origin0] - Stage 6 blocker: sampled WALK support misses a short raised flank
+XFAIL test/test_stage6_support_gate.py::test_walk_motion_against_independent_support_check[short_raised_flank-reverse-origin1] - Stage 6 blocker: sampled WALK support misses a short raised flank
+================= 457 passed, 4 xfailed, 3 warnings in 36.49s ==================

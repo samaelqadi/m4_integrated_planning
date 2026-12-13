@@ -1,0 +1,70 @@
+{
+  "selected_sha256": "a153df2506a3f6ab246c37b7f7b303d04b5b1f04522d42530ea236069d25d618",
+  "profiles": [
+    {
+      "method": "heading_halton_radius",
+      "strategy": "adaptive",
+      "seed": 43,
+      "profile": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3
+      }
+    },
+    {
+      "method": "heading_halton_backfill",
+      "strategy": "adaptive",
+      "seed": 43,
+      "profile": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9,
+        "budget": 18
+      }
+    },
+    {
+      "method": "h4",
+      "strategy": "fixed",
+      "seed": 7,
+      "profile": {
+        "stride": 1
+      }
+    }
+  ],
+  "snapshots": [
+    {
+      "fixture": "blocked_reopened_0_development",
+      "split": "development",
+      "world": "c0500c7f8667a2965218b2b0a5e92fe6696283860a4e271cb6c634e8c393fbcd",
+      "oracle": "49e61e1650879129a740670a9a40dd5e11ff932cab648b8b66d73d2f2ff1c102"
+    },
+    {
+      "fixture": "blocked_reopened_1_development",
+      "split": "development",
+      "world": "07b722d2e54ed975f357a84e36f2c421b39ac20b8082bcfc5f28f5a8ebe905ff",
+      "oracle": "b92deb3f5fb722914ed13f4b9e279433b5c5b0da3323a470d7c3c8c85379da7a"
+    },
+    {
+      "fixture": "blocked_reopened_2_development",
+      "split": "development",
+      "world": "c0500c7f8667a2965218b2b0a5e92fe6696283860a4e271cb6c634e8c393fbcd",
+      "oracle": "a5172b6571b51f8d3a5f1c31a23da024dcce49f957c5208301ee506a196663ae"
+    },
+    {
+      "fixture": "uneven_surface_development",
+      "split": "development",
+      "world": "cb38e7bfd3eefd7c5e5ed3790d3448d001f59d2278812e0be2316286827f67a5",
+      "oracle": "a7e94bd718780fa99f6fcc99695cf1785953ea8a3a1a48912bd223db65d620ca"
+    }
+  ],
+  "changed_pairs": 9,
+  "timed_operations": 18,
+  "sources": {
+    "/home/amr/projects/m4_graph_generation/scripts/close_ground_mission3c_2.py": "d56a83fcf3bca47297a5d050d7a393c6326bf2ca8cfe891df466e178942ba17c",
+    "m4_planning_core/incremental_ground.py": "fa30b8b51138e3c8ef95f9df00d40a410c317e6d79fa2701203fc1bae618109c",
+    "m4_planning_core/world.py": "36463721e1da3ba226c960e23cfe16ee116c9ebe2f598c6c785aa4b4c126b053",
+    "scripts/benchmark_mission1.py": "55f8d20430c5dda48072b416977f7819cfc801eaa3e02cb57f55378b463d23df",
+    "scripts/optimize_ground_mission3b.py": "c27b14eb1d4a25c6731d403b181e91cd52005b493bfb9ca9930957d4b2cfdb16"
+  }
+}

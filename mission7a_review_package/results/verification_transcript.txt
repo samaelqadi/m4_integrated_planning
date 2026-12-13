@@ -1,0 +1,7 @@
+Frozen campaign and input SHA-256 hashes matched. Both parts used the same recorded benchmark runner hash.
+All 39 fixtures complete in both parts and all 780 pairing rows verified by summarize_mission7.
+491 attempted operations: 26 accepted preflight, 360 Part A, 105 Part B. The preflight changed-frame retry was retained. No held-out retries.
+No independent safety findings. Exactly one feasible roadmap miss, J at restricted_air_held_out seed 73, with an independent direct alternative.
+All 60 replay pairs matched fresh graph, calibration, resolved settings and route inputs. Ten no-ops preserved graph revisions.
+No static PRM accepted-position shortfalls.
+270 passed in 42.05s

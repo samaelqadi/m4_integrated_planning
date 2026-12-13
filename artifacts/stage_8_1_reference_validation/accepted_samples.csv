@@ -1,0 +1,7 @@
+room,sampler,seed,attempted,accepted_unique
+empty,uniform_random_mm_prm,7,40,36
+empty,halton_mm_prm,7,40,33
+ground_only,uniform_random_mm_prm,7,40,33
+ground_only,halton_mm_prm,7,40,33
+narrow_corridor,uniform_random_mm_prm,7,40,6
+narrow_corridor,halton_mm_prm,7,40,4

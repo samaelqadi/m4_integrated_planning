@@ -1,0 +1,65 @@
+[
+  {
+    "method": "heading_uniform_radius",
+    "seed": 11,
+    "effective": {
+      "walk_target_positions": 62,
+      "walk_attempts": 142,
+      "walk_neighbor_radius_m": 0.9737114923192557
+    },
+    "accepted": 62,
+    "start_component": 27,
+    "goal_component": 35,
+    "overlap": 0,
+    "closest_xyz_gap_m": 0.6929296153501756,
+    "within_radius_cross_pairs": 17,
+    "shortest_safe_cross_pair": {
+      "xyz_distance_m": 1.0457739818669223,
+      "checked": false,
+      "inside_radius": false
+    }
+  },
+  {
+    "method": "heading_uniform_knn",
+    "seed": 11,
+    "effective": {
+      "walk_target_positions": 42,
+      "walk_attempts": 99,
+      "walk_neighbor_radius_m": 1.1260110196135025,
+      "walk_max_candidate_neighbors": 7
+    },
+    "accepted": 42,
+    "start_component": 15,
+    "goal_component": 27,
+    "overlap": 0,
+    "closest_xyz_gap_m": 0.9563156066462993,
+    "within_radius_cross_pairs": 5,
+    "shortest_safe_cross_pair": {
+      "xyz_distance_m": 1.4942506590471278,
+      "checked": false,
+      "inside_radius": false
+    }
+  },
+  {
+    "method": "heading_uniform_backfill",
+    "seed": 11,
+    "effective": {
+      "walk_target_positions": 42,
+      "walk_attempts": 99,
+      "walk_neighbor_radius_m": 1.1260110196135025,
+      "walk_max_candidate_neighbors": 7,
+      "walk_candidate_check_budget": 14
+    },
+    "accepted": 42,
+    "start_component": 15,
+    "goal_component": 27,
+    "overlap": 0,
+    "closest_xyz_gap_m": 0.9563156066462993,
+    "within_radius_cross_pairs": 5,
+    "shortest_safe_cross_pair": {
+      "xyz_distance_m": 1.4942506590471278,
+      "checked": false,
+      "inside_radius": false
+    }
+  }
+]

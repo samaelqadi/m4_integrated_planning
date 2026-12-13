@@ -1,0 +1,174 @@
+{
+  "progressive_panel": [
+    "unknown_air_development",
+    "progressive_window_development",
+    "open_air_development"
+  ],
+  "budget_panel": [
+    "overhead_obstacle_development",
+    "vertical_detour_optimization"
+  ],
+  "seeds": [
+    43,
+    59
+  ],
+  "progressive_jobs": [
+    [
+      "local_lattice",
+      "adaptive",
+      {
+        "max_spacing": 0.5,
+        "span_factor": 1.25,
+        "ratio": 1.75
+      }
+    ],
+    [
+      "uniform_radius",
+      "adaptive",
+      {
+        "spacing": 0.5,
+        "degree": 8,
+        "cap": 1.35,
+        "attempt_cap": 640,
+        "model": "shape"
+      }
+    ],
+    [
+      "uniform_knn",
+      "adaptive",
+      {
+        "spacing": 0.65,
+        "degree": 10,
+        "cap": 1.35,
+        "attempt_cap": 384,
+        "model": "shape",
+        "k": 8
+      }
+    ],
+    [
+      "uniform_backfill",
+      "adaptive",
+      {
+        "spacing": 0.65,
+        "degree": 8,
+        "cap": 1.35,
+        "attempt_cap": 384,
+        "model": "shape",
+        "k": 6,
+        "budget": 12
+      }
+    ],
+    [
+      "halton_radius",
+      "adaptive",
+      {
+        "spacing": 0.65,
+        "degree": 8,
+        "cap": 1.35,
+        "attempt_cap": 384,
+        "model": "shape"
+      }
+    ],
+    [
+      "halton_knn",
+      "adaptive",
+      {
+        "spacing": 0.65,
+        "degree": 10,
+        "cap": 1.35,
+        "attempt_cap": 384,
+        "model": "shape",
+        "k": 8
+      }
+    ],
+    [
+      "halton_backfill",
+      "adaptive",
+      {
+        "spacing": 0.65,
+        "degree": 8,
+        "cap": 1.35,
+        "attempt_cap": 384,
+        "model": "shape",
+        "k": 6,
+        "budget": 12
+      }
+    ]
+  ],
+  "budget_jobs": [
+    [
+      "uniform_backfill",
+      "budget_control",
+      {
+        "spacing": 0.65,
+        "degree": 8,
+        "cap": 1.35,
+        "attempt_cap": 384,
+        "model": "shape",
+        "k": 6,
+        "budget": 6
+      }
+    ],
+    [
+      "uniform_backfill",
+      "budget_control",
+      {
+        "spacing": 0.65,
+        "degree": 8,
+        "cap": 1.35,
+        "attempt_cap": 384,
+        "model": "shape",
+        "k": 6,
+        "budget": 12
+      }
+    ],
+    [
+      "halton_backfill",
+      "budget_control",
+      {
+        "spacing": 0.65,
+        "degree": 8,
+        "cap": 1.35,
+        "attempt_cap": 384,
+        "model": "shape",
+        "k": 6,
+        "budget": 6
+      }
+    ],
+    [
+      "halton_backfill",
+      "budget_control",
+      {
+        "spacing": 0.65,
+        "degree": 8,
+        "cap": 1.35,
+        "attempt_cap": 384,
+        "model": "shape",
+        "k": 6,
+        "budget": 12
+      }
+    ]
+  ],
+  "total_build_ceiling": 680,
+  "peak_fixture": "vertical_detour_optimization",
+  "peak_profiles": [
+    [
+      "local_lattice",
+      "adaptive"
+    ],
+    [
+      "halton_radius",
+      "adaptive"
+    ],
+    [
+      "uniform_backfill",
+      "adaptive"
+    ],
+    [
+      "halton_radius",
+      "fixed"
+    ]
+  ],
+  "selected_hash": "93ee9ca595247c31a8358b900e4b6d0998d053e479960c47f60d561dfdfb8ee9",
+  "script_hash": "814777d39c313e9a7c0442156ae926d649e60e5be27ccd182b22cdd77b8d8fcc"
+}

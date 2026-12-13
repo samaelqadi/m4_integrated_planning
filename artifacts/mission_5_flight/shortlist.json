@@ -1,0 +1,74 @@
+{
+  "roadmaps": [
+    {
+      "method": "local_lattice",
+      "strategy": "adaptive",
+      "reached": 8,
+      "feasible": 8,
+      "common_cases": 8,
+      "matched_distance_m": 3.822030636080556,
+      "matched_ascent_m": 0.1875,
+      "matched_actions": 7.0,
+      "matched_cpu_s": 0.1472113619999999,
+      "matched_bytes": 1371836.0,
+      "matched_checks": 2765.0,
+      "front": true,
+      "dominated_by": "",
+      "reason": "Route quality with lower lattice resource use",
+      "profile": {
+        "max_spacing": 0.5,
+        "span_factor": 1.25,
+        "ratio": 1.75
+      }
+    },
+    {
+      "method": "halton_radius",
+      "strategy": "adaptive",
+      "reached": 8,
+      "feasible": 8,
+      "common_cases": 8,
+      "matched_distance_m": 4.434057858728365,
+      "matched_ascent_m": 0.6284834118686753,
+      "matched_actions": 6.0,
+      "matched_cpu_s": 0.022546616999999936,
+      "matched_bytes": 263432.0,
+      "matched_checks": 478.0,
+      "front": true,
+      "dominated_by": "",
+      "reason": "Balanced PRM trade-off",
+      "profile": {
+        "spacing": 0.65,
+        "degree": 8,
+        "cap": 1.35,
+        "attempt_cap": 384,
+        "model": "shape"
+      }
+    },
+    {
+      "method": "uniform_backfill",
+      "strategy": "adaptive",
+      "reached": 8,
+      "feasible": 8,
+      "common_cases": 8,
+      "matched_distance_m": 4.838610298836301,
+      "matched_ascent_m": 0.6845667471676767,
+      "matched_actions": 6.5,
+      "matched_cpu_s": 0.015575936499999887,
+      "matched_bytes": 208266.0,
+      "matched_checks": 345.0,
+      "front": true,
+      "dominated_by": "",
+      "reason": "Lower CPU and retained memory",
+      "profile": {
+        "spacing": 0.65,
+        "degree": 8,
+        "cap": 1.35,
+        "attempt_cap": 384,
+        "model": "shape",
+        "k": 6,
+        "budget": 12
+      }
+    }
+  ],
+  "direct": "verified conditional fast path, baseline only"
+}

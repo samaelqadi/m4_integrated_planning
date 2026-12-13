@@ -1,0 +1,170 @@
+{
+  "split": "held_out",
+  "family": "solid_wall",
+  "profile": "I",
+  "k": 0.5,
+  "status": "BUDGET",
+  "initial_cells": 304,
+  "seen_free": 680,
+  "checkpoint_seen": 680,
+  "flights": 0,
+  "transitions": 0,
+  "free": 1360,
+  "coverage": 50.0,
+  "observed_all": 0,
+  "moves": 1536,
+  "turns": 1334,
+  "radians": 420.2627607471857,
+  "cost": 292.13213640463044,
+  "air_seen": 0,
+  "publications": 3,
+  "checks": 921,
+  "priced": 4083,
+  "hits": 2201,
+  "arcs": 6580,
+  "path_refs": 2919,
+  "peak_KiB": 166860,
+  "first_floor_full": null,
+  "first_full": null,
+  "unique_poses": 1194,
+  "unique_places": 74,
+  "repeat_poses": 343,
+  "repeat_places": 1463,
+  "turns_with_new_observations": 6,
+  "turns_without_new_observations": 1328,
+  "planner_counts": {
+    "install_calls": 1537,
+    "node_validation": 2632,
+    "edge_validation": 6580,
+    "route_choices": 999,
+    "direct_edge_inspections": 2454,
+    "target_checks": 18408,
+    "search_calls": 578,
+    "search_edge_inspections": 29199,
+    "relaxations": 15954,
+    "scc_vertices": 2632,
+    "scc_edges": 13160,
+    "reverse_edge_inspections": 12,
+    "route_extraction": 1533,
+    "route_refs": 2919,
+    "place_lookups": 8483,
+    "place_updates": 3069
+  },
+  "planner_per_decision": {
+    "install_calls": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "node_validation": [
+      0,
+      0,
+      0,
+      1258
+    ],
+    "edge_validation": [
+      0,
+      0,
+      0,
+      3145
+    ],
+    "route_choices": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "direct_edge_inspections": [
+      2,
+      3,
+      3,
+      3
+    ],
+    "target_checks": [
+      3,
+      28,
+      268,
+      1983
+    ],
+    "search_calls": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "search_edge_inspections": [
+      0,
+      40,
+      437,
+      4458
+    ],
+    "relaxations": [
+      0,
+      26,
+      266,
+      1981
+    ],
+    "scc_vertices": [
+      0,
+      0,
+      0,
+      1258
+    ],
+    "scc_edges": [
+      0,
+      0,
+      0,
+      6290
+    ],
+    "reverse_edge_inspections": [
+      0,
+      0,
+      0,
+      5
+    ],
+    "route_extraction": [
+      1,
+      3,
+      7,
+      21
+    ],
+    "route_refs": [
+      1,
+      5,
+      9,
+      21
+    ],
+    "place_lookups": [
+      0,
+      0,
+      52,
+      1612
+    ],
+    "place_updates": [
+      2,
+      2,
+      2,
+      3
+    ]
+  },
+  "planner_peak_live": [
+    1258,
+    1422,
+    73,
+    52,
+    1533,
+    21,
+    1258,
+    0,
+    1258,
+    1,
+    1,
+    1
+  ],
+  "air_free_seen": 0,
+  "air_free_total": 0,
+  "completion_test": false,
+  "rotation": "enabled",
+  "completion": "natural"
+}

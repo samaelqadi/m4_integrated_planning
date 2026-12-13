@@ -1,0 +1,51 @@
+{
+  "unit": "seconds",
+  "scope": "one graph build per case and method; excludes audit, snapshot export and rendering",
+  "build_times": {
+    "empty": {
+      "deterministic_multimodal_lattice": 0.05152550599996175,
+      "uniform_random_mm_prm": 0.2867677249996632,
+      "halton_mm_prm": 0.2673702249994676
+    },
+    "solid_wall": {
+      "deterministic_multimodal_lattice": 0.0519902620007997,
+      "uniform_random_mm_prm": 0.23240133000035712,
+      "halton_mm_prm": 0.1744494280001163
+    },
+    "overhead": {
+      "deterministic_multimodal_lattice": 0.26279047400021227,
+      "uniform_random_mm_prm": 1.7592832530008309,
+      "halton_mm_prm": 2.12688063800033
+    },
+    "unknown_airspace": {
+      "deterministic_multimodal_lattice": 0.13920723899991572,
+      "uniform_random_mm_prm": 0.6797743549996085,
+      "halton_mm_prm": 0.5909692089999226
+    },
+    "ground_only": {
+      "deterministic_multimodal_lattice": 0.2709053070002483,
+      "uniform_random_mm_prm": 0.36982508999972197,
+      "halton_mm_prm": 0.2742165700001351
+    },
+    "asymmetric_fine": {
+      "deterministic_multimodal_lattice": 0.3526526220002779,
+      "uniform_random_mm_prm": 2.1042019280002933,
+      "halton_mm_prm": 2.1156460800002606
+    },
+    "asymmetric_coarse": {
+      "deterministic_multimodal_lattice": 0.28306060299928504,
+      "uniform_random_mm_prm": 1.7458525439997175,
+      "halton_mm_prm": 1.690704753999853
+    },
+    "narrow_corridor": {
+      "deterministic_multimodal_lattice": 0.0784064950003085,
+      "uniform_random_mm_prm": 0.14512950600055774,
+      "halton_mm_prm": 0.1314869620000536
+    },
+    "disconnected": {
+      "deterministic_multimodal_lattice": 0.057810613000583544,
+      "uniform_random_mm_prm": 0.2650761610002519,
+      "halton_mm_prm": 0.30809475099977135
+    }
+  }
+}

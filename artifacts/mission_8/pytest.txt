@@ -1,0 +1,6 @@
+Command: .venv/bin/python -m pytest -q test/test_generation.py test/test_mission7.py test/test_mission6.py test/test_incremental_ground.py test/test_heading_prm.py test/test_heading_lattice.py test/test_flight_graph.py test/test_transition_validation.py test/test_graph.py test/test_graph_snapshot.py test/test_adapter.py test/test_world.py test/test_airspace.py
+........................................................................ [ 32%]
+........................................................................ [ 65%]
+........................................................................ [ 98%]
+...                                                                      [100%]
+219 passed in 48.85s

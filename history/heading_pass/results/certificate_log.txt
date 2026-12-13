@@ -1,0 +1,6 @@
+open_room I enabled: COMPLETE coverage=100.000 moves=85 turns=52
+open_room A enabled: COMPLETE coverage=100.000 moves=132 turns=8
+open_room F enabled: COMPLETE coverage=100.000 moves=221 turns=154
+flight_assisted F enabled: COMPLETE coverage=100.000 moves=251 turns=130
+flight_assisted I enabled: COMPLETE coverage=100.000 moves=235 turns=115
+flight_assisted A enabled: COMPLETE coverage=100.000 moves=534 turns=38

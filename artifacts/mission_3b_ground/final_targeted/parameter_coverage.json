@@ -1,0 +1,2592 @@
+{
+  "summaries": [
+    {
+      "algorithm": "h4",
+      "strategy": "adaptive",
+      "profile_id": "0c710e6e7b2d10eb",
+      "profile": {
+        "stride": 2,
+        "span_factor": 0.637
+      },
+      "runs": 3,
+      "safe": true,
+      "passed_runs": 3,
+      "feasible_queries": 3,
+      "reached": 3,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "uneven_surface_development:43:bypass_patch"
+      ],
+      "distance_median": 2.7556701271484076,
+      "rotation_median": 0.36263954880298044,
+      "cpu_median": 1.044663568,
+      "bytes_median": 2310400,
+      "shortfall_runs": 0
+    },
+    {
+      "algorithm": "h4",
+      "strategy": "adaptive",
+      "profile_id": "3677ce2114d36ffb",
+      "profile": {
+        "stride": 3,
+        "span_factor": 1.0
+      },
+      "runs": 3,
+      "safe": true,
+      "passed_runs": 3,
+      "feasible_queries": 3,
+      "reached": 3,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "uneven_surface_development:43:bypass_patch"
+      ],
+      "distance_median": 2.7562966347077924,
+      "rotation_median": 0.4026342167492815,
+      "cpu_median": 0.219728645,
+      "bytes_median": 471008,
+      "shortfall_runs": 0
+    },
+    {
+      "algorithm": "h4",
+      "strategy": "fixed",
+      "profile_id": "222825377f28d9b5",
+      "profile": {
+        "stride": 2
+      },
+      "runs": 3,
+      "safe": true,
+      "passed_runs": 3,
+      "feasible_queries": 3,
+      "reached": 3,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "uneven_surface_development:43:bypass_patch"
+      ],
+      "distance_median": 2.7562966347077924,
+      "rotation_median": 0.4026342167492815,
+      "cpu_median": 0.3361962939999996,
+      "bytes_median": 578504,
+      "shortfall_runs": 0
+    },
+    {
+      "algorithm": "h4",
+      "strategy": "fixed",
+      "profile_id": "3015c239feabebb6",
+      "profile": {
+        "stride": 1
+      },
+      "runs": 3,
+      "safe": true,
+      "passed_runs": 3,
+      "feasible_queries": 3,
+      "reached": 3,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "uneven_surface_development:43:bypass_patch"
+      ],
+      "distance_median": 2.7556701271484076,
+      "rotation_median": 0.36263954880298044,
+      "cpu_median": 1.044663568,
+      "bytes_median": 2310400,
+      "shortfall_runs": 0
+    },
+    {
+      "algorithm": "h8",
+      "strategy": "adaptive",
+      "profile_id": "0c710e6e7b2d10eb",
+      "profile": {
+        "stride": 2,
+        "span_factor": 0.637
+      },
+      "runs": 3,
+      "safe": true,
+      "passed_runs": 3,
+      "feasible_queries": 3,
+      "reached": 3,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "uneven_surface_development:43:bypass_patch"
+      ],
+      "distance_median": 2.7556701271484076,
+      "rotation_median": 0.36263954880298044,
+      "cpu_median": 2.214685311,
+      "bytes_median": 4567424,
+      "shortfall_runs": 0
+    },
+    {
+      "algorithm": "h8",
+      "strategy": "adaptive",
+      "profile_id": "3677ce2114d36ffb",
+      "profile": {
+        "stride": 3,
+        "span_factor": 1.0
+      },
+      "runs": 3,
+      "safe": true,
+      "passed_runs": 3,
+      "feasible_queries": 3,
+      "reached": 3,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "uneven_surface_development:43:bypass_patch"
+      ],
+      "distance_median": 2.7562966347077924,
+      "rotation_median": 0.4026342167492815,
+      "cpu_median": 0.47247455199999955,
+      "bytes_median": 919584,
+      "shortfall_runs": 0
+    },
+    {
+      "algorithm": "h8",
+      "strategy": "fixed",
+      "profile_id": "222825377f28d9b5",
+      "profile": {
+        "stride": 2
+      },
+      "runs": 3,
+      "safe": true,
+      "passed_runs": 3,
+      "feasible_queries": 3,
+      "reached": 3,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "uneven_surface_development:43:bypass_patch"
+      ],
+      "distance_median": 2.7562966347077924,
+      "rotation_median": 0.4026342167492815,
+      "cpu_median": 0.7489320600000013,
+      "bytes_median": 1130792,
+      "shortfall_runs": 0
+    },
+    {
+      "algorithm": "h8",
+      "strategy": "fixed",
+      "profile_id": "3015c239feabebb6",
+      "profile": {
+        "stride": 1
+      },
+      "runs": 3,
+      "safe": true,
+      "passed_runs": 3,
+      "feasible_queries": 3,
+      "reached": 3,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "uneven_surface_development:43:bypass_patch"
+      ],
+      "distance_median": 2.7556701271484076,
+      "rotation_median": 0.36263954880298044,
+      "cpu_median": 2.214685311,
+      "bytes_median": 4567424,
+      "shortfall_runs": 0
+    },
+    {
+      "algorithm": "heading_halton_backfill",
+      "strategy": "adaptive",
+      "profile_id": "844255a8845c5e1e",
+      "profile": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9,
+        "budget": 18
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 6,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 2.788426433698625,
+      "rotation_median": 1.3468926186319883,
+      "cpu_median": 0.8041839729999936,
+      "bytes_median": 1004262.0,
+      "shortfall_runs": 0
+    },
+    {
+      "algorithm": "heading_halton_backfill",
+      "strategy": "adaptive",
+      "profile_id": "aa41d3afffbea28b",
+      "profile": {
+        "spacing": 0.425,
+        "degree": 10,
+        "cap": 1.175,
+        "k": 7,
+        "budget": 14
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 6,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 2.856949436700252,
+      "rotation_median": 1.8839115642673088,
+      "cpu_median": 0.44721530699999335,
+      "bytes_median": 579990.0,
+      "shortfall_runs": 0
+    },
+    {
+      "algorithm": "heading_halton_backfill",
+      "strategy": "fixed",
+      "profile_id": "20805edbe64c5268",
+      "profile": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9,
+        "budget": 18
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 6,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 2.798506276764974,
+      "rotation_median": 1.501050107752672,
+      "cpu_median": 1.0455273865000052,
+      "bytes_median": 1479808.0,
+      "shortfall_runs": 2
+    },
+    {
+      "algorithm": "heading_halton_backfill",
+      "strategy": "fixed",
+      "profile_id": "e0e41e932cf2c051",
+      "profile": {
+        "n": 64,
+        "radius": 0.8,
+        "k": 6,
+        "budget": 12
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 5,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 2.8096195030696833,
+      "rotation_median": 1.8809623587977198,
+      "cpu_median": 0.4066573949999963,
+      "bytes_median": 519712.0,
+      "shortfall_runs": 2
+    },
+    {
+      "algorithm": "heading_halton_knn",
+      "strategy": "adaptive",
+      "profile_id": "dc93aac717219b5d",
+      "profile": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 6,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 2.788426433698625,
+      "rotation_median": 1.3468926186319883,
+      "cpu_median": 0.7519304675000029,
+      "bytes_median": 998566.0,
+      "shortfall_runs": 0
+    },
+    {
+      "algorithm": "heading_halton_knn",
+      "strategy": "adaptive",
+      "profile_id": "ec5a2448351a2708",
+      "profile": {
+        "spacing": 0.425,
+        "degree": 10,
+        "cap": 1.175,
+        "k": 7
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 6,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 2.864671090626586,
+      "rotation_median": 2.241574419572699,
+      "cpu_median": 0.4285917469999916,
+      "bytes_median": 553718.0,
+      "shortfall_runs": 0
+    },
+    {
+      "algorithm": "heading_halton_knn",
+      "strategy": "fixed",
+      "profile_id": "3308094744d1afd3",
+      "profile": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 6,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 2.798506276764974,
+      "rotation_median": 1.501050107752672,
+      "cpu_median": 1.0197947904999936,
+      "bytes_median": 1449952.0,
+      "shortfall_runs": 2
+    },
+    {
+      "algorithm": "heading_halton_knn",
+      "strategy": "fixed",
+      "profile_id": "557d563456464341",
+      "profile": {
+        "n": 64,
+        "radius": 0.8,
+        "k": 6
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 5,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 2.8096195030696833,
+      "rotation_median": 1.8809623587977198,
+      "cpu_median": 0.3940662099999983,
+      "bytes_median": 516864.0,
+      "shortfall_runs": 2
+    },
+    {
+      "algorithm": "heading_halton_radius",
+      "strategy": "adaptive",
+      "profile_id": "35ae6eea649af449",
+      "profile": {
+        "spacing": 0.425,
+        "degree": 10,
+        "cap": 1.175
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 6,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 2.8009147449723644,
+      "rotation_median": 1.2873014340450037,
+      "cpu_median": 0.7193421814999965,
+      "bytes_median": 799470.0,
+      "shortfall_runs": 0
+    },
+    {
+      "algorithm": "heading_halton_radius",
+      "strategy": "adaptive",
+      "profile_id": "ae5dab3931563bcf",
+      "profile": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 6,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 2.788426433698625,
+      "rotation_median": 1.3086378203442082,
+      "cpu_median": 1.1740503599999883,
+      "bytes_median": 1414750.0,
+      "shortfall_runs": 0
+    },
+    {
+      "algorithm": "heading_halton_radius",
+      "strategy": "fixed",
+      "profile_id": "5d43878b958bc415",
+      "profile": {
+        "n": 64,
+        "radius": 1.0
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 6,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 2.7810905804330175,
+      "rotation_median": 1.0862854494536147,
+      "cpu_median": 1.2877617519999944,
+      "bytes_median": 1394280.0,
+      "shortfall_runs": 2
+    },
+    {
+      "algorithm": "heading_halton_radius",
+      "strategy": "fixed",
+      "profile_id": "b4168ca7eb92e99b",
+      "profile": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 6,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 2.7605040242255767,
+      "rotation_median": 0.6121346799969631,
+      "cpu_median": 2.7825928794999975,
+      "bytes_median": 2894698.0,
+      "shortfall_runs": 2
+    },
+    {
+      "algorithm": "heading_uniform_backfill",
+      "strategy": "adaptive",
+      "profile_id": "228dea8c80ee9c37",
+      "profile": {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8,
+        "budget": 20
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 5,
+      "reach_cases": [
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 4.817442728210239,
+      "rotation_median": 4.358828605113036,
+      "cpu_median": 0.5049010900000042,
+      "bytes_median": 695044.0,
+      "shortfall_runs": 0
+    },
+    {
+      "algorithm": "heading_uniform_backfill",
+      "strategy": "adaptive",
+      "profile_id": "aa41d3afffbea28b",
+      "profile": {
+        "spacing": 0.425,
+        "degree": 10,
+        "cap": 1.175,
+        "k": 7,
+        "budget": 14
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 4,
+      "reach_cases": [
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 3.871860503656099,
+      "rotation_median": 4.2000158838775965,
+      "cpu_median": 0.384844181499993,
+      "bytes_median": 509956.0,
+      "shortfall_runs": 0
+    },
+    {
+      "algorithm": "heading_uniform_backfill",
+      "strategy": "fixed",
+      "profile_id": "20805edbe64c5268",
+      "profile": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9,
+        "budget": 18
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 6,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 3.6776081696179936,
+      "rotation_median": 2.397464494182623,
+      "cpu_median": 0.974820989499996,
+      "bytes_median": 1476248.0,
+      "shortfall_runs": 2
+    },
+    {
+      "algorithm": "heading_uniform_backfill",
+      "strategy": "fixed",
+      "profile_id": "5c92702b60a69041",
+      "profile": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9,
+        "budget": 16
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 6,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 3.801996876906612,
+      "rotation_median": 2.9178177735660014,
+      "cpu_median": 0.9208510994999997,
+      "bytes_median": 1351624.0,
+      "shortfall_runs": 2
+    },
+    {
+      "algorithm": "heading_uniform_backfill",
+      "strategy": "fixed",
+      "profile_id": "b87f9e5468592066",
+      "profile": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 8,
+        "budget": 16
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 4,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 3.84963100576927,
+      "rotation_median": 3.586524335985514,
+      "cpu_median": 0.8002556379999959,
+      "bytes_median": 1227736.0,
+      "shortfall_runs": 2
+    },
+    {
+      "algorithm": "heading_uniform_knn",
+      "strategy": "adaptive",
+      "profile_id": "0f8a912992b99a20",
+      "profile": {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 5,
+      "reach_cases": [
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 4.817442728210239,
+      "rotation_median": 4.358828605113036,
+      "cpu_median": 0.5258446355000039,
+      "bytes_median": 685788.0,
+      "shortfall_runs": 0
+    },
+    {
+      "algorithm": "heading_uniform_knn",
+      "strategy": "adaptive",
+      "profile_id": "ec5a2448351a2708",
+      "profile": {
+        "spacing": 0.425,
+        "degree": 10,
+        "cap": 1.175,
+        "k": 7
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 4,
+      "reach_cases": [
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 3.871860503656099,
+      "rotation_median": 4.2000158838775965,
+      "cpu_median": 0.3802023939999941,
+      "bytes_median": 501412.0,
+      "shortfall_runs": 0
+    },
+    {
+      "algorithm": "heading_uniform_knn",
+      "strategy": "fixed",
+      "profile_id": "03aea70bb4a3ea4d",
+      "profile": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 8
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 4,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 3.84963100576927,
+      "rotation_median": 3.586524335985514,
+      "cpu_median": 0.7605630009999871,
+      "bytes_median": 1212072.0,
+      "shortfall_runs": 2
+    },
+    {
+      "algorithm": "heading_uniform_knn",
+      "strategy": "fixed",
+      "profile_id": "3308094744d1afd3",
+      "profile": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 6,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 3.6776081696179936,
+      "rotation_median": 2.397464494182623,
+      "cpu_median": 0.9628642520000028,
+      "bytes_median": 1449080.0,
+      "shortfall_runs": 2
+    },
+    {
+      "algorithm": "heading_uniform_knn",
+      "strategy": "fixed",
+      "profile_id": "4d0ee859fe1ff0d3",
+      "profile": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 6,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 3.801996876906612,
+      "rotation_median": 2.9178177735660014,
+      "cpu_median": 0.8866051385,
+      "bytes_median": 1332400.0,
+      "shortfall_runs": 2
+    },
+    {
+      "algorithm": "heading_uniform_radius",
+      "strategy": "adaptive",
+      "profile_id": "8e36ffd4d44437be",
+      "profile": {
+        "spacing": 0.35,
+        "degree": 16,
+        "cap": 1.3
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 6,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 3.5323720753434102,
+      "rotation_median": 1.7132332083613973,
+      "cpu_median": 1.6804889444999986,
+      "bytes_median": 1810254.0,
+      "shortfall_runs": 0
+    },
+    {
+      "algorithm": "heading_uniform_radius",
+      "strategy": "adaptive",
+      "profile_id": "ae5dab3931563bcf",
+      "profile": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 6,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 3.6642259696557336,
+      "rotation_median": 1.987808519304033,
+      "cpu_median": 1.0879683324999974,
+      "bytes_median": 1375110.0,
+      "shortfall_runs": 0
+    },
+    {
+      "algorithm": "heading_uniform_radius",
+      "strategy": "fixed",
+      "profile_id": "8c06107322d36fed",
+      "profile": {
+        "n": 88,
+        "radius": 0.925
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 6,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 2.8065834111970123,
+      "rotation_median": 1.0868700840871415,
+      "cpu_median": 1.4011792529999987,
+      "bytes_median": 1686440.0,
+      "shortfall_runs": 2
+    },
+    {
+      "algorithm": "heading_uniform_radius",
+      "strategy": "fixed",
+      "profile_id": "b4168ca7eb92e99b",
+      "profile": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "runs": 6,
+      "safe": true,
+      "passed_runs": 6,
+      "feasible_queries": 6,
+      "reached": 6,
+      "reach_cases": [
+        "corridor_above_development:43:cross_gap",
+        "corridor_above_development:59:cross_gap",
+        "multiroom_optimization:43:connected_rooms",
+        "multiroom_optimization:59:connected_rooms",
+        "uneven_surface_development:43:bypass_patch",
+        "uneven_surface_development:59:bypass_patch"
+      ],
+      "distance_median": 2.7650016579025185,
+      "rotation_median": 0.6237192483827914,
+      "cpu_median": 2.6541935679999984,
+      "bytes_median": 2904976.0,
+      "shortfall_runs": 2
+    }
+  ],
+  "paired": [
+    {
+      "algorithm": "h4",
+      "strategy": "fixed",
+      "incumbent": {
+        "algorithm": "h4",
+        "strategy": "fixed",
+        "profile_id": "3015c239feabebb6",
+        "profile": {
+          "stride": 1
+        },
+        "runs": 3,
+        "safe": true,
+        "passed_runs": 3,
+        "feasible_queries": 3,
+        "reached": 3,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "uneven_surface_development:43:bypass_patch"
+        ],
+        "distance_median": 2.7556701271484076,
+        "rotation_median": 0.36263954880298044,
+        "cpu_median": 1.044663568,
+        "bytes_median": 2310400,
+        "shortfall_runs": 0
+      },
+      "challenger": {
+        "algorithm": "h4",
+        "strategy": "fixed",
+        "profile_id": "222825377f28d9b5",
+        "profile": {
+          "stride": 2
+        },
+        "runs": 3,
+        "safe": true,
+        "passed_runs": 3,
+        "feasible_queries": 3,
+        "reached": 3,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "uneven_surface_development:43:bypass_patch"
+        ],
+        "distance_median": 2.7562966347077924,
+        "rotation_median": 0.4026342167492815,
+        "cpu_median": 0.3361962939999996,
+        "bytes_median": 578504,
+        "shortfall_runs": 0
+      },
+      "eligible": false,
+      "historical_coverage_loss": false,
+      "maze_repaired": false,
+      "matched": 3,
+      "gained": [],
+      "lost": [],
+      "quality_delta": {
+        "distance": {
+          "path_length_m": 0.0006265075593847591,
+          "rotation_rad": 0.03999466794630108,
+          "actions": -5
+        },
+        "rotation": {
+          "path_length_m": 0.0006265075593847591,
+          "rotation_rad": 0.03999466794630108,
+          "actions": -5
+        }
+      },
+      "resource_delta": {
+        "graph_cpu_s": -0.7084672740000004,
+        "graph_generation_s": -0.7609793689999975,
+        "retained_graph_bytes": -1731896,
+        "states": -1772,
+        "physical_positions": -443,
+        "candidate_checks": -1672
+      },
+      "recommended": {
+        "stride": 1
+      },
+      "challenger_promoted": false
+    },
+    {
+      "algorithm": "h4",
+      "strategy": "adaptive",
+      "incumbent": {
+        "algorithm": "h4",
+        "strategy": "adaptive",
+        "profile_id": "0c710e6e7b2d10eb",
+        "profile": {
+          "stride": 2,
+          "span_factor": 0.637
+        },
+        "runs": 3,
+        "safe": true,
+        "passed_runs": 3,
+        "feasible_queries": 3,
+        "reached": 3,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "uneven_surface_development:43:bypass_patch"
+        ],
+        "distance_median": 2.7556701271484076,
+        "rotation_median": 0.36263954880298044,
+        "cpu_median": 1.044663568,
+        "bytes_median": 2310400,
+        "shortfall_runs": 0
+      },
+      "challenger": {
+        "algorithm": "h4",
+        "strategy": "adaptive",
+        "profile_id": "3677ce2114d36ffb",
+        "profile": {
+          "stride": 3,
+          "span_factor": 1.0
+        },
+        "runs": 3,
+        "safe": true,
+        "passed_runs": 3,
+        "feasible_queries": 3,
+        "reached": 3,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "uneven_surface_development:43:bypass_patch"
+        ],
+        "distance_median": 2.7562966347077924,
+        "rotation_median": 0.4026342167492815,
+        "cpu_median": 0.219728645,
+        "bytes_median": 471008,
+        "shortfall_runs": 0
+      },
+      "eligible": false,
+      "historical_coverage_loss": false,
+      "maze_repaired": false,
+      "matched": 3,
+      "gained": [],
+      "lost": [],
+      "quality_delta": {
+        "distance": {
+          "path_length_m": 0.0006265075593847591,
+          "rotation_rad": 0.03999466794630108,
+          "actions": -5
+        },
+        "rotation": {
+          "path_length_m": 0.0006265075593847591,
+          "rotation_rad": 0.03999466794630108,
+          "actions": -5
+        }
+      },
+      "resource_delta": {
+        "graph_cpu_s": -0.7084672740000004,
+        "graph_generation_s": -0.7609793689999975,
+        "retained_graph_bytes": -1731896,
+        "states": -1772,
+        "physical_positions": -443,
+        "candidate_checks": -1672
+      },
+      "recommended": {
+        "stride": 2,
+        "span_factor": 0.637
+      },
+      "challenger_promoted": false
+    },
+    {
+      "algorithm": "h8",
+      "strategy": "fixed",
+      "incumbent": {
+        "algorithm": "h8",
+        "strategy": "fixed",
+        "profile_id": "3015c239feabebb6",
+        "profile": {
+          "stride": 1
+        },
+        "runs": 3,
+        "safe": true,
+        "passed_runs": 3,
+        "feasible_queries": 3,
+        "reached": 3,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "uneven_surface_development:43:bypass_patch"
+        ],
+        "distance_median": 2.7556701271484076,
+        "rotation_median": 0.36263954880298044,
+        "cpu_median": 2.214685311,
+        "bytes_median": 4567424,
+        "shortfall_runs": 0
+      },
+      "challenger": {
+        "algorithm": "h8",
+        "strategy": "fixed",
+        "profile_id": "222825377f28d9b5",
+        "profile": {
+          "stride": 2
+        },
+        "runs": 3,
+        "safe": true,
+        "passed_runs": 3,
+        "feasible_queries": 3,
+        "reached": 3,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "uneven_surface_development:43:bypass_patch"
+        ],
+        "distance_median": 2.7562966347077924,
+        "rotation_median": 0.4026342167492815,
+        "cpu_median": 0.7489320600000013,
+        "bytes_median": 1130792,
+        "shortfall_runs": 0
+      },
+      "eligible": false,
+      "historical_coverage_loss": false,
+      "maze_repaired": false,
+      "matched": 3,
+      "gained": [],
+      "lost": [],
+      "quality_delta": {
+        "distance": {
+          "path_length_m": 0.0006265075593847591,
+          "rotation_rad": 0.03999466794630108,
+          "actions": -5
+        },
+        "rotation": {
+          "path_length_m": 0.0006265075593847591,
+          "rotation_rad": 0.03999466794630108,
+          "actions": -5
+        }
+      },
+      "resource_delta": {
+        "graph_cpu_s": -1.4657532509999989,
+        "graph_generation_s": -1.5498810480000031,
+        "retained_graph_bytes": -3436632,
+        "states": -3544,
+        "physical_positions": -443,
+        "candidate_checks": -3248
+      },
+      "recommended": {
+        "stride": 1
+      },
+      "challenger_promoted": false
+    },
+    {
+      "algorithm": "h8",
+      "strategy": "adaptive",
+      "incumbent": {
+        "algorithm": "h8",
+        "strategy": "adaptive",
+        "profile_id": "0c710e6e7b2d10eb",
+        "profile": {
+          "stride": 2,
+          "span_factor": 0.637
+        },
+        "runs": 3,
+        "safe": true,
+        "passed_runs": 3,
+        "feasible_queries": 3,
+        "reached": 3,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "uneven_surface_development:43:bypass_patch"
+        ],
+        "distance_median": 2.7556701271484076,
+        "rotation_median": 0.36263954880298044,
+        "cpu_median": 2.214685311,
+        "bytes_median": 4567424,
+        "shortfall_runs": 0
+      },
+      "challenger": {
+        "algorithm": "h8",
+        "strategy": "adaptive",
+        "profile_id": "3677ce2114d36ffb",
+        "profile": {
+          "stride": 3,
+          "span_factor": 1.0
+        },
+        "runs": 3,
+        "safe": true,
+        "passed_runs": 3,
+        "feasible_queries": 3,
+        "reached": 3,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "uneven_surface_development:43:bypass_patch"
+        ],
+        "distance_median": 2.7562966347077924,
+        "rotation_median": 0.4026342167492815,
+        "cpu_median": 0.47247455199999955,
+        "bytes_median": 919584,
+        "shortfall_runs": 0
+      },
+      "eligible": false,
+      "historical_coverage_loss": false,
+      "maze_repaired": false,
+      "matched": 3,
+      "gained": [],
+      "lost": [],
+      "quality_delta": {
+        "distance": {
+          "path_length_m": 0.0006265075593847591,
+          "rotation_rad": 0.03999466794630108,
+          "actions": -5
+        },
+        "rotation": {
+          "path_length_m": 0.0006265075593847591,
+          "rotation_rad": 0.03999466794630108,
+          "actions": -5
+        }
+      },
+      "resource_delta": {
+        "graph_cpu_s": -1.4657532509999989,
+        "graph_generation_s": -1.5498810480000031,
+        "retained_graph_bytes": -3436632,
+        "states": -3544,
+        "physical_positions": -443,
+        "candidate_checks": -3248
+      },
+      "recommended": {
+        "stride": 2,
+        "span_factor": 0.637
+      },
+      "challenger_promoted": false
+    },
+    {
+      "algorithm": "heading_uniform_radius",
+      "strategy": "fixed",
+      "incumbent": {
+        "algorithm": "heading_uniform_radius",
+        "strategy": "fixed",
+        "profile_id": "b4168ca7eb92e99b",
+        "profile": {
+          "n": 104,
+          "radius": 1.075
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 2.7650016579025185,
+        "rotation_median": 0.6237192483827914,
+        "cpu_median": 2.6541935679999984,
+        "bytes_median": 2904976.0,
+        "shortfall_runs": 2
+      },
+      "challenger": {
+        "algorithm": "heading_uniform_radius",
+        "strategy": "fixed",
+        "profile_id": "8c06107322d36fed",
+        "profile": {
+          "n": 88,
+          "radius": 0.925
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 2.8065834111970123,
+        "rotation_median": 1.0868700840871415,
+        "cpu_median": 1.4011792529999987,
+        "bytes_median": 1686440.0,
+        "shortfall_runs": 2
+      },
+      "eligible": false,
+      "historical_coverage_loss": false,
+      "maze_repaired": false,
+      "matched": 6,
+      "gained": [],
+      "lost": [],
+      "quality_delta": {
+        "distance": {
+          "path_length_m": 0.043319293298989425,
+          "rotation_rad": 0.5456877404075594,
+          "actions": 3.0
+        },
+        "rotation": {
+          "path_length_m": 0.044024445946649005,
+          "rotation_rad": 0.4794603109906301,
+          "actions": 0.0
+        }
+      },
+      "resource_delta": {
+        "graph_cpu_s": -1.2963079689999955,
+        "graph_generation_s": -1.3773419620000027,
+        "retained_graph_bytes": -1286680.0,
+        "states": -1594.0,
+        "physical_positions": -16.0,
+        "candidate_checks": -849.0
+      },
+      "recommended": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "challenger_promoted": false
+    },
+    {
+      "algorithm": "heading_uniform_radius",
+      "strategy": "adaptive",
+      "incumbent": {
+        "algorithm": "heading_uniform_radius",
+        "strategy": "adaptive",
+        "profile_id": "ae5dab3931563bcf",
+        "profile": {
+          "spacing": 0.35,
+          "degree": 12,
+          "cap": 1.3
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 3.6642259696557336,
+        "rotation_median": 1.987808519304033,
+        "cpu_median": 1.0879683324999974,
+        "bytes_median": 1375110.0,
+        "shortfall_runs": 0
+      },
+      "challenger": {
+        "algorithm": "heading_uniform_radius",
+        "strategy": "adaptive",
+        "profile_id": "8e36ffd4d44437be",
+        "profile": {
+          "spacing": 0.35,
+          "degree": 16,
+          "cap": 1.3
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 3.5323720753434102,
+        "rotation_median": 1.7132332083613973,
+        "cpu_median": 1.6804889444999986,
+        "bytes_median": 1810254.0,
+        "shortfall_runs": 0
+      },
+      "eligible": true,
+      "historical_coverage_loss": false,
+      "maze_repaired": true,
+      "matched": 6,
+      "gained": [],
+      "lost": [],
+      "quality_delta": {
+        "distance": {
+          "path_length_m": -0.01051616797623156,
+          "rotation_rad": 0.0,
+          "actions": -1.5
+        },
+        "rotation": {
+          "path_length_m": -0.002681793741067917,
+          "rotation_rad": -0.21833953165102266,
+          "actions": -0.5
+        }
+      },
+      "resource_delta": {
+        "graph_cpu_s": 0.5925206120000013,
+        "graph_generation_s": 0.6108345519999858,
+        "retained_graph_bytes": 435144.0,
+        "states": 611.0,
+        "physical_positions": 0.0,
+        "candidate_checks": 336.0
+      },
+      "recommended": {
+        "spacing": 0.35,
+        "degree": 16,
+        "cap": 1.3
+      },
+      "challenger_promoted": true
+    },
+    {
+      "algorithm": "heading_uniform_knn",
+      "strategy": "fixed",
+      "incumbent": {
+        "algorithm": "heading_uniform_knn",
+        "strategy": "fixed",
+        "profile_id": "3308094744d1afd3",
+        "profile": {
+          "n": 104,
+          "radius": 1.075,
+          "k": 9
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 3.6776081696179936,
+        "rotation_median": 2.397464494182623,
+        "cpu_median": 0.9628642520000028,
+        "bytes_median": 1449080.0,
+        "shortfall_runs": 2
+      },
+      "challenger": {
+        "algorithm": "heading_uniform_knn",
+        "strategy": "fixed",
+        "profile_id": "03aea70bb4a3ea4d",
+        "profile": {
+          "n": 96,
+          "radius": 1.0,
+          "k": 8
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 4,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 3.84963100576927,
+        "rotation_median": 3.586524335985514,
+        "cpu_median": 0.7605630009999871,
+        "bytes_median": 1212072.0,
+        "shortfall_runs": 2
+      },
+      "eligible": false,
+      "historical_coverage_loss": false,
+      "maze_repaired": false,
+      "matched": 4,
+      "gained": [],
+      "lost": [
+        [
+          "corridor_above_development",
+          59,
+          "cross_gap"
+        ],
+        [
+          "multiroom_optimization",
+          43,
+          "connected_rooms"
+        ]
+      ],
+      "quality_delta": {
+        "distance": {
+          "path_length_m": 0.0,
+          "rotation_rad": 0.0,
+          "actions": -1.0
+        },
+        "rotation": {
+          "path_length_m": 0.0064739019679793675,
+          "rotation_rad": 0.02209464838930275,
+          "actions": -1.0
+        }
+      },
+      "resource_delta": {
+        "graph_cpu_s": -0.1987268680000156,
+        "graph_generation_s": -0.21053074900001434,
+        "retained_graph_bytes": -230600.0,
+        "states": -321.0,
+        "physical_positions": -8.0,
+        "candidate_checks": -168.0
+      },
+      "recommended": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9
+      },
+      "challenger_promoted": false
+    },
+    {
+      "algorithm": "heading_uniform_knn",
+      "strategy": "fixed",
+      "incumbent": {
+        "algorithm": "heading_uniform_knn",
+        "strategy": "fixed",
+        "profile_id": "3308094744d1afd3",
+        "profile": {
+          "n": 104,
+          "radius": 1.075,
+          "k": 9
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 3.6776081696179936,
+        "rotation_median": 2.397464494182623,
+        "cpu_median": 0.9628642520000028,
+        "bytes_median": 1449080.0,
+        "shortfall_runs": 2
+      },
+      "challenger": {
+        "algorithm": "heading_uniform_knn",
+        "strategy": "fixed",
+        "profile_id": "4d0ee859fe1ff0d3",
+        "profile": {
+          "n": 96,
+          "radius": 1.0,
+          "k": 9
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 3.801996876906612,
+        "rotation_median": 2.9178177735660014,
+        "cpu_median": 0.8866051385,
+        "bytes_median": 1332400.0,
+        "shortfall_runs": 2
+      },
+      "eligible": true,
+      "historical_coverage_loss": false,
+      "maze_repaired": false,
+      "matched": 6,
+      "gained": [],
+      "lost": [],
+      "quality_delta": {
+        "distance": {
+          "path_length_m": 0.0,
+          "rotation_rad": 0.0,
+          "actions": 0.0
+        },
+        "rotation": {
+          "path_length_m": 0.0,
+          "rotation_rad": 0.0,
+          "actions": -1.5
+        }
+      },
+      "resource_delta": {
+        "graph_cpu_s": -0.05528663100000264,
+        "graph_generation_s": -0.06280086399999618,
+        "retained_graph_bytes": -103864.0,
+        "states": -143.0,
+        "physical_positions": -8.0,
+        "candidate_checks": -74.5
+      },
+      "recommended": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9
+      },
+      "challenger_promoted": true
+    },
+    {
+      "algorithm": "heading_uniform_knn",
+      "strategy": "adaptive",
+      "incumbent": {
+        "algorithm": "heading_uniform_knn",
+        "strategy": "adaptive",
+        "profile_id": "ec5a2448351a2708",
+        "profile": {
+          "spacing": 0.425,
+          "degree": 10,
+          "cap": 1.175,
+          "k": 7
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 4,
+        "reach_cases": [
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 3.871860503656099,
+        "rotation_median": 4.2000158838775965,
+        "cpu_median": 0.3802023939999941,
+        "bytes_median": 501412.0,
+        "shortfall_runs": 0
+      },
+      "challenger": {
+        "algorithm": "heading_uniform_knn",
+        "strategy": "adaptive",
+        "profile_id": "0f8a912992b99a20",
+        "profile": {
+          "spacing": 0.4,
+          "degree": 12,
+          "cap": 1.3,
+          "k": 8
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 5,
+        "reach_cases": [
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 4.817442728210239,
+        "rotation_median": 4.358828605113036,
+        "cpu_median": 0.5258446355000039,
+        "bytes_median": 685788.0,
+        "shortfall_runs": 0
+      },
+      "eligible": true,
+      "historical_coverage_loss": false,
+      "maze_repaired": false,
+      "matched": 4,
+      "gained": [
+        [
+          "multiroom_optimization",
+          43,
+          "connected_rooms"
+        ]
+      ],
+      "lost": [],
+      "quality_delta": {
+        "distance": {
+          "path_length_m": -0.009601309290250715,
+          "rotation_rad": -0.7711604338372888,
+          "actions": 0.5
+        },
+        "rotation": {
+          "path_length_m": -0.045801981204783626,
+          "rotation_rad": -0.4090594903844367,
+          "actions": 1.5
+        }
+      },
+      "resource_delta": {
+        "graph_cpu_s": 0.11316923550001334,
+        "graph_generation_s": 0.11505726149999163,
+        "retained_graph_bytes": 184376.0,
+        "states": 205.0,
+        "physical_positions": 6.0,
+        "candidate_checks": 106.0
+      },
+      "recommended": {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8
+      },
+      "challenger_promoted": true
+    },
+    {
+      "algorithm": "heading_uniform_backfill",
+      "strategy": "fixed",
+      "incumbent": {
+        "algorithm": "heading_uniform_backfill",
+        "strategy": "fixed",
+        "profile_id": "20805edbe64c5268",
+        "profile": {
+          "n": 104,
+          "radius": 1.075,
+          "k": 9,
+          "budget": 18
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 3.6776081696179936,
+        "rotation_median": 2.397464494182623,
+        "cpu_median": 0.974820989499996,
+        "bytes_median": 1476248.0,
+        "shortfall_runs": 2
+      },
+      "challenger": {
+        "algorithm": "heading_uniform_backfill",
+        "strategy": "fixed",
+        "profile_id": "5c92702b60a69041",
+        "profile": {
+          "n": 96,
+          "radius": 1.0,
+          "k": 9,
+          "budget": 16
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 3.801996876906612,
+        "rotation_median": 2.9178177735660014,
+        "cpu_median": 0.9208510994999997,
+        "bytes_median": 1351624.0,
+        "shortfall_runs": 2
+      },
+      "eligible": true,
+      "historical_coverage_loss": false,
+      "maze_repaired": false,
+      "matched": 6,
+      "gained": [],
+      "lost": [],
+      "quality_delta": {
+        "distance": {
+          "path_length_m": 0.0,
+          "rotation_rad": 0.0,
+          "actions": 0.0
+        },
+        "rotation": {
+          "path_length_m": 0.0,
+          "rotation_rad": 0.0,
+          "actions": -1.5
+        }
+      },
+      "resource_delta": {
+        "graph_cpu_s": -0.0539698899999963,
+        "graph_generation_s": -0.026499361500000873,
+        "retained_graph_bytes": -111096.0,
+        "states": -153.0,
+        "physical_positions": -8.0,
+        "candidate_checks": -86.0
+      },
+      "recommended": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9,
+        "budget": 16
+      },
+      "challenger_promoted": true
+    },
+    {
+      "algorithm": "heading_uniform_backfill",
+      "strategy": "fixed",
+      "incumbent": {
+        "algorithm": "heading_uniform_backfill",
+        "strategy": "fixed",
+        "profile_id": "20805edbe64c5268",
+        "profile": {
+          "n": 104,
+          "radius": 1.075,
+          "k": 9,
+          "budget": 18
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 3.6776081696179936,
+        "rotation_median": 2.397464494182623,
+        "cpu_median": 0.974820989499996,
+        "bytes_median": 1476248.0,
+        "shortfall_runs": 2
+      },
+      "challenger": {
+        "algorithm": "heading_uniform_backfill",
+        "strategy": "fixed",
+        "profile_id": "b87f9e5468592066",
+        "profile": {
+          "n": 96,
+          "radius": 1.0,
+          "k": 8,
+          "budget": 16
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 4,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 3.84963100576927,
+        "rotation_median": 3.586524335985514,
+        "cpu_median": 0.8002556379999959,
+        "bytes_median": 1227736.0,
+        "shortfall_runs": 2
+      },
+      "eligible": false,
+      "historical_coverage_loss": false,
+      "maze_repaired": false,
+      "matched": 4,
+      "gained": [],
+      "lost": [
+        [
+          "corridor_above_development",
+          59,
+          "cross_gap"
+        ],
+        [
+          "multiroom_optimization",
+          43,
+          "connected_rooms"
+        ]
+      ],
+      "quality_delta": {
+        "distance": {
+          "path_length_m": 4.036411657937222e-05,
+          "rotation_rad": 0.01556659089462098,
+          "actions": -1.0
+        },
+        "rotation": {
+          "path_length_m": 0.0064739019679793675,
+          "rotation_rad": 0.02209464838930275,
+          "actions": -1.0
+        }
+      },
+      "resource_delta": {
+        "graph_cpu_s": -0.16395239250000415,
+        "graph_generation_s": -0.166846612499981,
+        "retained_graph_bytes": -239968.0,
+        "states": -334.0,
+        "physical_positions": -8.0,
+        "candidate_checks": -178.0
+      },
+      "recommended": {
+        "n": 96,
+        "radius": 1.0,
+        "k": 9,
+        "budget": 16
+      },
+      "challenger_promoted": false
+    },
+    {
+      "algorithm": "heading_uniform_backfill",
+      "strategy": "adaptive",
+      "incumbent": {
+        "algorithm": "heading_uniform_backfill",
+        "strategy": "adaptive",
+        "profile_id": "aa41d3afffbea28b",
+        "profile": {
+          "spacing": 0.425,
+          "degree": 10,
+          "cap": 1.175,
+          "k": 7,
+          "budget": 14
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 4,
+        "reach_cases": [
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 3.871860503656099,
+        "rotation_median": 4.2000158838775965,
+        "cpu_median": 0.384844181499993,
+        "bytes_median": 509956.0,
+        "shortfall_runs": 0
+      },
+      "challenger": {
+        "algorithm": "heading_uniform_backfill",
+        "strategy": "adaptive",
+        "profile_id": "228dea8c80ee9c37",
+        "profile": {
+          "spacing": 0.4,
+          "degree": 12,
+          "cap": 1.3,
+          "k": 8,
+          "budget": 20
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 5,
+        "reach_cases": [
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 4.817442728210239,
+        "rotation_median": 4.358828605113036,
+        "cpu_median": 0.5049010900000042,
+        "bytes_median": 695044.0,
+        "shortfall_runs": 0
+      },
+      "eligible": true,
+      "historical_coverage_loss": false,
+      "maze_repaired": false,
+      "matched": 4,
+      "gained": [
+        [
+          "multiroom_optimization",
+          43,
+          "connected_rooms"
+        ]
+      ],
+      "lost": [],
+      "quality_delta": {
+        "distance": {
+          "path_length_m": -0.009601309290250715,
+          "rotation_rad": -0.7711604338372888,
+          "actions": 0.5
+        },
+        "rotation": {
+          "path_length_m": -0.045801981204783626,
+          "rotation_rad": -0.4090594903844367,
+          "actions": 1.5
+        }
+      },
+      "resource_delta": {
+        "graph_cpu_s": 0.12005690850001116,
+        "graph_generation_s": 0.11882407100000592,
+        "retained_graph_bytes": 185088.0,
+        "states": 206.0,
+        "physical_positions": 6.0,
+        "candidate_checks": 105.5
+      },
+      "recommended": {
+        "spacing": 0.4,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 8,
+        "budget": 20
+      },
+      "challenger_promoted": true
+    },
+    {
+      "algorithm": "heading_halton_radius",
+      "strategy": "fixed",
+      "incumbent": {
+        "algorithm": "heading_halton_radius",
+        "strategy": "fixed",
+        "profile_id": "b4168ca7eb92e99b",
+        "profile": {
+          "n": 104,
+          "radius": 1.075
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 2.7605040242255767,
+        "rotation_median": 0.6121346799969631,
+        "cpu_median": 2.7825928794999975,
+        "bytes_median": 2894698.0,
+        "shortfall_runs": 2
+      },
+      "challenger": {
+        "algorithm": "heading_halton_radius",
+        "strategy": "fixed",
+        "profile_id": "5d43878b958bc415",
+        "profile": {
+          "n": 64,
+          "radius": 1.0
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 2.7810905804330175,
+        "rotation_median": 1.0862854494536147,
+        "cpu_median": 1.2877617519999944,
+        "bytes_median": 1394280.0,
+        "shortfall_runs": 2
+      },
+      "eligible": false,
+      "historical_coverage_loss": false,
+      "maze_repaired": false,
+      "matched": 6,
+      "gained": [],
+      "lost": [],
+      "quality_delta": {
+        "distance": {
+          "path_length_m": 0.02137967446297573,
+          "rotation_rad": 0.25833641532533713,
+          "actions": -1.5
+        },
+        "rotation": {
+          "path_length_m": 0.02137967446297573,
+          "rotation_rad": 0.42771027891426194,
+          "actions": -1.0
+        }
+      },
+      "resource_delta": {
+        "graph_cpu_s": -1.9168040009999991,
+        "graph_generation_s": -1.9063945720000035,
+        "retained_graph_bytes": -1986906.0,
+        "states": -2465.5,
+        "physical_positions": -40.0,
+        "candidate_checks": -1295.0
+      },
+      "recommended": {
+        "n": 104,
+        "radius": 1.075
+      },
+      "challenger_promoted": false
+    },
+    {
+      "algorithm": "heading_halton_radius",
+      "strategy": "adaptive",
+      "incumbent": {
+        "algorithm": "heading_halton_radius",
+        "strategy": "adaptive",
+        "profile_id": "ae5dab3931563bcf",
+        "profile": {
+          "spacing": 0.35,
+          "degree": 12,
+          "cap": 1.3
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 2.788426433698625,
+        "rotation_median": 1.3086378203442082,
+        "cpu_median": 1.1740503599999883,
+        "bytes_median": 1414750.0,
+        "shortfall_runs": 0
+      },
+      "challenger": {
+        "algorithm": "heading_halton_radius",
+        "strategy": "adaptive",
+        "profile_id": "35ae6eea649af449",
+        "profile": {
+          "spacing": 0.425,
+          "degree": 10,
+          "cap": 1.175
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 2.8009147449723644,
+        "rotation_median": 1.2873014340450037,
+        "cpu_median": 0.7193421814999965,
+        "bytes_median": 799470.0,
+        "shortfall_runs": 0
+      },
+      "eligible": false,
+      "historical_coverage_loss": false,
+      "maze_repaired": false,
+      "matched": 6,
+      "gained": [],
+      "lost": [],
+      "quality_delta": {
+        "distance": {
+          "path_length_m": 0.009220891218305827,
+          "rotation_rad": 0.3860970306699339,
+          "actions": -0.5
+        },
+        "rotation": {
+          "path_length_m": 0.02535445928255431,
+          "rotation_rad": 0.23765908963537247,
+          "actions": -0.5
+        }
+      },
+      "resource_delta": {
+        "graph_cpu_s": -0.4547081784999918,
+        "graph_generation_s": -0.46207932599999424,
+        "retained_graph_bytes": -615280.0,
+        "states": -752.0,
+        "physical_positions": -24.0,
+        "candidate_checks": -371.0
+      },
+      "recommended": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3
+      },
+      "challenger_promoted": false
+    },
+    {
+      "algorithm": "heading_halton_knn",
+      "strategy": "fixed",
+      "incumbent": {
+        "algorithm": "heading_halton_knn",
+        "strategy": "fixed",
+        "profile_id": "3308094744d1afd3",
+        "profile": {
+          "n": 104,
+          "radius": 1.075,
+          "k": 9
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 2.798506276764974,
+        "rotation_median": 1.501050107752672,
+        "cpu_median": 1.0197947904999936,
+        "bytes_median": 1449952.0,
+        "shortfall_runs": 2
+      },
+      "challenger": {
+        "algorithm": "heading_halton_knn",
+        "strategy": "fixed",
+        "profile_id": "557d563456464341",
+        "profile": {
+          "n": 64,
+          "radius": 0.8,
+          "k": 6
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 5,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 2.8096195030696833,
+        "rotation_median": 1.8809623587977198,
+        "cpu_median": 0.3940662099999983,
+        "bytes_median": 516864.0,
+        "shortfall_runs": 2
+      },
+      "eligible": false,
+      "historical_coverage_loss": false,
+      "maze_repaired": false,
+      "matched": 5,
+      "gained": [],
+      "lost": [
+        [
+          "multiroom_optimization",
+          43,
+          "connected_rooms"
+        ]
+      ],
+      "quality_delta": {
+        "distance": {
+          "path_length_m": 0.03187161275458461,
+          "rotation_rad": 0.5011779422209912,
+          "actions": -2
+        },
+        "rotation": {
+          "path_length_m": 0.025945088134714744,
+          "rotation_rad": 0.6478820574407704,
+          "actions": -1
+        }
+      },
+      "resource_delta": {
+        "graph_cpu_s": -0.6000050074999947,
+        "graph_generation_s": -0.6071292620000008,
+        "retained_graph_bytes": -833954.0,
+        "states": -1054.5,
+        "physical_positions": -40.0,
+        "candidate_checks": -557.5
+      },
+      "recommended": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9
+      },
+      "challenger_promoted": false
+    },
+    {
+      "algorithm": "heading_halton_knn",
+      "strategy": "adaptive",
+      "incumbent": {
+        "algorithm": "heading_halton_knn",
+        "strategy": "adaptive",
+        "profile_id": "dc93aac717219b5d",
+        "profile": {
+          "spacing": 0.35,
+          "degree": 12,
+          "cap": 1.3,
+          "k": 9
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 2.788426433698625,
+        "rotation_median": 1.3468926186319883,
+        "cpu_median": 0.7519304675000029,
+        "bytes_median": 998566.0,
+        "shortfall_runs": 0
+      },
+      "challenger": {
+        "algorithm": "heading_halton_knn",
+        "strategy": "adaptive",
+        "profile_id": "ec5a2448351a2708",
+        "profile": {
+          "spacing": 0.425,
+          "degree": 10,
+          "cap": 1.175,
+          "k": 7
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 2.864671090626586,
+        "rotation_median": 2.241574419572699,
+        "cpu_median": 0.4285917469999916,
+        "bytes_median": 553718.0,
+        "shortfall_runs": 0
+      },
+      "eligible": false,
+      "historical_coverage_loss": false,
+      "maze_repaired": false,
+      "matched": 6,
+      "gained": [],
+      "lost": [],
+      "quality_delta": {
+        "distance": {
+          "path_length_m": 0.04141998609354114,
+          "rotation_rad": 0.7737116793397789,
+          "actions": 0.0
+        },
+        "rotation": {
+          "path_length_m": 0.04474865153564278,
+          "rotation_rad": 0.7430904488243195,
+          "actions": 0.0
+        }
+      },
+      "resource_delta": {
+        "graph_cpu_s": -0.32333872050001133,
+        "graph_generation_s": -0.3384315255000132,
+        "retained_graph_bytes": -444848.0,
+        "states": -590.0,
+        "physical_positions": -24.0,
+        "candidate_checks": -295.5
+      },
+      "recommended": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9
+      },
+      "challenger_promoted": false
+    },
+    {
+      "algorithm": "heading_halton_backfill",
+      "strategy": "fixed",
+      "incumbent": {
+        "algorithm": "heading_halton_backfill",
+        "strategy": "fixed",
+        "profile_id": "20805edbe64c5268",
+        "profile": {
+          "n": 104,
+          "radius": 1.075,
+          "k": 9,
+          "budget": 18
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 2.798506276764974,
+        "rotation_median": 1.501050107752672,
+        "cpu_median": 1.0455273865000052,
+        "bytes_median": 1479808.0,
+        "shortfall_runs": 2
+      },
+      "challenger": {
+        "algorithm": "heading_halton_backfill",
+        "strategy": "fixed",
+        "profile_id": "e0e41e932cf2c051",
+        "profile": {
+          "n": 64,
+          "radius": 0.8,
+          "k": 6,
+          "budget": 12
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 5,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 2.8096195030696833,
+        "rotation_median": 1.8809623587977198,
+        "cpu_median": 0.4066573949999963,
+        "bytes_median": 519712.0,
+        "shortfall_runs": 2
+      },
+      "eligible": false,
+      "historical_coverage_loss": false,
+      "maze_repaired": false,
+      "matched": 5,
+      "gained": [],
+      "lost": [
+        [
+          "multiroom_optimization",
+          43,
+          "connected_rooms"
+        ]
+      ],
+      "quality_delta": {
+        "distance": {
+          "path_length_m": 0.03187161275458461,
+          "rotation_rad": 0.5011779422209912,
+          "actions": -2
+        },
+        "rotation": {
+          "path_length_m": 0.025945088134714744,
+          "rotation_rad": 0.6478820574407704,
+          "actions": -1
+        }
+      },
+      "resource_delta": {
+        "graph_cpu_s": -0.6277743120000068,
+        "graph_generation_s": -0.6191589734999923,
+        "retained_graph_bytes": -858114.0,
+        "states": -1087.5,
+        "physical_positions": -40.0,
+        "candidate_checks": -602.0
+      },
+      "recommended": {
+        "n": 104,
+        "radius": 1.075,
+        "k": 9,
+        "budget": 18
+      },
+      "challenger_promoted": false
+    },
+    {
+      "algorithm": "heading_halton_backfill",
+      "strategy": "adaptive",
+      "incumbent": {
+        "algorithm": "heading_halton_backfill",
+        "strategy": "adaptive",
+        "profile_id": "844255a8845c5e1e",
+        "profile": {
+          "spacing": 0.35,
+          "degree": 12,
+          "cap": 1.3,
+          "k": 9,
+          "budget": 18
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 2.788426433698625,
+        "rotation_median": 1.3468926186319883,
+        "cpu_median": 0.8041839729999936,
+        "bytes_median": 1004262.0,
+        "shortfall_runs": 0
+      },
+      "challenger": {
+        "algorithm": "heading_halton_backfill",
+        "strategy": "adaptive",
+        "profile_id": "aa41d3afffbea28b",
+        "profile": {
+          "spacing": 0.425,
+          "degree": 10,
+          "cap": 1.175,
+          "k": 7,
+          "budget": 14
+        },
+        "runs": 6,
+        "safe": true,
+        "passed_runs": 6,
+        "feasible_queries": 6,
+        "reached": 6,
+        "reach_cases": [
+          "corridor_above_development:43:cross_gap",
+          "corridor_above_development:59:cross_gap",
+          "multiroom_optimization:43:connected_rooms",
+          "multiroom_optimization:59:connected_rooms",
+          "uneven_surface_development:43:bypass_patch",
+          "uneven_surface_development:59:bypass_patch"
+        ],
+        "distance_median": 2.856949436700252,
+        "rotation_median": 1.8839115642673088,
+        "cpu_median": 0.44721530699999335,
+        "bytes_median": 579990.0,
+        "shortfall_runs": 0
+      },
+      "eligible": false,
+      "historical_coverage_loss": false,
+      "maze_repaired": false,
+      "matched": 6,
+      "gained": [],
+      "lost": [],
+      "quality_delta": {
+        "distance": {
+          "path_length_m": 0.03369833216720686,
+          "rotation_rad": 0.7737116793397789,
+          "actions": 0.5
+        },
+        "rotation": {
+          "path_length_m": 0.04420395924292264,
+          "rotation_rad": 0.48784709270351884,
+          "actions": 0.0
+        }
+      },
+      "resource_delta": {
+        "graph_cpu_s": -0.3569686660000002,
+        "graph_generation_s": -0.3791101560000101,
+        "retained_graph_bytes": -424272.0,
+        "states": -587.0,
+        "physical_positions": -24.0,
+        "candidate_checks": -291.5
+      },
+      "recommended": {
+        "spacing": 0.35,
+        "degree": 12,
+        "cap": 1.3,
+        "k": 9,
+        "budget": 18
+      },
+      "challenger_promoted": false
+    }
+  ]
+}

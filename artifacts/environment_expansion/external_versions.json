@@ -1,0 +1,8 @@
+{
+  "scipy": "1.18.0",
+  "numpy": "2.5.5",
+  "networkx": "3.4.2",
+  "shapely": "2.1.2",
+  "ompl": "2.0.3",
+  "PythonRobotics": "ef64608ceb0012f2a0b3d532fddc80243e807cfa"
+}

@@ -1,0 +1,38 @@
+primitives_ids,PASS
+zero_cycles,PASS
+revisions,PASS
+cancellation_anchor,PASS
+changed_edge_failure,PASS
+reset_fence,PASS
+confirmation,PASS
+validation_overflow,PASS
+trap,PASS
+complex_trap,PASS
+lost_return,PASS
+failure_rebuild,PASS
+randomized_graphs=2500, exact_state_space_cases=500, fresh_decisions=18708
+randomized,PASS
+no_unnecessary_return,PASS
+large_sparse,PASS
+primitives_ids,PASS
+zero_cycles,PASS
+revisions,PASS
+cancellation_anchor,PASS
+changed_edge_failure,PASS
+reset_fence,PASS
+confirmation,PASS
+validation_overflow,PASS
+trap,PASS
+complex_trap,PASS
+lost_return,PASS
+failure_rebuild,PASS
+randomized_graphs=2500, exact_state_space_cases=500, fresh_decisions=18708
+randomized,PASS
+no_unnecessary_return,PASS
+large_sparse,PASS
+
+200000-edge recovery wire size: 42572930 bytes; incorrect weights: 0
+PASS cost 36
+PASS generation 4
+PASS directed transition authorization, removal, cancellation, restoration, completion
+PASS incremental, cache parity, rotation, feedback, failure, stale commands, removal, recovery
