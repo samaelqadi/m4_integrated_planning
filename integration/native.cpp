@@ -72,6 +72,8 @@ PYBIND11_MODULE(_native,m){
             b.g.verified_complete_revision.reset();
             b.planner.observation_targets(std::move(ids));
         })
+        .def("clear_deferred",[](Bridge& b){b.planner.clear_deferred();})
+        .def("has_deferred",[](Bridge& b){return b.planner.has_deferred();})
         .def("suspend",[](Bridge& b){WeightedGraph invalid; b.planner.install(invalid);})
         .def("complete",[](Bridge& b,Revision v){b.g.verified_complete_revision=v;})
         .def("clear_complete",[](Bridge& b){b.g.verified_complete_revision.reset();})

@@ -101,6 +101,34 @@ def directed():
     print("PASS directed transition authorization, removal, cancellation, restoration, completion")
 
 
+def temporary_exclusions():
+    from integration._native import Bridge
+    bridge = Bridge("test", "map")
+    states = {1: (0., 0., 0., 0., "WALK"), 2: (1., 0., 0., 0., "WALK")}
+    arcs = [(10, 1, 2, 1., 0, 1), (11, 1, 2, 2., 0, 1)]
+    bridge.load(1, 1, states, arcs)
+    assert bridge.feedback(1, 1, 1, 1, None, None, None, None)
+    bridge.targets({2})
+    for sequence, edge, outcome in ((2, 10, 5), (3, 11, 2)):
+        command = bridge.next()["command"]
+        assert command["movements"][0]["edge_id"] == edge
+        assert bridge.feedback(1, sequence, sequence, 1, command["execution_id"], edge, 1, outcome)
+    assert bridge.total() == 0.
+    assert bridge.has_deferred() and bridge.next()["status"] == "NO_REACHABLE_TARGET"
+    bridge.clear_deferred()
+    assert not bridge.has_deferred()
+    command = bridge.next()["command"]
+    assert command["movements"][0]["edge_id"] == 10
+    bridge.load(2, 4, states, [(10, 1, 2, 1., 0, 2)])
+    assert bridge.feedback(1, 4, 4, 1, command["execution_id"], 10, 1, 5)
+    assert not bridge.has_deferred()
+    bridge.targets({2})
+    assert bridge.next()["command"]["movements"][0] == {"edge_id": 10, "edge_revision": 2}
+    print("PASS temporary exclusions, alternative route, durable failure, late deferral, changed edge")
+
+
+
 if __name__=='__main__':
     directed()
     check()
+    temporary_exclusions()

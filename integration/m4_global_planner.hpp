@@ -39,7 +39,7 @@ struct Edge {
 };
 // source_id is the enclosing row's node_id. Producer owns this adjacency view.
 struct Node { NodeId id; Pose pose; std::vector<Edge> outgoing; };
-enum class Execution { IN_PROGRESS, SUCCEEDED, FAILED, STOPPED_EARLY, CANCELLED };
+enum class Execution { IN_PROGRESS, SUCCEEDED, FAILED, STOPPED_EARLY, CANCELLED, DEFERRED };
 struct ExecutionState {
     std::string graph_id;
     Revision graph_version = 0;
@@ -118,6 +118,7 @@ public:
             known_.clear(); occupied_places_.clear(); unoccupied_places_.clear(); history_.clear(); current_.reset(); start_.reset(); failed_.clear(); total_ = 0.0;
         }
         if (fresh) {
+            deferred_.clear();
             targets_.clear();
             invalidate();
             graph_id_ = g.graph_id; revision_ = observed_revision_ = g.graph_version;
@@ -149,8 +150,11 @@ public:
                     }
                     if (total_) total_ = add(*total_, p.weight);
                 } else {
-                    if (!(observation_mode_ && cancel_requested_ && *st.execution_status == Execution::CANCELLED))
+                    if (*st.execution_status == Execution::DEFERRED) {
+                        if (p.revision == revision_ || pending_valid()) deferred_.insert(p.edge);
+                    } else if (!(observation_mode_ && cancel_requested_ && *st.execution_status == Execution::CANCELLED)) {
                         failed_[p.edge] = p.edge_revision;
+                    }
                     coverage_valid_ = false;
                 }
                 settled = true; pending_.reset(); cancel_requested_ = false;
@@ -213,6 +217,12 @@ public:
         route_.clear(); cursor_=0; coverage_valid_=false;
         if (pending_) request_cancel();
     }
+    void clear_deferred() {
+        if (deferred_.empty()) return;
+        deferred_.clear();
+        route_.clear(); cursor_ = 0; coverage_valid_ = false;
+    }
+    bool has_deferred() const { return !deferred_.empty(); }
     const Decision& next(bool budget_exhausted=false) {
         if (pending_) {
             if (cancel_requested_) request_cancel();
@@ -313,6 +323,7 @@ private:
     std::uint64_t ticket_ = 0, epoch_ = 0;
     std::vector<Label> labels_;
     std::unordered_map<EdgeId, Revision> failed_;
+    std::unordered_set<EdgeId> deferred_;
     Decision decision_;
     bool overflow_ = false, cancel_requested_ = false;
     // Cache only reachability analysis, not another graph. Components are numbered sink-first.
@@ -345,7 +356,7 @@ private:
         if (!has) return true;
         switch (*s.execution_status) {
         case Execution::IN_PROGRESS: case Execution::SUCCEEDED: case Execution::FAILED:
-        case Execution::STOPPED_EARLY: case Execution::CANCELLED: return true;
+        case Execution::STOPPED_EARLY: case Execution::CANCELLED: case Execution::DEFERRED: return true;
         }
         return false;
     }
@@ -387,7 +398,11 @@ private:
     bool reject() { invalidate(); if (pending_) request_cancel(); else decision_.status = Status::INVALID_INPUT; return false; }
     const Decision& stop(Status s) { decision_ = {}; decision_.status = s; return decision_; }
     const Edge& at(const Step& s) const { return graph_->nodes[s.from].outgoing[s.slot]; }
-    bool is_failed(const Edge& e) const { auto it = failed_.find(e.id); return it != failed_.end() && it->second == e.edge_revision; }
+    bool is_failed(const Edge& e) const {
+        const auto it = failed_.find(e.id);
+        return (it != failed_.end() && it->second == e.edge_revision) ||
+            (!deferred_.empty() && deferred_.count(e.id));
+    }
     bool lower_id(int a, int b) const { return graph_->nodes[a].id < graph_->nodes[b].id; }
 
     // Nonrecursive Tarjan, only on nodes reachable from the confirmed anchor.

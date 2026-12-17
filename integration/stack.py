@@ -7,7 +7,7 @@ from ._native import Bridge
 
 PROFILE = 'I'
 PRIMITIVES = {'FORWARD': 0, 'TAKEOFF': 2, 'FLY': 3, 'LAND': 4, 'ROTATE': 5}
-RESULTS = ('IN_PROGRESS', 'SUCCEEDED', 'FAILED', 'STOPPED_EARLY', 'CANCELLED')
+RESULTS = ('IN_PROGRESS', 'SUCCEEDED', 'FAILED', 'STOPPED_EARLY', 'CANCELLED', 'DEFERRED')
 
 
 def cost_record(i, motion):
@@ -206,6 +206,17 @@ class Stack:
             if not self._legacy:
                 self._bridge.targets(set())
         return True
+
+    @property
+    def confirmed_node_id(self):
+        return self._anchor_id
+
+    def refresh_local_exclusions(self):
+        """The serialized Local Planner accepted a newer obstacle observation."""
+        self._bridge.clear_deferred()
+
+    def has_local_exclusions(self):
+        return self._bridge.has_deferred()
 
     def update_targets(self, graph_id, graph_revision, map_revision, state_sequence,
                        coverage_revision, node_ids):
