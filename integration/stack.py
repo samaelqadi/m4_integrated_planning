@@ -193,17 +193,20 @@ class Stack:
                 return False
         elif cmd != (None, None, None) or execution_status is not None or graph_version != self.revision.number:
             return False
+        deferred = execution_status == 'DEFERRED'
+        if deferred and confirmed_current_node_id != self._anchor_id:
+            return False
         status = RESULTS.index(execution_status) if execution_status else None
         if not self._bridge.feedback(graph_version, state_sequence, timestamp(timestamp_ns, 'timestamp'),
                                      confirmed_current_node_id, *cmd, status):
             return False
         self._anchor_id = confirmed_current_node_id
         self._seq = state_sequence
-        if self._range is not None and execution_status != 'IN_PROGRESS':
+        if self._range is not None and not deferred and execution_status != 'IN_PROGRESS':
             self._dirty = True
         if execution_status != 'IN_PROGRESS':
             self._pending = None
-            if not self._legacy:
+            if not self._legacy and not deferred:
                 self._bridge.targets(set())
         return True
 
