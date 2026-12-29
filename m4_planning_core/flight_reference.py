@@ -16,10 +16,11 @@ from .multimodal import _xyz
 
 
 class FlightReference:
-    def __init__(self, environment, world, clearance_m):
+    def __init__(self, environment, world, clearance_m, half_height_m=None):
         self.environment = replace(environment, config=replace(environment.config, fly_clearance_m=clearance_m))
         self.world = world
         self.clearance = clearance_m
+        self.half_height = half_height_m
         self._cache = {}
 
     def check(self, a, b):
@@ -35,21 +36,50 @@ class FlightReference:
         g = air.geometry
         radius = self.clearance + max(1e-9, 8*math.ulp(max(self.clearance, g.resolution_m,
                      *(abs(v) for v in (*a,*b,*g.origin_xyz_m,*g.upper_xyz_m)))))
-        if any(min(v-lo,hi-v) <= radius for p in (a,b)
-               for v,lo,hi in zip(p,g.origin_xyz_m,g.upper_xyz_m)):
+        half_height = radius if self.half_height is None else self.half_height + radius - self.clearance
+        extents = (radius, radius, half_height)
+        if any(min(v-lo,hi-v) <= extent for p in (a,b)
+               for v,lo,hi,extent in zip(p,g.origin_xyz_m,g.upper_xyz_m,extents)):
             return "observed bounds"
         windows = []
-        for x,y,origin,count in zip(a,b,g.origin_xyz_m,reversed(g.shape_zyx)):
-            start = max(0,math.floor((min(x,y)-radius-origin)/g.resolution_m)-1)
-            stop = min(count,math.floor((max(x,y)+radius-origin)/g.resolution_m)+2)
+        for x,y,origin,count,pad in zip(a,b,g.origin_xyz_m,reversed(g.shape_zyx),extents):
+            start = max(0,math.floor((min(x,y)-pad-origin)/g.resolution_m)-1)
+            stop = min(count,math.floor((max(x,y)+pad-origin)/g.resolution_m)+2)
             windows.append(slice(start,stop))
         zyx = tuple(reversed(windows))
         for offset in np.argwhere(air.occupancy[zyx] != VoxelOccupancy.FREE):
             index = tuple(int(i)+s.start for i,s in zip(offset,zyx))
-            if segment_box_distance(a,b,Box(*g.voxel_bounds(index))) <= radius:
+            if self._intersects(a, b, Box(*g.voxel_bounds(index)), radius, half_height):
                 return "unknown voxel" if air.occupancy[index] == VoxelOccupancy.UNKNOWN else "occupied voxel"
+        if self.half_height is not None:
+            space = self.environment.air_truth
+            if space is None:
+                return "no physical airspace"
+            if any(min(v-lo,hi-v) <= extent for p in (a,b)
+                   for v,lo,hi,extent in zip(p,space.bounds.lower,space.bounds.upper,extents)):
+                return "physical bounds"
+            for regs, reason in ((space.obstacles, "physical obstacle"),
+                                 (self.environment.air_hidden, "hidden region")):
+                if any(self._intersects(a,b,reg.box,radius,half_height) for reg in regs):
+                    return reason
+            return None
         result = motion_verdict(self.environment, MovementType.FLY, a, b)
         return "/".join(result) if result else None
+
+
+    def _intersects(self, a, b, box, radius, half_height):
+        if self.half_height is None:
+            return segment_box_distance(a,b,box) <= radius
+        bottom, top = box.lower[2] - half_height, box.upper[2] + half_height
+        z1, z2 = a[2], b[2]
+        if max(z1,z2) < bottom or min(z1,z2) > top:
+            return False
+        low, high = a[:2], b[:2]
+        if z1 != z2:
+            t0,t1 = sorted(((bottom-z1)/(z2-z1), (top-z1)/(z2-z1)))
+            low = tuple(x + max(0.,t0)*(y-x) for x,y in zip(a[:2],b[:2]))
+            high = tuple(x + min(1.,t1)*(y-x) for x,y in zip(a[:2],b[:2]))
+        return segment_box_distance(low, high, Box(box.lower[:2], box.upper[:2])) <= radius
 
 
 def audit_flight(build, reference):
@@ -97,6 +127,10 @@ def audit_flight(build, reference):
         tree = cKDTree(points)
         backfill = build.method.value.endswith("_backfill")
         k = build.config.k if backfill or build.method.value.endswith("_knn") else None
+        budget = build.config.check_budget
+        if k is not None and build.config.k_growth is not None:
+            k = max(1, min(len(ids)-1, math.ceil(build.config.k_growth * math.log(max(1, len(ids))))))
+            budget = math.ceil(budget / build.config.k * k)
         for a,indices in zip(ids,tree.query_ball_point(points,radius+1e-12)):
             choices = []
             for j in indices:
@@ -111,7 +145,7 @@ def audit_flight(build, reference):
             if k is not None:
                 choices.sort()
             if backfill:
-                choices = choices[:build.config.check_budget]
+                choices = choices[:budget]
             elif k is not None:
                 choices = choices[:k]
             valid_count=0

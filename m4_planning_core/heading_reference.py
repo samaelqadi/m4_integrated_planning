@@ -177,8 +177,9 @@ def audit_heading_graph(environment, world, lattice, *, safety=_safety):
         if not all(math.isfinite(v) for v in (*_xyz(source), source.yaw_rad)):
             record("heading_node", node_id, ("structure", "non-finite pose"))
             continue
-        fractions = [(coordinate - origin - grid.resolution_m/2) / res for coordinate,origin in
-                     zip(_xyz(source)[:2],(grid.origin_x_m,grid.origin_y_m))]
+        fractions = [(coordinate - origin - grid.resolution_m * (phase + .5)) / res
+                     for coordinate, origin, phase in
+                     zip(_xyz(source)[:2], (grid.origin_x_m, grid.origin_y_m), lattice.phase_cells[::-1])]
         heading_bin = source.yaw_rad / turn_step
         if any(abs(v-round(v)) > 1e-9 for v in (*fractions,heading_bin)):
             record("heading_node",node_id,("structure","off-lattice position or yaw"))
@@ -347,8 +348,8 @@ def audit_lattice_candidate_policy(environment, world, build, *, safety=_safety)
     yaw_list = tuple(HeadingGroundState(0., 0., 0., k * math.tau / build.headings).yaw_rad
                      for k in range(build.headings))
     expected_poses = set()
-    for row in range(0, grid.rows, stride):
-        for col in range(0, grid.cols, stride):
+    for row in range(build.phase_cells[0], grid.rows, stride):
+        for col in range(build.phase_cells[1], grid.cols, stride):
             z = float(world.elevation_m[row, col])
             if not math.isfinite(z):
                 continue

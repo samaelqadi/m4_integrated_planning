@@ -397,7 +397,7 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
                      aligned_ground_graph=False, planner_params=None, launch_xy=None,
                      probe_remaining_observation=False, scan_traversed_path=False,
                      localization_limit_m=.12, mapping_viewpoints=False,
-                     graph_profile="I", sensor_offset_m=0.,
+                     graph_profile="I", graph_profile_file=None, sensor_offset_m=0.,
                      ground_resolution_m=GROUND_RESOLUTION, resume_record=None,
                      measure_python_peak=True, environment=None, mixed_observer=None):
     if can_hover and not flight_authorized:
@@ -511,7 +511,8 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
     external_targets=mapping_viewpoints or mixed_observer is not None
     def make_stack():
         return Stack(graph_id,truth.frame_id or "test",env.config,
-            authorize_air,profile=graph_profile,sensor_range=None if external_targets else SPEC["range_m"],
+            authorize_air,profile=graph_profile,profile_file=graph_profile_file,
+            sensor_range=None if external_targets else SPEC["range_m"],
             near_range=0. if external_targets else SPEC["range_m"] if panoramic_observation else SPEC["near_m"],
             seed=SPEC["seed"],rotation_enabled=rotation_enabled,
             rotation_cost_per_rad=rotation_cost_per_rad,completion_evidence=completion_evidence)
@@ -812,7 +813,8 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
             continue
         local=handoff.local_decision
         trajectory=local["trajectory"]
-        flight_reference=(FlightReference(env,oracle_world,env.config.fly_clearance_m)
+        flight_reference=(FlightReference(env,oracle_world,env.config.fly_clearance_m,
+                                         getattr(env.config.takeoff,"flight_half_height_m",None))
                           if oracle_world.airspace else None)
         approval_failures=_audit_local_trajectory(env,oracle_world,flight_reference,trajectory)
         if robot_geometry is not None:
@@ -1083,6 +1085,7 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
         "mapping_viewpoints_fixture":mapping_viewpoints,
         "sensor_offset_m":sensor_offset_m,
         "graph_profile":graph_profile,
+        "graph_profile_file":None if graph_profile_file is None else graph_profile_file.name,
         "ground_resolution_m":ground_resolution_m,
         "reused_verified_prefix_moves":prefix_moves,
         "verified_prefix_method":resume_record["method"] if resume_record is not None else None,

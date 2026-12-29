@@ -1,0 +1,12 @@
+# Real M4 size from CAD, with the upright flight cylinder used for this selection.
+rolling_length_m: 0.468
+rolling_width_m: 0.390
+rolling_height_m: 0.334
+safety_margin_m: 0.03
+flight_length_m: 0.468
+flight_width_m: 0.537
+flight_height_m: 0.282
+flight_margin_m: 0.03
+flight_shape: cylinder
+# Assumption: roughly 6 degrees of tilt over half the flying width. Needs measurement.
+flight_tilt_allowance_m: 0.03

@@ -1,0 +1,31 @@
+# Settings selected for the real M4 size. Change values here, not in code.
+# Measured in simulation only.
+main: I          # Halton Backfill on the ground and in the air
+validation: A    # H4 lattice on the ground, 3D lattice in the air
+alternative: F   # Halton Radius on the ground, Halton Backfill in the air
+robot: config/robots/m4_cylinder.yaml
+
+shared:
+  attempt_ceiling: 384
+  flight_probe_limit: 16000
+  bridge_sigma_and_cap: [0.95, 300]
+  # attempts per unit of space: the larger of `minimum` and `per_spacing` / spacing^dimension
+  ground_attempt_density: {minimum: 26.0, per_spacing: 2.5}
+  flight_attempt_density: {minimum: 18.0, per_spacing: 2.5}
+
+sampled: &sampled
+  ground: {spacing: 0.247, degree: 8, radius_cap: 1.261, k: 14, budget_ratio: 1.02, bridge: 0.15}
+  flight: {spacing: 0.445, degree: 8, radius_cap: 1.505, k: 18, budget_ratio: 1.02, bridge: 0.15}
+
+profiles:
+  I:
+    <<: *sampled
+    transitions: {tile_m: 0.625, height_m: 0.875, attachment_m: 1.2, checks: 12}
+  F:
+    <<: *sampled
+    transitions: {tile_m: 1.125, height_m: 1.0, attachment_m: 1.4, checks: 16}
+  A:
+    lattice:
+      ground: {spacing: 0.258, phase: 0.75}
+      flight: {spacing: 0.24, connection_ratio: 2.0, phase: 0.75}
+    transitions: {tile_m: 1.125, height_m: 1.0, attachment_m: 1.4, checks: 16}

@@ -68,12 +68,14 @@ def audit(env, world, ref, m):
     elif kind == MovementType.FLY:
         assert not ref.check(a,b)
     else:
-        assert not motion_verdict(env,kind,a,b)
         if kind==MovementType.TAKEOFF:
-            assert audit_vertical(env,world,a,b,env.config.walk,env.config.takeoff,ref)
+            walk, fly, limits = a, b, env.config.takeoff
         else:
             assert kind==MovementType.LAND
-            assert audit_vertical(env,world,b,a,env.config.walk,env.config.land,ref)
+            walk, fly, limits = b, a, env.config.land
+        if limits.flight_half_height_m is None:
+            assert not motion_verdict(env,kind,a,b)
+        assert audit_vertical(env,world,walk,fly,env.config.walk,limits,ref)
 
 
 def reference(m, k):
@@ -156,7 +158,8 @@ def run(split, family, profile, k, *, diagnostics=False, attest_full=False, rota
         air=replace(truth.airspace,occupancy=sky.observed()) if sky else None
         world=replace(truth,occupancy=grid.observed(),airspace=air,
                       elevation_m=np.where(grid.mask,truth.elevation_m,np.nan))
-        ref=FlightReference(env,world,env.config.fly_clearance_m) if sky else None
+        ref=FlightReference(env,world,env.config.fly_clearance_m,
+                            getattr(env.config.takeoff,"flight_half_height_m",None)) if sky else None
         published+=1
         n,h=s.observe(world,published,moves,confirmed_pose=pose if published==1 else None)
         priced+=n

@@ -10,6 +10,7 @@ from numbers import Integral
 import numpy as np
 from scipy.stats import qmc
 
+from .sampling_options import BridgeOptions, BridgeReport, bridge_points, ground_blockers, neighbor_count
 from .airspace import VoxelGeometry
 from .graph import DirectedGraph, Edge, MovementType, Node, NodeMode
 from .graph_snapshot import GraphSnapshot
@@ -34,24 +35,31 @@ class PrmBuildConfig:
     fly_attempts: int
     walk_neighbor_radius_m: float
     fly_neighbor_radius_m: float
-    fly_clearance_m: float
+    fly_clearance_m: float | None
     staging_height_m: float
-    takeoff: TransitionLimits
-    land: TransitionLimits
+    takeoff: TransitionLimits | None
+    land: TransitionLimits | None
     seed: int
     walk_max_candidate_neighbors: int | None = None
     walk_backfill: bool = False
     walk_candidate_check_budget: int | None = None
     walk_target_positions: int | None = None
+    bridge: BridgeOptions | None = None
+    k_growth: float | None = None
 
     def __post_init__(self) -> None:
+        neighbor_count(1, 2, self.k_growth)
+        if self.k_growth is not None and self.walk_max_candidate_neighbors is None:
+            raise ValueError("k_growth requires a configured walk_max_candidate_neighbors")
+        if self.bridge is not None and not isinstance(self.bridge, BridgeOptions):
+            raise TypeError("bridge must be BridgeOptions")
         for name in ("walk_attempts", "fly_attempts", "seed"):
             value = getattr(self, name)
             if isinstance(value, bool) or not isinstance(value, Integral) or value < 0:
                 raise ValueError(f"{name} must be a nonnegative integer")
             object.__setattr__(self, name, int(value))
         for name in ("walk_neighbor_radius_m", "fly_neighbor_radius_m",
-                     "fly_clearance_m", "staging_height_m"):
+                     "staging_height_m"):
             object.__setattr__(self, name, _positive_float(name, getattr(self, name)))
         for name, minimum in (("walk_max_candidate_neighbors", 1),
                               ("walk_candidate_check_budget", 0), ("walk_target_positions", 0)):
@@ -62,7 +70,13 @@ class PrmBuildConfig:
                 object.__setattr__(self, name, int(value))
         if type(self.walk_backfill) is not bool or (self.walk_backfill and self.walk_max_candidate_neighbors is None):
             raise ValueError("walk_backfill requires a boolean and an explicit K")
+        if self.fly_clearance_m is not None:
+            object.__setattr__(self, "fly_clearance_m", _positive_float("fly_clearance_m", self.fly_clearance_m))
         _validate_motion_settings(self)
+
+    @property
+    def flight_half_height_m(self):
+        return None if self.takeoff is None else self.takeoff.flight_half_height_m
 
     def settings(self) -> dict:
         settings = _motion_settings(self)
@@ -162,25 +176,32 @@ class WalkSampling:
     rejected: int
     duplicates: int
     status: str
+    bridge: BridgeReport = BridgeReport()
 
 
 def sample_walk_to_target(world: WorldModel, walk: WalkBuildConfig, method: PrmMethod | str,
                           seed: int, *, target: int, attempt_cap: int,
                           candidates: Iterator[tuple[float, float]] | None = None,
-                          checker=None) -> WalkSampling:
+                          checker=None, bridge=None) -> WalkSampling:
     """Use a bounded prefix of the production sample stream and retain every decision."""
     for name, value in (("target", target), ("attempt cap", attempt_cap), ("seed", seed)):
         if isinstance(value, bool) or not isinstance(value, Integral) or value < 0:
             raise ValueError(f"{name} must be a nonnegative integer")
     method = PrmMethod(method)
+    grid = world.geometry
+    origin = grid.origin_x_m, grid.origin_y_m
+    upper = origin[0] + grid.cols * grid.resolution_m, origin[1] + grid.rows * grid.resolution_m
     if candidates is None:
-        grid = world.geometry
-        origin = grid.origin_x_m, grid.origin_y_m
-        upper = (origin[0] + grid.cols * grid.resolution_m, origin[1] + grid.rows * grid.resolution_m)
         walk_seed = np.random.SeedSequence(seed).spawn(2)[0]
         candidates = _candidates(method, attempt_cap, walk_seed, origin, upper)
     if checker is None:
         checker = DeterministicWalkBuilder(walk)
+    points, report = bridge_points(origin, upper, seed, min(target, attempt_cap), bridge,
+                                   lambda p: checker.check_state(world, *p),
+                                   lambda p: ground_blockers(world, checker, p))
+    from itertools import chain
+
+    candidates = chain(points, candidates)
     samples, accepted = [], {}
     rejected = duplicates = 0
     for _ in range(attempt_cap if target else 0):
@@ -199,7 +220,7 @@ def sample_walk_to_target(world: WorldModel, walk: WalkBuildConfig, method: PrmM
                 break
     status = "target_reached" if len(accepted) == target else "attempt_budget_exhausted"
     return WalkSampling(world, walk, method, seed, tuple(samples), _walk_nodes(world, accepted),
-                        rejected, duplicates, status)
+                        rejected, duplicates, status, report)
 
 
 def _walk_arcs(
@@ -284,7 +305,7 @@ def sample_prm_walk(world: WorldModel, config: PrmBuildConfig, method: PrmMethod
     target = config.walk_target_positions
     return sample_walk_to_target(world, config.walk, method, config.seed,
                                  target=config.walk_attempts if target is None else target,
-                                 attempt_cap=config.walk_attempts)
+                                 attempt_cap=config.walk_attempts, bridge=config.bridge)
 
 
 def build_prm_graph(world: WorldModel, config: PrmBuildConfig, method: PrmMethod | str) -> PrmBuild:

@@ -38,7 +38,9 @@ def test_development_witnesses_and_held_out_matrix_are_separate():
             assert (verdict[0] if verdict else None) == EXPECTED_WITNESS[q.expected], (e.name, q.name, verdict)
     matrix = list(planning_rows(fixtures, {("open_room_held_out", "grid"): "tested"}))
     assert all(r["status"] in ("held_out","not_applicable") for r in matrix if r["split"]=="held_out")
-    assert any(r["algorithm"]=="heading_halton_backfill" and r["implementation"]=="planned" for r in matrix)
+    backfill = [r for r in matrix if r["algorithm"] == "heading_halton_backfill"]
+    assert backfill and all(r["implementation"] == "implemented" for r in backfill)
+    assert all(r["status"] == "held_out" for r in backfill if r["split"] == "held_out")
 
 
 def test_hidden_truth_cannot_leak_into_ground_or_air_inputs():

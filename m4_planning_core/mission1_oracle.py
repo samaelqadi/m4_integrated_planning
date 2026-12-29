@@ -38,11 +38,11 @@ def _contact_interval(a, b, box, radius):
 
 
 @lru_cache(maxsize=128)
-def _terrain_rectangles(bounds, relief):
+def _terrain_rectangles(bounds, relief, resolution=GROUND_RESOLUTION):
     xs, ys = [{bounds.lower[i], bounds.upper[i]} for i in range(2)]
     if relief.slope_x:
-        xs.update(bounds.lower[0] + i * GROUND_RESOLUTION
-                  for i in range(1, round(bounds.size[0] / GROUND_RESOLUTION)))
+        xs.update(bounds.lower[0] + i * resolution
+                  for i in range(1, round(bounds.size[0] / resolution)))
     for box, _ in relief.patches:
         xs.update((box.lower[0], box.upper[0]))
         ys.update((box.lower[1], box.upper[1]))
@@ -52,7 +52,7 @@ def _terrain_rectangles(bounds, relief):
 
 
 def ground_height(environment, xy):
-    resolution = GROUND_RESOLUTION
+    resolution = getattr(environment, "resolution_m", GROUND_RESOLUTION)
     origin = environment.ground_truth.bounds.lower
     centres = tuple(o + (math.floor((v - o) / resolution) + .5) * resolution for v, o in zip(xy, origin))
     return environment.relief.height(*centres)
@@ -65,7 +65,8 @@ def _terrain_reason(environment, a, b):
     if not (environment.relief.slope_x or environment.relief.patches):
         return None
     cfg = environment.config.walk
-    regions = _terrain_rectangles(environment.ground_truth.bounds, environment.relief)
+    resolution = getattr(environment, "resolution_m", GROUND_RESOLUTION)
+    regions = _terrain_rectangles(environment.ground_truth.bounds, environment.relief, resolution)
     active = [(interval, height) for box, height in regions
               if (interval := _contact_interval(a[:2], b[:2], box, cfg.footprint_radius_m)) is not None]
     for ((lo, hi), z), ((other_lo, other_hi), other_z) in combinations(active, 2):
@@ -77,9 +78,9 @@ def _terrain_reason(environment, a, b):
         delta = b[axis] - a[axis]
         if delta == 0:
             continue
-        count = round(environment.ground_truth.bounds.size[axis] / GROUND_RESOLUTION)
+        count = round(environment.ground_truth.bounds.size[axis] / resolution)
         for i in range(1, count):
-            t = (origin+i*GROUND_RESOLUTION-a[axis]) / delta
+            t = (origin+i*resolution-a[axis]) / delta
             if 0 < t < 1:
                 cuts.add(t)
     cuts = sorted(cuts)
@@ -97,7 +98,7 @@ def _reference_rooms(environment, observed):
         ground = replace(ground, unknown=environment.ground_hidden)
         if air is not None:
             air = replace(air, unknown=environment.air_hidden)
-    return (GroundRoom(environment.name, ground, GROUND_RESOLUTION, environment.config.walk, ()),
+    return (GroundRoom(environment.name, ground, getattr(environment, "resolution_m", GROUND_RESOLUTION), environment.config.walk, ()),
             AirRoom(environment.name, air, environment.config.fly_clearance_m, ()) if air else None)
 
 

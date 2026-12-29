@@ -189,4 +189,22 @@ void observation_mode(){
     CHECK(p.next().status==Status::UNRESOLVED);
     p.observation_targets({3});CHECK(issue(p).movements.front().edge_id==11);
 }
-int main(){for(auto t:{std::pair{"observation_mode",observation_mode},std::pair{"heading_exploration",heading_exploration},std::pair{"randomized_headings",randomized_headings},std::pair{"primitives_ids",primitives_and_ids},std::pair{"zero_cycles",zero_cycles},std::pair{"revisions",revisions},std::pair{"cancellation_anchor",cancellation_and_reanchor},std::pair{"changed_edge_failure",changed_edge_and_failure},std::pair{"reset_fence",reset_fence},std::pair{"confirmation",confirmation_integrity},std::pair{"validation_overflow",validation_overflow},std::pair{"trap",trap},std::pair{"complex_trap",complex_trap},std::pair{"lost_return",lost_return},std::pair{"failure_rebuild",failure_rebuild},std::pair{"randomized",randomized},std::pair{"no_unnecessary_return",no_unnecessary_return},std::pair{"large_sparse",large_sparse}}){try{t.second();std::cout<<t.first<<",PASS\n";}catch(const std::exception&e){std::cerr<<t.first<<",FAIL,"<<e.what()<<'\n';return 1;}}}
+void deferred_feedback() {
+    auto g=graph({1,2});
+    g.nodes[0].outgoing={edge(10,2,1),edge(11,2,2)};
+    Planner p;
+    CHECK(p.install(g));
+    p.observation_targets({2});
+    auto first=issue(p);
+    CHECK(first.movements.front().edge_id==10);
+    settle(p,g,first,1,Execution::DEFERRED);
+    CHECK(p.has_deferred());
+    auto alternative=issue(p);
+    CHECK(alternative.movements.front().edge_id==11);
+    settle(p,g,alternative,1,Execution::FAILED);
+    CHECK(p.next().status==Status::NO_REACHABLE_TARGET);
+    p.clear_deferred();
+    CHECK(!p.has_deferred() && issue(p).movements.front().edge_id==10);
+}
+
+int main(){for(auto t:{std::pair{"deferred_feedback",deferred_feedback},std::pair{"observation_mode",observation_mode},std::pair{"heading_exploration",heading_exploration},std::pair{"randomized_headings",randomized_headings},std::pair{"primitives_ids",primitives_and_ids},std::pair{"zero_cycles",zero_cycles},std::pair{"revisions",revisions},std::pair{"cancellation_anchor",cancellation_and_reanchor},std::pair{"changed_edge_failure",changed_edge_and_failure},std::pair{"reset_fence",reset_fence},std::pair{"confirmation",confirmation_integrity},std::pair{"validation_overflow",validation_overflow},std::pair{"trap",trap},std::pair{"complex_trap",complex_trap},std::pair{"lost_return",lost_return},std::pair{"failure_rebuild",failure_rebuild},std::pair{"randomized",randomized},std::pair{"no_unnecessary_return",no_unnecessary_return},std::pair{"large_sparse",large_sparse}}){try{t.second();std::cout<<t.first<<",PASS\n";}catch(const std::exception&e){std::cerr<<t.first<<",FAIL,"<<e.what()<<'\n';return 1;}}}

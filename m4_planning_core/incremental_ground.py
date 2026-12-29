@@ -13,7 +13,7 @@ from .heading_lattice import HeadingMotion, build_heading_lattice
 from .heading_prm import build_heading_prm
 from .heading_validation import HeadingGroundState, HeadingGroundValidator
 from .prm import PrmBuildConfig, PrmMethod, _candidates, sample_walk_to_target, walk_candidate_arcs
-from .walk_graph import DeterministicWalkBuilder
+from .overhead import OverheadWalk
 
 
 def changed_cells(before, after):
@@ -30,11 +30,11 @@ class Validation:
     bounds: tuple[int, int, int, int]
 
 
-class AffectedWalk(DeterministicWalkBuilder):
+class AffectedWalk(OverheadWalk):
     """Reuse state/swept verdicts outside a conservative dirty-cell dependency box."""
 
-    def __init__(self, config, geometry, dirty, previous):
-        super().__init__(config)
+    def __init__(self, config, geometry, dirty, previous, *, height=None, overhead_policy="off"):
+        super().__init__(config, height, overhead_policy)
         self.geometry = geometry
         self.previous = previous
         self.entries = {}
@@ -134,11 +134,14 @@ class GroundMaintainer:
     remain in benchmark order. Consumers use the immutable published IDs.
     """
 
-    def __init__(self, method, seed, resolve, *, rotation_enabled=True):
-        self.rotation_enabled = rotation_enabled
+    def __init__(self, method, seed, resolve, *, height=None, overhead_policy="off", lattice_phase=(0, 0),
+                 rotation_enabled=True):
         self.method = method
         self.seed = seed
         self.resolve = resolve
+        self.height, self.overhead_policy = height, overhead_policy
+        self.lattice_phase = lattice_phase
+        self.rotation_enabled = rotation_enabled
         self._lock = RLock()
         self._world = self._walk = self._context = None
         self._entries = self._state_ids = self._edge_ids = {}
@@ -160,23 +163,30 @@ class GroundMaintainer:
         current = self._current
         return None if current is None else current.snapshot
 
-    def update(self, world, walk, *, expected_revision=None):
+    def update(self, world, walk, *, expected_revision=None, geometry_reset=False):
         with self._lock:
             previous = self._current
             revision = 0 if previous is None else previous.snapshot.revision
             if expected_revision is not None and expected_revision != revision:
                 raise ValueError("stale expected graph revision")
             physical = replace(walk, node_stride_cells=1)
-            dirty = (np.zeros(world.occupancy.shape, dtype=bool) if previous is None
+            dirty = (np.zeros(world.occupancy.shape, dtype=bool) if previous is None or geometry_reset
                      else changed_cells(self._world, world))
+            air_changed = False
+            if previous is not None and self.overhead_policy != "off":
+                old, new = self._world.airspace, world.airspace
+                air_changed = (old is None) != (new is None) or (
+                    old is not None and new is not None and (
+                        old.geometry != new.geometry or not np.array_equal(old.occupancy, new.occupancy)))
             changed = int(dirty.sum())
-            if previous is not None and not changed and walk == self._walk:
+            if previous is not None and not geometry_reset and not changed and not air_changed and walk == self._walk:
                 return replace(previous, work=UpdateWork())
-            reset = previous is None or physical != replace(self._walk, node_stride_cells=1)
-            checker = AffectedWalk(physical, world.geometry, dirty, {} if reset else self._entries)
+            reset = previous is None or geometry_reset or air_changed or physical != replace(self._walk, node_stride_cells=1)
+            checker = AffectedWalk(physical, world.geometry, dirty, {} if reset else self._entries,
+                                   height=self.height, overhead_policy=self.overhead_policy)
             settings, context = self.resolve(world, checker, None if reset else self._context)
             validator = HeadingGroundValidator(settings.walk, walk=checker, rotation_enabled=self.rotation_enabled)
-            candidate_index = self._candidate_index
+            candidate_index = None if geometry_reset else self._candidate_index
             indexed_candidates = 0
 
             def candidates(nodes, config):
@@ -189,7 +199,7 @@ class GroundMaintainer:
                     indexed_candidates = len(arcs)
                 return iter(candidate_index[1])
 
-            prefix = self._prefix
+            prefix = () if geometry_reset else self._prefix
             if isinstance(settings, PrmBuildConfig):
                 sampler = PrmMethod.HALTON if "halton" in self.method else PrmMethod.UNIFORM
                 cap = settings.walk_attempts
@@ -202,22 +212,29 @@ class GroundMaintainer:
                 target = settings.walk_target_positions
                 sampling = sample_walk_to_target(world, settings.walk, sampler, self.seed,
                                                  target=cap if target is None else target, attempt_cap=cap,
-                                                 candidates=iter(prefix), checker=checker)
+                                                 candidates=iter(prefix), checker=checker, bridge=settings.bridge)
                 graph = build_heading_prm(world, settings, sampler, sampling=sampling, validator=validator,
                                           candidate_arcs=candidates)
             else:
                 # The inherited position sampler calls the dependency checker.
                 checker.config = settings.walk
-                _, positions = checker.sample_positions(world)
-                checker.config = physical
-                graph = build_heading_lattice(world, settings.walk, headings=int(self.method[-1]),
-                                              positions=positions, validator=validator)
+                if self.lattice_phase == (0, 0):
+                    _, positions = checker.sample_positions(world)
+                    checker.config = physical
+                    graph = build_heading_lattice(world, settings.walk, headings=int(self.method[-1]),
+                                                  positions=positions, validator=validator)
+                else:
+                    graph = build_heading_lattice(world, settings.walk, headings=int(self.method[-1]),
+                                                  position_checker=checker, validator=validator,
+                                                  phase_cells=self.lattice_phase)
+                    checker.config = physical
             result, state_ids, edge_ids, next_state, next_edge = self._publish(graph, revision + 1)
             published, state_changes, edge_changes = result
             work = UpdateWork(changed, checker.state_checks, checker.motion_checks, checker.reused, checker.invalidated,
                               *state_changes, *edge_changes, indexed_candidates, True,
                               previous is not None and previous.settings != settings,
-                              "cold_start" if previous is None else "walk_constraints_changed" if reset else None)
+                              "cold_start" if previous is None else "geometry_growth" if geometry_reset else "overhead_changed" if air_changed else
+                              "walk_constraints_changed" if reset else None)
             current = Update(published, graph, settings, work)
             self._world, self._walk, self._context = world, walk, context
             self._entries, self._prefix, self._candidate_index = checker.entries, prefix, candidate_index

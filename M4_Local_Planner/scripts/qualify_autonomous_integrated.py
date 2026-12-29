@@ -287,18 +287,20 @@ def _crossing_witness(env,gap_span,rotation):
     b = gap_span[1]+.4375
     y = START[1]
     walk, fly = smoke.Mode.WALK, smoke.Mode.FLY
+    height = max(.625, env.config.staging_height_m)
     poses = tuple(smoke.Pose(x,y,z,0.,mode) for x,z,mode in (
-        (START[0],0.,walk),(a,0.,walk),(a,.625,fly),(b,.625,fly),(b,0.,walk),(b+.375,0.,walk)))
+        (START[0],0.,walk),(a,0.,walk),(a,height,fly),(b,height,fly),(b,0.,walk),(b+.375,0.,walk)))
     movements=(Movement.FORWARD,Movement.TAKEOFF,Movement.FLY,Movement.LAND,Movement.FORWARD)
     view=SimpleNamespace(poses=poses,movements=movements,durations_s=(4.,)*5)
     world=smoke._truth_world(env)
     caps=smoke._stack_capabilities(SimpleNamespace(edges={}),rotation_enabled=rotation,flight_authorized=True,
         can_stop=True,can_hover=True,provider_revision=1,robot_geometry=GEOMETRY)
-    return smoke._audit_local_trajectory(env,world,smoke.FlightReference(env,world,env.config.fly_clearance_m),view) + (
+    reference = smoke.FlightReference(env,world,env.config.fly_clearance_m,env.config.takeoff.flight_half_height_m)
+    return smoke._audit_local_trajectory(env,world,reference,view) + (
         smoke._audit_body_truth(env,caps,(),view,0,{}))
 
 
-def run(name,random_index=None,cohort="development",origin_padding_cells=0):
+def run(name,random_index=None,cohort="development",origin_padding_cells=0,*,profile_file=None,profile=None):
     gap,rotation,permission,length,ceiling = CASES[name]
     width,gap_span=1.5,(1.5,1.75)
     if random_index is not None:
@@ -311,6 +313,17 @@ def run(name,random_index=None,cohort="development",origin_padding_cells=0):
         left=draw("gap_position",(1.5,1.625))
         gap_span=(left,left+draw("gap_width",(.125,.25)))
     env = _environment(gap=gap,length=length,ceiling=ceiling,width=width,gap_span=gap_span)
+    if profile_file is not None:
+        from m4_planning_core.robot_geometry import build_robot_config, load_robot_geometry
+        from m4_planning_core.tuned_profiles import load_profiles
+
+        root = Path(smoke.__file__).resolve().parents[2]
+        spec = load_profiles(profile_file)
+        profile = spec["main"] if profile is None else profile
+        robot = load_robot_geometry(root / spec["robot"])
+        env = replace(env, config=build_robot_config(
+            robot, max_support_variation_m=.03, max_step_height_m=.08,
+            staging_height_m=.875, overhead_policy="known_free"))
     if name=="gap_invalid_land_off":
         env=replace(env,config=replace(env.config,land=replace(env.config.land,min_staging_height_m=.75)))
     faults = {
@@ -335,7 +348,8 @@ def run(name,random_index=None,cohort="development",origin_padding_cells=0):
         dynamic_truth=(track,) if moving else (),dynamic_observer=observe_track if moving else None,
         dynamic_observation_ticks=tuple(range(1,20)) if moving else (),
         transition_interruption=Outcome.PARTIAL if name=="gap_partial_takeoff_off" else None,
-        localization_limit_m=LOC,graph_profile="A",launch_xy=START,max_decisions=160,
+        localization_limit_m=LOC,graph_profile="A" if profile_file is None else profile,
+        graph_profile_file=profile_file,launch_xy=START,max_decisions=160,
         planner_params=smoke.LocalPlanner.M4_PARAMETERS)
     result.update({"case":name,"permission_events":observer.events,
                    "fixture":{"length_m":length,"width_m":width,"ceiling_m":ceiling,"gap_span":gap_span,
@@ -356,13 +370,18 @@ if __name__ == "__main__":
     parser.add_argument("--random-index",type=int)
     parser.add_argument("--cohort",choices=("development","validation"),default="development")
     parser.add_argument("--origin-padding-cells",type=int,choices=(0,1),default=0)
+    parser.add_argument("--profile-file",type=Path)
+    parser.add_argument("--profile",choices=("I","A","F"))
     parser.add_argument("--output",type=Path,required=True)
     args = parser.parse_args()
     if args.output.exists():
         parser.error("choose a new output to preserve evidence")
     if args.random_index is not None and (args.case not in ("gap_on","gap_off") or args.random_index<0):
         parser.error("random case indices apply to paired gap_on and gap_off runs")
-    result = run(args.case,args.random_index,args.cohort,args.origin_padding_cells)
+    if args.profile is not None and args.profile_file is None:
+        parser.error("--profile requires --profile-file")
+    result = run(args.case,args.random_index,args.cohort,args.origin_padding_cells,
+                 profile_file=args.profile_file,profile=args.profile)
     with args.output.open("x",encoding="utf-8") as stream:
         json.dump(result,stream,indent=2)
     print(result["outcome"],result["moves"],result.get("mission_completion_missing_free_cells"),

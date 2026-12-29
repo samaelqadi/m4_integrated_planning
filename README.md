@@ -2,12 +2,13 @@
 
 Current software stack: Graph Generation -> Cost Function V5 -> Weighted Graph and Hybrid Weighted DFS-NN Global Planner -> modular Local Planner -> simulated Motion Control. The external live controller is not supplied here.
 
+- [Updated Graph Generation setup and validation](GRAPH_GENERATION_UPDATE.md)
 - [Local Planner module, setup and tests](M4_Local_Planner/README.md)
 - [One-page architecture and exact interfaces (PDF)](M4_Local_Planner/M4_Local_Planner_Architecture.pdf)
 - [Architecture and complete typed interface contract](M4_Local_Planner/ARCHITECTURE_AND_INTERFACES.md)
 - [Mission plan](M4_Local_Planner/MISSION_PLAN.md) and [blind release audit](M4_Local_Planner/BLIND_AUDIT.md)
 - [Raw integrated simulation evidence and qualification summary](M4_Local_Planner/results/m4_geometry_integrated_autonomous/qualification_summary.json)
-- [Clean integrated publication verification](integration/local_planner_release_checks/README.md)
+- [Previous Local Planner release verification](integration/local_planner_release_checks/README.md)
 
 The autonomous simulator uses incremental observed occupancy, confirmed poses and native directed edge references. The Local Planner uses bounded motion-primitive A*, swept-volume evidence checks, V5 pricing and Motion Control authorization. After bounded local alternatives are exhausted the Stack receives DEFERRED for event-driven replanning. Flight admits only upstream authorized complete directed movements under the two-case flight policy. Real controller transport and physical capabilities are pending.
 

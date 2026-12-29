@@ -13,6 +13,7 @@ from .capabilities import capabilities_for
 from .fly_validation import FlyClearanceCheck, check_fly_motion, check_fly_position
 from .graph import DirectedGraph, Edge, MovementType, Node, NodeMode, validate_graph
 from .graph_snapshot import GraphSnapshot
+from .overhead import OverheadWalk
 from .transition_validation import TransitionCheck, TransitionLimits, check_land, check_takeoff
 from .walk_graph import DeterministicWalkBuilder, WalkBuildConfig, WalkGraph
 from .walk_graph_conversion import from_walk_graph
@@ -22,10 +23,10 @@ from .world import GridGeometry, WorldModel
 class _MotionSettings(Protocol):
     walk: WalkBuildConfig
     fly_neighbor_radius_m: float
-    fly_clearance_m: float
+    fly_clearance_m: float | None
     staging_height_m: float
-    takeoff: TransitionLimits
-    land: TransitionLimits
+    takeoff: TransitionLimits | None
+    land: TransitionLimits | None
 
 
 def _positive_float(name: str, value: object) -> float:
@@ -38,13 +39,20 @@ def _positive_float(name: str, value: object) -> float:
 def _validate_motion_settings(config: _MotionSettings) -> None:
     if not isinstance(config.walk, WalkBuildConfig):
         raise TypeError("walk must be a WalkBuildConfig")
-    for limits in (config.takeoff, config.land):
+    if config.fly_clearance_m is None:
+        if config.takeoff is not None or config.land is not None:
+            raise ValueError("takeoff and land require fly_clearance_m")
+        return
+    if (isinstance(config.takeoff, TransitionLimits) and isinstance(config.land, TransitionLimits)
+            and config.takeoff.flight_half_height_m != config.land.flight_half_height_m):
+        raise ValueError("takeoff and landing must use the same flight shape")
+    for name, limits in (("takeoff", config.takeoff), ("land", config.land)):
         if not isinstance(limits, TransitionLimits):
-            raise TypeError("takeoff and land must be TransitionLimits")
+            raise TypeError(f"{name} must be a TransitionLimits when flight is configured")
         if limits.clearance_m != config.fly_clearance_m:
-            raise ValueError("FLY and both airborne transition clearances must match")
+            raise ValueError(f"{name}.clearance_m must match fly_clearance_m")
         if limits.contact_radius_m < config.walk.footprint_radius_m:
-            raise ValueError("both transition contact envelopes must cover the WALK footprint")
+            raise ValueError(f"{name}.contact_radius_m must cover walk.footprint_radius_m")
 
 
 def _motion_settings(config: _MotionSettings) -> dict:
@@ -54,8 +62,8 @@ def _motion_settings(config: _MotionSettings) -> dict:
     return {
         "walk": walk, "fly_neighbor_radius_m": config.fly_neighbor_radius_m,
         "fly_clearance_m": config.fly_clearance_m, "staging_height_m": config.staging_height_m,
-        "takeoff": {key: float(value) for key, value in asdict(config.takeoff).items()},
-        "land": {key: float(value) for key, value in asdict(config.land).items()},
+        "takeoff": {key: float(value) for key, value in asdict(config.takeoff).items() if value is not None} if config.takeoff is not None else None,
+        "land": {key: float(value) for key, value in asdict(config.land).items() if value is not None} if config.land is not None else None,
     }
 
 
@@ -64,15 +72,32 @@ class MultimodalBuildConfig:
     walk: WalkBuildConfig
     fly_spacing_m: float
     fly_neighbor_radius_m: float
-    fly_clearance_m: float
+    fly_clearance_m: float | None
     staging_height_m: float
-    takeoff: TransitionLimits
-    land: TransitionLimits
+    takeoff: TransitionLimits | None
+    land: TransitionLimits | None
+
+    rolling_height_m: float | None = None
+    overhead_policy: str = "off"
 
     def __post_init__(self) -> None:
-        for name in ("fly_spacing_m", "fly_neighbor_radius_m", "fly_clearance_m", "staging_height_m"):
+        for name in ("fly_spacing_m", "fly_neighbor_radius_m", "staging_height_m"):
             object.__setattr__(self, name, _positive_float(name, getattr(self, name)))
+        if self.fly_clearance_m is not None:
+            object.__setattr__(self, "fly_clearance_m", _positive_float("fly_clearance_m", self.fly_clearance_m))
+        if self.overhead_policy not in ("off", "occupied", "known_free"):
+            raise ValueError("overhead_policy must be off, occupied or known_free")
+        if self.rolling_height_m is not None or self.overhead_policy != "off":
+            _positive_float("rolling_height_m", self.rolling_height_m)
         _validate_motion_settings(self)
+        for name, limits in (("takeoff", self.takeoff), ("land", self.land)):
+            if limits is not None and self.rolling_height_m is not None:
+                if limits.contact_body_height_m < self.rolling_height_m:
+                    raise ValueError(f"{name}.contact_body_height_m must cover rolling_height_m")
+
+    @property
+    def flight_half_height_m(self):
+        return None if self.takeoff is None else self.takeoff.flight_half_height_m
 
     def settings(self) -> dict:
         return _motion_settings(self) | {"fly_spacing_m": self.fly_spacing_m}
@@ -158,20 +183,20 @@ def _zyx(point: Point3) -> Point3:
     return point[2], point[1], point[0]
 
 
-def _axis_samples(lower: float, upper: float, spacing: float) -> Iterator[float]:
+def _axis_samples(lower: float, upper: float, spacing: float, phase=.5) -> Iterator[float]:
     count = (upper - lower) / spacing
-    if not math.isfinite(count) or lower + spacing / 2 <= lower:
+    if not math.isfinite(count) or lower + spacing * phase <= lower:
         raise ValueError("FLY lattice spacing is not representable for this airspace")
     for index in range(math.ceil(count)):
-        value = lower + (index + 0.5) * spacing
+        value = lower + (index + phase) * spacing
         if value >= upper:
             break
         yield value
 
 
-def _lattice(geometry: VoxelGeometry, spacing: float) -> Iterator[Point3]:
-    xs, ys, zs = (tuple(_axis_samples(lo, hi, spacing))
-                  for lo, hi in zip(geometry.origin_xyz_m, geometry.upper_xyz_m))
+def _lattice(geometry: VoxelGeometry, spacing: float, phase=(.5, .5, .5)) -> Iterator[Point3]:
+    xs, ys, zs = (tuple(_axis_samples(lo, hi, spacing, offset))
+                  for lo, hi, offset in zip(geometry.origin_xyz_m, geometry.upper_xyz_m, phase))
     for z, y, x in product(zs, ys, xs):
         yield x, y, z
 
@@ -220,11 +245,11 @@ def _nearby_pairs(nodes: tuple[Node, ...], radius: float) -> Iterator[tuple[Node
 
 
 def _fly_motions(
-    world: WorldModel, nodes: tuple[Node, ...], radius: float, clearance: float,
+    world: WorldModel, nodes: tuple[Node, ...], radius: float, clearance: float, half_height_m=None,
 ) -> Iterator[FlyMotion]:
     for source, target in _nearby_pairs(nodes, radius):
         for start, end in ((source, target), (target, source)):
-            yield FlyMotion(start.id, end.id, check_fly_motion(world, _xyz(start), _xyz(end), clearance))
+            yield FlyMotion(start.id, end.id, check_fly_motion(world, _xyz(start), _xyz(end), clearance, half_height_m=half_height_m))
 
 
 def _staging_pairs(
@@ -233,7 +258,7 @@ def _staging_pairs(
     for node in nodes:
         walk = _xyz(node)
         stage = (node.x_m, node.y_m, node.z_m + config.staging_height_m)
-        position = check_fly_position(world, stage, config.fly_clearance_m)
+        position = check_fly_position(world, stage, config.fly_clearance_m, half_height_m=config.flight_half_height_m)
         if not position.valid:
             blocked = TransitionCheck("fly_state", position.reason, position.blocking_voxel_zyx)
             yield StagingPair(node.id, stage, position, blocked, blocked)
@@ -254,7 +279,8 @@ def _edge(edge_id: int, source: Node, target: Node, movement: MovementType) -> E
 
 def build_multimodal_graph(world: WorldModel, config: MultimodalBuildConfig) -> MultimodalBuild:
     """Build and validate a deterministic WALK/FLY graph for one static world."""
-    walk_builder = DeterministicWalkBuilder(config.walk)
+    walk_builder = (DeterministicWalkBuilder(config.walk) if config.overhead_policy == "off" else
+                    OverheadWalk(config.walk, config.rolling_height_m, config.overhead_policy))
     walk_graph = walk_builder.build(world)
     converted = from_walk_graph(walk_graph)
     walk_nodes = tuple(converted.nodes.values())
@@ -294,13 +320,13 @@ def _assemble_roadmap(
     lattice_spacing: float | None = None,
 ) -> _RoadmapAssembly:
     """Validate aerial samples, share staging nodes and assemble the directed graph."""
-    fly_available = capabilities_for(world).fly_clearance
+    fly_available = config.fly_clearance_m is not None and capabilities_for(world).fly_clearance
     edges = list(walk_edges)
     samples, motions, staging = (), (), ()
     fly_nodes = ()
 
     if fly_available:
-        samples = tuple(FlySample(point, check_fly_position(world, point, config.fly_clearance_m))
+        samples = tuple(FlySample(point, check_fly_position(world, point, config.fly_clearance_m, half_height_m=config.flight_half_height_m))
                         for point in fly_candidates)
         staging = tuple(_staging_pairs(world, walk_nodes, config))
         stages = {pair.xyz_m for pair in staging if pair.usable}
@@ -316,7 +342,7 @@ def _assemble_roadmap(
         fly_by_xyz = {_xyz(node): node for node in fly_nodes}
         fly_by_id = {node.id: node for node in fly_nodes}
         motions = tuple(_fly_motions(world, fly_nodes, config.fly_neighbor_radius_m,
-                                    config.fly_clearance_m))
+                                    config.fly_clearance_m, config.flight_half_height_m))
         next_id = next_edge_id
         walk_by_id = {node.id: node for node in walk_nodes}
         for motion in motions:

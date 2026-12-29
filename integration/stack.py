@@ -1,11 +1,12 @@
 """Serialized event interface. One instance per unique graph and fixed frame."""
 from types import MappingProxyType
 
-from m4_planning_core.generation import GraphGenerator
+from m4_planning_core.generation import GraphGenerator, Profile
+from m4_planning_core.tuned_profiles import tuned_generator
 from .m4_costfunction import CostFunction, PythonKernel, timestamp, uid, text
 from ._native import Bridge
 
-PROFILE = 'I'
+PROFILE = Profile.DEFAULT
 PRIMITIVES = {'FORWARD': 0, 'TAKEOFF': 2, 'FLY': 3, 'LAND': 4, 'ROTATE': 5}
 RESULTS = ('IN_PROGRESS', 'SUCCEEDED', 'FAILED', 'STOPPED_EARLY', 'CANCELLED', 'DEFERRED')
 
@@ -29,7 +30,8 @@ def node_record(i, pose):
 
 class Stack:
     def __init__(self, graph_id, frame, config, authorize_air, *, rotation_cost_per_rad, legacy_places=False, sensor_range=None, near_range=0.,
-                 seed=7, profile=PROFILE, kernel=None, rotation_enabled=False, completion_evidence=None):
+                 seed=7, profile=None, profile_file=None, kernel=None, rotation_enabled=False,
+                 completion_evidence=None):
         import math
         if sensor_range is not None and (legacy_places or not math.isfinite(sensor_range)
                 or not 0 <= near_range <= sensor_range or sensor_range == 0):
@@ -45,7 +47,15 @@ class Stack:
         self._check_evidence = False
         self.id = text(graph_id, 'graph_id')
         self.frame = text(frame, 'frame')
-        self.generator = GraphGenerator(graph_id, config, profile=profile, seed=seed, rotation_enabled=rotation_enabled)
+        if profile_file is None:
+            # Legacy streams can deliberately supply different limits for each
+            # direction. Generation still validates each transition separately.
+            self.generator = GraphGenerator(graph_id, config, profile=PROFILE if profile is None else profile,
+                                            seed=seed, rotation_enabled=rotation_enabled,
+                                            require_transition_height=False)
+        else:
+            self.generator = tuned_generator(graph_id, config, profile_file, profile=profile, seed=seed,
+                                             rotation_enabled=rotation_enabled)
         self._bridge = Bridge(graph_id, frame)
         if rotation_cost_per_rad is None:
             raise ValueError('explicit rotation coefficient required')
@@ -130,8 +140,13 @@ class Stack:
             if self._range is not None:
                 if hasattr(self,'_floor'):
                     import numpy as np
-                    if (np.any((self._floor!=-1)&(world.occupancy!=self._floor)) or
-                            (self._sky is not None and np.any((self._sky!=-1)&(world.airspace.occupancy!=self._sky)))):
+                    old_air = self._world.airspace
+                    new_air = world.airspace
+                    if (self._world.geometry != world.geometry
+                            or (old_air is None) != (new_air is None)
+                            or np.any((self._floor != -1) & (world.occupancy != self._floor))
+                            or (old_air is not None and (old_air.geometry != new_air.geometry
+                                 or np.any((self._sky != -1) & (new_air.occupancy != self._sky))))):
                         self._seen.clear()
                 self._world = world
                 self._floor = world.occupancy

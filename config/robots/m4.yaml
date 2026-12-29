@@ -1,0 +1,14 @@
+# CAD rolling dimensions.
+rolling_length_m: 0.468
+rolling_width_m: 0.390
+rolling_height_m: 0.334
+# Provisional additional clearance.
+safety_margin_m: 0.03
+flight_clearance_m: null
+
+# CAD flight dimensions and provisional flight margin.
+flight_length_m: 0.468
+flight_width_m: 0.537
+flight_height_m: 0.282
+flight_margin_m: 0.03
+flight_shape: sphere

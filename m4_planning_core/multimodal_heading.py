@@ -81,30 +81,35 @@ def motion(a,b,kind,turn=0.):
     return Motion(a,b,kind,math.dist(a[:3],b[:3]),horizontal,dz,math.atan2(dz,horizontal),turn)
 
 
-def aircraft_check(world,a,b,radius):
-    return check_fly_motion(world,a,b,radius)
+def aircraft_check(world,a,b,radius,**shape):
+    return check_fly_motion(world,a,b,radius,**shape)
 
 
 def compose(world, ground, flight, policy, takeoff, land, *, fly_check=aircraft_check,
             transition_check=None, attachment=(), links=()):
     """Choose the tile-center-nearest ground position, then check both directions."""
     g={i:ground_pose(p) for i,p in ground.states.items()}
-    f={i:flight_pose_key(n) for i,n in flight.graph.nodes.items()}
+    f={} if flight is None else {i:flight_pose_key(n) for i,n in flight.graph.nodes.items()}
     poses=set(g.values())|set(f.values())
     moves={motion(g[i],g[e.target_id],e.motion,e.turn_rad) for i,arcs in ground.outgoing.items() for e in arcs}
     poses.update(attachment)
     moves.update(links)
+    if flight is None:
+        return MultimodalGraph(tuple(sorted(poses)),tuple(sorted(moves,key=motion_key)),())
     moves.update(motion(f[e.source_id],f[e.target_id],MovementType.FLY) for e in flight.graph.edges.values())
     pads=[]
     if takeoff.clearance_m != flight.config.clearance_m or land.clearance_m != flight.config.clearance_m:
-        raise ValueError("staging and flight must use the same sphere clearance")
+        raise ValueError("staging and flight must use the same horizontal clearance")
+    half_height = flight.config.half_height_m
+    if any(limits.flight_half_height_m != half_height for limits in (takeoff, land)):
+        raise ValueError("staging and flight must use the same flight shape")
+    shape = {} if half_height is None else {"half_height_m": half_height}
     if world.airspace is None or not world.airspace.has_known_free:
         return MultimodalGraph(tuple(sorted(poses)),tuple(sorted(moves,key=motion_key)),())
     by_position=defaultdict(list)
     for p in poses:
-        if p[4] != NodeMode.WALK:
-            continue
-        by_position[p[:3]].append(p)
+        if p[4] == NodeMode.WALK:
+            by_position[p[:3]].append(p)
     x0,y0=world.geometry.origin_x_m,world.geometry.origin_y_m
     size=policy.tile_m
     tiles={}
@@ -114,7 +119,7 @@ def compose(world, ground, flight, policy, takeoff, land, *, fly_check=aircraft_
         rank=(math.dist(p[:2],center),p)
         if cell not in tiles or rank < tiles[cell]:
             tiles[cell]=rank
-    selected={v[1] for v in tiles.values()}
+    selected = {v[1] for v in tiles.values()}
     if attachment:
         selected.add(attachment[0][:3])
     for a in sorted(selected):
@@ -139,8 +144,8 @@ def compose(world, ground, flight, policy, takeoff, land, *, fly_check=aircraft_
             choices=sorted((d,i,p) for i,p in f.items() if p!=q and
                            (d:=math.dist(b,p[:3]))<=policy.attachment_m)
             for _,_,p in choices[:policy.checks]:
-                out=fly_check(world,b,p[:3],flight.config.clearance_m)
-                inc=fly_check(world,p[:3],b,flight.config.clearance_m)
+                out=fly_check(world,b,p[:3],flight.config.clearance_m,**shape)
+                inc=fly_check(world,p[:3],b,flight.config.clearance_m,**shape)
                 attachments.append((p,out,inc))
                 if out.valid:
                     moves.add(motion(q,p,MovementType.FLY))
@@ -251,17 +256,19 @@ class SafetyReuse:
         self.entries[key]=result
         return result
 
-    def flight(self,world,a,b,radius):
+    def flight(self,world,a,b,radius,*,half_height_m=None):
+        shape = {"half_height_m": half_height_m}
+        extent = max(radius, half_height_m or 0.)
         air=world.airspace
         if air is None:
-            return check_fly_motion(world,a,b,radius)
+            return check_fly_motion(world,a,b,radius,**shape)
         g=air.geometry
-        scale=max(radius,g.resolution_m,*(abs(x) for p in (a,b,g.origin_xyz_m,g.upper_xyz_m) for x in p))
-        bounds=window((a,b),g.origin_xyz_m,g.shape_zyx[::-1],g.resolution_m,radius+max(1e-9,8*math.ulp(scale)))
-        return self.read(("flight",a,b,radius),None,bounds,lambda:check_fly_motion(world,a,b,radius))
+        scale=max(extent,g.resolution_m,*(abs(x) for p in (a,b,g.origin_xyz_m,g.upper_xyz_m) for x in p))
+        bounds=window((a,b),g.origin_xyz_m,g.shape_zyx[::-1],g.resolution_m,extent+max(1e-9,8*math.ulp(scale)))
+        return self.read(("flight",a,b,radius,half_height_m),None,bounds,lambda:check_fly_motion(world,a,b,radius,**shape))
 
-    def position(self,world,p,radius):
-        return self.flight(world,p,p,radius)
+    def position(self,world,p,radius,**shape):
+        return self.flight(world,p,p,radius,**shape)
 
     def transition(self,world,a,b,walk,limits,kind):
         g=world.geometry
@@ -272,7 +279,7 @@ class SafetyReuse:
                       max(limits.support_radius_m,walk.footprint_radius_m)+tol)
         top=(a[0],a[1],a[2]+limits.lift_gap_m+limits.contact_body_height_m)
         air=window((a,b,top),ag.origin_xyz_m,ag.shape_zyx[::-1],ag.resolution_m,
-                   max(limits.clearance_m,limits.contact_radius_m)+tol)
+                   max(limits.airborne_half_height_m,limits.contact_radius_m)+tol)
         def compute():
             if kind is MovementType.TAKEOFF:
                 return check_takeoff(world,a,b,walk_config=walk,limits=limits)

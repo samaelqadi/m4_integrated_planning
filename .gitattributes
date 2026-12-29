@@ -1,0 +1,6 @@
+build.sh text eol=lf
+golden/*.json text eol=lf
+artifacts/mission_3b_ground/selected.json text eol=lf
+artifacts/mission_5_flight/selected.json text eol=lf
+artifacts/mission_6/selected.json text eol=lf
+integration/validation/*.sh text eol=lf

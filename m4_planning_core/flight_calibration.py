@@ -1,4 +1,4 @@
-"""Observed-volume calibration for spherical flight roadmaps."""
+"""Observed-volume calibration for flight roadmaps."""
 
 from dataclasses import dataclass
 from itertools import product
@@ -21,8 +21,11 @@ class FlightVolume:
     valid_m3: float
 
 
-def estimate_flight_volume(world, clearance_m, *, probe_spacing_m=None, max_probes=100_000, previous=None, dirty_voxels=None):
-    """Estimate the volume of valid sphere centers using midpoint quadrature."""
+def estimate_flight_volume(world, clearance_m, *, probe_spacing_m=None, max_probes=100_000, previous=None, dirty_voxels=None,
+                           half_height_m=None):
+    """Estimate the volume of valid flight centers using midpoint quadrature."""
+    if type(max_probes) is not int or max_probes < 1:
+        raise ValueError("max_probes must be a positive integer")
     if world.airspace is None:
         return FlightVolume(np.zeros((0, 0, 0), dtype=bool), (0., 0., 0.), 0., 0.)
     grid = world.airspace.geometry
@@ -32,18 +35,26 @@ def estimate_flight_volume(world, clearance_m, *, probe_spacing_m=None, max_prob
     widths = tuple(hi-lo for lo,hi in zip(grid.origin_xyz_m, grid.upper_xyz_m))
     counts = tuple(math.ceil(width/spacing) for width in widths)
     if math.prod(counts) > max_probes:
-        raise ValueError("flight quadrature exceeds max_probes")
+        # Coarsen quadrature only. Collision checks still use the native voxels.
+        lower, upper = spacing, max(widths)
+        for _ in range(48):
+            trial = (lower + upper) / 2
+            if math.prod(math.ceil(width / trial) for width in widths) <= max_probes:
+                upper = trial
+            else:
+                lower = trial
+        counts = tuple(math.ceil(width / upper) for width in widths)
     pitch = tuple(width/n for width,n in zip(widths, counts))
     axes = [lo+(np.arange(n)+.5)*dx for lo,n,dx in zip(grid.origin_xyz_m, counts, pitch)]
     if previous is None or dirty_voxels is None:
-        valid = np.fromiter((check_fly_position(world, point, clearance_m).valid for point in product(*axes)),
+        valid = np.fromiter((check_fly_position(world, point, clearance_m, half_height_m=half_height_m).valid for point in product(*axes)),
                             dtype=bool, count=math.prod(counts)).reshape(counts)
     else:
         from scipy.ndimage import maximum_filter
 
         # Conservative cell dilation covers every stationary sphere dependency.
         # The extra cell absorbs closed faces and boundary roundoff.
-        reach = math.ceil(clearance_m/grid.resolution_m) + 2
+        reach = math.ceil(max(clearance_m, half_height_m or 0.) / grid.resolution_m) + 2
         affected = maximum_filter(dirty_voxels, size=2*reach+1, mode="constant", cval=0)
         indexes = [np.minimum(count-1, np.floor((axis-lo)/grid.resolution_m).astype(int))
                    for axis,lo,count in zip(axes,grid.origin_xyz_m,reversed(grid.shape_zyx))]
@@ -52,7 +63,8 @@ def estimate_flight_volume(world, clearance_m, *, probe_spacing_m=None, max_prob
             raise ValueError("previous calibration grid differs")
         valid = previous.valid_xyz.copy()
         for i,j,k in np.argwhere(affected_xyz):
-            valid[i,j,k] = check_fly_position(world,(axes[0][i],axes[1][j],axes[2][k]),clearance_m).valid
+            valid[i,j,k] = check_fly_position(world,(axes[0][i],axes[1][j],axes[2][k]),clearance_m,
+                                              half_height_m=half_height_m).valid
     valid.setflags(write=False)
     sampled = math.prod(widths)
     return FlightVolume(valid, pitch, sampled, sampled * (int(valid.sum()) / valid.size))

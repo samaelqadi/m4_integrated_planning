@@ -28,23 +28,34 @@ class TransitionLimits:
     contact_radius_m: float
     contact_body_height_m: float
     lift_gap_m: float
+    flight_half_height_m: float | None = None
 
     def __post_init__(self) -> None:
         for field in fields(self):
             value = getattr(self, field.name)
+            if field.name == "flight_half_height_m" and value is None:
+                continue
             if (isinstance(value, bool) or not isinstance(value, Real)
                     or not math.isfinite(value) or value < 0):
                 raise ValueError(f"{field.name} must be finite and nonnegative")
         if self.max_slope_rad > math.pi / 2:
             raise ValueError("max_slope_rad cannot exceed pi/2")
         if not self.support_radius_m >= self.contact_radius_m >= self.clearance_m > 0:
-            raise ValueError("support radius must cover contact radius and positive FLY clearance")
-        if self.contact_body_height_m < 2 * self.clearance_m:
-            raise ValueError("contact envelope height must cover the airborne sphere at the join")
-        if self.lift_gap_m <= 0 or self.min_staging_height_m < self.clearance_m + self.lift_gap_m:
-            raise ValueError("staging height must reach the airborne join with a positive lift gap")
+            raise ValueError("support_radius_m must be >= contact_radius_m >= clearance_m > 0")
+        if self.flight_half_height_m == 0:
+            raise ValueError("flight_half_height_m must be positive")
+        if self.contact_body_height_m < 2 * self.airborne_half_height_m:
+            raise ValueError("contact_body_height_m must be >= the airborne envelope height")
+        if self.lift_gap_m <= 0:
+            raise ValueError("lift_gap_m must be positive")
+        if self.min_staging_height_m < self.airborne_half_height_m + self.lift_gap_m:
+            raise ValueError("min_staging_height_m must be >= the airborne half height plus lift gap")
         if not math.isfinite(self.lift_gap_m + self.contact_body_height_m):
             raise ValueError("the total contact envelope height must be finite")
+
+    @property
+    def airborne_half_height_m(self):
+        return self.clearance_m if self.flight_half_height_m is None else self.flight_half_height_m
 
 
 @dataclass(frozen=True)
@@ -156,17 +167,17 @@ def _check_contact_column(
 
 
 def _check_airborne(
-    world: WorldModel, path: tuple[Point3, ...], clearance_m: float,
+    world: WorldModel, path: tuple[Point3, ...], limits: TransitionLimits,
 ) -> TransitionCheck:
     for index, (start, end) in enumerate(zip(path, path[1:])):
-        check = check_fly_motion(world, start, end, clearance_m)
+        check = check_fly_motion(world, start, end, limits.clearance_m, half_height_m=limits.flight_half_height_m)
         if not check.valid:
             return TransitionCheck("airborne_motion", check.reason, check.blocking_voxel_zyx, index)
     return TransitionCheck()
 
 
-def _check_staging(world: WorldModel, point: Point3, clearance_m: float) -> TransitionCheck:
-    check = check_fly_position(world, point, clearance_m)
+def _check_staging(world: WorldModel, point: Point3, limits: TransitionLimits) -> TransitionCheck:
+    check = check_fly_position(world, point, limits.clearance_m, half_height_m=limits.flight_half_height_m)
     if not check.valid:
         return TransitionCheck("fly_state", check.reason, check.blocking_voxel_zyx)
     return TransitionCheck()
@@ -190,15 +201,15 @@ def check_takeoff(
         return ground
     if fly_xyz[2] - base < limits.min_staging_height_m:
         return TransitionCheck("fly_state", "staging_height")
-    staging = _check_staging(world, fly_xyz, limits.clearance_m)
+    staging = _check_staging(world, fly_xyz, limits)
     if not staging.valid:
         return staging
     x, y, _ = walk_xyz
     contact = _check_contact_column(world, x, y, base, limits)
     if not contact.valid:
         return contact
-    join = (x, y, base + (limits.clearance_m + limits.lift_gap_m))
-    return _check_airborne(world, (join, *airborne_waypoints, fly_xyz), limits.clearance_m)
+    join = (x, y, base + (limits.airborne_half_height_m + limits.lift_gap_m))
+    return _check_airborne(world, (join, *airborne_waypoints, fly_xyz), limits)
 
 
 def check_land(
@@ -207,7 +218,7 @@ def check_land(
 ) -> TransitionCheck:
     """Check inbound FLY motion and a supported touchdown with LAND-specific limits."""
     _check_inputs(walk_config, limits, fly_xyz, walk_xyz, *airborne_waypoints)
-    staging = _check_staging(world, fly_xyz, limits.clearance_m)
+    staging = _check_staging(world, fly_xyz, limits)
     if not staging.valid:
         return staging
     base, ground = _check_ground(world, walk_xyz, walk_config, limits)
@@ -216,8 +227,8 @@ def check_land(
     if fly_xyz[2] - base < limits.min_staging_height_m:
         return TransitionCheck("fly_state", "staging_height")
     x, y, _ = walk_xyz
-    join = (x, y, base + (limits.clearance_m + limits.lift_gap_m))
-    airborne = _check_airborne(world, (fly_xyz, *airborne_waypoints, join), limits.clearance_m)
+    join = (x, y, base + (limits.airborne_half_height_m + limits.lift_gap_m))
+    airborne = _check_airborne(world, (fly_xyz, *airborne_waypoints, join), limits)
     if not airborne.valid:
         return airborne
     return _check_contact_column(world, x, y, base, limits)

@@ -35,19 +35,35 @@ class HeadingLattice:
     states: dict[int, HeadingGroundState]
     outgoing: dict[int, tuple[HeadingEdge, ...]]
     forward_candidate_checks: int = 0
+    phase_cells: tuple[int, int] = (0, 0)
 
 
 def build_heading_lattice(world: WorldModel, config: WalkBuildConfig, *, headings: int = 4,
-                          positions=None, validator=None) -> HeadingLattice:
+                          positions=None, validator=None, phase_cells=(0, 0), position_checker=None) -> HeadingLattice:
     """Lift each valid position into H yaw bins and validate explicit directed actions."""
     if type(headings) is not int or headings not in (4, 8):
         raise ValueError("headings must be 4 or 8")
+    stride = config.node_stride_cells
+    if len(phase_cells) != 2 or any(type(p) is not int or not 0 <= p < stride for p in phase_cells):
+        raise ValueError("row and column phases must lie within the lattice stride")
     if positions is None:
-        _, positions = DeterministicWalkBuilder(config).sample_positions(world)
+        checker = position_checker if position_checker is not None else DeterministicWalkBuilder(config)
+        if phase_cells == (0, 0):
+            _, positions = checker.sample_positions(world)
+        else:
+            from .walk_graph import WalkNode
+
+            grid = world.geometry
+            positions = []
+            for row in range(phase_cells[0], grid.rows, stride):
+                for col in range(phase_cells[1], grid.cols, stride):
+                    x, y = grid.cell_to_xy(row, col)
+                    state = checker.check_state(world, x, y)
+                    if state.valid:
+                        positions.append(WalkNode(row * grid.cols + col, row, col, x, y, state.ground_z_m))
     by_cell = {(p.row, p.col): p for p in positions}
     step_angle = math.tau / headings
     offsets = OFFSETS_8[::8 // headings]
-    stride = config.node_stride_cells
     states = {p.id * headings + h: HeadingGroundState(p.x_m, p.y_m, p.z_m, h * step_angle)
               for p in positions for h in range(headings)}
     outgoing = {}
@@ -75,7 +91,7 @@ def build_heading_lattice(world: WorldModel, config: WalkBuildConfig, *, heading
                     length = math.dist((p.x_m, p.y_m, p.z_m), (target.x_m, target.y_m, target.z_m))
                     arcs.append(HeadingEdge(target_id, HeadingMotion.FORWARD, length, 0.0))
             outgoing[base + h] = tuple(arcs)
-    return HeadingLattice(config, headings, len(positions), states, outgoing, forward_candidate_checks)
+    return HeadingLattice(config, headings, len(positions), states, outgoing, forward_candidate_checks, phase_cells)
 
 
 @dataclass(frozen=True)
@@ -160,11 +176,13 @@ class HeadingAttachmentGraph(Protocol):
 
 
 def heading_attachments(world: WorldModel, lattice: HeadingAttachmentGraph, endpoint: HeadingGroundState, *,
-                        outgoing: bool, max_distance_m: float) -> tuple[HeadingAttachment, ...]:
+                        outgoing: bool, max_distance_m: float,
+                        validator: HeadingGroundValidator | None = None) -> tuple[HeadingAttachment, ...]:
     """Find validated start-to-grid or grid-to-goal connections without snapping."""
     if not math.isfinite(max_distance_m) or max_distance_m < 0:
         raise ValueError("attachment distance must be finite and nonnegative")
-    validator = HeadingGroundValidator(lattice.config)
+    if validator is None:
+        validator = HeadingGroundValidator(lattice.config)
     if not validator.check_state(world, endpoint):
         return ()
 

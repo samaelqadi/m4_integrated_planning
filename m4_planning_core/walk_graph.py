@@ -209,6 +209,29 @@ class DeterministicWalkBuilder:
                     touched.append((row, col))
         return tuple(touched)
 
+    def _clear(self, world: WorldModel, x_low: float, x_high: float, y_low: float, y_high: float,
+               limit: float) -> bool:
+        """True when every cell near the sweep is free, known and level within limit.
+
+        The window covers more cells than the footprint can touch, so True settles
+        the answer without per-cell geometry. False only means: check exactly.
+        """
+        grid = world.geometry
+        size = grid.resolution_m
+        reach = self.config.footprint_radius_m + 1e-6
+        col = max(0, math.floor((x_low - reach - grid.origin_x_m) / size) - 1)
+        col_stop = min(grid.cols, math.floor((x_high + reach - grid.origin_x_m) / size) + 2)
+        row = max(0, math.floor((y_low - reach - grid.origin_y_m) / size) - 1)
+        row_stop = min(grid.rows, math.floor((y_high + reach - grid.origin_y_m) / size) + 2)
+        if (world.occupancy[row:row_stop, col:col_stop] != Occupancy.FREE).any():
+            return False
+        height = world.elevation_m[row:row_stop, col:col_stop]
+        return bool(height.max() - height.min() <= limit)  # NaN compares False
+
+    def _sample_state(self, world: WorldModel, x_m: float, y_m: float) -> WalkStateCheck:
+        """State check used for the samples along a motion."""
+        return self.check_state(world, x_m, y_m)
+
     def check_state(self, world: WorldModel, x_m: float, y_m: float) -> WalkStateCheck:
         """Allow map-edge tangency with an in-bounds centre; reject blocked cell contact."""
         grid = world.geometry
@@ -229,6 +252,8 @@ class DeterministicWalkBuilder:
         ground_z = float(world.elevation_m[center_row, center_col])
         if not math.isfinite(ground_z):
             return WalkStateCheck(False, None, 'center_elevation_unknown')
+        if self._clear(world, x_m, x_m, y_m, y_m, self.config.max_support_variation_m):
+            return WalkStateCheck(True, ground_z, None)
         elevations = []
         for row, col in self._footprint_cells(grid, x_m, y_m, radius):
             if world.occupancy[row, col] != Occupancy.FREE:
@@ -342,6 +367,16 @@ class DeterministicWalkBuilder:
         horizontal = math.hypot(dx, dy)
         if not math.isfinite(horizontal) or horizontal <= 0:
             return False
+        grid = world.geometry
+        margin = self.config.footprint_radius_m + 1e-9
+        x_end = grid.origin_x_m + grid.cols * grid.resolution_m
+        y_end = grid.origin_y_m + grid.rows * grid.resolution_m
+        if all(min(p.x_m - grid.origin_x_m, x_end - p.x_m, p.y_m - grid.origin_y_m, y_end - p.y_m) >= margin
+               for p in (source, target)) and self._clear(
+                   world, min(source.x_m, target.x_m), max(source.x_m, target.x_m),
+                   min(source.y_m, target.y_m), max(source.y_m, target.y_m),
+                   min(self.config.max_support_variation_m, self.config.max_step_height_m)):
+            return True
         interval = world.geometry.resolution_m / 4
         sample_count = max(1, math.ceil(horizontal / interval))
         previous_z = None
@@ -349,7 +384,7 @@ class DeterministicWalkBuilder:
             fraction = index / sample_count
             x = target.x_m if index == sample_count else source.x_m + fraction * dx
             y = target.y_m if index == sample_count else source.y_m + fraction * dy
-            check = self.check_state(world, x, y)
+            check = self._sample_state(world, x, y)
             if not check.valid:
                 return False
             if previous_z is not None and abs(check.ground_z_m - previous_z) > (

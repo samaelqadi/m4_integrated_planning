@@ -79,13 +79,13 @@ def audit_vertical(env, world, a, b, walk, limits, reference):
         idx=(k,i,j)
         if air.occupancy[idx]!=VoxelOccupancy.FREE and intersects(Box(*ag.voxel_bounds(idx))):
             return False
-    join=(*a[:2],a[2]+(limits.clearance_m+limits.lift_gap_m))
+    join=(*a[:2],a[2]+(limits.airborne_half_height_m+limits.lift_gap_m))
     return reference.check(b,b) is None and reference.check(join,b) is None
 
 
 def audit_composition(env, world, graph, ground, flight, policy, takeoff, land, reference=None):
     """Independently enumerate tiles, caps and accepted cross-mode arcs."""
-    reference=reference or FlightReference(env,world,flight.config.clearance_m)
+    reference=reference or FlightReference(env,world,flight.config.clearance_m,flight.config.half_height_m)
     errors=[]
     groups=defaultdict(list)
     for state in ground.states.values():

@@ -1,9 +1,10 @@
 """Heading-aware ground roadmap over the production PRM sample stream."""
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from itertools import pairwise
 import math
 
+from .sampling_options import BridgeReport, neighbor_count
 from .graph import Node, NodeMode
 from .heading_lattice import HeadingEdge, HeadingMotion
 from .heading_validation import HeadingGroundState, HeadingGroundValidator, shortest_turn
@@ -20,6 +21,7 @@ class HeadingPrm:
     outgoing: dict[int, tuple[HeadingEdge, ...]]
     walk_motions: tuple[WalkMotion, ...]
     sampling_attempts: int
+    bridge: BridgeReport = BridgeReport()
 
     @property
     def config(self) -> WalkBuildConfig:
@@ -35,6 +37,12 @@ def build_heading_prm(world: WorldModel, config: PrmBuildConfig,
                       candidate_arcs=None) -> HeadingPrm:
     if sampling is None:
         sampling = sample_prm_walk(world, config, PrmMethod(method))
+    if config.k_growth is not None:
+        k = neighbor_count(config.walk_max_candidate_neighbors, len(sampling.nodes), config.k_growth)
+        budget = config.walk_candidate_check_budget
+        if config.walk_backfill and budget is not None:
+            budget = math.ceil(budget / config.walk_max_candidate_neighbors * k)
+        config = replace(config, walk_max_candidate_neighbors=k, walk_candidate_check_budget=budget)
     nodes = tuple(Node(p.id, p.x_m, p.y_m, float(p.z_m), NodeMode.WALK) for p in sampling.nodes)
     if validator is None:
         validator = HeadingGroundValidator(config.walk)
@@ -86,4 +94,4 @@ def build_heading_prm(world: WorldModel, config: PrmBuildConfig,
                     outgoing[source].append(HeadingEdge(target, HeadingMotion.ROTATE, 0.0, turn))
 
     return HeadingPrm(config, sampling.nodes, states,
-                      {key: tuple(edges) for key, edges in outgoing.items()}, motions, len(sampling.samples))
+                      {key: tuple(edges) for key, edges in outgoing.items()}, motions, len(sampling.samples), sampling.bridge)
