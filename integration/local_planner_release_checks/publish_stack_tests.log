@@ -1,0 +1,3 @@
+PASS directed transition authorization, removal, cancellation, restoration, completion
+PASS incremental, cache parity, rotation, feedback, failure, stale commands, removal, recovery
+PASS temporary exclusions, alternative route, durable failure, late deferral, changed edge
