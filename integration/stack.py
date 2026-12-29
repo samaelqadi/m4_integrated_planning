@@ -115,13 +115,15 @@ class Stack:
             if self._pending:
                 self._cancelled = True
         self._check_evidence = self._evidence is not None
+        anchor_conflict = False
         try:
             timestamp(stamp_ns, 'timestamp')
             if world.frame_id is not None and world.frame_id != self.frame:
                 raise ValueError('frame changed')
             anchor = self.revision.states.get(self._anchor_id) if self.revision else None
             if confirmed_pose is not None:
-                if self._pending or (anchor is not None and confirmed_pose != anchor):
+                anchor_conflict = anchor is not None and confirmed_pose != anchor
+                if self._pending or anchor_conflict:
                     raise ValueError('conflicting anchor or unfinished command')
                 anchor = confirmed_pose
             rev = self.generator.update_heading(world, map_revision=map_revision, anchor=anchor).revision
@@ -170,6 +172,8 @@ class Stack:
             self._cancelled = True
             self._bridge.suspend()
             self._ready = False
+            if anchor_conflict:
+                self._anchor_id = None
             self._weights.clear()
             # A post-pricing failure may already have advanced V5. Restart with
             # a full trusted publication, even if generation reuses its revision.

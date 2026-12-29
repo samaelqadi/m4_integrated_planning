@@ -1,0 +1,34 @@
+{
+  "actual_run_count": 4,
+  "actual_v2_stack": true,
+  "aligned_ground_graph": true,
+  "families": [
+    "open_room"
+  ],
+  "geometry": "m4-drawings-simulation-walk-base-fly-center",
+  "launch_xy_m": [
+    0.625,
+    1.5
+  ],
+  "max_decisions": 96,
+  "methods": [
+    "motion_primitive_search"
+  ],
+  "panoramic_simulated_sensor": true,
+  "planned_run_count": 4,
+  "planner_params": {
+    "dynamic_wait_enabled": true,
+    "longest_prefix_first": true,
+    "reuse_segment_checks": true
+  },
+  "planner_profile": "efficient_dynamic_wait",
+  "probe_remaining_observation": false,
+  "runner_sha256": "0230120edc20007dc12f81efc3b06436caacaaa4fd6bb1e040d1567aacdacc09",
+  "scan_traversed_path_options": [
+    false,
+    true
+  ],
+  "simulation_sha256": "e7b01aec82c3ca23d2b666e27f7467eeff7bac010bf61b50fc4fac182c451dc6",
+  "source_sha256": "92cd7a10c713ba6cb98148f634c5510efe627ef67d9ebf26f4514acc989843a0",
+  "timers_used": false
+}

@@ -1,3 +1,34 @@
+# Integrated M4 planning - Local Planner v1.0
+
+Current software stack: Graph Generation -> Cost Function V5 -> Weighted Graph and Hybrid Weighted DFS-NN Global Planner -> modular Local Planner -> simulated Motion Control. The external live controller is not supplied here.
+
+- [Local Planner module, setup and tests](M4_Local_Planner/README.md)
+- [One-page architecture and exact interfaces (PDF)](M4_Local_Planner/M4_Local_Planner_Architecture.pdf)
+- [Architecture and complete typed interface contract](M4_Local_Planner/ARCHITECTURE_AND_INTERFACES.md)
+- [Mission plan](M4_Local_Planner/MISSION_PLAN.md) and [blind release audit](M4_Local_Planner/BLIND_AUDIT.md)
+- [Raw integrated simulation evidence and qualification summary](M4_Local_Planner/results/m4_geometry_integrated_autonomous/qualification_summary.json)
+
+The autonomous simulator uses incremental observed occupancy, confirmed poses and native directed edge references. The Local Planner uses bounded motion-primitive A*, swept-volume evidence checks, V5 pricing and Motion Control authorization. After bounded local alternatives are exhausted the Stack receives DEFERRED for event-driven replanning. Flight admits only upstream authorized complete directed movements under the two-case flight policy. Real controller transport and physical capabilities are pending.
+
+## Reproduce the current Local Planner integration
+
+From the root on Linux or WSL, with Python 3.12 and the validation dependencies:
+
+```sh
+python -m pip install -r M4_Local_Planner/requirements-validation.txt pybind11==3.1.0
+M4_COUNT_OPS=1 bash build.sh
+export M4_PROVIDER_ROOT="$PWD"
+export PYTHONPATH="$PWD/M4_Local_Planner:$PWD"
+cd M4_Local_Planner
+python -m pytest -q -rs tests
+```
+
+See [SOURCE_REVISION.md](SOURCE_REVISION.md) for the source relationship. The current version passed the targeted software simulation qualification and blind tests. Final locked mission evaluation and live hardware integration are open.
+
+---
+
+## Historical upstream research and prior reproduction
+
 # Autonomous M4 exploration
 
 No destination list, endpoint or mandatory return. The simulation uses Profile I, V5 and Hybrid Weighted DFS–NN 1.0. The Python part of the Global Planner (integration/exploration.py) computes viewpoints from observed occupancy. The native route selector receives only internally chosen states. No geometry or cost changes were made to the routing algorithm.
@@ -27,7 +58,7 @@ Current evidence is autonomous.csv and AUTONOMY_TESTS.txt. The CSV uses one proc
 
 **Profile I** is selected. Read [results](planner_correction/RESULTS.md) and [reproduction commands](planner_correction/README.md). Older research and root CSVs are historical.
 
-Observed WorldModel → GraphGenerator.update_heading → V5 CostFunction.process → native Hybrid Weighted DFS–NN (1.0) → movement reference or cancellation. No controller, Local Planner or ROS transport is included. The Python cost kernel runs by default. The candidate archive, including the original verification and backend files, is in integration/V5_candidate.zip.
+Observed WorldModel → GraphGenerator.update_heading → V5 CostFunction.process → native Hybrid Weighted DFS–NN (1.0) → movement reference or cancellation. The historical upstream-only snapshot predates the Local Planner release; live controller and ROS transport are external. The Python cost kernel runs by default. The candidate archive, including the original verification and backend files, is in integration/V5_candidate.zip.
 
 ## Reproduce on Linux
 

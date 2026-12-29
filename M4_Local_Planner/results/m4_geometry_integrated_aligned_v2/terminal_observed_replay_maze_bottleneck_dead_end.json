@@ -1,0 +1,55 @@
+{
+  "family": "maze_bottleneck_dead_end",
+  "reproduced_publications": 32,
+  "observed_ground_support": [
+    {
+      "segment": [
+        [
+          1.0,
+          0.4375,
+          0.0
+        ],
+        [
+          1.75,
+          0.4375,
+          0.0
+        ]
+      ],
+      "reason": null
+    },
+    {
+      "segment": [
+        [
+          1.75,
+          0.4375,
+          0.0
+        ],
+        [
+          1.75,
+          1.625,
+          0.0
+        ]
+      ],
+      "reason": "unknown"
+    }
+  ],
+  "replay_profile": "I",
+  "replayed_terminal": {
+    "nodes": 172,
+    "edges": 430,
+    "anchor_present": true,
+    "reachable_nodes": 172,
+    "nominated_viewpoints": 0,
+    "reachable_nominated_viewpoints": 0,
+    "max_reachable_x": 1.0801160703154995
+  },
+  "dense_probe_on_same_terminal_map": {
+    "nodes": 1551,
+    "edges": 4505,
+    "anchor_present": true,
+    "reachable_nodes": 1551,
+    "nominated_viewpoints": 277,
+    "reachable_nominated_viewpoints": 277,
+    "max_reachable_x": 1.78125
+  }
+}

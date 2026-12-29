@@ -1,0 +1,32 @@
+[
+  {
+    "family": "clutter",
+    "forward_only": true,
+    "confirmed_x": 3.5,
+    "optimistic_forward_limit_x": 3.6350449235803133,
+    "fixture_support_radius_m": 0.36495507641968694,
+    "remaining_free_cells": 181,
+    "potentially_visible_remaining_upper_bound": 0,
+    "certified_no_more_visible_from_forward_poses": true
+  },
+  {
+    "family": "multiroom",
+    "forward_only": true,
+    "confirmed_x": 2.5,
+    "optimistic_forward_limit_x": 2.5100449235803133,
+    "fixture_support_radius_m": 0.36495507641968694,
+    "remaining_free_cells": 255,
+    "potentially_visible_remaining_upper_bound": 0,
+    "certified_no_more_visible_from_forward_poses": true
+  },
+  {
+    "family": "maze_bottleneck_dead_end",
+    "forward_only": true,
+    "confirmed_x": 1.75,
+    "optimistic_forward_limit_x": 1.7840865541406556,
+    "fixture_support_radius_m": 0.34091344585934436,
+    "remaining_free_cells": 1548,
+    "potentially_visible_remaining_upper_bound": 1,
+    "certified_no_more_visible_from_forward_poses": false
+  }
+]

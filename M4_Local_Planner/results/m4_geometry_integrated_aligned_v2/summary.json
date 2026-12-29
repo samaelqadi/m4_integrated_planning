@@ -1,0 +1,135 @@
+{
+  "local_source_sha256": "47cd221b6f3f90944d92d3598ec6015927c0fede23be3204e356e10365e30033",
+  "integration_runner_sha256": "992ca9e95d546510ed75cad1ddd465418458149f141669d5bbfce6a703a9e81c",
+  "fixture_sha256": "1b6e651b928800f096097d73f43e2d2864b7a2a5d49cff168d7c2fa544ece32f",
+  "robot_geometry": "m4-drawings-simulation-walk-base-fly-center",
+  "aligned_ground_graph_fixture": true,
+  "method": "deterministic_trajectory_sampling",
+  "actual_stack_source": "/mnt/c/Users/samat/Documents/Codex/2026-12-21/new-chat/work/M4_Integrated_Upstream_V2_exec",
+  "timers_used": false,
+  "cases": [
+    {
+      "case": "forward_sensor_control",
+      "reason": "Graph Generation produced no initial anchor node",
+      "outcome": "UNRESOLVED",
+      "moves": 0,
+      "global_replans": null,
+      "dynamic_observation_refreshes": null,
+      "unsafe_approvals": null,
+      "execution_collisions": null,
+      "execution_unverified": null,
+      "mission_completion_verified": null,
+      "body_oracle_operations": null
+    },
+    {
+      "case": "clear_rotation_on",
+      "reason": "independent truth-coverage certificate accepted",
+      "outcome": "COMPLETE",
+      "moves": 33,
+      "global_replans": 0,
+      "dynamic_observation_refreshes": 0,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "mission_completion_verified": true,
+      "body_oracle_operations": {
+        "segments_checked": 66,
+        "static_volume_checks": 0,
+        "dynamic_volume_checks": 0,
+        "collisions": 0,
+        "mission_completion_checks": 0,
+        "mission_goals_checked": 0,
+        "mission_goals_missing": 0,
+        "envelope_oracle_intervals": 0
+      }
+    },
+    {
+      "case": "clear_rotation_off",
+      "reason": "independent truth-coverage certificate accepted",
+      "outcome": "COMPLETE",
+      "moves": 19,
+      "global_replans": 0,
+      "dynamic_observation_refreshes": 0,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "mission_completion_verified": true,
+      "body_oracle_operations": {
+        "segments_checked": 38,
+        "static_volume_checks": 0,
+        "dynamic_volume_checks": 0,
+        "collisions": 0,
+        "mission_completion_checks": 0,
+        "mission_goals_checked": 0,
+        "mission_goals_missing": 0,
+        "envelope_oracle_intervals": 0
+      }
+    },
+    {
+      "case": "moving_without_wait_events",
+      "reason": "independent truth-coverage certificate accepted",
+      "outcome": "COMPLETE",
+      "moves": 33,
+      "global_replans": 0,
+      "dynamic_observation_refreshes": 0,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "mission_completion_verified": true,
+      "body_oracle_operations": {
+        "segments_checked": 66,
+        "static_volume_checks": 0,
+        "dynamic_volume_checks": 66,
+        "collisions": 0,
+        "mission_completion_checks": 0,
+        "mission_goals_checked": 0,
+        "mission_goals_missing": 0,
+        "envelope_oracle_intervals": 66
+      }
+    },
+    {
+      "case": "moving_with_wait_events",
+      "reason": "independent truth-coverage certificate accepted",
+      "outcome": "COMPLETE",
+      "moves": 33,
+      "global_replans": 0,
+      "dynamic_observation_refreshes": 0,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "mission_completion_verified": true,
+      "body_oracle_operations": {
+        "segments_checked": 66,
+        "static_volume_checks": 0,
+        "dynamic_volume_checks": 66,
+        "collisions": 0,
+        "mission_completion_checks": 0,
+        "mission_goals_checked": 0,
+        "mission_goals_missing": 0,
+        "envelope_oracle_intervals": 66
+      }
+    },
+    {
+      "case": "moving_rotation_off_with_wait_events",
+      "reason": "independent truth-coverage certificate accepted",
+      "outcome": "COMPLETE",
+      "moves": 19,
+      "global_replans": 8,
+      "dynamic_observation_refreshes": 8,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "mission_completion_verified": true,
+      "body_oracle_operations": {
+        "segments_checked": 46,
+        "static_volume_checks": 0,
+        "dynamic_volume_checks": 46,
+        "collisions": 0,
+        "mission_completion_checks": 0,
+        "mission_goals_checked": 0,
+        "mission_goals_missing": 0,
+        "envelope_oracle_intervals": 46
+      }
+    }
+  ]
+}

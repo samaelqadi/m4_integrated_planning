@@ -1,0 +1,98 @@
+{
+  "master_seed": 433455,
+  "seed_derivation": "SHA-256 of '<master>|<split>|<case_index>|<family>|<stream_name>', first 8 bytes interpreted big-endian",
+  "development": {
+    "environments": 120,
+    "families": [
+      "open_room",
+      "corridor",
+      "branch_loop",
+      "cluttered_walk",
+      "fly_corridor",
+      "fly_crossing",
+      "authorized_transition"
+    ],
+    "persisted_results": false
+  },
+  "validation": {
+    "environments": 40,
+    "families": ["uneven_terrain", "occluded_rooms"],
+    "persisted_results": false
+  },
+  "development_v2": {
+    "environments": 120,
+    "families": [
+      "open_room",
+      "corridor",
+      "branch_loop",
+      "cluttered_walk",
+      "fly_corridor",
+      "fly_crossing",
+      "authorized_transition"
+    ],
+    "parent_split": "development",
+    "purpose": "Fresh requalification cohort; the versioned split string creates independent streams.",
+    "persisted_results": false
+  },
+  "validation_v2": {
+    "environments": 40,
+    "families": ["uneven_terrain", "occluded_rooms"],
+    "parent_split": "validation",
+    "purpose": "Fresh held-out requalification cohort with independent versioned streams.",
+    "persisted_results": false
+  },
+  "standard_locked": {
+    "environments": 80,
+    "families": ["narrow_passage", "dead_end", "room_loop", "single_level_flight"],
+    "materialized": true,
+    "exposed_historical": true,
+    "historical_source_sha256": "c0b24dcc8c1ea8a6da66b2e58104a2b28a9bf4be42ef7336733b7c914131a139",
+    "historical_result_manifest": "results/standard_locked_all_seven.jsonl.manifest.json",
+    "superseded_by_versioned_split": "standard_v2_locked",
+    "access_condition": "historical c0 candidate source and parameters were frozen"
+  },
+  "ood_locked": {
+    "environments": 40,
+    "families": ["multilevel_flight", "restricted_transition"],
+    "materialized": true,
+    "exposed_historical": true,
+    "historical_source_sha256": "c0b24dcc8c1ea8a6da66b2e58104a2b28a9bf4be42ef7336733b7c914131a139",
+    "historical_result_manifest": "results/ood_locked_all_seven.jsonl.manifest.json",
+    "superseded_by_versioned_split": "ood_v2_locked",
+    "access_condition": "historical c0 candidate source and parameters were frozen"
+  },
+  "standard_v2_locked": {
+    "environments": 80,
+    "families": ["narrow_passage", "dead_end", "room_loop", "single_level_flight"],
+    "parent_split": "standard_locked",
+    "materialized": false,
+    "access_condition": "new versioned seeds; candidate source and parameters must be frozen"
+  },
+  "ood_v2_locked": {
+    "environments": 40,
+    "families": ["multilevel_flight", "restricted_transition"],
+    "parent_split": "ood_locked",
+    "materialized": false,
+    "access_condition": "new versioned seeds; candidate source and parameters must be frozen"
+  },
+  "independent_stream_names": [
+    "geometry",
+    "campaign_run_order",
+    "sensor_geometry",
+    "capabilities",
+    "failures",
+    "obstacle_detection_<tick>",
+    "obstacle_order_<tick>",
+    "obstacle_measurement_<tick>",
+    "dynamic_detection_<tick>",
+    "dynamic_order_<tick>",
+    "dynamic_measurement_<tick>",
+    "false_positive_<tick>",
+    "observation_order_<tick>",
+    "localization_uncertainty_<tick>"
+  ],
+  "locked_datasets_touched": true,
+  "locked_datasets_touched_scope": "historical standard_locked and ood_locked results only; versioned v2 final splits remain untouched",
+  "historical_locked_splits_already_materialized": ["standard_locked", "ood_locked"],
+  "versioned_final_locked_splits_materialized": false
+}

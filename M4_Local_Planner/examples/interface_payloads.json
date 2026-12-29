@@ -1,0 +1,243 @@
+{
+  "description": "Actual selected planner API output using a simulated controller and exact external V5; native command schema supplied by a test adapter. JSON is a representation of Python objects, not a transport protocol.",
+  "global_planner_command": {
+    "status": "MOVE",
+    "command": {
+      "graph_id": "mission-1",
+      "execution_id": 42,
+      "movements": [
+        {
+          "edge_id": 91,
+          "edge_revision": 3
+        },
+        {
+          "edge_id": 104,
+          "edge_revision": 1
+        }
+      ]
+    }
+  },
+  "local_planner_ticket": {
+    "graph_id": "mission-1",
+    "frame_id": "map",
+    "graph_revision": 7,
+    "map_revision": 12,
+    "execution_id": 42,
+    "edge_id": 91,
+    "edge_revision": 3,
+    "source_node_id": 8,
+    "target_node_id": 9,
+    "movement": "FORWARD",
+    "source": {
+      "x_m": 1.0,
+      "y_m": 2.0,
+      "z_m": 0.0,
+      "yaw_rad": 0.0,
+      "mode": "WALK"
+    },
+    "target": {
+      "x_m": 1.5,
+      "y_m": 2.0,
+      "z_m": 0.0,
+      "yaw_rad": 0.0,
+      "mode": "WALK"
+    }
+  },
+  "observation_evidence": {
+    "graph_id": "mission-1",
+    "frame_id": "map",
+    "map_revision": 12,
+    "obstacle_revision": 5,
+    "localization_revision": 4,
+    "sensor_tick": 0,
+    "known_free_regions": [
+      {
+        "low": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "high": [
+          4.0,
+          4.0,
+          3.0
+        ],
+        "source_id": "observed"
+      }
+    ],
+    "observed_obstacles": [],
+    "unknown_regions": [],
+    "dynamic_tracks": [],
+    "localization_sigma_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "obstacle_uncertainty_m": 0.0,
+    "sensor_origin": null,
+    "sensor_yaw_rad": 0.0,
+    "sensor_range_m": null,
+    "sensor_fov_rad": 6.283185307179586,
+    "stale": false,
+    "untracked_motion_speed_bound_mps": 0.0,
+    "untracked_motion_acceleration_bound_mps2": 0.0,
+    "sensor_near_range_m": 0.0
+  },
+  "controller_capabilities": {
+    "provider_revision": 1,
+    "modes": [
+      "WALK"
+    ],
+    "movement_types": [
+      "FORWARD"
+    ],
+    "max_speed_mps": [
+      [
+        "WALK",
+        1.0
+      ]
+    ],
+    "max_acceleration_mps2": [
+      [
+        "WALK",
+        1.0
+      ]
+    ],
+    "max_yaw_rate_radps": [
+      [
+        "WALK",
+        1.2
+      ]
+    ],
+    "max_slope_rad": [
+      [
+        "WALK",
+        0.5
+      ]
+    ],
+    "footprint_radius_m": [
+      [
+        "WALK",
+        0.4
+      ]
+    ],
+    "can_stop": true,
+    "can_rotate": false,
+    "can_hover": false,
+    "can_reverse": false,
+    "modified_trajectory_authorized": true,
+    "authorized_transition_edge_ids": [],
+    "robot_geometry": null
+  },
+  "local_planner_decision": {
+    "kind": "EXECUTE",
+    "attempt_id": 1,
+    "trajectory": {
+      "poses": [
+        {
+          "x_m": 1.0,
+          "y_m": 2.0,
+          "z_m": 0.0,
+          "yaw_rad": 0.0,
+          "mode": "WALK"
+        },
+        {
+          "x_m": 1.5,
+          "y_m": 2.0,
+          "z_m": 0.0,
+          "yaw_rad": 0.0,
+          "mode": "WALK"
+        }
+      ],
+      "durations_s": [
+        1.4142135623730951
+      ],
+      "movements": [
+        "FORWARD"
+      ],
+      "parent_ticket": {
+        "graph_id": "mission-1",
+        "frame_id": "map",
+        "graph_revision": 7,
+        "map_revision": 12,
+        "execution_id": 42,
+        "edge_id": 91,
+        "edge_revision": 3,
+        "source_node_id": 8,
+        "target_node_id": 9,
+        "movement": "FORWARD",
+        "source": {
+          "x_m": 1.0,
+          "y_m": 2.0,
+          "z_m": 0.0,
+          "yaw_rad": 0.0,
+          "mode": "WALK"
+        },
+        "target": {
+          "x_m": 1.5,
+          "y_m": 2.0,
+          "z_m": 0.0,
+          "yaw_rad": 0.0,
+          "mode": "WALK"
+        }
+      }
+    },
+    "authorization": {
+      "accepted": true,
+      "token": "f271466472d48bece0413d3784c5a2127da355ce3d16d8e5bfc1b175c52d6a7c",
+      "binding": {
+        "trajectory_digest": "7c67e9601c930c681fa3faabe46681d67e77736c281125ff734fe654bbc2b1c7",
+        "pose_digest": "244de6a0ff1cc7f34d1de7d23b6b98ecdf22312202ff84019d67f5a7ba6e0801",
+        "graph_revision": 7,
+        "map_revision": 12,
+        "obstacle_revision": 5,
+        "localization_revision": 4,
+        "capability_revision": 1
+      },
+      "reason": "accepted"
+    },
+    "quote_v5": 0.5,
+    "source": "original_directed_movement"
+  },
+  "controller_execution_result": {
+    "attempt_id": 1,
+    "outcome": "SUCCEEDED",
+    "confirmed_pose": {
+      "x_m": 1.5,
+      "y_m": 2.0,
+      "z_m": 0.0,
+      "yaw_rad": 0.0,
+      "mode": "WALK"
+    },
+    "executed_poses": [
+      {
+        "x_m": 1.0,
+        "y_m": 2.0,
+        "z_m": 0.0,
+        "yaw_rad": 0.0,
+        "mode": "WALK"
+      },
+      {
+        "x_m": 1.5,
+        "y_m": 2.0,
+        "z_m": 0.0,
+        "yaw_rad": 0.0,
+        "mode": "WALK"
+      }
+    ],
+    "progress_fraction": 1.0,
+    "feedback_sequence": 1,
+    "reason": ""
+  },
+  "global_planner_feedback": {
+    "graph_id": "mission-1",
+    "graph_version": 7,
+    "state_sequence": 2,
+    "timestamp_ns": 300,
+    "confirmed_current_node_id": 9,
+    "execution_id": 42,
+    "edge_id": 91,
+    "edge_revision": 3,
+    "execution_status": "SUCCEEDED"
+  }
+}

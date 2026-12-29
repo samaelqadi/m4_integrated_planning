@@ -1,0 +1,55 @@
+{
+  "family": "multiroom",
+  "reproduced_publications": 46,
+  "observed_ground_support": [
+    {
+      "segment": [
+        [
+          1.5,
+          0.4375,
+          0.0
+        ],
+        [
+          2.5,
+          0.4375,
+          0.0
+        ]
+      ],
+      "reason": null
+    },
+    {
+      "segment": [
+        [
+          2.5,
+          0.4375,
+          0.0
+        ],
+        [
+          2.5,
+          1.625,
+          0.0
+        ]
+      ],
+      "reason": null
+    }
+  ],
+  "replay_profile": "I",
+  "replayed_terminal": {
+    "nodes": 472,
+    "edges": 1182,
+    "anchor_present": true,
+    "reachable_nodes": 460,
+    "nominated_viewpoints": 12,
+    "reachable_nominated_viewpoints": 0,
+    "max_reachable_x": 2.5176160703154995
+  },
+  "dense_probe_on_same_terminal_map": {
+    "nodes": 4111,
+    "edges": 12107,
+    "anchor_present": true,
+    "reachable_nodes": 4111,
+    "nominated_viewpoints": 981,
+    "reachable_nominated_viewpoints": 981,
+    "max_reachable_x": 3.34375
+  }
+}

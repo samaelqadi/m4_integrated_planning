@@ -1,0 +1,68 @@
+{
+  "actual_run_count": 1680,
+  "candidate_methods": [
+    "teb_style_elastic_band",
+    "deterministic_trajectory_sampling",
+    "orca_vo",
+    "dynamic_window",
+    "hybrid_portfolio",
+    "adaptive_switching",
+    "global_replan_only"
+  ],
+  "count_budget": {
+    "local_retries_per_ticket": 5,
+    "route_ticket_count_by_scenario": {
+      "3": 103,
+      "4": 17
+    },
+    "total_route_tickets_per_candidate": 377
+  },
+  "cpu_cycles": "N/A (no Jetson PMU counters available)",
+  "execution_note": "The original checkpoint was retained; disjoint index shards completed missing keys and the full expected key set was verified before merge.",
+  "input_source_sha256s": [
+    "9d8305f5045f47a9135577bb758d14b3a82d38341c068a766b3abcdac0800d50",
+    "dbf3d849b683350915e2e7d6c3be9925c572220560cfc6014ebdd65f830c8d55",
+    "ee883bee103e70121cfa05d5d99539d26da48ef1cb0d1b8053bd58494f6ccaf1"
+  ],
+  "inputs": [
+    "results/development_all_six_compacted.jsonl",
+    "results/adaptive_shards/development_adaptive_shard_0.jsonl",
+    "results/adaptive_shards/development_adaptive_shard_1.jsonl",
+    "results/adaptive_shards/development_adaptive_shard_2.jsonl",
+    "results/adaptive_shards/development_adaptive_shard_3.jsonl"
+  ],
+  "locked_sets_read": false,
+  "master_seed": 433455,
+  "method_source_sha256s": {
+    "adaptive_switching": [
+      "9d8305f5045f47a9135577bb758d14b3a82d38341c068a766b3abcdac0800d50"
+    ],
+    "deterministic_trajectory_sampling": [
+      "ee883bee103e70121cfa05d5d99539d26da48ef1cb0d1b8053bd58494f6ccaf1"
+    ],
+    "dynamic_window": [
+      "ee883bee103e70121cfa05d5d99539d26da48ef1cb0d1b8053bd58494f6ccaf1"
+    ],
+    "global_replan_only": [
+      "ee883bee103e70121cfa05d5d99539d26da48ef1cb0d1b8053bd58494f6ccaf1"
+    ],
+    "hybrid_portfolio": [
+      "dbf3d849b683350915e2e7d6c3be9925c572220560cfc6014ebdd65f830c8d55"
+    ],
+    "orca_vo": [
+      "ee883bee103e70121cfa05d5d99539d26da48ef1cb0d1b8053bd58494f6ccaf1"
+    ],
+    "teb_style_elastic_band": [
+      "ee883bee103e70121cfa05d5d99539d26da48ef1cb0d1b8053bd58494f6ccaf1"
+    ]
+  },
+  "rotation_conditions": [
+    "enabled",
+    "disabled"
+  ],
+  "rotation_cost_per_rad": 0.5,
+  "scenarios": 120,
+  "source_sha256": "9d8305f5045f47a9135577bb758d14b3a82d38341c068a766b3abcdac0800d50",
+  "split": "development",
+  "timers_used": false
+}

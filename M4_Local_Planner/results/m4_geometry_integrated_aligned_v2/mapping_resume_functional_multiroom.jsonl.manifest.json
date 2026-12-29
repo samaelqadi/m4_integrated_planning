@@ -1,0 +1,43 @@
+{
+  "actual_run_count": 1,
+  "actual_v2_stack": true,
+  "aligned_ground_graph": true,
+  "families": [
+    "multiroom"
+  ],
+  "geometry": "m4-drawings-simulation-walk-base-fly-center",
+  "graph_profile": "A",
+  "ground_resolution_m": 0.0625,
+  "launch_xy_m": [
+    0.625,
+    0.4375
+  ],
+  "localization_limit_m": 0.008,
+  "mapping_viewpoints": true,
+  "max_decisions": 320,
+  "methods": [
+    "motion_primitive_search"
+  ],
+  "panoramic_simulated_sensor": true,
+  "planned_run_count": 1,
+  "planner_params": {
+    "dynamic_wait_enabled": true,
+    "longest_prefix_first": true,
+    "reuse_segment_checks": true
+  },
+  "planner_profile": "efficient_dynamic_wait",
+  "probe_remaining_observation": false,
+  "python_allocation_tracing": false,
+  "rotation_settings": [
+    true
+  ],
+  "runner_sha256": "e349fdce4ad37a1c46ed67de64e7203eedfb4be5b989a2be90531d9de2f2aa73",
+  "scan_traversed_path_options": [
+    false
+  ],
+  "sensor_offset_m": 0.175,
+  "simulation_sha256": "1912e2959513833f4a643e4e0636c4c885d3cc1a8b4fd1e1716f35f892720389",
+  "source_sha256": "f9e8b7b7ee0d6d547fb90c0847670d7c3a9346a5d903f7fb7959dd5ceb45250d",
+  "timers_used": false,
+  "verified_prefix": "results/m4_geometry_integrated_aligned_v2/mapping_fine_sparse_multiroom.jsonl"
+}

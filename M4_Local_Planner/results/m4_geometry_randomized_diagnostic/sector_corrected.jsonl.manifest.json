@@ -1,0 +1,95 @@
+{
+  "actual_run_count": 56,
+  "candidate_methods": [
+    "global_replan_only",
+    "deterministic_trajectory_sampling",
+    "primitive_then_continuous_sampling",
+    "continuous_sampling_then_primitive"
+  ],
+  "count_budget": {
+    "local_retries_per_ticket": 5,
+    "route_ticket_count_by_scenario": {
+      "3": 6,
+      "4": 1
+    },
+    "total_route_tickets_per_candidate": 22
+  },
+  "cpu_cycles": "N/A (no Jetson PMU counters available)",
+  "detailed_trace": false,
+  "diagnostic_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "freeze_manifest": null,
+  "master_seed": 433455,
+  "mpc_model_variant": "nominal",
+  "robot_geometry": {
+    "geometry": {
+      "flying": {
+        "high_m": [
+          0.234,
+          0.2685,
+          0.141
+        ],
+        "low_m": [
+          -0.234,
+          -0.2685,
+          -0.141
+        ]
+      },
+      "land": {
+        "high_m": [
+          0.3,
+          0.33,
+          0.39
+        ],
+        "low_m": [
+          -0.3,
+          -0.33,
+          -0.19
+        ]
+      },
+      "reference_id": "m4-drawings-simulation-with-synthetic-transform-v1",
+      "rolling": {
+        "high_m": [
+          0.234,
+          0.195,
+          0.334
+        ],
+        "low_m": [
+          -0.234,
+          -0.195,
+          0.0
+        ]
+      },
+      "takeoff": {
+        "high_m": [
+          0.29,
+          0.32,
+          0.38
+        ],
+        "low_m": [
+          -0.29,
+          -0.32,
+          -0.18
+        ]
+      }
+    },
+    "simulated_near_range_m": 0.65
+  },
+  "rotation_conditions": [
+    "enabled",
+    "disabled"
+  ],
+  "rotation_cost_per_rad": 0.5,
+  "run_order": "per-environment deterministic shuffle with independent campaign_run_order stream",
+  "scenarios": 7,
+  "source_sha256": "faaa0b852d42411ea9b5f25558d2a14c4dbafeacd71e92fecb5196762a38049c",
+  "split": "development_v2",
+  "timers_used": false
+}

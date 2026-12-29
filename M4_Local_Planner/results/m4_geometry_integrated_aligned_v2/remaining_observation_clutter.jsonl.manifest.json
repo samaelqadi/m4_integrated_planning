@@ -1,0 +1,24 @@
+{
+  "actual_run_count": 2,
+  "actual_v2_stack": true,
+  "aligned_ground_graph": true,
+  "families": [
+    "clutter"
+  ],
+  "geometry": "m4-drawings-simulation-walk-base-fly-center",
+  "launch_xy_m": [
+    0.625,
+    0.625
+  ],
+  "max_decisions": 96,
+  "methods": [
+    "deterministic_trajectory_sampling"
+  ],
+  "panoramic_simulated_sensor": true,
+  "planned_run_count": 2,
+  "probe_remaining_observation": true,
+  "reuse_segment_checks": true,
+  "runner_sha256": "6d185386b72496c03bf2386c62c9ceea582147728a33428c2748f1ac1f234203",
+  "source_sha256": "92cd7a10c713ba6cb98148f634c5510efe627ef67d9ebf26f4514acc989843a0",
+  "timers_used": false
+}

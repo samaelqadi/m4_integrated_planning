@@ -1,0 +1,62 @@
+[
+  {
+    "family": "maze_bottleneck_dead_end",
+    "course_m": [
+      [
+        0.625,
+        0.4375
+      ],
+      [
+        1.75,
+        0.4375
+      ],
+      [
+        1.75,
+        2.5625
+      ],
+      [
+        3.5625,
+        2.5625
+      ]
+    ],
+    "directed_motion_types": [
+      "FORWARD",
+      "ROTATE",
+      "FORWARD",
+      "ROTATE",
+      "FORWARD"
+    ],
+    "support_failures": [],
+    "body_failures": []
+  },
+  {
+    "family": "multiroom",
+    "course_m": [
+      [
+        0.625,
+        0.4375
+      ],
+      [
+        2.5,
+        0.4375
+      ],
+      [
+        2.5,
+        1.625
+      ],
+      [
+        3.5,
+        1.625
+      ]
+    ],
+    "directed_motion_types": [
+      "FORWARD",
+      "ROTATE",
+      "FORWARD",
+      "ROTATE",
+      "FORWARD"
+    ],
+    "support_failures": [],
+    "body_failures": []
+  }
+]

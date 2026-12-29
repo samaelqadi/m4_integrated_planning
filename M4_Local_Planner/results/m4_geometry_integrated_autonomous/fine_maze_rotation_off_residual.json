@@ -1,0 +1,12 @@
+[
+  {
+    "family": "maze_bottleneck_dead_end",
+    "forward_only": true,
+    "confirmed_x": 1.78125,
+    "optimistic_forward_limit_x": 1.7840865541406556,
+    "fixture_support_radius_m": 0.34091344585934436,
+    "remaining_free_cells": 6194,
+    "potentially_visible_remaining_upper_bound": 0,
+    "certified_no_more_visible_from_forward_poses": true
+  }
+]

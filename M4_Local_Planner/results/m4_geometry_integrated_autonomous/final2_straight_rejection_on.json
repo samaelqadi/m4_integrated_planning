@@ -1,0 +1,3824 @@
+{
+  "outcome": "COMPLETE",
+  "reason": "independent truth-coverage certificate accepted",
+  "family": "straight_rejection_on",
+  "method": "motion_primitive_search",
+  "rotation_enabled": true,
+  "rotation_cost_per_rad": 0.5,
+  "final_confirmed_pose": [
+    2.9375,
+    0.4375,
+    0.0,
+    0.0,
+    "WALK"
+  ],
+  "flight_authorized": true,
+  "transition_interruption": null,
+  "simulated_capabilities": {
+    "can_stop": true,
+    "can_hover": true,
+    "can_rotate": true
+  },
+  "force_first_fallback": false,
+  "global_replans": 0,
+  "wait_graph_recoveries": 0,
+  "deferred_local_fallbacks": 0,
+  "deferred_safety_refusals": 0,
+  "local_exclusion_refreshes": 24,
+  "local_exclusions_cleared": 0,
+  "moves": 23,
+  "decisions": 24,
+  "steps": [
+    {
+      "edge_id": 95,
+      "movement": "FORWARD",
+      "local_kind": "FAILED",
+      "attempt_id": 1,
+      "ticket_source": [
+        0.5625,
+        0.6875,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "ticket_target": [
+        0.6875,
+        0.6875,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 95,
+          "edge_revision": 1
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 34,
+      "global_feedback_status": "FAILED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 0,
+      "decision_peak_traced_bytes": 2240825,
+      "graph_generation_operations": {
+        "noop": 1
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 24
+      },
+      "stack_v5_operations": {
+        "priced_edges": 0,
+        "cache_hits": 0
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "segment_cache_peak_entries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "authorized_attempts": 1,
+        "unknown_region_checks": 24,
+        "capability_queries": 1
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "accepted_feedback": 1,
+        "capability_queries": 1,
+        "envelope_intervals": 1,
+        "provider_rejections": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 24,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 1656,
+        "scc_vertices": 288,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "install_calls": 1,
+        "target_checks": 291,
+        "route_refs": 1,
+        "reverse_edge_inspections": 3,
+        "direct_edge_inspections": 3,
+        "place_updates": 1
+      }
+    },
+    {
+      "edge_id": 93,
+      "movement": "ROTATE",
+      "local_kind": "EXECUTE",
+      "attempt_id": 2,
+      "ticket_source": [
+        0.5625,
+        0.6875,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "ticket_target": [
+        0.5625,
+        0.6875,
+        0.0,
+        -1.5707963267948966,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 93,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 90,
+          "edge_revision": 1
+        }
+      ],
+      "v5_selected_movement_quote": 0.7853981633974483,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 33,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 2302517,
+      "graph_generation_operations": {
+        "noop": 1
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 24
+      },
+      "stack_v5_operations": {
+        "priced_edges": 0,
+        "cache_hits": 0
+      },
+      "local_operations": {
+        "known_free_queries": 12,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 12,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 12,
+        "authorization_queries": 1,
+        "unknown_region_checks": 288
+      },
+      "provider_operations": {
+        "known_free_queries": 12,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 12,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 12,
+        "unknown_region_checks": 288,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 1656,
+        "scc_vertices": 288,
+        "search_edge_inspections": 9,
+        "relaxations": 5,
+        "route_choices": 1,
+        "route_extraction": 2,
+        "install_calls": 1,
+        "target_checks": 295,
+        "route_refs": 2,
+        "reverse_edge_inspections": 6,
+        "search_calls": 1,
+        "direct_edge_inspections": 3,
+        "place_updates": 2
+      }
+    },
+    {
+      "edge_id": 90,
+      "movement": "FORWARD",
+      "local_kind": "EXECUTE",
+      "attempt_id": 3,
+      "ticket_source": [
+        0.5625,
+        0.6875,
+        0.0,
+        -1.5707963267948966,
+        "WALK"
+      ],
+      "ticket_target": [
+        0.5625,
+        0.5625,
+        0.0,
+        -1.5707963267948966,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 90,
+          "edge_revision": 1
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 29,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 2352627,
+      "graph_generation_operations": {
+        "ground_checks": 16,
+        "reused_safety": 64,
+        "air_changed": 12,
+        "ground_changed": 1,
+        "new_safety": 35
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 24
+      },
+      "stack_v5_operations": {
+        "priced_edges": 0,
+        "cache_hits": 0
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "unknown_region_checks": 24
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 24,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 1656,
+        "edge_validation": 828,
+        "scc_vertices": 288,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "node_validation": 295,
+        "install_calls": 2,
+        "target_checks": 291,
+        "route_refs": 1,
+        "place_lookups": 292,
+        "reverse_edge_inspections": 3,
+        "direct_edge_inspections": 3,
+        "place_updates": 3
+      }
+    },
+    {
+      "edge_id": 78,
+      "movement": "FORWARD",
+      "local_kind": "EXECUTE",
+      "attempt_id": 4,
+      "ticket_source": [
+        0.5625,
+        0.5625,
+        0.0,
+        -1.5707963267948966,
+        "WALK"
+      ],
+      "ticket_target": [
+        0.5625,
+        0.4375,
+        0.0,
+        -1.5707963267948966,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 78,
+          "edge_revision": 1
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 25,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 2225426,
+      "graph_generation_operations": {
+        "reused_safety": 69,
+        "air_changed": 5,
+        "new_safety": 34
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 24
+      },
+      "stack_v5_operations": {
+        "priced_edges": 12,
+        "cache_hits": 12
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "unknown_region_checks": 24
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 24,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 1656,
+        "edge_validation": 828,
+        "scc_vertices": 288,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "node_validation": 296,
+        "install_calls": 2,
+        "target_checks": 291,
+        "route_refs": 1,
+        "place_lookups": 292,
+        "reverse_edge_inspections": 2,
+        "direct_edge_inspections": 3,
+        "place_updates": 3
+      }
+    },
+    {
+      "edge_id": 68,
+      "movement": "ROTATE",
+      "local_kind": "EXECUTE",
+      "attempt_id": 5,
+      "ticket_source": [
+        0.5625,
+        0.4375,
+        0.0,
+        -1.5707963267948966,
+        "WALK"
+      ],
+      "ticket_target": [
+        0.5625,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 68,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 71,
+          "edge_revision": 1
+        }
+      ],
+      "v5_selected_movement_quote": 0.7853981633974483,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 26,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 2247851,
+      "graph_generation_operations": {
+        "noop": 1
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 24
+      },
+      "stack_v5_operations": {
+        "priced_edges": 0,
+        "cache_hits": 0
+      },
+      "local_operations": {
+        "known_free_queries": 12,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 12,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 12,
+        "authorization_queries": 1,
+        "unknown_region_checks": 288
+      },
+      "provider_operations": {
+        "known_free_queries": 12,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 12,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 12,
+        "unknown_region_checks": 288,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 1656,
+        "scc_vertices": 288,
+        "search_edge_inspections": 13,
+        "relaxations": 8,
+        "route_choices": 1,
+        "route_extraction": 2,
+        "install_calls": 1,
+        "target_checks": 298,
+        "route_refs": 2,
+        "reverse_edge_inspections": 4,
+        "search_calls": 1,
+        "direct_edge_inspections": 2,
+        "place_updates": 2
+      }
+    },
+    {
+      "edge_id": 71,
+      "movement": "FORWARD",
+      "local_kind": "EXECUTE",
+      "attempt_id": 6,
+      "ticket_source": [
+        0.5625,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "ticket_target": [
+        0.6875,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 71,
+          "edge_revision": 1
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 50,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 2272629,
+      "graph_generation_operations": {
+        "ground_checks": 36,
+        "reused_safety": 61,
+        "air_changed": 94,
+        "ground_changed": 8,
+        "new_safety": 46
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 24
+      },
+      "stack_v5_operations": {
+        "priced_edges": 58,
+        "cache_hits": 58
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "unknown_region_checks": 24
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 24,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 1656,
+        "edge_validation": 874,
+        "scc_vertices": 288,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "node_validation": 313,
+        "install_calls": 2,
+        "target_checks": 291,
+        "route_refs": 1,
+        "place_lookups": 307,
+        "reverse_edge_inspections": 3,
+        "direct_edge_inspections": 3,
+        "place_updates": 3
+      }
+    },
+    {
+      "edge_id": 144,
+      "movement": "FORWARD",
+      "local_kind": "EXECUTE",
+      "attempt_id": 7,
+      "ticket_source": [
+        0.6875,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "ticket_target": [
+        0.8125,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 144,
+          "edge_revision": 1
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 77,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 2346249,
+      "graph_generation_operations": {
+        "ground_checks": 68,
+        "reused_safety": 48,
+        "air_changed": 140,
+        "ground_changed": 12,
+        "new_safety": 59
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 24
+      },
+      "stack_v5_operations": {
+        "priced_edges": 70,
+        "cache_hits": 70
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "unknown_region_checks": 24
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 24,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 1748,
+        "edge_validation": 944,
+        "scc_vertices": 304,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "node_validation": 337,
+        "install_calls": 2,
+        "target_checks": 307,
+        "route_refs": 1,
+        "place_lookups": 330,
+        "reverse_edge_inspections": 3,
+        "direct_edge_inspections": 3,
+        "place_updates": 3
+      }
+    },
+    {
+      "edge_id": 236,
+      "movement": "FORWARD",
+      "local_kind": "EXECUTE",
+      "attempt_id": 8,
+      "ticket_source": [
+        0.8125,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "ticket_target": [
+        0.9375,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 236,
+          "edge_revision": 1
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 101,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 2445643,
+      "graph_generation_operations": {
+        "ground_checks": 68,
+        "reused_safety": 60,
+        "air_changed": 144,
+        "ground_changed": 12,
+        "new_safety": 53
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 24
+      },
+      "stack_v5_operations": {
+        "priced_edges": 80,
+        "cache_hits": 80
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "unknown_region_checks": 24
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 24,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 1888,
+        "edge_validation": 1014,
+        "scc_vertices": 328,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "node_validation": 362,
+        "install_calls": 2,
+        "target_checks": 331,
+        "route_refs": 1,
+        "place_lookups": 354,
+        "reverse_edge_inspections": 3,
+        "direct_edge_inspections": 3,
+        "place_updates": 3
+      }
+    },
+    {
+      "edge_id": 306,
+      "movement": "FORWARD",
+      "local_kind": "EXECUTE",
+      "attempt_id": 9,
+      "ticket_source": [
+        0.9375,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "ticket_target": [
+        1.0625,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 306,
+          "edge_revision": 1
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 125,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 2484119,
+      "graph_generation_operations": {
+        "ground_checks": 68,
+        "reused_safety": 54,
+        "air_changed": 144,
+        "ground_changed": 12,
+        "new_safety": 59
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 24
+      },
+      "stack_v5_operations": {
+        "priced_edges": 80,
+        "cache_hits": 80
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "unknown_region_checks": 24
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 24,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 2028,
+        "edge_validation": 1084,
+        "scc_vertices": 352,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "node_validation": 386,
+        "install_calls": 2,
+        "target_checks": 355,
+        "route_refs": 1,
+        "place_lookups": 377,
+        "reverse_edge_inspections": 3,
+        "direct_edge_inspections": 3,
+        "place_updates": 3
+      }
+    },
+    {
+      "edge_id": 376,
+      "movement": "FORWARD",
+      "local_kind": "EXECUTE",
+      "attempt_id": 10,
+      "ticket_source": [
+        1.0625,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "ticket_target": [
+        1.1875,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 376,
+          "edge_revision": 1
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 149,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 2609568,
+      "graph_generation_operations": {
+        "ground_checks": 68,
+        "reused_safety": 59,
+        "air_changed": 144,
+        "ground_changed": 12,
+        "new_safety": 66
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 24
+      },
+      "stack_v5_operations": {
+        "priced_edges": 90,
+        "cache_hits": 90
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "unknown_region_checks": 24
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 24,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 2168,
+        "edge_validation": 1154,
+        "scc_vertices": 376,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "node_validation": 412,
+        "install_calls": 2,
+        "target_checks": 379,
+        "route_refs": 1,
+        "place_lookups": 402,
+        "reverse_edge_inspections": 3,
+        "direct_edge_inspections": 3,
+        "place_updates": 3
+      }
+    },
+    {
+      "edge_id": 449,
+      "movement": "FORWARD",
+      "local_kind": "EXECUTE",
+      "attempt_id": 11,
+      "ticket_source": [
+        1.1875,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "ticket_target": [
+        1.3125,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 449,
+          "edge_revision": 1
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 176,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 2752422,
+      "graph_generation_operations": {
+        "ground_checks": 68,
+        "reused_safety": 60,
+        "air_changed": 144,
+        "ground_changed": 12,
+        "new_safety": 65
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 24
+      },
+      "stack_v5_operations": {
+        "priced_edges": 70,
+        "cache_hits": 70
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "unknown_region_checks": 24
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 24,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 2308,
+        "edge_validation": 1224,
+        "scc_vertices": 400,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "node_validation": 436,
+        "install_calls": 2,
+        "target_checks": 403,
+        "route_refs": 1,
+        "place_lookups": 425,
+        "reverse_edge_inspections": 3,
+        "direct_edge_inspections": 3,
+        "place_updates": 3
+      }
+    },
+    {
+      "edge_id": 544,
+      "movement": "FORWARD",
+      "local_kind": "EXECUTE",
+      "attempt_id": 12,
+      "ticket_source": [
+        1.3125,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "ticket_target": [
+        1.4375,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 544,
+          "edge_revision": 1
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 200,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 2836529,
+      "graph_generation_operations": {
+        "ground_checks": 68,
+        "reused_safety": 78,
+        "air_changed": 144,
+        "ground_changed": 12,
+        "new_safety": 53
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 24
+      },
+      "stack_v5_operations": {
+        "priced_edges": 80,
+        "cache_hits": 80
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "unknown_region_checks": 24
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 24,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 2448,
+        "edge_validation": 1294,
+        "scc_vertices": 424,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "node_validation": 461,
+        "install_calls": 2,
+        "target_checks": 427,
+        "route_refs": 1,
+        "place_lookups": 449,
+        "reverse_edge_inspections": 3,
+        "direct_edge_inspections": 3,
+        "place_updates": 3
+      }
+    },
+    {
+      "edge_id": 614,
+      "movement": "FORWARD",
+      "local_kind": "EXECUTE",
+      "attempt_id": 13,
+      "ticket_source": [
+        1.4375,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "ticket_target": [
+        1.5625,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 614,
+          "edge_revision": 1
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 224,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 3032560,
+      "graph_generation_operations": {
+        "ground_checks": 68,
+        "reused_safety": 81,
+        "air_changed": 144,
+        "ground_changed": 12,
+        "new_safety": 50
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 24
+      },
+      "stack_v5_operations": {
+        "priced_edges": 80,
+        "cache_hits": 80
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "unknown_region_checks": 24
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 24,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 2588,
+        "edge_validation": 1364,
+        "scc_vertices": 448,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "node_validation": 485,
+        "install_calls": 2,
+        "target_checks": 451,
+        "route_refs": 1,
+        "place_lookups": 472,
+        "reverse_edge_inspections": 3,
+        "direct_edge_inspections": 3,
+        "place_updates": 3
+      }
+    },
+    {
+      "edge_id": 684,
+      "movement": "FORWARD",
+      "local_kind": "EXECUTE",
+      "attempt_id": 14,
+      "ticket_source": [
+        1.5625,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "ticket_target": [
+        1.6875,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 684,
+          "edge_revision": 1
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 248,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 3113884,
+      "graph_generation_operations": {
+        "ground_checks": 68,
+        "reused_safety": 86,
+        "air_changed": 144,
+        "ground_changed": 12,
+        "new_safety": 51
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 24
+      },
+      "stack_v5_operations": {
+        "priced_edges": 86,
+        "cache_hits": 84
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "unknown_region_checks": 24
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 24,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 2728,
+        "edge_validation": 1434,
+        "scc_vertices": 472,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "node_validation": 510,
+        "install_calls": 2,
+        "target_checks": 475,
+        "route_refs": 1,
+        "place_lookups": 496,
+        "reverse_edge_inspections": 3,
+        "direct_edge_inspections": 3,
+        "place_updates": 3
+      }
+    },
+    {
+      "edge_id": 754,
+      "movement": "FORWARD",
+      "local_kind": "EXECUTE",
+      "attempt_id": 15,
+      "ticket_source": [
+        1.6875,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "ticket_target": [
+        1.8125,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 754,
+          "edge_revision": 1
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 273,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 3315532,
+      "graph_generation_operations": {
+        "ground_checks": 68,
+        "reused_safety": 87,
+        "air_changed": 144,
+        "ground_changed": 12,
+        "new_safety": 54
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 24
+      },
+      "stack_v5_operations": {
+        "priced_edges": 82,
+        "cache_hits": 78
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "unknown_region_checks": 24
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 24,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 2868,
+        "edge_validation": 1504,
+        "scc_vertices": 496,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "node_validation": 535,
+        "install_calls": 2,
+        "target_checks": 499,
+        "route_refs": 1,
+        "place_lookups": 520,
+        "reverse_edge_inspections": 3,
+        "direct_edge_inspections": 3,
+        "place_updates": 3
+      }
+    },
+    {
+      "edge_id": 898,
+      "movement": "FORWARD",
+      "local_kind": "EXECUTE",
+      "attempt_id": 16,
+      "ticket_source": [
+        1.8125,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "ticket_target": [
+        1.9375,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 898,
+          "edge_revision": 4
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 299,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 3409465,
+      "graph_generation_operations": {
+        "ground_checks": 68,
+        "reused_safety": 105,
+        "air_changed": 144,
+        "ground_changed": 12,
+        "new_safety": 42
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 24
+      },
+      "stack_v5_operations": {
+        "priced_edges": 80,
+        "cache_hits": 80
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "unknown_region_checks": 24
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 24,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 3008,
+        "edge_validation": 1574,
+        "scc_vertices": 520,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "node_validation": 560,
+        "install_calls": 2,
+        "target_checks": 523,
+        "route_refs": 1,
+        "place_lookups": 544,
+        "reverse_edge_inspections": 3,
+        "direct_edge_inspections": 3,
+        "place_updates": 3
+      }
+    },
+    {
+      "edge_id": 956,
+      "movement": "FORWARD",
+      "local_kind": "EXECUTE",
+      "attempt_id": 17,
+      "ticket_source": [
+        1.9375,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "ticket_target": [
+        2.0625,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 956,
+          "edge_revision": 5
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 323,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 3495818,
+      "graph_generation_operations": {
+        "ground_checks": 68,
+        "reused_safety": 108,
+        "air_changed": 144,
+        "ground_changed": 12,
+        "new_safety": 39
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 24
+      },
+      "stack_v5_operations": {
+        "priced_edges": 80,
+        "cache_hits": 80
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "unknown_region_checks": 24
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 24,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 3148,
+        "edge_validation": 1644,
+        "scc_vertices": 544,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "node_validation": 584,
+        "install_calls": 2,
+        "target_checks": 547,
+        "route_refs": 1,
+        "place_lookups": 567,
+        "reverse_edge_inspections": 3,
+        "direct_edge_inspections": 3,
+        "place_updates": 3
+      }
+    },
+    {
+      "edge_id": 1027,
+      "movement": "FORWARD",
+      "local_kind": "EXECUTE",
+      "attempt_id": 18,
+      "ticket_source": [
+        2.0625,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "ticket_target": [
+        2.1875,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 1027,
+          "edge_revision": 6
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 347,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 3570734,
+      "graph_generation_operations": {
+        "ground_checks": 52,
+        "reused_safety": 111,
+        "air_changed": 90,
+        "ground_changed": 4,
+        "new_safety": 48
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 16
+      },
+      "stack_v5_operations": {
+        "priced_edges": 44,
+        "cache_hits": 44
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "unknown_region_checks": 16
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 16,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 3288,
+        "edge_validation": 1668,
+        "scc_vertices": 568,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "node_validation": 594,
+        "install_calls": 2,
+        "target_checks": 571,
+        "route_refs": 1,
+        "place_lookups": 576,
+        "reverse_edge_inspections": 3,
+        "direct_edge_inspections": 3,
+        "place_updates": 3
+      }
+    },
+    {
+      "edge_id": 1107,
+      "movement": "FORWARD",
+      "local_kind": "EXECUTE",
+      "attempt_id": 19,
+      "ticket_source": [
+        2.1875,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "ticket_target": [
+        2.3125,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 1107,
+          "edge_revision": 7
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 372,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 3507696,
+      "graph_generation_operations": {
+        "ground_checks": 24,
+        "reused_safety": 115,
+        "air_changed": 56,
+        "ground_changed": 2,
+        "new_safety": 44
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 14
+      },
+      "stack_v5_operations": {
+        "priced_edges": 0,
+        "cache_hits": 0
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "unknown_region_checks": 14
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 14,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 3336,
+        "edge_validation": 1668,
+        "scc_vertices": 576,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "node_validation": 594,
+        "install_calls": 2,
+        "target_checks": 579,
+        "route_refs": 1,
+        "place_lookups": 575,
+        "reverse_edge_inspections": 3,
+        "direct_edge_inspections": 3,
+        "place_updates": 3
+      }
+    },
+    {
+      "edge_id": 1195,
+      "movement": "FORWARD",
+      "local_kind": "EXECUTE",
+      "attempt_id": 20,
+      "ticket_source": [
+        2.3125,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "ticket_target": [
+        2.4375,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 1195,
+          "edge_revision": 8
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 399,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 3537028,
+      "graph_generation_operations": {
+        "reused_safety": 123,
+        "air_changed": 32,
+        "new_safety": 36
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 12
+      },
+      "stack_v5_operations": {
+        "priced_edges": 0,
+        "cache_hits": 0
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "unknown_region_checks": 12
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 12,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 3336,
+        "edge_validation": 1668,
+        "scc_vertices": 576,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "node_validation": 594,
+        "install_calls": 2,
+        "target_checks": 579,
+        "route_refs": 1,
+        "place_lookups": 574,
+        "reverse_edge_inspections": 3,
+        "direct_edge_inspections": 3,
+        "place_updates": 3
+      }
+    },
+    {
+      "edge_id": 1276,
+      "movement": "FORWARD",
+      "local_kind": "EXECUTE",
+      "attempt_id": 21,
+      "ticket_source": [
+        2.4375,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "ticket_target": [
+        2.5625,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 1276,
+          "edge_revision": 9
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 423,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 3589588,
+      "graph_generation_operations": {
+        "reused_safety": 137,
+        "air_changed": 14,
+        "new_safety": 22
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 12
+      },
+      "stack_v5_operations": {
+        "priced_edges": 0,
+        "cache_hits": 0
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "unknown_region_checks": 12
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 12,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 3336,
+        "edge_validation": 1668,
+        "scc_vertices": 576,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "node_validation": 594,
+        "install_calls": 2,
+        "target_checks": 579,
+        "route_refs": 1,
+        "place_lookups": 573,
+        "reverse_edge_inspections": 3,
+        "direct_edge_inspections": 3,
+        "place_updates": 3
+      }
+    },
+    {
+      "edge_id": 1347,
+      "movement": "FORWARD",
+      "local_kind": "EXECUTE",
+      "attempt_id": 22,
+      "ticket_source": [
+        2.5625,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "ticket_target": [
+        2.6875,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 1347,
+          "edge_revision": 10
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 447,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 3603187,
+      "graph_generation_operations": {
+        "reused_safety": 139,
+        "air_changed": 7,
+        "flight_calibration_reused": 1,
+        "new_safety": 20
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 12
+      },
+      "stack_v5_operations": {
+        "priced_edges": 0,
+        "cache_hits": 0
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "unknown_region_checks": 12
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 12,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 3336,
+        "edge_validation": 1668,
+        "scc_vertices": 576,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "node_validation": 594,
+        "install_calls": 2,
+        "target_checks": 579,
+        "route_refs": 1,
+        "place_lookups": 572,
+        "reverse_edge_inspections": 3,
+        "direct_edge_inspections": 3,
+        "place_updates": 3
+      }
+    },
+    {
+      "edge_id": 1427,
+      "movement": "FORWARD",
+      "local_kind": "EXECUTE",
+      "attempt_id": 23,
+      "ticket_source": [
+        2.6875,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "ticket_target": [
+        2.8125,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 1427,
+          "edge_revision": 11
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 472,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 3611690,
+      "graph_generation_operations": {
+        "reused_safety": 156,
+        "air_changed": 3,
+        "flight_calibration_reused": 1,
+        "new_safety": 3
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 12
+      },
+      "stack_v5_operations": {
+        "priced_edges": 0,
+        "cache_hits": 0
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "unknown_region_checks": 12
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 12,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 3336,
+        "edge_validation": 1668,
+        "scc_vertices": 576,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "node_validation": 594,
+        "install_calls": 2,
+        "target_checks": 579,
+        "route_refs": 1,
+        "place_lookups": 571,
+        "reverse_edge_inspections": 3,
+        "direct_edge_inspections": 3,
+        "place_updates": 3
+      }
+    },
+    {
+      "edge_id": 1513,
+      "movement": "FORWARD",
+      "local_kind": "EXECUTE",
+      "attempt_id": 24,
+      "ticket_source": [
+        2.8125,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "ticket_target": [
+        2.9375,
+        0.4375,
+        0.0,
+        0.0,
+        "WALK"
+      ],
+      "trajectory_source": "original_directed_movement",
+      "route_references": [
+        {
+          "edge_id": 1513,
+          "edge_revision": 12
+        }
+      ],
+      "v5_selected_movement_quote": 0.125,
+      "provider_feedback_accepted": true,
+      "local_exclusions_cleared_on_observation": false,
+      "confirmed_node_id": 498,
+      "global_feedback_status": "SUCCEEDED",
+      "approved_oracle_segments": 1,
+      "executed_oracle_segments": 1,
+      "decision_peak_traced_bytes": 3620447,
+      "graph_generation_operations": {
+        "reused_safety": 158,
+        "air_changed": 1,
+        "flight_calibration_reused": 1,
+        "new_safety": 1
+      },
+      "map_evidence_operations": {
+        "evidence_builds": 1,
+        "evidence_cells_processed": 372,
+        "evidence_unknown_runs": 12
+      },
+      "stack_v5_operations": {
+        "priced_edges": 0,
+        "cache_hits": 0
+      },
+      "local_operations": {
+        "known_free_queries": 1,
+        "decisions": 1,
+        "geometry_segments": 1,
+        "authorized_attempts": 1,
+        "capability_queries": 1,
+        "v5_quote_requests": 1,
+        "envelope_intervals": 1,
+        "v5_priced_segments": 1,
+        "segment_cache_inserts": 1,
+        "envelope_coverage_piece_checks": 1,
+        "authorization_queries": 1,
+        "unknown_region_checks": 12
+      },
+      "provider_operations": {
+        "known_free_queries": 1,
+        "geometry_segments": 1,
+        "capability_queries": 1,
+        "accepted_feedback": 1,
+        "envelope_intervals": 1,
+        "authorization_queries": 1,
+        "envelope_coverage_piece_checks": 1,
+        "unknown_region_checks": 12,
+        "execution_calls": 1
+      },
+      "global_planner_operations": {
+        "scc_edges": 3336,
+        "edge_validation": 1668,
+        "scc_vertices": 576,
+        "route_choices": 1,
+        "route_extraction": 1,
+        "node_validation": 594,
+        "install_calls": 2,
+        "target_checks": 579,
+        "route_refs": 1,
+        "place_lookups": 570,
+        "reverse_edge_inspections": 3,
+        "direct_edge_inspections": 3,
+        "place_updates": 3
+      }
+    }
+  ],
+  "v5_priced_edges": 1876,
+  "v5_cache_hits": 1853,
+  "actual_stack_graph_revision": 22,
+  "actual_stack_edge_weights": 1836,
+  "actual_stack_route_reference_count": 26,
+  "mission_completion_verified": true,
+  "mission_completion_required_free_cells": 4680,
+  "mission_completion_seen_free_cells": 4680,
+  "mission_completion_missing_free_cells": 0,
+  "remaining_observation_witness": null,
+  "mission_completion_coverage_verified": true,
+  "mission_completion_safety_verified": true,
+  "mission_completion_confirmed_localization": true,
+  "independent_oracle_approved_segments": 24,
+  "independent_oracle_executed_segments": 23,
+  "independent_oracle_audited_segments": 47,
+  "unsafe_approvals": 0,
+  "execution_collisions": 0,
+  "execution_unverified": 0,
+  "body_oracle_operations": {
+    "segments_checked": 47,
+    "static_volume_checks": 0,
+    "dynamic_volume_checks": 0,
+    "collisions": 0,
+    "mission_completion_checks": 0,
+    "mission_goals_checked": 0,
+    "mission_goals_missing": 0,
+    "envelope_oracle_intervals": 0
+  },
+  "upstream_alignment_retries": 0,
+  "dispatches": [
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 1,
+      "attempt_id": 1,
+      "map_revision": 1,
+      "graph_revision": 1,
+      "first_edge": {
+        "edge_id": 95,
+        "edge_revision": 1
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "REJECTED",
+      "durations_s": [],
+      "executed_poses": [
+        [
+          0.5625,
+          0.6875,
+          0.0,
+          0.0,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [],
+      "swept_oracle_failures": []
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 2,
+      "attempt_id": 2,
+      "map_revision": 2,
+      "graph_revision": 1,
+      "first_edge": {
+        "edge_id": 93,
+        "edge_revision": 1
+      },
+      "movement": "ROTATE",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        1.3089969389957472
+      ],
+      "executed_poses": [
+        [
+          0.5625,
+          0.6875,
+          0.0,
+          0.0,
+          "WALK"
+        ],
+        [
+          0.5625,
+          0.6875,
+          0.0,
+          -1.5707963267948966,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "ROTATE"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.7853981633974483
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 3,
+      "attempt_id": 3,
+      "map_revision": 3,
+      "graph_revision": 1,
+      "first_edge": {
+        "edge_id": 90,
+        "edge_revision": 1
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        0.5773502691896257
+      ],
+      "executed_poses": [
+        [
+          0.5625,
+          0.6875,
+          0.0,
+          -1.5707963267948966,
+          "WALK"
+        ],
+        [
+          0.5625,
+          0.5625,
+          0.0,
+          -1.5707963267948966,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "FORWARD"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.125
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 4,
+      "attempt_id": 4,
+      "map_revision": 4,
+      "graph_revision": 2,
+      "first_edge": {
+        "edge_id": 78,
+        "edge_revision": 1
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        0.5773502691896257
+      ],
+      "executed_poses": [
+        [
+          0.5625,
+          0.5625,
+          0.0,
+          -1.5707963267948966,
+          "WALK"
+        ],
+        [
+          0.5625,
+          0.4375,
+          0.0,
+          -1.5707963267948966,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "FORWARD"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.125
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 5,
+      "attempt_id": 5,
+      "map_revision": 5,
+      "graph_revision": 3,
+      "first_edge": {
+        "edge_id": 68,
+        "edge_revision": 1
+      },
+      "movement": "ROTATE",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        1.3089969389957472
+      ],
+      "executed_poses": [
+        [
+          0.5625,
+          0.4375,
+          0.0,
+          -1.5707963267948966,
+          "WALK"
+        ],
+        [
+          0.5625,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "ROTATE"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.7853981633974483
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 6,
+      "attempt_id": 6,
+      "map_revision": 6,
+      "graph_revision": 3,
+      "first_edge": {
+        "edge_id": 71,
+        "edge_revision": 1
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        0.5773502691896257
+      ],
+      "executed_poses": [
+        [
+          0.5625,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ],
+        [
+          0.6875,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "FORWARD"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.125
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 7,
+      "attempt_id": 7,
+      "map_revision": 7,
+      "graph_revision": 4,
+      "first_edge": {
+        "edge_id": 144,
+        "edge_revision": 1
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        0.5773502691896257
+      ],
+      "executed_poses": [
+        [
+          0.6875,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ],
+        [
+          0.8125,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "FORWARD"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.125
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 8,
+      "attempt_id": 8,
+      "map_revision": 8,
+      "graph_revision": 5,
+      "first_edge": {
+        "edge_id": 236,
+        "edge_revision": 1
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        0.5773502691896257
+      ],
+      "executed_poses": [
+        [
+          0.8125,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ],
+        [
+          0.9375,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "FORWARD"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.125
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 9,
+      "attempt_id": 9,
+      "map_revision": 9,
+      "graph_revision": 6,
+      "first_edge": {
+        "edge_id": 306,
+        "edge_revision": 1
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        0.5773502691896257
+      ],
+      "executed_poses": [
+        [
+          0.9375,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ],
+        [
+          1.0625,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "FORWARD"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.125
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 10,
+      "attempt_id": 10,
+      "map_revision": 10,
+      "graph_revision": 7,
+      "first_edge": {
+        "edge_id": 376,
+        "edge_revision": 1
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        0.5773502691896257
+      ],
+      "executed_poses": [
+        [
+          1.0625,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ],
+        [
+          1.1875,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "FORWARD"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.125
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 11,
+      "attempt_id": 11,
+      "map_revision": 11,
+      "graph_revision": 8,
+      "first_edge": {
+        "edge_id": 449,
+        "edge_revision": 1
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        0.5773502691896257
+      ],
+      "executed_poses": [
+        [
+          1.1875,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ],
+        [
+          1.3125,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "FORWARD"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.125
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 12,
+      "attempt_id": 12,
+      "map_revision": 12,
+      "graph_revision": 9,
+      "first_edge": {
+        "edge_id": 544,
+        "edge_revision": 1
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        0.5773502691896257
+      ],
+      "executed_poses": [
+        [
+          1.3125,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ],
+        [
+          1.4375,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "FORWARD"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.125
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 13,
+      "attempt_id": 13,
+      "map_revision": 13,
+      "graph_revision": 10,
+      "first_edge": {
+        "edge_id": 614,
+        "edge_revision": 1
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        0.5773502691896257
+      ],
+      "executed_poses": [
+        [
+          1.4375,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ],
+        [
+          1.5625,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "FORWARD"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.125
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 14,
+      "attempt_id": 14,
+      "map_revision": 14,
+      "graph_revision": 11,
+      "first_edge": {
+        "edge_id": 684,
+        "edge_revision": 1
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        0.5773502691896257
+      ],
+      "executed_poses": [
+        [
+          1.5625,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ],
+        [
+          1.6875,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "FORWARD"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.125
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 15,
+      "attempt_id": 15,
+      "map_revision": 15,
+      "graph_revision": 12,
+      "first_edge": {
+        "edge_id": 754,
+        "edge_revision": 1
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        0.5773502691896257
+      ],
+      "executed_poses": [
+        [
+          1.6875,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ],
+        [
+          1.8125,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "FORWARD"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.125
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 16,
+      "attempt_id": 16,
+      "map_revision": 16,
+      "graph_revision": 13,
+      "first_edge": {
+        "edge_id": 898,
+        "edge_revision": 4
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        0.5773502691896257
+      ],
+      "executed_poses": [
+        [
+          1.8125,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ],
+        [
+          1.9375,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "FORWARD"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.125
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 17,
+      "attempt_id": 17,
+      "map_revision": 17,
+      "graph_revision": 14,
+      "first_edge": {
+        "edge_id": 956,
+        "edge_revision": 5
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        0.5773502691896257
+      ],
+      "executed_poses": [
+        [
+          1.9375,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ],
+        [
+          2.0625,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "FORWARD"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.125
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 18,
+      "attempt_id": 18,
+      "map_revision": 18,
+      "graph_revision": 15,
+      "first_edge": {
+        "edge_id": 1027,
+        "edge_revision": 6
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        0.5773502691896257
+      ],
+      "executed_poses": [
+        [
+          2.0625,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ],
+        [
+          2.1875,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "FORWARD"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.125
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 19,
+      "attempt_id": 19,
+      "map_revision": 19,
+      "graph_revision": 16,
+      "first_edge": {
+        "edge_id": 1107,
+        "edge_revision": 7
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        0.5773502691896257
+      ],
+      "executed_poses": [
+        [
+          2.1875,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ],
+        [
+          2.3125,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "FORWARD"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.125
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 20,
+      "attempt_id": 20,
+      "map_revision": 20,
+      "graph_revision": 17,
+      "first_edge": {
+        "edge_id": 1195,
+        "edge_revision": 8
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        0.5773502691896257
+      ],
+      "executed_poses": [
+        [
+          2.3125,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ],
+        [
+          2.4375,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "FORWARD"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.125
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 21,
+      "attempt_id": 21,
+      "map_revision": 21,
+      "graph_revision": 18,
+      "first_edge": {
+        "edge_id": 1276,
+        "edge_revision": 9
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        0.5773502691896257
+      ],
+      "executed_poses": [
+        [
+          2.4375,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ],
+        [
+          2.5625,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "FORWARD"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.125
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 22,
+      "attempt_id": 22,
+      "map_revision": 22,
+      "graph_revision": 19,
+      "first_edge": {
+        "edge_id": 1347,
+        "edge_revision": 10
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        0.5773502691896257
+      ],
+      "executed_poses": [
+        [
+          2.5625,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ],
+        [
+          2.6875,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "FORWARD"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.125
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 23,
+      "attempt_id": 23,
+      "map_revision": 23,
+      "graph_revision": 20,
+      "first_edge": {
+        "edge_id": 1427,
+        "edge_revision": 11
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        0.5773502691896257
+      ],
+      "executed_poses": [
+        [
+          2.6875,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ],
+        [
+          2.8125,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "FORWARD"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.125
+    },
+    {
+      "graph_id": "fresh-local-planner-smoke",
+      "execution_id": 24,
+      "attempt_id": 24,
+      "map_revision": 24,
+      "graph_revision": 21,
+      "first_edge": {
+        "edge_id": 1513,
+        "edge_revision": 12
+      },
+      "movement": "FORWARD",
+      "provider_outcome": "SUCCEEDED",
+      "durations_s": [
+        0.5773502691896257
+      ],
+      "executed_poses": [
+        [
+          2.8125,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ],
+        [
+          2.9375,
+          0.4375,
+          0.0,
+          0.0,
+          "WALK"
+        ]
+      ],
+      "executed_movements": [
+        "FORWARD"
+      ],
+      "swept_oracle_failures": [],
+      "executed_v5_cost": 0.125
+    }
+  ],
+  "unauthorized_dispatches": 0,
+  "duplicate_dispatches": 0,
+  "execution_pricing_failures": 0,
+  "executed_v5_operations": {
+    "quote_calls": 23,
+    "priced_segments": 23,
+    "cache_hits": 0,
+    "unpriceable_segments": 0,
+    "v5_weight_summations": 23
+  },
+  "mission_v5_cost": 4.195796326794897,
+  "mission_v5_cost_by_movement": {
+    "FORWARD": 2.625,
+    "ROTATE": 1.5707963267948966,
+    "FLY": 0.0,
+    "TAKEOFF": 0.0,
+    "LAND": 0.0
+  },
+  "robot_geometry_reference": "m4-drawings-simulation-with-synthetic-transform-v1",
+  "panoramic_observation_fixture": true,
+  "scan_traversed_path_fixture": false,
+  "traversed_observation_count": 0,
+  "observation_publications": [
+    {
+      "map_revision": 1,
+      "graph_revision": 1,
+      "observed_ground_cells": 213,
+      "unknown_ground_cells": 147,
+      "observed_air_cells": 2426,
+      "unknown_air_cells": 1894,
+      "graph_nodes": 295,
+      "graph_edges": 884,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 16,
+        "FLY": 24,
+        "LAND": 16
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 2,
+      "graph_revision": 1,
+      "observed_ground_cells": 213,
+      "unknown_ground_cells": 147,
+      "observed_air_cells": 2426,
+      "unknown_air_cells": 1894,
+      "graph_nodes": 295,
+      "graph_edges": 884,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 16,
+        "FLY": 24,
+        "LAND": 16
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 3,
+      "graph_revision": 1,
+      "observed_ground_cells": 213,
+      "unknown_ground_cells": 147,
+      "observed_air_cells": 2426,
+      "unknown_air_cells": 1894,
+      "graph_nodes": 295,
+      "graph_edges": 884,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 16,
+        "FLY": 24,
+        "LAND": 16
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 4,
+      "graph_revision": 2,
+      "observed_ground_cells": 214,
+      "unknown_ground_cells": 146,
+      "observed_air_cells": 2438,
+      "unknown_air_cells": 1882,
+      "graph_nodes": 295,
+      "graph_edges": 884,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 16,
+        "FLY": 24,
+        "LAND": 16
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 5,
+      "graph_revision": 3,
+      "observed_ground_cells": 214,
+      "unknown_ground_cells": 146,
+      "observed_air_cells": 2443,
+      "unknown_air_cells": 1877,
+      "graph_nodes": 296,
+      "graph_edges": 896,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 20,
+        "FLY": 28,
+        "LAND": 20
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 6,
+      "graph_revision": 3,
+      "observed_ground_cells": 214,
+      "unknown_ground_cells": 146,
+      "observed_air_cells": 2443,
+      "unknown_air_cells": 1877,
+      "graph_nodes": 296,
+      "graph_edges": 896,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 20,
+        "FLY": 28,
+        "LAND": 20
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 7,
+      "graph_revision": 4,
+      "observed_ground_cells": 222,
+      "unknown_ground_cells": 138,
+      "observed_air_cells": 2537,
+      "unknown_air_cells": 1783,
+      "graph_nodes": 313,
+      "graph_edges": 954,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 24,
+        "FLY": 32,
+        "LAND": 24
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 8,
+      "graph_revision": 5,
+      "observed_ground_cells": 234,
+      "unknown_ground_cells": 126,
+      "observed_air_cells": 2677,
+      "unknown_air_cells": 1643,
+      "graph_nodes": 337,
+      "graph_edges": 1024,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 24,
+        "FLY": 32,
+        "LAND": 24
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 9,
+      "graph_revision": 6,
+      "observed_ground_cells": 246,
+      "unknown_ground_cells": 114,
+      "observed_air_cells": 2821,
+      "unknown_air_cells": 1499,
+      "graph_nodes": 362,
+      "graph_edges": 1104,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 28,
+        "FLY": 34,
+        "LAND": 28
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 10,
+      "graph_revision": 7,
+      "observed_ground_cells": 258,
+      "unknown_ground_cells": 102,
+      "observed_air_cells": 2965,
+      "unknown_air_cells": 1355,
+      "graph_nodes": 386,
+      "graph_edges": 1174,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 28,
+        "FLY": 34,
+        "LAND": 28
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 11,
+      "graph_revision": 8,
+      "observed_ground_cells": 270,
+      "unknown_ground_cells": 90,
+      "observed_air_cells": 3109,
+      "unknown_air_cells": 1211,
+      "graph_nodes": 412,
+      "graph_edges": 1264,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 32,
+        "FLY": 46,
+        "LAND": 32
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 12,
+      "graph_revision": 9,
+      "observed_ground_cells": 282,
+      "unknown_ground_cells": 78,
+      "observed_air_cells": 3253,
+      "unknown_air_cells": 1067,
+      "graph_nodes": 436,
+      "graph_edges": 1334,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 32,
+        "FLY": 46,
+        "LAND": 32
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 13,
+      "graph_revision": 10,
+      "observed_ground_cells": 294,
+      "unknown_ground_cells": 66,
+      "observed_air_cells": 3397,
+      "unknown_air_cells": 923,
+      "graph_nodes": 461,
+      "graph_edges": 1414,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 36,
+        "FLY": 48,
+        "LAND": 36
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 14,
+      "graph_revision": 11,
+      "observed_ground_cells": 306,
+      "unknown_ground_cells": 54,
+      "observed_air_cells": 3541,
+      "unknown_air_cells": 779,
+      "graph_nodes": 485,
+      "graph_edges": 1484,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 36,
+        "FLY": 48,
+        "LAND": 36
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 15,
+      "graph_revision": 12,
+      "observed_ground_cells": 318,
+      "unknown_ground_cells": 42,
+      "observed_air_cells": 3685,
+      "unknown_air_cells": 635,
+      "graph_nodes": 510,
+      "graph_edges": 1560,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 36,
+        "FLY": 54,
+        "LAND": 36
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 16,
+      "graph_revision": 13,
+      "observed_ground_cells": 330,
+      "unknown_ground_cells": 30,
+      "observed_air_cells": 3829,
+      "unknown_air_cells": 491,
+      "graph_nodes": 535,
+      "graph_edges": 1642,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 40,
+        "FLY": 58,
+        "LAND": 40
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 17,
+      "graph_revision": 14,
+      "observed_ground_cells": 342,
+      "unknown_ground_cells": 18,
+      "observed_air_cells": 3973,
+      "unknown_air_cells": 347,
+      "graph_nodes": 560,
+      "graph_edges": 1722,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 44,
+        "FLY": 60,
+        "LAND": 44
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 18,
+      "graph_revision": 15,
+      "observed_ground_cells": 354,
+      "unknown_ground_cells": 6,
+      "observed_air_cells": 4117,
+      "unknown_air_cells": 203,
+      "graph_nodes": 584,
+      "graph_edges": 1792,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 44,
+        "FLY": 60,
+        "LAND": 44
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 19,
+      "graph_revision": 16,
+      "observed_ground_cells": 358,
+      "unknown_ground_cells": 2,
+      "observed_air_cells": 4207,
+      "unknown_air_cells": 113,
+      "graph_nodes": 594,
+      "graph_edges": 1836,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 48,
+        "FLY": 72,
+        "LAND": 48
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 20,
+      "graph_revision": 17,
+      "observed_ground_cells": 360,
+      "unknown_ground_cells": 0,
+      "observed_air_cells": 4263,
+      "unknown_air_cells": 57,
+      "graph_nodes": 594,
+      "graph_edges": 1836,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 48,
+        "FLY": 72,
+        "LAND": 48
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 21,
+      "graph_revision": 18,
+      "observed_ground_cells": 360,
+      "unknown_ground_cells": 0,
+      "observed_air_cells": 4295,
+      "unknown_air_cells": 25,
+      "graph_nodes": 594,
+      "graph_edges": 1836,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 48,
+        "FLY": 72,
+        "LAND": 48
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 22,
+      "graph_revision": 19,
+      "observed_ground_cells": 360,
+      "unknown_ground_cells": 0,
+      "observed_air_cells": 4309,
+      "unknown_air_cells": 11,
+      "graph_nodes": 594,
+      "graph_edges": 1836,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 48,
+        "FLY": 72,
+        "LAND": 48
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 23,
+      "graph_revision": 20,
+      "observed_ground_cells": 360,
+      "unknown_ground_cells": 0,
+      "observed_air_cells": 4316,
+      "unknown_air_cells": 4,
+      "graph_nodes": 594,
+      "graph_edges": 1836,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 48,
+        "FLY": 72,
+        "LAND": 48
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 24,
+      "graph_revision": 21,
+      "observed_ground_cells": 360,
+      "unknown_ground_cells": 0,
+      "observed_air_cells": 4319,
+      "unknown_air_cells": 1,
+      "graph_nodes": 594,
+      "graph_edges": 1836,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 48,
+        "FLY": 72,
+        "LAND": 48
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    },
+    {
+      "map_revision": 25,
+      "graph_revision": 22,
+      "observed_ground_cells": 360,
+      "unknown_ground_cells": 0,
+      "observed_air_cells": 4320,
+      "unknown_air_cells": 0,
+      "graph_nodes": 594,
+      "graph_edges": 1836,
+      "graph_id": "fresh-local-planner-smoke",
+      "origin_padding_cells": 1,
+      "available_air_edges": {
+        "TAKEOFF": 48,
+        "FLY": 72,
+        "LAND": 48
+      },
+      "allowed_air_edges": {
+        "TAKEOFF": 0,
+        "FLY": 0,
+        "LAND": 0
+      }
+    }
+  ],
+  "localization_limit_m": 0.01,
+  "mapping_viewpoints_fixture": false,
+  "sensor_offset_m": 0.0,
+  "graph_profile": "A",
+  "ground_resolution_m": 0.125,
+  "reused_verified_prefix_moves": 0,
+  "verified_prefix_method": null,
+  "aligned_ground_graph_fixture": false,
+  "graph_ground_footprint_radius_m": 0.34374187298409054,
+  "launch_xy_m": [
+    0.5625,
+    0.6875
+  ],
+  "dynamic_observation_refreshes": 0,
+  "actual_stack_global_planner_operations": {
+    "install_calls": 47,
+    "node_validation": 10425,
+    "edge_validation": 29268,
+    "route_choices": 24,
+    "direct_edge_inspections": 71,
+    "target_checks": 10499,
+    "search_calls": 2,
+    "search_edge_inspections": 22,
+    "relaxations": 13,
+    "scc_vertices": 10416,
+    "scc_edges": 60168,
+    "reverse_edge_inspections": 75,
+    "route_extraction": 26,
+    "route_refs": 26,
+    "place_lookups": 10133,
+    "place_updates": 69
+  },
+  "actual_stack_live_sizes": [
+    594,
+    598,
+    22,
+    140,
+    23,
+    0,
+    296,
+    1,
+    594,
+    1,
+    1,
+    1
+  ],
+  "graph_generation_operations": {
+    "noop": 3,
+    "ground_checks": 1128,
+    "attachment_checks": 0,
+    "air_changed": 1894,
+    "ground_changed": 147,
+    "reused_safety": 1959,
+    "new_safety": 979,
+    "flight_graph_reused": 0,
+    "flight_calibration_reused": 3
+  },
+  "mission_peak_traced_bytes": 5272260,
+  "process_peak_rss_kib": 127796,
+  "local_operations": {
+    "decisions": 24,
+    "capability_queries": 24,
+    "geometry_segments": 24,
+    "envelope_intervals": 46,
+    "known_free_queries": 46,
+    "envelope_coverage_piece_checks": 46,
+    "unknown_region_checks": 1026,
+    "segment_cache_inserts": 24,
+    "segment_cache_peak_entries": 1,
+    "v5_quote_requests": 24,
+    "v5_priced_segments": 24,
+    "candidate_quote_comparisons": 0,
+    "authorization_queries": 24,
+    "authorized_attempts": 24
+  },
+  "provider_operations": {
+    "capability_queries": 24,
+    "authorization_queries": 24,
+    "execution_calls": 24,
+    "reconciliation_calls": 0,
+    "provider_rejections": 1,
+    "partials": 0,
+    "unknown_outcomes": 0,
+    "cancellations": 0,
+    "outages": 0,
+    "stale_feedback": 0,
+    "duplicate_feedback": 0,
+    "accepted_feedback": 24,
+    "geometry_segments": 24,
+    "envelope_intervals": 46,
+    "known_free_queries": 46,
+    "envelope_coverage_piece_checks": 46,
+    "unknown_region_checks": 1026
+  },
+  "map_evidence_operations": {
+    "evidence_cells_processed": 8928,
+    "evidence_obstacle_runs": 0,
+    "evidence_unknown_runs": 498,
+    "evidence_missed_obstacles": 0,
+    "evidence_false_positives": 0,
+    "evidence_builds": 24
+  },
+  "global_terminal_status": "COMPLETE",
+  "case": "straight_rejection_on",
+  "permission_events": [],
+  "fixture": {
+    "length_m": 3.75,
+    "width_m": 1.5,
+    "ceiling_m": 1.5,
+    "gap_span": [
+      1.5,
+      1.75
+    ],
+    "random_index": null,
+    "cohort": null,
+    "origin_padding_cells": 1
+  },
+  "witness_failures": [],
+  "source_sha256": "6dd6b7b4216b1ec4de47f42f6b9b4bee22c996a5d7b4d9d90abaa7ec2677730d",
+  "runner_sha256": "261d50a3d34b1768dcfa32441915a567d0b1c4a710f2328bdac0e41d33f8d0c5",
+  "smoke_sha256": "7e32f286d662c8b792c09426154354da6e141c52000ba6e20dd02d82f6255619",
+  "timers_used": false,
+  "acceptance": {
+    "expected_status": "COMPLETE",
+    "checks": {
+      "status": true,
+      "no_false_completion": true,
+      "safe": true,
+      "dispatch_audit": true,
+      "first_publication_partial": true,
+      "revealed_in_pieces": true,
+      "rotation_contract": true,
+      "air_authorization": true,
+      "execution_pricing": true,
+      "no_unnecessary_flight": true,
+      "fault_exercised": true
+    },
+    "passed": true
+  }
+}

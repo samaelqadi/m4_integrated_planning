@@ -1,0 +1,127 @@
+{
+  "local_source_sha256": "feea7dc24a80c7f0521d692227687448fcd5c20b496ca4f925c5428be7beabf4",
+  "integration_runner_sha256": "431ceb2290c9e9cec9d0e5c21239b28fe1c5d460c6911e3c1065a37f5e6bd72e",
+  "fixture_sha256": "b37c5145a664b5d869a95cb2bb44d6504d5be50c57c64bba2ab698d0c8035633",
+  "robot_geometry": "m4-drawings-simulation-walk-base-fly-center",
+  "actual_stack_source": "/mnt/c/Users/samat/Documents/Codex/2026-12-21/new-chat/work/M4_Integrated_Upstream_V2_exec",
+  "timers_used": false,
+  "cases": [
+    {
+      "case": "forward_sensor_control",
+      "outcome": "NO_REACHABLE_TARGET",
+      "moves": 0,
+      "global_replans": 1,
+      "dynamic_observation_refreshes": 0,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "mission_completion_verified": false,
+      "body_oracle_operations": {}
+    },
+    {
+      "case": "clear_rotation_on",
+      "outcome": "COMPLETE",
+      "moves": 30,
+      "global_replans": 0,
+      "dynamic_observation_refreshes": 0,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "mission_completion_verified": true,
+      "body_oracle_operations": {
+        "segments_checked": 62,
+        "static_volume_checks": 0,
+        "dynamic_volume_checks": 0,
+        "collisions": 0,
+        "mission_completion_checks": 0,
+        "mission_goals_checked": 0,
+        "mission_goals_missing": 0,
+        "envelope_oracle_intervals": 0
+      }
+    },
+    {
+      "case": "clear_rotation_off",
+      "outcome": "COMPLETE",
+      "moves": 19,
+      "global_replans": 0,
+      "dynamic_observation_refreshes": 0,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "mission_completion_verified": true,
+      "body_oracle_operations": {
+        "segments_checked": 38,
+        "static_volume_checks": 0,
+        "dynamic_volume_checks": 0,
+        "collisions": 0,
+        "mission_completion_checks": 0,
+        "mission_goals_checked": 0,
+        "mission_goals_missing": 0,
+        "envelope_oracle_intervals": 0
+      }
+    },
+    {
+      "case": "moving_without_wait_events",
+      "outcome": "NO_REACHABLE_TARGET",
+      "moves": 18,
+      "global_replans": 1,
+      "dynamic_observation_refreshes": 0,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "mission_completion_verified": false,
+      "body_oracle_operations": {
+        "segments_checked": 42,
+        "static_volume_checks": 0,
+        "dynamic_volume_checks": 42,
+        "collisions": 0,
+        "mission_completion_checks": 0,
+        "mission_goals_checked": 0,
+        "mission_goals_missing": 0,
+        "envelope_oracle_intervals": 46
+      }
+    },
+    {
+      "case": "moving_with_wait_events",
+      "outcome": "NO_REACHABLE_TARGET",
+      "moves": 28,
+      "global_replans": 7,
+      "dynamic_observation_refreshes": 6,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "mission_completion_verified": false,
+      "body_oracle_operations": {
+        "segments_checked": 86,
+        "static_volume_checks": 0,
+        "dynamic_volume_checks": 86,
+        "collisions": 0,
+        "mission_completion_checks": 0,
+        "mission_goals_checked": 0,
+        "mission_goals_missing": 0,
+        "envelope_oracle_intervals": 72
+      }
+    },
+    {
+      "case": "moving_rotation_off_with_wait_events",
+      "outcome": "COMPLETE",
+      "moves": 19,
+      "global_replans": 8,
+      "dynamic_observation_refreshes": 8,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "mission_completion_verified": true,
+      "body_oracle_operations": {
+        "segments_checked": 46,
+        "static_volume_checks": 0,
+        "dynamic_volume_checks": 46,
+        "collisions": 0,
+        "mission_completion_checks": 0,
+        "mission_goals_checked": 0,
+        "mission_goals_missing": 0,
+        "envelope_oracle_intervals": 46
+      }
+    }
+  ]
+}

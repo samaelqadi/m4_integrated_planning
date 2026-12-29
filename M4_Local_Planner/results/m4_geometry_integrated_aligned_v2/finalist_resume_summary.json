@@ -1,0 +1,91 @@
+{
+  "independent_layouts": 2,
+  "method_arms": 3,
+  "actual_run_count": 6,
+  "results": [
+    {
+      "family": "multiroom",
+      "method": "motion_primitive_search",
+      "prefix_moves": 45,
+      "suffix_moves": 53,
+      "goal_coverage_verified": true,
+      "suffix_v5_cost": 7.022082825036895,
+      "combined_v5_cost": 17.61525305298248,
+      "same_motion_tickets_as_primitives": true,
+      "same_publication_sequence_as_primitives": true,
+      "same_local_operations_as_primitives": true,
+      "same_global_operations_as_primitives": true,
+      "raw_path": "results/m4_geometry_integrated_aligned_v2/mapping_resume_functional_multiroom.jsonl"
+    },
+    {
+      "family": "multiroom",
+      "method": "primitive_then_deterministic_sampling",
+      "prefix_moves": 45,
+      "suffix_moves": 53,
+      "goal_coverage_verified": true,
+      "suffix_v5_cost": 7.022082825036895,
+      "combined_v5_cost": 17.61525305298248,
+      "same_motion_tickets_as_primitives": true,
+      "same_publication_sequence_as_primitives": true,
+      "same_local_operations_as_primitives": true,
+      "same_global_operations_as_primitives": true,
+      "raw_path": "results/m4_geometry_integrated_aligned_v2/finalist_resume_multiroom_primitive_then_deterministic_sampling.jsonl"
+    },
+    {
+      "family": "multiroom",
+      "method": "deterministic_sampling_then_primitive",
+      "prefix_moves": 45,
+      "suffix_moves": 53,
+      "goal_coverage_verified": true,
+      "suffix_v5_cost": 7.022082825036895,
+      "combined_v5_cost": 17.61525305298248,
+      "same_motion_tickets_as_primitives": true,
+      "same_publication_sequence_as_primitives": true,
+      "same_local_operations_as_primitives": true,
+      "same_global_operations_as_primitives": true,
+      "raw_path": "results/m4_geometry_integrated_aligned_v2/finalist_resume_multiroom_deterministic_sampling_then_primitive.jsonl"
+    },
+    {
+      "family": "maze_bottleneck_dead_end",
+      "method": "motion_primitive_search",
+      "prefix_moves": 31,
+      "suffix_moves": 104,
+      "goal_coverage_verified": true,
+      "suffix_v5_cost": 8.914501062009364,
+      "combined_v5_cost": 18.78118274581714,
+      "same_motion_tickets_as_primitives": true,
+      "same_publication_sequence_as_primitives": true,
+      "same_local_operations_as_primitives": true,
+      "same_global_operations_as_primitives": true,
+      "raw_path": "results/m4_geometry_integrated_aligned_v2/mapping_resume_functional_maze_bottleneck_dead_end.jsonl"
+    },
+    {
+      "family": "maze_bottleneck_dead_end",
+      "method": "primitive_then_deterministic_sampling",
+      "prefix_moves": 31,
+      "suffix_moves": 104,
+      "goal_coverage_verified": true,
+      "suffix_v5_cost": 8.914501062009364,
+      "combined_v5_cost": 18.78118274581714,
+      "same_motion_tickets_as_primitives": true,
+      "same_publication_sequence_as_primitives": true,
+      "same_local_operations_as_primitives": true,
+      "same_global_operations_as_primitives": true,
+      "raw_path": "results/m4_geometry_integrated_aligned_v2/finalist_resume_maze_bottleneck_dead_end_primitive_then_deterministic_sampling.jsonl"
+    },
+    {
+      "family": "maze_bottleneck_dead_end",
+      "method": "deterministic_sampling_then_primitive",
+      "prefix_moves": 31,
+      "suffix_moves": 104,
+      "goal_coverage_verified": true,
+      "suffix_v5_cost": 8.914501062009364,
+      "combined_v5_cost": 18.78118274581714,
+      "same_motion_tickets_as_primitives": true,
+      "same_publication_sequence_as_primitives": true,
+      "same_local_operations_as_primitives": true,
+      "same_global_operations_as_primitives": true,
+      "raw_path": "results/m4_geometry_integrated_aligned_v2/finalist_resume_maze_bottleneck_dead_end_deterministic_sampling_then_primitive.jsonl"
+    }
+  ]
+}

@@ -1,0 +1,6555 @@
+{
+  "cases": [
+    {
+      "block": "seed7_default_anchor_route_selection",
+      "case_id": "crawl_infeasible_authorized_flight",
+      "status": "MOVE",
+      "snapshot_sha256": "d87687ce147a61014299fb32a8dd308463fe4ce7af7f224b93b8aa7a070945a4",
+      "routes": {
+        "crawl_candidate_v5": {
+          "available": false
+        },
+        "complete_flight_candidate_v5": {
+          "available": true,
+          "edge_count": 39,
+          "cost_v5": 27.202886221607976,
+          "movement_sequence_verified": true,
+          "clearance_verified": false,
+          "failed_edges": [
+            {
+              "edge_id": 8506,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "sealed_walk_wall"
+                ]
+              ]
+            }
+          ]
+        },
+        "actual_global_route_v5": {
+          "available": true,
+          "edge_count": 39,
+          "cost_v5": 27.202886221607976,
+          "movement_sequence_verified": true,
+          "clearance_verified": false,
+          "failed_edges": [
+            {
+              "edge_id": 8506,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "sealed_walk_wall"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "filtered_replay": {
+        "rotation_cost_per_rad": 0.5,
+        "replayed_edges": 10976,
+        "crawl": null,
+        "flight": {
+          "cost_v5": 28.73625187614612,
+          "edge_ids": [
+            1051,
+            1050,
+            1511,
+            1516,
+            3536,
+            3541,
+            4418,
+            4417,
+            6351,
+            6356,
+            6701,
+            6700,
+            8497,
+            8502,
+            9178,
+            9218,
+            9738,
+            9795,
+            10584,
+            10552,
+            11711,
+            11710,
+            12741,
+            12743,
+            12747,
+            14352,
+            14354,
+            14357,
+            14360,
+            16126,
+            16129,
+            17867,
+            17864,
+            17862,
+            17860,
+            17857,
+            17855,
+            17852,
+            17850
+          ]
+        },
+        "flight_authorized": true,
+        "native_first_decision": {
+          "status": "MOVE",
+          "command": {
+            "graph_id": "integrated-flight-policy-crawl_infeasible_authorized_flight-seed7_default_anchor",
+            "execution_id": 1,
+            "movements": [
+              {
+                "edge_id": 1051,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1050,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1511,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1516,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 3536,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 3541,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4418,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4417,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6351,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6356,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6701,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6700,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 8497,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 8502,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9178,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9218,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9738,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9795,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10584,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10552,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11711,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11710,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12741,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12743,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12747,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 14352,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 14354,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 14357,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 14360,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 16126,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 16129,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 17867,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 17864,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 17862,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 17860,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 17857,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 17855,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 17852,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 17850,
+                "edge_revision": 1
+              }
+            ]
+          }
+        },
+        "native_route_v5": 28.73625187614611,
+        "native_route_has_flight": true,
+        "native_counts": {
+          "install_calls": 2,
+          "node_validation": 5378,
+          "edge_validation": 10976,
+          "route_choices": 1,
+          "direct_edge_inspections": 1,
+          "target_checks": 6557,
+          "search_calls": 1,
+          "search_edge_inspections": 14633,
+          "relaxations": 6556,
+          "scc_vertices": 0,
+          "scc_edges": 0,
+          "reverse_edge_inspections": 0,
+          "route_extraction": 39,
+          "route_refs": 39,
+          "place_lookups": 5378,
+          "place_updates": 1
+        },
+        "simulated_execution": {
+          "reached_fixture_target": true,
+          "last_native_state": "UNRESOLVED",
+          "confirmed_node_id": 4944,
+          "unsafe_approvals": 0,
+          "execution_collisions": 0,
+          "execution_unverified": 0,
+          "executed_v5_cost": 30.59022284668223,
+          "steps": [
+            {
+              "edge_id": 1051,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1050,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1511,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1516,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 3536,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 3541,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4418,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4417,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6351,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6356,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6701,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6700,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 8497,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 8502,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9178,
+              "movement": "TAKEOFF",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "TAKEOFF",
+              "ground": false,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9218,
+              "movement": "FLY",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FLY",
+              "ground": false,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9738,
+              "movement": "FLY",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FLY",
+              "ground": false,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9795,
+              "movement": "FLY",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FLY",
+              "ground": false,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10584,
+              "movement": "LAND",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "LAND",
+              "ground": false,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10552,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11711,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11710,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12741,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12743,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12747,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 14352,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 14354,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 14357,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 14360,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 16126,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 16129,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 17867,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 17864,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 17862,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 17860,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 17857,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 17855,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 17852,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 17850,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            }
+          ],
+          "local_counts": {
+            "decisions": 39,
+            "capability_queries": 39,
+            "geometry_segments": 47,
+            "envelope_intervals": 117,
+            "known_free_queries": 117,
+            "envelope_coverage_piece_checks": 117,
+            "observed_obstacle_checks": 597,
+            "segment_cache_inserts": 45,
+            "segment_cache_peak_entries": 3,
+            "v5_quote_requests": 39,
+            "v5_priced_segments": 47,
+            "candidate_quote_comparisons": 0,
+            "authorization_queries": 39,
+            "authorized_attempts": 39,
+            "transition_post_rotation_segments": 2
+          },
+          "provider_counts": {
+            "capability_queries": 39,
+            "authorization_queries": 39,
+            "execution_calls": 39,
+            "reconciliation_calls": 0,
+            "provider_rejections": 0,
+            "partials": 0,
+            "unknown_outcomes": 0,
+            "cancellations": 0,
+            "outages": 0,
+            "stale_feedback": 0,
+            "duplicate_feedback": 0,
+            "accepted_feedback": 0,
+            "geometry_segments": 47,
+            "envelope_intervals": 117,
+            "known_free_queries": 117,
+            "envelope_coverage_piece_checks": 117,
+            "observed_obstacle_checks": 597
+          }
+        },
+        "removed_edges": 2063,
+        "additional_envelope_rejections": 216,
+        "audited_edges": 19486,
+        "rotation_cost_sensitivity": []
+      }
+    },
+    {
+      "block": "seed7_default_anchor_route_selection",
+      "case_id": "flight_cheaper_including_transitions",
+      "status": "MOVE",
+      "snapshot_sha256": "6c5cd7bf9903e2d26a5a84f341fbcdf4d745bd1f912aeaee948330481a20b09e",
+      "routes": {
+        "crawl_candidate_v5": {
+          "available": true,
+          "edge_count": 162,
+          "cost_v5": 48.69525440765174,
+          "movement_sequence_verified": true,
+          "clearance_verified": false,
+          "failed_edges": [
+            {
+              "edge_id": 1570,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_0_high"
+                ]
+              ]
+            },
+            {
+              "edge_id": 2095,
+              "movement": "ROTATE",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_0_high"
+                ]
+              ]
+            },
+            {
+              "edge_id": 3031,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_0_high"
+                ]
+              ]
+            },
+            {
+              "edge_id": 2426,
+              "movement": "ROTATE",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_0_high"
+                ]
+              ]
+            },
+            {
+              "edge_id": 2423,
+              "movement": "ROTATE",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_0_high"
+                ]
+              ]
+            },
+            {
+              "edge_id": 2422,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_0_high"
+                ]
+              ]
+            },
+            {
+              "edge_id": 2737,
+              "movement": "ROTATE",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_0_high"
+                ]
+              ]
+            },
+            {
+              "edge_id": 2736,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_0_high"
+                ]
+              ]
+            },
+            {
+              "edge_id": 5366,
+              "movement": "ROTATE",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_1_low"
+                ]
+              ]
+            },
+            {
+              "edge_id": 5371,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_1_low"
+                ]
+              ]
+            },
+            {
+              "edge_id": 9653,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_3_low"
+                ]
+              ]
+            },
+            {
+              "edge_id": 10871,
+              "movement": "ROTATE",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_3_low"
+                ]
+              ]
+            },
+            {
+              "edge_id": 10874,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_3_low"
+                ]
+              ]
+            },
+            {
+              "edge_id": 12066,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_4_high"
+                ]
+              ]
+            },
+            {
+              "edge_id": 13315,
+              "movement": "ROTATE",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_4_high"
+                ]
+              ]
+            },
+            {
+              "edge_id": 13313,
+              "movement": "ROTATE",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_4_high"
+                ]
+              ]
+            },
+            {
+              "edge_id": 13311,
+              "movement": "ROTATE",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_4_high"
+                ]
+              ]
+            },
+            {
+              "edge_id": 13308,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_4_high"
+                ]
+              ]
+            },
+            {
+              "edge_id": 13172,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_4_high"
+                ]
+              ]
+            }
+          ]
+        },
+        "complete_flight_candidate_v5": {
+          "available": true,
+          "edge_count": 49,
+          "cost_v5": 44.71845246595406,
+          "movement_sequence_verified": true,
+          "clearance_verified": false,
+          "failed_edges": [
+            {
+              "edge_id": 1570,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_0_high"
+                ]
+              ]
+            },
+            {
+              "edge_id": 2095,
+              "movement": "ROTATE",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_0_high"
+                ]
+              ]
+            },
+            {
+              "edge_id": 11263,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_3_low"
+                ]
+              ]
+            },
+            {
+              "edge_id": 13172,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_4_high"
+                ]
+              ]
+            }
+          ]
+        },
+        "actual_global_route_v5": {
+          "available": true,
+          "edge_count": 49,
+          "cost_v5": 44.71845246595406,
+          "movement_sequence_verified": true,
+          "clearance_verified": false,
+          "failed_edges": [
+            {
+              "edge_id": 1570,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_0_high"
+                ]
+              ]
+            },
+            {
+              "edge_id": 2095,
+              "movement": "ROTATE",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_0_high"
+                ]
+              ]
+            },
+            {
+              "edge_id": 11263,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_3_low"
+                ]
+              ]
+            },
+            {
+              "edge_id": 13172,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_4_high"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "filtered_replay": {
+        "rotation_cost_per_rad": 0.5,
+        "replayed_edges": 6128,
+        "crawl": null,
+        "flight": null,
+        "flight_authorized": false,
+        "native_first_decision": {
+          "status": "NO_REACHABLE_TARGET"
+        },
+        "native_route_v5": null,
+        "native_route_has_flight": false,
+        "native_counts": {
+          "install_calls": 2,
+          "node_validation": 3881,
+          "edge_validation": 6128,
+          "route_choices": 1,
+          "direct_edge_inspections": 1,
+          "target_checks": 11403,
+          "search_calls": 1,
+          "search_edge_inspections": 25189,
+          "relaxations": 11402,
+          "scc_vertices": 0,
+          "scc_edges": 0,
+          "reverse_edge_inspections": 0,
+          "route_extraction": 0,
+          "route_refs": 0,
+          "place_lookups": 3881,
+          "place_updates": 1
+        },
+        "simulated_execution": {
+          "reached_fixture_target": false,
+          "last_native_state": "NO_REACHABLE_TARGET",
+          "confirmed_node_id": 320,
+          "unsafe_approvals": 0,
+          "execution_collisions": 0,
+          "execution_unverified": 0,
+          "executed_v5_cost": 0.0,
+          "steps": [],
+          "local_counts": {},
+          "provider_counts": {
+            "capability_queries": 0,
+            "authorization_queries": 0,
+            "execution_calls": 0,
+            "reconciliation_calls": 0,
+            "provider_rejections": 0,
+            "partials": 0,
+            "unknown_outcomes": 0,
+            "cancellations": 0,
+            "outages": 0,
+            "stale_feedback": 0,
+            "duplicate_feedback": 0,
+            "accepted_feedback": 0
+          }
+        },
+        "removed_edges": 2773,
+        "additional_envelope_rejections": 584,
+        "audited_edges": 14031,
+        "rotation_cost_sensitivity": []
+      }
+    },
+    {
+      "block": "seed7_default_anchor_route_selection",
+      "case_id": "crawl_feasible_cheaper_prefers_crawl",
+      "status": "MOVE",
+      "snapshot_sha256": "6a5ad9c561fa3758051fc86c9f924c8320bfc24bf9403480707eaaa48b61fa8f",
+      "routes": {
+        "crawl_candidate_v5": {
+          "available": true,
+          "edge_count": 132,
+          "cost_v5": 36.26729212983934,
+          "movement_sequence_verified": true,
+          "clearance_verified": true,
+          "failed_edges": []
+        },
+        "complete_flight_candidate_v5": {
+          "available": true,
+          "edge_count": 96,
+          "cost_v5": 39.968100481529056,
+          "movement_sequence_verified": true,
+          "clearance_verified": true,
+          "failed_edges": []
+        },
+        "actual_global_route_v5": {
+          "available": true,
+          "edge_count": 132,
+          "cost_v5": 36.26729212983934,
+          "movement_sequence_verified": true,
+          "clearance_verified": true,
+          "failed_edges": []
+        }
+      },
+      "filtered_replay": {
+        "rotation_cost_per_rad": 0.5,
+        "replayed_edges": 6749,
+        "crawl": {
+          "cost_v5": 41.06053741296711,
+          "edge_ids": [
+            1122,
+            1121,
+            1532,
+            1534,
+            1529,
+            1526,
+            1522,
+            1519,
+            1515,
+            1431,
+            1436,
+            1691,
+            1687,
+            1636,
+            1638,
+            1640,
+            1644,
+            2417,
+            2420,
+            4035,
+            4038,
+            4043,
+            4804,
+            4807,
+            4810,
+            4814,
+            4817,
+            4819,
+            3861,
+            3860,
+            4172,
+            4173,
+            4133,
+            4131,
+            4130,
+            4925,
+            4928,
+            4930,
+            4403,
+            4402,
+            4475,
+            4472,
+            4471,
+            4753,
+            4750,
+            4749,
+            5357,
+            5354,
+            5353,
+            7230,
+            7227,
+            7224,
+            7221,
+            7218,
+            7213,
+            6345,
+            6342,
+            5843,
+            5847,
+            5849,
+            5793,
+            5796,
+            6057,
+            6060,
+            6065,
+            6534,
+            6531,
+            6529,
+            6526,
+            6223,
+            6225,
+            6229,
+            6749,
+            6752,
+            6757,
+            7356,
+            7358,
+            7360,
+            7363,
+            7366,
+            8294,
+            8299,
+            8634,
+            8637,
+            8642,
+            9618,
+            9620,
+            9624,
+            10289,
+            10291,
+            10091,
+            10090,
+            10437,
+            10440,
+            10443,
+            9659,
+            9658,
+            9786,
+            9791,
+            9868,
+            9864,
+            9863,
+            10580,
+            10578,
+            10576,
+            10575,
+            11265,
+            11264,
+            11523,
+            11519,
+            11516,
+            11512,
+            11511,
+            11592,
+            11595,
+            11706,
+            11709,
+            11715,
+            12326,
+            12331,
+            12963,
+            12961,
+            12958,
+            12955,
+            12773,
+            12774,
+            12237,
+            12240,
+            12245,
+            12492,
+            12495,
+            12500,
+            13302,
+            13307,
+            13903,
+            13908,
+            14293,
+            14290,
+            14287,
+            14284
+          ]
+        },
+        "flight": {
+          "cost_v5": 41.55761784808195,
+          "edge_ids": [
+            1122,
+            1121,
+            1532,
+            1534,
+            1529,
+            1526,
+            1522,
+            1519,
+            1515,
+            1431,
+            1436,
+            1691,
+            1687,
+            1636,
+            1638,
+            1640,
+            1644,
+            2416,
+            2415,
+            3750,
+            3748,
+            3747,
+            4313,
+            4360,
+            5093,
+            5775,
+            5752,
+            6411,
+            6410,
+            7370,
+            7367,
+            7366,
+            8294,
+            8299,
+            8634,
+            8637,
+            8642,
+            9618,
+            9620,
+            9624,
+            10289,
+            10291,
+            10091,
+            10090,
+            10437,
+            10440,
+            10443,
+            9659,
+            9658,
+            9786,
+            9791,
+            9868,
+            9864,
+            9863,
+            10580,
+            10578,
+            10576,
+            10575,
+            11265,
+            11264,
+            11523,
+            11519,
+            11516,
+            11512,
+            11511,
+            11592,
+            11595,
+            11706,
+            11709,
+            11715,
+            12326,
+            12331,
+            12963,
+            12961,
+            12958,
+            12955,
+            12773,
+            12774,
+            12237,
+            12240,
+            12245,
+            12492,
+            12495,
+            12500,
+            13302,
+            13307,
+            13903,
+            13908,
+            14293,
+            14290,
+            14287,
+            14284
+          ]
+        },
+        "flight_authorized": false,
+        "native_first_decision": {
+          "status": "MOVE",
+          "command": {
+            "graph_id": "integrated-flight-policy-crawl_feasible_cheaper_prefers_crawl-seed7_default_local",
+            "execution_id": 1,
+            "movements": [
+              {
+                "edge_id": 1122,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1121,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1532,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1534,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1529,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1526,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1522,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1519,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1515,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1431,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1436,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1691,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1687,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1636,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1638,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1640,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1644,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 2417,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 2420,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4035,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4038,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4043,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4804,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4807,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4810,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4814,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4817,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4819,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 3861,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 3860,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4172,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4173,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4133,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4131,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4130,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4925,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4928,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4930,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4403,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4402,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4475,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4472,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4471,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4753,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4750,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4749,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 5357,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 5354,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 5353,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7230,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7227,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7224,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7221,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7218,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7213,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6345,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6342,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 5843,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 5847,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 5849,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 5793,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 5796,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6057,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6060,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6065,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6534,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6531,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6529,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6526,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6223,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6225,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6229,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6749,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6752,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6757,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7356,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7358,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7360,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7363,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7366,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 8294,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 8299,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 8634,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 8637,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 8642,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9618,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9620,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9624,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10289,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10291,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10091,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10090,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10437,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10440,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10443,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9659,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9658,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9786,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9791,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9868,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9864,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9863,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10580,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10578,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10576,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10575,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11265,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11264,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11523,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11519,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11516,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11512,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11511,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11592,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11595,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11706,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11709,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11715,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12326,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12331,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12963,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12961,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12958,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12955,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12773,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12774,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12237,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12240,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12245,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12492,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12495,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12500,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 13302,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 13307,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 13903,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 13908,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 14293,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 14290,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 14287,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 14284,
+                "edge_revision": 1
+              }
+            ]
+          }
+        },
+        "native_route_v5": 41.060537412967115,
+        "native_route_has_flight": false,
+        "native_counts": {
+          "install_calls": 2,
+          "node_validation": 3993,
+          "edge_validation": 6749,
+          "route_choices": 1,
+          "direct_edge_inspections": 1,
+          "target_checks": 13432,
+          "search_calls": 1,
+          "search_edge_inspections": 30379,
+          "relaxations": 13431,
+          "scc_vertices": 0,
+          "scc_edges": 0,
+          "reverse_edge_inspections": 0,
+          "route_extraction": 140,
+          "route_refs": 140,
+          "place_lookups": 3993,
+          "place_updates": 1
+        },
+        "simulated_execution": {
+          "reached_fixture_target": true,
+          "last_native_state": "UNRESOLVED",
+          "confirmed_node_id": 3910,
+          "unsafe_approvals": 0,
+          "execution_collisions": 0,
+          "execution_unverified": 0,
+          "executed_v5_cost": 41.060537412967115,
+          "steps": [
+            {
+              "edge_id": 1122,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1121,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1532,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1534,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1529,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1526,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1522,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1519,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1515,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1431,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1436,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1691,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1687,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1636,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1638,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1640,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1644,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 2417,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 2420,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4035,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4038,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4043,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4804,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4807,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4810,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4814,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4817,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4819,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 3861,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 3860,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4172,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4173,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4133,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4131,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4130,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4925,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4928,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4930,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4403,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4402,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4475,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4472,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4471,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4753,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4750,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4749,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 5357,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 5354,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 5353,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7230,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7227,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7224,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7221,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7218,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7213,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6345,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6342,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 5843,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 5847,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 5849,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 5793,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 5796,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6057,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6060,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6065,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6534,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6531,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6529,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6526,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6223,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6225,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6229,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6749,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6752,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6757,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7356,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7358,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7360,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7363,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7366,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 8294,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 8299,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 8634,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 8637,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 8642,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9618,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9620,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9624,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10289,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10291,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10091,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10090,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10437,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10440,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10443,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9659,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9658,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9786,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9791,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9868,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9864,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9863,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10580,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10578,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10576,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10575,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11265,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11264,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11523,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11519,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11516,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11512,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11511,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11592,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11595,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11706,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11709,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11715,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12326,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12331,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12963,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12961,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12958,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12955,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12773,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12774,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12237,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12240,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12245,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12492,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12495,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12500,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 13302,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 13307,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 13903,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 13908,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 14293,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 14290,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 14287,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 14284,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            }
+          ],
+          "local_counts": {
+            "decisions": 140,
+            "capability_queries": 140,
+            "geometry_segments": 140,
+            "envelope_intervals": 305,
+            "known_free_queries": 305,
+            "envelope_coverage_piece_checks": 305,
+            "observed_obstacle_checks": 4270,
+            "segment_cache_inserts": 140,
+            "segment_cache_peak_entries": 1,
+            "v5_quote_requests": 140,
+            "v5_priced_segments": 140,
+            "candidate_quote_comparisons": 0,
+            "authorization_queries": 140,
+            "authorized_attempts": 140
+          },
+          "provider_counts": {
+            "capability_queries": 140,
+            "authorization_queries": 140,
+            "execution_calls": 140,
+            "reconciliation_calls": 0,
+            "provider_rejections": 0,
+            "partials": 0,
+            "unknown_outcomes": 0,
+            "cancellations": 0,
+            "outages": 0,
+            "stale_feedback": 0,
+            "duplicate_feedback": 0,
+            "accepted_feedback": 0,
+            "geometry_segments": 140,
+            "envelope_intervals": 305,
+            "known_free_queries": 305,
+            "envelope_coverage_piece_checks": 305,
+            "observed_obstacle_checks": 4270
+          }
+        },
+        "removed_edges": 2387,
+        "additional_envelope_rejections": 589,
+        "audited_edges": 14597,
+        "rotation_cost_sensitivity": []
+      }
+    },
+    {
+      "block": "seed7_default_anchor_route_selection",
+      "case_id": "no_flight_authorization_forbids_flight",
+      "status": "NO_REACHABLE_TARGET",
+      "snapshot_sha256": "dca9ac52268274073234623e2c35cbe9c3a316b36a71cc0ef00762b0178b1ee0",
+      "routes": {
+        "crawl_candidate_v5": {
+          "available": false
+        },
+        "complete_flight_candidate_v5": {
+          "available": true,
+          "edge_count": 39,
+          "cost_v5": 27.202886221607976,
+          "movement_sequence_verified": true,
+          "clearance_verified": false,
+          "failed_edges": [
+            {
+              "edge_id": 8506,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "sealed_walk_wall"
+                ]
+              ]
+            }
+          ]
+        },
+        "actual_global_route_v5": {
+          "available": false
+        }
+      },
+      "filtered_replay": {
+        "rotation_cost_per_rad": 0.5,
+        "replayed_edges": 10971,
+        "crawl": null,
+        "flight": {
+          "cost_v5": 28.73625187614612,
+          "edge_ids": [
+            1051,
+            1050,
+            1511,
+            1516,
+            3536,
+            3541,
+            4418,
+            4417,
+            6351,
+            6356,
+            6701,
+            6700,
+            8497,
+            8502,
+            9178,
+            9218,
+            9738,
+            9795,
+            10584,
+            10552,
+            11711,
+            11710,
+            12741,
+            12743,
+            12747,
+            14352,
+            14354,
+            14357,
+            14360,
+            16126,
+            16129,
+            17867,
+            17864,
+            17862,
+            17860,
+            17857,
+            17855,
+            17852,
+            17850
+          ]
+        },
+        "flight_authorized": false,
+        "native_first_decision": {
+          "status": "NO_REACHABLE_TARGET"
+        },
+        "native_route_v5": null,
+        "native_route_has_flight": false,
+        "native_counts": {
+          "install_calls": 2,
+          "node_validation": 5378,
+          "edge_validation": 10971,
+          "route_choices": 1,
+          "direct_edge_inspections": 1,
+          "target_checks": 3544,
+          "search_calls": 1,
+          "search_edge_inspections": 8046,
+          "relaxations": 3543,
+          "scc_vertices": 0,
+          "scc_edges": 0,
+          "reverse_edge_inspections": 0,
+          "route_extraction": 0,
+          "route_refs": 0,
+          "place_lookups": 5378,
+          "place_updates": 1
+        },
+        "simulated_execution": {
+          "reached_fixture_target": false,
+          "last_native_state": "NO_REACHABLE_TARGET",
+          "confirmed_node_id": 294,
+          "unsafe_approvals": 0,
+          "execution_collisions": 0,
+          "execution_unverified": 0,
+          "executed_v5_cost": 0.0,
+          "steps": [],
+          "local_counts": {},
+          "provider_counts": {
+            "capability_queries": 0,
+            "authorization_queries": 0,
+            "execution_calls": 0,
+            "reconciliation_calls": 0,
+            "provider_rejections": 0,
+            "partials": 0,
+            "unknown_outcomes": 0,
+            "cancellations": 0,
+            "outages": 0,
+            "stale_feedback": 0,
+            "duplicate_feedback": 0,
+            "accepted_feedback": 0
+          }
+        },
+        "removed_edges": 2063,
+        "additional_envelope_rejections": 216,
+        "audited_edges": 19486,
+        "rotation_cost_sensitivity": []
+      }
+    },
+    {
+      "block": "derived_graph_generation_route_selection",
+      "case_id": "crawl_infeasible_authorized_flight",
+      "status": "MOVE",
+      "snapshot_sha256": "9cdeedb872d460c010ede7213c87506cf574c3d44248360c089fe5dc0637b4f2",
+      "routes": {
+        "crawl_candidate_v5": {
+          "available": false
+        },
+        "complete_flight_candidate_v5": {
+          "available": true,
+          "edge_count": 47,
+          "cost_v5": 30.16075203082893,
+          "movement_sequence_verified": true,
+          "clearance_verified": true,
+          "failed_edges": []
+        },
+        "actual_global_route_v5": {
+          "available": true,
+          "edge_count": 47,
+          "cost_v5": 30.16075203082893,
+          "movement_sequence_verified": true,
+          "clearance_verified": true,
+          "failed_edges": []
+        }
+      },
+      "filtered_replay": {
+        "rotation_cost_per_rad": 0.5,
+        "replayed_edges": 11064,
+        "crawl": null,
+        "flight": {
+          "cost_v5": 30.689008257217225,
+          "edge_ids": [
+            902,
+            900,
+            868,
+            880,
+            884,
+            2282,
+            2285,
+            3886,
+            3882,
+            3881,
+            5678,
+            5680,
+            5683,
+            7454,
+            7459,
+            8845,
+            8850,
+            9468,
+            9473,
+            9532,
+            9533,
+            9242,
+            9269,
+            9917,
+            10403,
+            10370,
+            11236,
+            11234,
+            11233,
+            12023,
+            12026,
+            12032,
+            14042,
+            14041,
+            15125,
+            15121,
+            15120,
+            15779,
+            15781,
+            15785,
+            17555,
+            17554,
+            18906,
+            18903,
+            18901,
+            18899,
+            18897
+          ]
+        },
+        "flight_authorized": true,
+        "native_first_decision": {
+          "status": "MOVE",
+          "command": {
+            "graph_id": "integrated-flight-policy-crawl_infeasible_authorized_flight-derived_default_anchor",
+            "execution_id": 1,
+            "movements": [
+              {
+                "edge_id": 902,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 900,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 868,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 880,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 884,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 2282,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 2285,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 3886,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 3882,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 3881,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 5678,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 5680,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 5683,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7454,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7459,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 8845,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 8850,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9468,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9473,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9532,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9533,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9242,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9269,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9917,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10403,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10370,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11236,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11234,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11233,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12023,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12026,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12032,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 14042,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 14041,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 15125,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 15121,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 15120,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 15779,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 15781,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 15785,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 17555,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 17554,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 18906,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 18903,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 18901,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 18899,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 18897,
+                "edge_revision": 1
+              }
+            ]
+          }
+        },
+        "native_route_v5": 30.689008257217218,
+        "native_route_has_flight": true,
+        "native_counts": {
+          "install_calls": 2,
+          "node_validation": 5374,
+          "edge_validation": 11064,
+          "route_choices": 1,
+          "direct_edge_inspections": 1,
+          "target_checks": 6548,
+          "search_calls": 1,
+          "search_edge_inspections": 14583,
+          "relaxations": 6547,
+          "scc_vertices": 0,
+          "scc_edges": 0,
+          "reverse_edge_inspections": 0,
+          "route_extraction": 47,
+          "route_refs": 47,
+          "place_lookups": 5374,
+          "place_updates": 1
+        },
+        "simulated_execution": {
+          "reached_fixture_target": true,
+          "last_native_state": "UNRESOLVED",
+          "confirmed_node_id": 5149,
+          "unsafe_approvals": 0,
+          "execution_collisions": 0,
+          "execution_unverified": 0,
+          "executed_v5_cost": 32.28466937723748,
+          "steps": [
+            {
+              "edge_id": 902,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 900,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 868,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 880,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 884,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 2282,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 2285,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 3886,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 3882,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 3881,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 5678,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 5680,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 5683,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7454,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7459,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 8845,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 8850,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9468,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9473,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9532,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9533,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9242,
+              "movement": "TAKEOFF",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "TAKEOFF",
+              "ground": false,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9269,
+              "movement": "FLY",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FLY",
+              "ground": false,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9917,
+              "movement": "FLY",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FLY",
+              "ground": false,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10403,
+              "movement": "LAND",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "LAND",
+              "ground": false,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10370,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11236,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11234,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11233,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12023,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12026,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12032,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 14042,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 14041,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 15125,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 15121,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 15120,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 15779,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 15781,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 15785,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 17555,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 17554,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 18906,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 18903,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 18901,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 18899,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 18897,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            }
+          ],
+          "local_counts": {
+            "decisions": 47,
+            "capability_queries": 47,
+            "geometry_segments": 53,
+            "envelope_intervals": 142,
+            "known_free_queries": 142,
+            "envelope_coverage_piece_checks": 142,
+            "observed_obstacle_checks": 695,
+            "segment_cache_inserts": 51,
+            "segment_cache_peak_entries": 3,
+            "v5_quote_requests": 47,
+            "v5_priced_segments": 53,
+            "candidate_quote_comparisons": 0,
+            "authorization_queries": 47,
+            "authorized_attempts": 47,
+            "transition_post_rotation_segments": 2
+          },
+          "provider_counts": {
+            "capability_queries": 47,
+            "authorization_queries": 47,
+            "execution_calls": 47,
+            "reconciliation_calls": 0,
+            "provider_rejections": 0,
+            "partials": 0,
+            "unknown_outcomes": 0,
+            "cancellations": 0,
+            "outages": 0,
+            "stale_feedback": 0,
+            "duplicate_feedback": 0,
+            "accepted_feedback": 0,
+            "geometry_segments": 53,
+            "envelope_intervals": 142,
+            "known_free_queries": 142,
+            "envelope_coverage_piece_checks": 142,
+            "observed_obstacle_checks": 695
+          }
+        },
+        "removed_edges": 1717,
+        "additional_envelope_rejections": 243,
+        "audited_edges": 19668,
+        "rotation_cost_sensitivity": []
+      }
+    },
+    {
+      "block": "derived_graph_generation_route_selection",
+      "case_id": "flight_cheaper_including_transitions",
+      "status": "MOVE",
+      "snapshot_sha256": "91e383f2667490b1175cbd67962014ce34e171179d1b2e979807f4573e7183d4",
+      "routes": {
+        "crawl_candidate_v5": {
+          "available": true,
+          "edge_count": 169,
+          "cost_v5": 47.77304276495223,
+          "movement_sequence_verified": true,
+          "clearance_verified": true,
+          "failed_edges": []
+        },
+        "complete_flight_candidate_v5": {
+          "available": true,
+          "edge_count": 115,
+          "cost_v5": 47.5653415813754,
+          "movement_sequence_verified": true,
+          "clearance_verified": true,
+          "failed_edges": []
+        },
+        "actual_global_route_v5": {
+          "available": true,
+          "edge_count": 115,
+          "cost_v5": 47.5653415813754,
+          "movement_sequence_verified": true,
+          "clearance_verified": true,
+          "failed_edges": []
+        }
+      },
+      "filtered_replay": {
+        "rotation_cost_per_rad": 0.5,
+        "replayed_edges": 6284,
+        "crawl": null,
+        "flight": null,
+        "flight_authorized": false,
+        "native_first_decision": {
+          "status": "NO_REACHABLE_TARGET"
+        },
+        "native_route_v5": null,
+        "native_route_has_flight": false,
+        "native_counts": {
+          "install_calls": 2,
+          "node_validation": 3841,
+          "edge_validation": 6284,
+          "route_choices": 1,
+          "direct_edge_inspections": 1,
+          "target_checks": 1917,
+          "search_calls": 1,
+          "search_edge_inspections": 4230,
+          "relaxations": 1916,
+          "scc_vertices": 0,
+          "scc_edges": 0,
+          "reverse_edge_inspections": 0,
+          "route_extraction": 0,
+          "route_refs": 0,
+          "place_lookups": 3841,
+          "place_updates": 1
+        },
+        "simulated_execution": {
+          "reached_fixture_target": false,
+          "last_native_state": "NO_REACHABLE_TARGET",
+          "confirmed_node_id": 290,
+          "unsafe_approvals": 0,
+          "execution_collisions": 0,
+          "execution_unverified": 0,
+          "executed_v5_cost": 0.0,
+          "steps": [],
+          "local_counts": {},
+          "provider_counts": {
+            "capability_queries": 0,
+            "authorization_queries": 0,
+            "execution_calls": 0,
+            "reconciliation_calls": 0,
+            "provider_rejections": 0,
+            "partials": 0,
+            "unknown_outcomes": 0,
+            "cancellations": 0,
+            "outages": 0,
+            "stale_feedback": 0,
+            "duplicate_feedback": 0,
+            "accepted_feedback": 0
+          }
+        },
+        "removed_edges": 2419,
+        "additional_envelope_rejections": 496,
+        "audited_edges": 14000,
+        "rotation_cost_sensitivity": []
+      }
+    },
+    {
+      "block": "derived_graph_generation_route_selection",
+      "case_id": "crawl_feasible_cheaper_prefers_crawl",
+      "status": "MOVE",
+      "snapshot_sha256": "ff5c31e9f4885a99f79cca8309c40f4cfdc8574b8b44aa3a8026d2866f289d25",
+      "routes": {
+        "crawl_candidate_v5": {
+          "available": true,
+          "edge_count": 123,
+          "cost_v5": 35.824799406954135,
+          "movement_sequence_verified": true,
+          "clearance_verified": false,
+          "failed_edges": [
+            {
+              "edge_id": 4556,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_1_low"
+                ]
+              ]
+            },
+            {
+              "edge_id": 5057,
+              "movement": "ROTATE",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_1_low"
+                ]
+              ]
+            },
+            {
+              "edge_id": 8440,
+              "movement": "ROTATE",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_2_high"
+                ]
+              ]
+            },
+            {
+              "edge_id": 8439,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_2_high"
+                ]
+              ]
+            }
+          ]
+        },
+        "complete_flight_candidate_v5": {
+          "available": true,
+          "edge_count": 85,
+          "cost_v5": 39.93747001664593,
+          "movement_sequence_verified": true,
+          "clearance_verified": false,
+          "failed_edges": [
+            {
+              "edge_id": 8372,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_2_high"
+                ]
+              ]
+            }
+          ]
+        },
+        "actual_global_route_v5": {
+          "available": true,
+          "edge_count": 123,
+          "cost_v5": 35.824799406954135,
+          "movement_sequence_verified": true,
+          "clearance_verified": false,
+          "failed_edges": [
+            {
+              "edge_id": 4556,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_1_low"
+                ]
+              ]
+            },
+            {
+              "edge_id": 5057,
+              "movement": "ROTATE",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_1_low"
+                ]
+              ]
+            },
+            {
+              "edge_id": 8440,
+              "movement": "ROTATE",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_2_high"
+                ]
+              ]
+            },
+            {
+              "edge_id": 8439,
+              "movement": "FORWARD",
+              "failures": [
+                [
+                  "STATIC",
+                  "gate_2_high"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "filtered_replay": {
+        "rotation_cost_per_rad": 0.5,
+        "replayed_edges": 6807,
+        "crawl": {
+          "cost_v5": 40.03360417661625,
+          "edge_ids": [
+            999,
+            997,
+            964,
+            975,
+            973,
+            970,
+            967,
+            965,
+            961,
+            831,
+            834,
+            1018,
+            1017,
+            1280,
+            1279,
+            1638,
+            1641,
+            1645,
+            1651,
+            2248,
+            2251,
+            2415,
+            2417,
+            2420,
+            2422,
+            2425,
+            2968,
+            2971,
+            3171,
+            3170,
+            3839,
+            3842,
+            3845,
+            3497,
+            3493,
+            3254,
+            3253,
+            3605,
+            3604,
+            4268,
+            4273,
+            4571,
+            4567,
+            4564,
+            4563,
+            4938,
+            4934,
+            4933,
+            6245,
+            6242,
+            6240,
+            6237,
+            6161,
+            6166,
+            6404,
+            6403,
+            6675,
+            6680,
+            6962,
+            6965,
+            7327,
+            7326,
+            7536,
+            7532,
+            7118,
+            7120,
+            7123,
+            7713,
+            7715,
+            7718,
+            7720,
+            7723,
+            8134,
+            8136,
+            8139,
+            8141,
+            8145,
+            8534,
+            8533,
+            9230,
+            9233,
+            9238,
+            9397,
+            9398,
+            9154,
+            9156,
+            8807,
+            8804,
+            8802,
+            8801,
+            9666,
+            9669,
+            10038,
+            10043,
+            10199,
+            10198,
+            10662,
+            10659,
+            10658,
+            11115,
+            11112,
+            11109,
+            11107,
+            11105,
+            11103,
+            11102,
+            11603,
+            11602,
+            12034,
+            12033,
+            12283,
+            12282,
+            12325,
+            12328,
+            12477,
+            12482,
+            12714,
+            12717,
+            12985,
+            12981,
+            12789,
+            12785,
+            12560,
+            12562,
+            12565,
+            12568,
+            13874,
+            13873,
+            14000,
+            13999,
+            14176,
+            14174,
+            14172,
+            14169
+          ]
+        },
+        "flight": {
+          "cost_v5": 41.58229098549944,
+          "edge_ids": [
+            999,
+            997,
+            964,
+            975,
+            973,
+            970,
+            967,
+            965,
+            961,
+            831,
+            834,
+            1018,
+            1017,
+            1280,
+            1279,
+            1638,
+            1641,
+            1645,
+            1651,
+            2248,
+            2251,
+            2415,
+            2417,
+            2420,
+            2422,
+            2425,
+            2968,
+            2971,
+            3171,
+            3170,
+            3839,
+            3842,
+            3845,
+            3497,
+            3493,
+            3254,
+            3253,
+            3605,
+            3604,
+            4268,
+            4273,
+            4571,
+            4567,
+            4564,
+            4563,
+            4938,
+            4934,
+            4933,
+            6245,
+            6242,
+            6240,
+            6237,
+            6161,
+            6166,
+            6404,
+            6403,
+            6675,
+            6680,
+            6962,
+            6965,
+            7327,
+            7326,
+            7536,
+            7532,
+            7118,
+            7120,
+            7123,
+            7713,
+            7715,
+            7718,
+            7720,
+            7723,
+            8134,
+            8137,
+            9965,
+            9999,
+            10809,
+            11530,
+            11494,
+            13089,
+            13088,
+            14007,
+            14003,
+            14000,
+            13999,
+            14176,
+            14174,
+            14172,
+            14169
+          ]
+        },
+        "flight_authorized": false,
+        "native_first_decision": {
+          "status": "MOVE",
+          "command": {
+            "graph_id": "integrated-flight-policy-crawl_feasible_cheaper_prefers_crawl-derived_default_anchor",
+            "execution_id": 1,
+            "movements": [
+              {
+                "edge_id": 999,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 997,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 964,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 975,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 973,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 970,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 967,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 965,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 961,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 831,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 834,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1018,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1017,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1280,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1279,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1638,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1641,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1645,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 1651,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 2248,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 2251,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 2415,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 2417,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 2420,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 2422,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 2425,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 2968,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 2971,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 3171,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 3170,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 3839,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 3842,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 3845,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 3497,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 3493,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 3254,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 3253,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 3605,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 3604,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4268,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4273,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4571,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4567,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4564,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4563,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4938,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4934,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 4933,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6245,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6242,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6240,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6237,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6161,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6166,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6404,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6403,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6675,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6680,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6962,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 6965,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7327,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7326,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7536,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7532,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7118,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7120,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7123,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7713,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7715,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7718,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7720,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 7723,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 8134,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 8136,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 8139,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 8141,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 8145,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 8534,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 8533,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9230,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9233,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9238,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9397,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9398,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9154,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9156,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 8807,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 8804,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 8802,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 8801,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9666,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 9669,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10038,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10043,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10199,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10198,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10662,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10659,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 10658,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11115,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11112,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11109,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11107,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11105,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11103,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11102,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11603,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 11602,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12034,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12033,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12283,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12282,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12325,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12328,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12477,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12482,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12714,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12717,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12985,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12981,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12789,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12785,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12560,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12562,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12565,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 12568,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 13874,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 13873,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 14000,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 13999,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 14176,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 14174,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 14172,
+                "edge_revision": 1
+              },
+              {
+                "edge_id": 14169,
+                "edge_revision": 1
+              }
+            ]
+          }
+        },
+        "native_route_v5": 40.03360417661624,
+        "native_route_has_flight": false,
+        "native_counts": {
+          "install_calls": 2,
+          "node_validation": 4002,
+          "edge_validation": 6807,
+          "route_choices": 1,
+          "direct_edge_inspections": 1,
+          "target_checks": 6987,
+          "search_calls": 1,
+          "search_edge_inspections": 15502,
+          "relaxations": 6986,
+          "scc_vertices": 0,
+          "scc_edges": 0,
+          "reverse_edge_inspections": 0,
+          "route_extraction": 134,
+          "route_refs": 134,
+          "place_lookups": 4002,
+          "place_updates": 1
+        },
+        "simulated_execution": {
+          "reached_fixture_target": true,
+          "last_native_state": "UNRESOLVED",
+          "confirmed_node_id": 3883,
+          "unsafe_approvals": 0,
+          "execution_collisions": 0,
+          "execution_unverified": 0,
+          "executed_v5_cost": 40.03360417661624,
+          "steps": [
+            {
+              "edge_id": 999,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 997,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 964,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 975,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 973,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 970,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 967,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 965,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 961,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 831,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 834,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1018,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1017,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1280,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1279,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1638,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1641,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1645,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 1651,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 2248,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 2251,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 2415,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 2417,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 2420,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 2422,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 2425,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 2968,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 2971,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 3171,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 3170,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 3839,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 3842,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 3845,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 3497,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 3493,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 3254,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 3253,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 3605,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 3604,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4268,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4273,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4571,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4567,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4564,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4563,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4938,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4934,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 4933,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6245,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6242,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6240,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6237,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6161,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6166,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6404,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6403,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6675,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6680,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6962,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 6965,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7327,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7326,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7536,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7532,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7118,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7120,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7123,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7713,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7715,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7718,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7720,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 7723,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 8134,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 8136,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 8139,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 8141,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 8145,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 8534,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 8533,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9230,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9233,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9238,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9397,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9398,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9154,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9156,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 8807,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 8804,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 8802,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 8801,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9666,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 9669,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10038,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10043,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10199,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10198,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10662,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10659,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 10658,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11115,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11112,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11109,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11107,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11105,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11103,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11102,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11603,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 11602,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12034,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12033,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12283,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12282,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12325,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12328,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12477,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12482,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12714,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12717,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12985,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12981,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12789,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12785,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12560,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12562,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12565,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 12568,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 13874,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 13873,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 14000,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 13999,
+              "movement": "FORWARD",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "FORWARD",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 14176,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 14174,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 14172,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            },
+            {
+              "edge_id": 14169,
+              "movement": "ROTATE",
+              "kind": "EXECUTE",
+              "reason": null,
+              "rotation_scope": "ROTATE",
+              "ground": true,
+              "executed_oracle_failures": []
+            }
+          ],
+          "local_counts": {
+            "decisions": 134,
+            "capability_queries": 134,
+            "geometry_segments": 134,
+            "envelope_intervals": 298,
+            "known_free_queries": 298,
+            "envelope_coverage_piece_checks": 298,
+            "observed_obstacle_checks": 4172,
+            "segment_cache_inserts": 134,
+            "segment_cache_peak_entries": 1,
+            "v5_quote_requests": 134,
+            "v5_priced_segments": 134,
+            "candidate_quote_comparisons": 0,
+            "authorization_queries": 134,
+            "authorized_attempts": 134
+          },
+          "provider_counts": {
+            "capability_queries": 134,
+            "authorization_queries": 134,
+            "execution_calls": 134,
+            "reconciliation_calls": 0,
+            "provider_rejections": 0,
+            "partials": 0,
+            "unknown_outcomes": 0,
+            "cancellations": 0,
+            "outages": 0,
+            "stale_feedback": 0,
+            "duplicate_feedback": 0,
+            "accepted_feedback": 0,
+            "geometry_segments": 134,
+            "envelope_intervals": 298,
+            "known_free_queries": 298,
+            "envelope_coverage_piece_checks": 298,
+            "observed_obstacle_checks": 4172
+          }
+        },
+        "removed_edges": 2163,
+        "additional_envelope_rejections": 644,
+        "audited_edges": 14591,
+        "rotation_cost_sensitivity": []
+      }
+    },
+    {
+      "block": "derived_graph_generation_route_selection",
+      "case_id": "no_flight_authorization_forbids_flight",
+      "status": "NO_REACHABLE_TARGET",
+      "snapshot_sha256": "b1f66e266e36e0d0df1e07f25fb249a66635974bd11386dc29e925296eef7720",
+      "routes": {
+        "crawl_candidate_v5": {
+          "available": false
+        },
+        "complete_flight_candidate_v5": {
+          "available": true,
+          "edge_count": 47,
+          "cost_v5": 30.16075203082893,
+          "movement_sequence_verified": true,
+          "clearance_verified": true,
+          "failed_edges": []
+        },
+        "actual_global_route_v5": {
+          "available": false
+        }
+      },
+      "filtered_replay": {
+        "rotation_cost_per_rad": 0.5,
+        "replayed_edges": 11060,
+        "crawl": null,
+        "flight": {
+          "cost_v5": 30.689008257217225,
+          "edge_ids": [
+            902,
+            900,
+            868,
+            880,
+            884,
+            2282,
+            2285,
+            3886,
+            3882,
+            3881,
+            5678,
+            5680,
+            5683,
+            7454,
+            7459,
+            8845,
+            8850,
+            9468,
+            9473,
+            9532,
+            9533,
+            9242,
+            9269,
+            9917,
+            10403,
+            10370,
+            11236,
+            11234,
+            11233,
+            12023,
+            12026,
+            12032,
+            14042,
+            14041,
+            15125,
+            15121,
+            15120,
+            15779,
+            15781,
+            15785,
+            17555,
+            17554,
+            18906,
+            18903,
+            18901,
+            18899,
+            18897
+          ]
+        },
+        "flight_authorized": false,
+        "native_first_decision": {
+          "status": "NO_REACHABLE_TARGET"
+        },
+        "native_route_v5": null,
+        "native_route_has_flight": false,
+        "native_counts": {
+          "install_calls": 2,
+          "node_validation": 5374,
+          "edge_validation": 11060,
+          "route_choices": 1,
+          "direct_edge_inspections": 1,
+          "target_checks": 3430,
+          "search_calls": 1,
+          "search_edge_inspections": 7821,
+          "relaxations": 3429,
+          "scc_vertices": 0,
+          "scc_edges": 0,
+          "reverse_edge_inspections": 0,
+          "route_extraction": 0,
+          "route_refs": 0,
+          "place_lookups": 5374,
+          "place_updates": 1
+        },
+        "simulated_execution": {
+          "reached_fixture_target": false,
+          "last_native_state": "NO_REACHABLE_TARGET",
+          "confirmed_node_id": 258,
+          "unsafe_approvals": 0,
+          "execution_collisions": 0,
+          "execution_unverified": 0,
+          "executed_v5_cost": 0.0,
+          "steps": [],
+          "local_counts": {},
+          "provider_counts": {
+            "capability_queries": 0,
+            "authorization_queries": 0,
+            "execution_calls": 0,
+            "reconciliation_calls": 0,
+            "provider_rejections": 0,
+            "partials": 0,
+            "unknown_outcomes": 0,
+            "cancellations": 0,
+            "outages": 0,
+            "stale_feedback": 0,
+            "duplicate_feedback": 0,
+            "accepted_feedback": 0
+          }
+        },
+        "removed_edges": 1717,
+        "additional_envelope_rejections": 243,
+        "audited_edges": 19668,
+        "rotation_cost_sensitivity": []
+      }
+    }
+  ],
+  "scope": "Independent recheck of preserved routed edges and published V5 weights, using simulation body bounds. This does not rebuild the graph, establish feasibility of untested alternative routes, or certify physical transformation.",
+  "geometry": "m4-drawings-simulation-with-synthetic-transform-v1",
+  "additional_local_envelope_filter": true,
+  "filtered_replay_scope": "Archived topology and original V5 weights. Oracle filters edges for this diagnostic. Native Global Planner chooses the route on the resulting publication.",
+  "timers_used": false
+}

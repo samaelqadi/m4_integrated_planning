@@ -10,7 +10,7 @@ requires-python = ">=3.12,<3.13"
 dependencies = ["numpy", "matplotlib", "PyYAML", "scipy>=1.15,<2"]
 
 [project.optional-dependencies]
-test = ["pytest"]
+test = ["pytest", "pybind11==3.1.0"]
 
 [tool.setuptools]
 packages = ["m4_planning_core"]

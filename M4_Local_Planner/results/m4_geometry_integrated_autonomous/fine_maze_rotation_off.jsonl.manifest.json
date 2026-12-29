@@ -1,0 +1,43 @@
+{
+  "actual_run_count": 1,
+  "actual_v2_stack": true,
+  "aligned_ground_graph": true,
+  "families": [
+    "maze_bottleneck_dead_end"
+  ],
+  "geometry": "m4-drawings-simulation-walk-base-fly-center",
+  "graph_profile": "A",
+  "ground_resolution_m": 0.03125,
+  "launch_xy_m": [
+    0.625,
+    0.4375
+  ],
+  "localization_limit_m": 0.008,
+  "mapping_viewpoints": true,
+  "max_decisions": 120,
+  "methods": [
+    "motion_primitive_search"
+  ],
+  "panoramic_simulated_sensor": true,
+  "planned_run_count": 1,
+  "planner_params": {
+    "dynamic_wait_enabled": true,
+    "longest_prefix_first": true,
+    "reuse_segment_checks": true
+  },
+  "planner_profile": "efficient_dynamic_wait",
+  "probe_remaining_observation": false,
+  "python_allocation_tracing": false,
+  "rotation_settings": [
+    false
+  ],
+  "runner_sha256": "409c7fd216855399ae0d2e8c584f97d053a855171d092f4acc96b4e7bae462be",
+  "scan_traversed_path_options": [
+    false
+  ],
+  "sensor_offset_m": 0.175,
+  "simulation_sha256": "c1d72546d05fbdde2452ffaf9413ce8abef5ffbaeba28b77ac82e495b7e551ec",
+  "source_sha256": "6dd6b7b4216b1ec4de47f42f6b9b4bee22c996a5d7b4d9d90abaa7ec2677730d",
+  "timers_used": false,
+  "verified_prefix": null
+}

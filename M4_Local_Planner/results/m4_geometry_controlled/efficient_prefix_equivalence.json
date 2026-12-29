@@ -1,0 +1,2010 @@
+{
+  "baseline": {
+    "scenario": "package_development_v1-mixed_walk-000",
+    "split": "package_development_v1",
+    "family": "mixed_walk",
+    "method": "continuous_trajectory_sampling",
+    "rotation_enabled": false,
+    "mpc_model_variant": null,
+    "rotation_cost_per_rad": 0.5,
+    "completed": false,
+    "outcome": "UNRESOLVED",
+    "mission_completion_verified": false,
+    "mission_completion_missing_goal_indices": [
+      0
+    ],
+    "unresolved_reason": "bounded local alternatives exhausted",
+    "coverage_fraction": 1.0,
+    "coverage_seen_cells": 76,
+    "coverage_true_free_cells": 76,
+    "unsafe_approvals": 0,
+    "execution_collisions": 0,
+    "execution_unverified": 0,
+    "false_blocks": 1,
+    "global_replans": 1,
+    "rejected_replans": 1,
+    "recovery_events": 0,
+    "fault_events": 0,
+    "recovered_faults": 0,
+    "movement_distance_m": 3.3805266174842683,
+    "mission_v5_cost": 3.3805266174842683,
+    "mission_v5_cost_by_movement": {
+      "FORWARD": 3.3805266174842683,
+      "ROTATE": 0.0,
+      "FLY": 0.0,
+      "TAKEOFF": 0.0,
+      "LAND": 0.0
+    },
+    "execution_pricing_failures": 0,
+    "executed_v5_operations": {
+      "quote_calls": 3,
+      "priced_segments": 3,
+      "cache_hits": 0,
+      "unpriceable_segments": 0,
+      "v5_weight_summations": 3
+    },
+    "turns": 0,
+    "flight_segments": 0,
+    "directed_transitions": 0,
+    "repeat_endpoints": 0,
+    "repeated_path_segments": 0,
+    "decisions": 4,
+    "local_operations": {
+      "decisions": 4,
+      "capability_queries": 4,
+      "geometry_segments": 3083,
+      "envelope_intervals": 9015,
+      "known_free_queries": 9015,
+      "envelope_coverage_piece_checks": 15724,
+      "envelope_coverage_rejects": 1212,
+      "strategy_generator_calls": 4,
+      "obstacle_projection_checks": 8,
+      "continuous_sampled_obstacles": 5,
+      "continuous_rng_streams": 4,
+      "continuous_seeded_samples": 128,
+      "continuous_output_paths": 128,
+      "curve_samples": 16128,
+      "candidate_kinematic_rejects": 60,
+      "candidate_trajectories": 68,
+      "observed_obstacle_checks": 15606,
+      "dynamic_prediction_checks": 7803,
+      "envelope_dynamic_rejects": 385,
+      "candidate_evidence_rejects": 68,
+      "reobserve_prefix_candidates": 1594,
+      "reobserve_static_direct_blocked": 1,
+      "reobserve_alternative_prefix_candidates": 7,
+      "local_prefixes_to_reobserve": 15,
+      "v5_quote_requests": 15,
+      "v5_priced_segments": 51,
+      "candidate_quote_comparisons": 12,
+      "authorization_queries": 3,
+      "authorized_attempts": 3
+    },
+    "simulated_ticks": 8,
+    "provider_operations": {
+      "capability_queries": 4,
+      "authorization_queries": 3,
+      "execution_calls": 3,
+      "reconciliation_calls": 0,
+      "provider_rejections": 0,
+      "partials": 0,
+      "unknown_outcomes": 0,
+      "cancellations": 0,
+      "outages": 0,
+      "stale_feedback": 0,
+      "duplicate_feedback": 0,
+      "accepted_feedback": 3,
+      "geometry_segments": 3,
+      "envelope_intervals": 37,
+      "known_free_queries": 37,
+      "envelope_coverage_piece_checks": 55,
+      "observed_obstacle_checks": 74,
+      "dynamic_prediction_checks": 37
+    },
+    "v5_operations": {
+      "quote_calls": 15,
+      "priced_segments": 51,
+      "cache_hits": 1,
+      "unpriceable_segments": 0,
+      "v5_weight_summations": 51
+    },
+    "motion_model_provider_operations": {},
+    "oracle_operations": {
+      "segments_checked": 6,
+      "static_volume_checks": 12,
+      "dynamic_volume_checks": 6,
+      "collisions": 0,
+      "mission_completion_checks": 1,
+      "mission_goals_checked": 1,
+      "mission_goals_missing": 1,
+      "envelope_oracle_intervals": 30
+    },
+    "peak_traced_bytes": 2033145,
+    "oracle_diagnostics": {
+      "hypothetical_direct_route_audit_calls": 1,
+      "hypothetical_direct_route_collision_events": 0,
+      "hypothetical_direct_route_audits": [
+        {
+          "task": 0,
+          "start_tick": 8,
+          "poses": [
+            [
+              2.263646858318638,
+              3.6436441005185065,
+              0.0,
+              1.1298995678337875,
+              "WALK"
+            ],
+            [
+              4.35,
+              2.0,
+              0.0,
+              0.0,
+              "WALK"
+            ]
+          ],
+          "durations": [
+            3.8957989864076326
+          ],
+          "collision_events": []
+        }
+      ]
+    },
+    "per_decision_peak_bytes": [
+      1125524,
+      1207947,
+      2033145,
+      1341499
+    ],
+    "oracle_failures": [],
+    "per_decision_operation_counts": {
+      "local.decisions": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "local.obstacle_projection_checks": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "local.continuous_rng_streams": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "local.envelope_intervals": [
+        5223,
+        602,
+        2805,
+        385
+      ],
+      "local.candidate_evidence_rejects": [
+        7,
+        14,
+        32,
+        15
+      ],
+      "local.local_prefixes_to_reobserve": [
+        7,
+        1,
+        7
+      ],
+      "local.candidate_quote_comparisons": [
+        6,
+        6
+      ],
+      "local.continuous_sampled_obstacles": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "local.envelope_dynamic_rejects": [
+        44,
+        11,
+        322,
+        8
+      ],
+      "local.v5_priced_segments": [
+        43,
+        1,
+        7
+      ],
+      "local.authorized_attempts": [
+        1,
+        1,
+        1
+      ],
+      "local.known_free_queries": [
+        5223,
+        602,
+        2805,
+        385
+      ],
+      "local.authorization_queries": [
+        1,
+        1,
+        1
+      ],
+      "local.reobserve_alternative_prefix_candidates": [
+        7
+      ],
+      "local.v5_quote_requests": [
+        7,
+        1,
+        7
+      ],
+      "local.observed_obstacle_checks": [
+        10162,
+        438,
+        4960,
+        46
+      ],
+      "local.curve_samples": [
+        4921,
+        2996,
+        5278,
+        2933
+      ],
+      "local.reobserve_static_direct_blocked": [
+        1
+      ],
+      "local.continuous_output_paths": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "local.candidate_trajectories": [
+        7,
+        14,
+        32,
+        15
+      ],
+      "local.candidate_kinematic_rejects": [
+        25,
+        18,
+        17
+      ],
+      "local.strategy_generator_calls": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "local.geometry_segments": [
+        1661,
+        396,
+        656,
+        370
+      ],
+      "local.reobserve_prefix_candidates": [
+        236,
+        381,
+        623,
+        354
+      ],
+      "local.capability_queries": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "local.dynamic_prediction_checks": [
+        5081,
+        219,
+        2480,
+        23
+      ],
+      "local.envelope_coverage_rejects": [
+        142,
+        383,
+        325,
+        362
+      ],
+      "local.continuous_seeded_samples": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "local.envelope_coverage_piece_checks": [
+        5821,
+        677,
+        6325,
+        2901
+      ],
+      "provider.envelope_intervals": [
+        11,
+        14,
+        12
+      ],
+      "provider.authorization_queries": [
+        1,
+        1,
+        1
+      ],
+      "provider.known_free_queries": [
+        11,
+        14,
+        12
+      ],
+      "provider.accepted_feedback": [
+        1,
+        1,
+        1
+      ],
+      "provider.observed_obstacle_checks": [
+        22,
+        28,
+        24
+      ],
+      "provider.geometry_segments": [
+        1,
+        1,
+        1
+      ],
+      "provider.capability_queries": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "provider.execution_calls": [
+        1,
+        1,
+        1
+      ],
+      "provider.dynamic_prediction_checks": [
+        11,
+        14,
+        12
+      ],
+      "provider.envelope_coverage_piece_checks": [
+        11,
+        18,
+        26
+      ],
+      "v5.priced_segments": [
+        43,
+        1,
+        7
+      ],
+      "v5.cache_hits": [
+        1
+      ],
+      "v5.v5_weight_summations": [
+        43,
+        1,
+        7
+      ],
+      "v5.quote_calls": [
+        7,
+        1,
+        7
+      ],
+      "executed_v5.priced_segments": [
+        1,
+        1,
+        1
+      ],
+      "executed_v5.v5_weight_summations": [
+        1,
+        1,
+        1
+      ],
+      "executed_v5.quote_calls": [
+        1,
+        1,
+        1
+      ]
+    },
+    "per_decision_trace": [
+      {
+        "task": 0,
+        "decision": 1,
+        "local": {
+          "decisions": 1,
+          "obstacle_projection_checks": 2,
+          "continuous_rng_streams": 1,
+          "envelope_intervals": 5223,
+          "candidate_evidence_rejects": 7,
+          "local_prefixes_to_reobserve": 7,
+          "candidate_quote_comparisons": 6,
+          "continuous_sampled_obstacles": 2,
+          "envelope_dynamic_rejects": 44,
+          "v5_priced_segments": 43,
+          "authorized_attempts": 1,
+          "known_free_queries": 5223,
+          "authorization_queries": 1,
+          "reobserve_alternative_prefix_candidates": 7,
+          "v5_quote_requests": 7,
+          "observed_obstacle_checks": 10162,
+          "curve_samples": 4921,
+          "reobserve_static_direct_blocked": 1,
+          "continuous_output_paths": 32,
+          "candidate_trajectories": 7,
+          "candidate_kinematic_rejects": 25,
+          "strategy_generator_calls": 1,
+          "geometry_segments": 1661,
+          "reobserve_prefix_candidates": 236,
+          "capability_queries": 1,
+          "dynamic_prediction_checks": 5081,
+          "envelope_coverage_rejects": 142,
+          "continuous_seeded_samples": 32,
+          "envelope_coverage_piece_checks": 5821
+        },
+        "provider": {
+          "envelope_intervals": 11,
+          "authorization_queries": 1,
+          "known_free_queries": 11,
+          "accepted_feedback": 1,
+          "observed_obstacle_checks": 22,
+          "geometry_segments": 1,
+          "capability_queries": 1,
+          "execution_calls": 1,
+          "dynamic_prediction_checks": 11,
+          "envelope_coverage_piece_checks": 11
+        },
+        "motion_model": {},
+        "v5": {
+          "priced_segments": 43,
+          "cache_hits": 1,
+          "v5_weight_summations": 43,
+          "quote_calls": 7
+        },
+        "executed_v5": {
+          "priced_segments": 1,
+          "v5_weight_summations": 1,
+          "quote_calls": 1
+        },
+        "peak_bytes": 1125524,
+        "evidence_tick": 0,
+        "map_revision": 1,
+        "obstacle_revision": 1,
+        "local_kind": "EXECUTE",
+        "local_reason": null,
+        "evidence_region_counts": {
+          "known_free": 11,
+          "unknown": 0,
+          "observed_static": 2,
+          "observed_dynamic": 1
+        },
+        "observed_obstacles": [
+          {
+            "low": [
+              1.9925982199237124,
+              1.6357604687325178,
+              -0.5027443483949621
+            ],
+            "high": [
+              2.540636683950281,
+              2.3672652911978944,
+              2.597255651605038
+            ],
+            "source_id": "observed_0"
+          },
+          {
+            "low": [
+              3.0230240329846136,
+              0.7185487508101972,
+              -0.4980246787450069
+            ],
+            "high": [
+              3.3630240329846135,
+              1.3185487508101974,
+              2.501975321254993
+            ],
+            "source_id": "observed_1"
+          }
+        ],
+        "unknown_regions": [],
+        "observed_dynamic_tracks": [
+          {
+            "track_id": "track_0",
+            "position": [
+              2.267528690666156,
+              1.4902480116607468,
+              0.10555633824360165
+            ],
+            "velocity_mps": [
+              0.0,
+              0.1717474864741611,
+              0.0
+            ],
+            "radius_m": 0.16,
+            "uncertainty_m": 0.015,
+            "observed_at_tick": 0,
+            "valid_through_tick": 100,
+            "velocity_uncertainty_mps": 0.005,
+            "acceleration_uncertainty_mps2": 0.0
+          }
+        ],
+        "untracked_motion_bounds": {
+          "speed_mps": 0.0,
+          "acceleration_mps2": 0.0
+        },
+        "trajectory": [
+          [
+            0.65,
+            2.0,
+            0.0,
+            0.0,
+            "WALK"
+          ],
+          [
+            0.9053310885779289,
+            3.521939949928845,
+            0.0,
+            1.4045773810339173,
+            "WALK"
+          ]
+        ],
+        "trajectory_durations_s": [
+          2.969568872306721
+        ],
+        "trajectory_movements": [
+          "FORWARD"
+        ],
+        "attempt_id": 1,
+        "trajectory_source": "local_prefix_to_reobserve",
+        "provider_outcome": "SUCCEEDED",
+        "execution_tick_start": 0,
+        "execution_tick_end": 3,
+        "coverage_observation_ticks": [
+          0,
+          3
+        ],
+        "oracle": {
+          "dynamic_volume_checks": 2,
+          "envelope_oracle_intervals": 10,
+          "segments_checked": 2,
+          "static_volume_checks": 4
+        }
+      },
+      {
+        "task": 0,
+        "decision": 2,
+        "local": {
+          "decisions": 1,
+          "envelope_intervals": 602,
+          "local_prefixes_to_reobserve": 1,
+          "authorized_attempts": 1,
+          "v5_priced_segments": 1,
+          "observed_obstacle_checks": 438,
+          "continuous_output_paths": 32,
+          "candidate_trajectories": 14,
+          "candidate_kinematic_rejects": 18,
+          "geometry_segments": 396,
+          "reobserve_prefix_candidates": 381,
+          "envelope_coverage_rejects": 383,
+          "envelope_coverage_piece_checks": 677,
+          "obstacle_projection_checks": 2,
+          "candidate_evidence_rejects": 14,
+          "continuous_rng_streams": 1,
+          "continuous_sampled_obstacles": 1,
+          "envelope_dynamic_rejects": 11,
+          "known_free_queries": 602,
+          "authorization_queries": 1,
+          "v5_quote_requests": 1,
+          "curve_samples": 2996,
+          "strategy_generator_calls": 1,
+          "capability_queries": 1,
+          "dynamic_prediction_checks": 219,
+          "continuous_seeded_samples": 32
+        },
+        "provider": {
+          "envelope_intervals": 14,
+          "authorization_queries": 1,
+          "known_free_queries": 14,
+          "accepted_feedback": 1,
+          "observed_obstacle_checks": 28,
+          "geometry_segments": 1,
+          "capability_queries": 1,
+          "execution_calls": 1,
+          "dynamic_prediction_checks": 14,
+          "envelope_coverage_piece_checks": 18
+        },
+        "motion_model": {},
+        "v5": {
+          "priced_segments": 1,
+          "v5_weight_summations": 1,
+          "quote_calls": 1
+        },
+        "executed_v5": {
+          "priced_segments": 1,
+          "v5_weight_summations": 1,
+          "quote_calls": 1
+        },
+        "peak_bytes": 1207947,
+        "evidence_tick": 3,
+        "map_revision": 2,
+        "obstacle_revision": 2,
+        "local_kind": "EXECUTE",
+        "local_reason": null,
+        "evidence_region_counts": {
+          "known_free": 11,
+          "unknown": 0,
+          "observed_static": 2,
+          "observed_dynamic": 1
+        },
+        "observed_obstacles": [
+          {
+            "low": [
+              2.0016885373043753,
+              1.636523747845887,
+              -0.49446584518468917
+            ],
+            "high": [
+              2.5497270013309437,
+              2.368028570311264,
+              2.605534154815311
+            ],
+            "source_id": "observed_0"
+          },
+          {
+            "low": [
+              3.0123565844910005,
+              0.7265703319970059,
+              -0.4932464935650832
+            ],
+            "high": [
+              3.3523565844910004,
+              1.3265703319970061,
+              2.506753506434917
+            ],
+            "source_id": "observed_1"
+          }
+        ],
+        "unknown_regions": [],
+        "observed_dynamic_tracks": [
+          {
+            "track_id": "track_0",
+            "position": [
+              2.269500020317821,
+              2.0083046470530195,
+              0.10038735197536225
+            ],
+            "velocity_mps": [
+              0.0,
+              0.1717474864741611,
+              0.0
+            ],
+            "radius_m": 0.16,
+            "uncertainty_m": 0.015,
+            "observed_at_tick": 3,
+            "valid_through_tick": 100,
+            "velocity_uncertainty_mps": 0.005,
+            "acceleration_uncertainty_mps2": 0.0
+          }
+        ],
+        "untracked_motion_bounds": {
+          "speed_mps": 0.0,
+          "acceleration_mps2": 0.0
+        },
+        "trajectory": [
+          [
+            0.9053310885779289,
+            3.521939949928845,
+            0.0,
+            1.4045773810339173,
+            "WALK"
+          ],
+          [
+            1.981790123397326,
+            3.046333715576081,
+            0.0,
+            -0.4160346167656992,
+            "WALK"
+          ]
+        ],
+        "trajectory_durations_s": [
+          2.5932279999955834
+        ],
+        "trajectory_movements": [
+          "FORWARD"
+        ],
+        "attempt_id": 2,
+        "trajectory_source": "local_prefix_to_reobserve",
+        "provider_outcome": "SUCCEEDED",
+        "execution_tick_start": 3,
+        "execution_tick_end": 6,
+        "coverage_observation_ticks": [
+          3,
+          6
+        ],
+        "oracle": {
+          "dynamic_volume_checks": 2,
+          "envelope_oracle_intervals": 10,
+          "segments_checked": 2,
+          "static_volume_checks": 4
+        }
+      },
+      {
+        "task": 0,
+        "decision": 3,
+        "local": {
+          "decisions": 1,
+          "envelope_intervals": 2805,
+          "local_prefixes_to_reobserve": 7,
+          "authorized_attempts": 1,
+          "v5_priced_segments": 7,
+          "observed_obstacle_checks": 4960,
+          "continuous_output_paths": 32,
+          "candidate_trajectories": 32,
+          "geometry_segments": 656,
+          "reobserve_prefix_candidates": 623,
+          "envelope_coverage_rejects": 325,
+          "envelope_coverage_piece_checks": 6325,
+          "obstacle_projection_checks": 2,
+          "candidate_evidence_rejects": 32,
+          "continuous_rng_streams": 1,
+          "candidate_quote_comparisons": 6,
+          "continuous_sampled_obstacles": 1,
+          "envelope_dynamic_rejects": 322,
+          "known_free_queries": 2805,
+          "authorization_queries": 1,
+          "v5_quote_requests": 7,
+          "curve_samples": 5278,
+          "strategy_generator_calls": 1,
+          "capability_queries": 1,
+          "dynamic_prediction_checks": 2480,
+          "continuous_seeded_samples": 32
+        },
+        "provider": {
+          "envelope_intervals": 12,
+          "authorization_queries": 1,
+          "known_free_queries": 12,
+          "accepted_feedback": 1,
+          "observed_obstacle_checks": 24,
+          "geometry_segments": 1,
+          "capability_queries": 1,
+          "execution_calls": 1,
+          "dynamic_prediction_checks": 12,
+          "envelope_coverage_piece_checks": 26
+        },
+        "motion_model": {},
+        "v5": {
+          "priced_segments": 7,
+          "v5_weight_summations": 7,
+          "quote_calls": 7
+        },
+        "executed_v5": {
+          "priced_segments": 1,
+          "v5_weight_summations": 1,
+          "quote_calls": 1
+        },
+        "peak_bytes": 2033145,
+        "evidence_tick": 6,
+        "map_revision": 3,
+        "obstacle_revision": 3,
+        "local_kind": "EXECUTE",
+        "local_reason": null,
+        "evidence_region_counts": {
+          "known_free": 11,
+          "unknown": 0,
+          "observed_static": 2,
+          "observed_dynamic": 1
+        },
+        "observed_obstacles": [
+          {
+            "low": [
+              1.9975813588283118,
+              1.6309502757872245,
+              -0.4925239450812458
+            ],
+            "high": [
+              2.54561982285488,
+              2.3624550982526014,
+              2.607476054918754
+            ],
+            "source_id": "observed_0"
+          },
+          {
+            "low": [
+              3.0124776617532434,
+              0.7272986374385952,
+              -0.4961078029737891
+            ],
+            "high": [
+              3.3524776617532432,
+              1.3272986374385953,
+              2.503892197026211
+            ],
+            "source_id": "observed_1"
+          }
+        ],
+        "unknown_regions": [],
+        "observed_dynamic_tracks": [
+          {
+            "track_id": "track_0",
+            "position": [
+              2.26828697128163,
+              2.5182168880624225,
+              0.10263650430854696
+            ],
+            "velocity_mps": [
+              0.0,
+              0.1717474864741611,
+              0.0
+            ],
+            "radius_m": 0.16,
+            "uncertainty_m": 0.015,
+            "observed_at_tick": 6,
+            "valid_through_tick": 100,
+            "velocity_uncertainty_mps": 0.005,
+            "acceleration_uncertainty_mps2": 0.0
+          }
+        ],
+        "untracked_motion_bounds": {
+          "speed_mps": 0.0,
+          "acceleration_mps2": 0.0
+        },
+        "trajectory": [
+          [
+            1.981790123397326,
+            3.046333715576081,
+            0.0,
+            -0.4160346167656992,
+            "WALK"
+          ],
+          [
+            2.263646858318638,
+            3.6436441005185065,
+            0.0,
+            1.1298995678337875,
+            "WALK"
+          ]
+        ],
+        "trajectory_durations_s": [
+          1.9427105316332796
+        ],
+        "trajectory_movements": [
+          "FORWARD"
+        ],
+        "attempt_id": 3,
+        "trajectory_source": "local_prefix_to_reobserve",
+        "provider_outcome": "SUCCEEDED",
+        "execution_tick_start": 6,
+        "execution_tick_end": 8,
+        "coverage_observation_ticks": [
+          6,
+          8
+        ],
+        "oracle": {
+          "dynamic_volume_checks": 2,
+          "envelope_oracle_intervals": 10,
+          "segments_checked": 2,
+          "static_volume_checks": 4
+        }
+      },
+      {
+        "task": 0,
+        "decision": 4,
+        "local": {
+          "decisions": 1,
+          "envelope_intervals": 385,
+          "observed_obstacle_checks": 46,
+          "continuous_output_paths": 32,
+          "candidate_trajectories": 15,
+          "candidate_kinematic_rejects": 17,
+          "geometry_segments": 370,
+          "reobserve_prefix_candidates": 354,
+          "envelope_coverage_rejects": 362,
+          "envelope_coverage_piece_checks": 2901,
+          "obstacle_projection_checks": 2,
+          "candidate_evidence_rejects": 15,
+          "continuous_rng_streams": 1,
+          "continuous_sampled_obstacles": 1,
+          "envelope_dynamic_rejects": 8,
+          "known_free_queries": 385,
+          "curve_samples": 2933,
+          "strategy_generator_calls": 1,
+          "capability_queries": 1,
+          "dynamic_prediction_checks": 23,
+          "continuous_seeded_samples": 32
+        },
+        "provider": {
+          "capability_queries": 1
+        },
+        "motion_model": {},
+        "v5": {},
+        "executed_v5": {},
+        "peak_bytes": 1341499,
+        "evidence_tick": 8,
+        "map_revision": 4,
+        "obstacle_revision": 4,
+        "local_kind": "GLOBAL_REPLAN",
+        "local_reason": "bounded local alternatives exhausted",
+        "evidence_region_counts": {
+          "known_free": 11,
+          "unknown": 0,
+          "observed_static": 2,
+          "observed_dynamic": 1
+        },
+        "observed_obstacles": [
+          {
+            "low": [
+              2.004572711435317,
+              1.6353894802914866,
+              -0.5076796485712358
+            ],
+            "high": [
+              2.552611175461885,
+              2.3668943027568634,
+              2.5923203514287643
+            ],
+            "source_id": "observed_0"
+          },
+          {
+            "low": [
+              3.0122145101301196,
+              0.7249827513930709,
+              -0.4972837016846288
+            ],
+            "high": [
+              3.3522145101301195,
+              1.324982751393071,
+              2.502716298315371
+            ],
+            "source_id": "observed_1"
+          }
+        ],
+        "unknown_regions": [],
+        "observed_dynamic_tracks": [
+          {
+            "track_id": "track_0",
+            "position": [
+              2.271261681578298,
+              2.8683211660942187,
+              0.10007454955126915
+            ],
+            "velocity_mps": [
+              0.0,
+              0.1717474864741611,
+              0.0
+            ],
+            "radius_m": 0.16,
+            "uncertainty_m": 0.015,
+            "observed_at_tick": 8,
+            "valid_through_tick": 100,
+            "velocity_uncertainty_mps": 0.005,
+            "acceleration_uncertainty_mps2": 0.0
+          }
+        ],
+        "untracked_motion_bounds": {
+          "speed_mps": 0.0,
+          "acceleration_mps2": 0.0
+        },
+        "oracle": {}
+      }
+    ]
+  },
+  "efficient": {
+    "scenario": "package_development_v1-mixed_walk-000",
+    "split": "package_development_v1",
+    "family": "mixed_walk",
+    "method": "continuous_trajectory_sampling",
+    "rotation_enabled": false,
+    "mpc_model_variant": null,
+    "rotation_cost_per_rad": 0.5,
+    "completed": false,
+    "outcome": "UNRESOLVED",
+    "mission_completion_verified": false,
+    "mission_completion_missing_goal_indices": [
+      0
+    ],
+    "unresolved_reason": "bounded local alternatives exhausted",
+    "coverage_fraction": 1.0,
+    "coverage_seen_cells": 76,
+    "coverage_true_free_cells": 76,
+    "unsafe_approvals": 0,
+    "execution_collisions": 0,
+    "execution_unverified": 0,
+    "false_blocks": 1,
+    "global_replans": 1,
+    "rejected_replans": 1,
+    "recovery_events": 0,
+    "fault_events": 0,
+    "recovered_faults": 0,
+    "movement_distance_m": 3.3805266174842683,
+    "mission_v5_cost": 3.3805266174842683,
+    "mission_v5_cost_by_movement": {
+      "FORWARD": 3.3805266174842683,
+      "ROTATE": 0.0,
+      "FLY": 0.0,
+      "TAKEOFF": 0.0,
+      "LAND": 0.0
+    },
+    "execution_pricing_failures": 0,
+    "executed_v5_operations": {
+      "quote_calls": 3,
+      "priced_segments": 3,
+      "cache_hits": 0,
+      "unpriceable_segments": 0,
+      "v5_weight_summations": 3
+    },
+    "turns": 0,
+    "flight_segments": 0,
+    "directed_transitions": 0,
+    "repeat_endpoints": 0,
+    "repeated_path_segments": 0,
+    "decisions": 4,
+    "local_operations": {
+      "decisions": 4,
+      "capability_queries": 4,
+      "geometry_segments": 1130,
+      "envelope_intervals": 3110,
+      "known_free_queries": 3110,
+      "envelope_coverage_piece_checks": 7058,
+      "envelope_coverage_rejects": 684,
+      "segment_cache_inserts": 1130,
+      "segment_cache_peak_entries": 383,
+      "strategy_generator_calls": 4,
+      "obstacle_projection_checks": 8,
+      "continuous_sampled_obstacles": 5,
+      "continuous_rng_streams": 4,
+      "continuous_seeded_samples": 128,
+      "continuous_output_paths": 128,
+      "curve_samples": 16128,
+      "candidate_kinematic_rejects": 60,
+      "candidate_trajectories": 68,
+      "observed_obstacle_checks": 4852,
+      "dynamic_prediction_checks": 2426,
+      "envelope_dynamic_rejects": 230,
+      "candidate_evidence_rejects": 68,
+      "reobserve_prefix_candidates": 1594,
+      "segment_cache_hits": 1738,
+      "shorter_prefix_checks_skipped": 56,
+      "reobserve_static_direct_blocked": 1,
+      "reobserve_alternative_prefix_candidates": 7,
+      "local_prefixes_to_reobserve": 15,
+      "v5_quote_requests": 15,
+      "v5_priced_segments": 51,
+      "candidate_quote_comparisons": 12,
+      "authorization_queries": 3,
+      "authorized_attempts": 3
+    },
+    "simulated_ticks": 8,
+    "provider_operations": {
+      "capability_queries": 4,
+      "authorization_queries": 3,
+      "execution_calls": 3,
+      "reconciliation_calls": 0,
+      "provider_rejections": 0,
+      "partials": 0,
+      "unknown_outcomes": 0,
+      "cancellations": 0,
+      "outages": 0,
+      "stale_feedback": 0,
+      "duplicate_feedback": 0,
+      "accepted_feedback": 3,
+      "geometry_segments": 3,
+      "envelope_intervals": 37,
+      "known_free_queries": 37,
+      "envelope_coverage_piece_checks": 55,
+      "observed_obstacle_checks": 74,
+      "dynamic_prediction_checks": 37
+    },
+    "v5_operations": {
+      "quote_calls": 15,
+      "priced_segments": 51,
+      "cache_hits": 1,
+      "unpriceable_segments": 0,
+      "v5_weight_summations": 51
+    },
+    "motion_model_provider_operations": {},
+    "oracle_operations": {
+      "segments_checked": 6,
+      "static_volume_checks": 12,
+      "dynamic_volume_checks": 6,
+      "collisions": 0,
+      "mission_completion_checks": 1,
+      "mission_goals_checked": 1,
+      "mission_goals_missing": 1,
+      "envelope_oracle_intervals": 30
+    },
+    "peak_traced_bytes": 1764923,
+    "oracle_diagnostics": {
+      "hypothetical_direct_route_audit_calls": 1,
+      "hypothetical_direct_route_collision_events": 0,
+      "hypothetical_direct_route_audits": [
+        {
+          "task": 0,
+          "start_tick": 8,
+          "poses": [
+            [
+              2.263646858318638,
+              3.6436441005185065,
+              0.0,
+              1.1298995678337875,
+              "WALK"
+            ],
+            [
+              4.35,
+              2.0,
+              0.0,
+              0.0,
+              "WALK"
+            ]
+          ],
+          "durations": [
+            3.8957989864076326
+          ],
+          "collision_events": []
+        }
+      ]
+    },
+    "per_decision_peak_bytes": [
+      1020394,
+      995801,
+      1764923,
+      1066261
+    ],
+    "oracle_failures": [],
+    "per_decision_operation_counts": {
+      "local.decisions": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "local.envelope_intervals": [
+        854,
+        407,
+        1596,
+        253
+      ],
+      "local.segment_cache_hits": [
+        1165,
+        170,
+        271,
+        132
+      ],
+      "local.local_prefixes_to_reobserve": [
+        7,
+        1,
+        7
+      ],
+      "local.authorized_attempts": [
+        1,
+        1,
+        1
+      ],
+      "local.v5_priced_segments": [
+        43,
+        1,
+        7
+      ],
+      "local.continuous_seeded_samples": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "local.reobserve_alternative_prefix_candidates": [
+        7
+      ],
+      "local.observed_obstacle_checks": [
+        1602,
+        388,
+        2816,
+        46
+      ],
+      "local.reobserve_static_direct_blocked": [
+        1
+      ],
+      "local.continuous_output_paths": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "local.candidate_trajectories": [
+        7,
+        14,
+        32,
+        15
+      ],
+      "local.candidate_kinematic_rejects": [
+        25,
+        18,
+        17
+      ],
+      "local.geometry_segments": [
+        284,
+        225,
+        383,
+        238
+      ],
+      "local.reobserve_prefix_candidates": [
+        236,
+        381,
+        623,
+        354
+      ],
+      "local.envelope_coverage_rejects": [
+        53,
+        213,
+        188,
+        230
+      ],
+      "local.envelope_coverage_piece_checks": [
+        1109,
+        480,
+        3608,
+        1861
+      ],
+      "local.obstacle_projection_checks": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "local.candidate_evidence_rejects": [
+        7,
+        14,
+        32,
+        15
+      ],
+      "local.continuous_rng_streams": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "local.candidate_quote_comparisons": [
+        6,
+        6
+      ],
+      "local.continuous_sampled_obstacles": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "local.envelope_dynamic_rejects": [
+        23,
+        11,
+        188,
+        8
+      ],
+      "local.known_free_queries": [
+        854,
+        407,
+        1596,
+        253
+      ],
+      "local.authorization_queries": [
+        1,
+        1,
+        1
+      ],
+      "local.v5_quote_requests": [
+        7,
+        1,
+        7
+      ],
+      "local.curve_samples": [
+        4921,
+        2996,
+        5278,
+        2933
+      ],
+      "local.strategy_generator_calls": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "local.capability_queries": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "local.segment_cache_peak_entries": [
+        284,
+        99
+      ],
+      "local.shorter_prefix_checks_skipped": [
+        53,
+        1,
+        2
+      ],
+      "local.dynamic_prediction_checks": [
+        801,
+        194,
+        1408,
+        23
+      ],
+      "local.segment_cache_inserts": [
+        284,
+        225,
+        383,
+        238
+      ],
+      "provider.envelope_intervals": [
+        11,
+        14,
+        12
+      ],
+      "provider.authorization_queries": [
+        1,
+        1,
+        1
+      ],
+      "provider.known_free_queries": [
+        11,
+        14,
+        12
+      ],
+      "provider.accepted_feedback": [
+        1,
+        1,
+        1
+      ],
+      "provider.observed_obstacle_checks": [
+        22,
+        28,
+        24
+      ],
+      "provider.geometry_segments": [
+        1,
+        1,
+        1
+      ],
+      "provider.capability_queries": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "provider.execution_calls": [
+        1,
+        1,
+        1
+      ],
+      "provider.dynamic_prediction_checks": [
+        11,
+        14,
+        12
+      ],
+      "provider.envelope_coverage_piece_checks": [
+        11,
+        18,
+        26
+      ],
+      "v5.priced_segments": [
+        43,
+        1,
+        7
+      ],
+      "v5.cache_hits": [
+        1
+      ],
+      "v5.v5_weight_summations": [
+        43,
+        1,
+        7
+      ],
+      "v5.quote_calls": [
+        7,
+        1,
+        7
+      ],
+      "executed_v5.priced_segments": [
+        1,
+        1,
+        1
+      ],
+      "executed_v5.v5_weight_summations": [
+        1,
+        1,
+        1
+      ],
+      "executed_v5.quote_calls": [
+        1,
+        1,
+        1
+      ]
+    },
+    "per_decision_trace": [
+      {
+        "task": 0,
+        "decision": 1,
+        "local": {
+          "decisions": 1,
+          "envelope_intervals": 854,
+          "segment_cache_hits": 1165,
+          "local_prefixes_to_reobserve": 7,
+          "authorized_attempts": 1,
+          "v5_priced_segments": 43,
+          "continuous_seeded_samples": 32,
+          "reobserve_alternative_prefix_candidates": 7,
+          "observed_obstacle_checks": 1602,
+          "reobserve_static_direct_blocked": 1,
+          "continuous_output_paths": 32,
+          "candidate_trajectories": 7,
+          "candidate_kinematic_rejects": 25,
+          "geometry_segments": 284,
+          "reobserve_prefix_candidates": 236,
+          "envelope_coverage_rejects": 53,
+          "envelope_coverage_piece_checks": 1109,
+          "obstacle_projection_checks": 2,
+          "candidate_evidence_rejects": 7,
+          "continuous_rng_streams": 1,
+          "candidate_quote_comparisons": 6,
+          "continuous_sampled_obstacles": 2,
+          "envelope_dynamic_rejects": 23,
+          "known_free_queries": 854,
+          "authorization_queries": 1,
+          "v5_quote_requests": 7,
+          "curve_samples": 4921,
+          "strategy_generator_calls": 1,
+          "capability_queries": 1,
+          "segment_cache_peak_entries": 284,
+          "shorter_prefix_checks_skipped": 53,
+          "dynamic_prediction_checks": 801,
+          "segment_cache_inserts": 284
+        },
+        "provider": {
+          "envelope_intervals": 11,
+          "authorization_queries": 1,
+          "known_free_queries": 11,
+          "accepted_feedback": 1,
+          "observed_obstacle_checks": 22,
+          "geometry_segments": 1,
+          "capability_queries": 1,
+          "execution_calls": 1,
+          "dynamic_prediction_checks": 11,
+          "envelope_coverage_piece_checks": 11
+        },
+        "motion_model": {},
+        "v5": {
+          "priced_segments": 43,
+          "cache_hits": 1,
+          "v5_weight_summations": 43,
+          "quote_calls": 7
+        },
+        "executed_v5": {
+          "priced_segments": 1,
+          "v5_weight_summations": 1,
+          "quote_calls": 1
+        },
+        "peak_bytes": 1020394,
+        "evidence_tick": 0,
+        "map_revision": 1,
+        "obstacle_revision": 1,
+        "local_kind": "EXECUTE",
+        "local_reason": null,
+        "evidence_region_counts": {
+          "known_free": 11,
+          "unknown": 0,
+          "observed_static": 2,
+          "observed_dynamic": 1
+        },
+        "observed_obstacles": [
+          {
+            "low": [
+              1.9925982199237124,
+              1.6357604687325178,
+              -0.5027443483949621
+            ],
+            "high": [
+              2.540636683950281,
+              2.3672652911978944,
+              2.597255651605038
+            ],
+            "source_id": "observed_0"
+          },
+          {
+            "low": [
+              3.0230240329846136,
+              0.7185487508101972,
+              -0.4980246787450069
+            ],
+            "high": [
+              3.3630240329846135,
+              1.3185487508101974,
+              2.501975321254993
+            ],
+            "source_id": "observed_1"
+          }
+        ],
+        "unknown_regions": [],
+        "observed_dynamic_tracks": [
+          {
+            "track_id": "track_0",
+            "position": [
+              2.267528690666156,
+              1.4902480116607468,
+              0.10555633824360165
+            ],
+            "velocity_mps": [
+              0.0,
+              0.1717474864741611,
+              0.0
+            ],
+            "radius_m": 0.16,
+            "uncertainty_m": 0.015,
+            "observed_at_tick": 0,
+            "valid_through_tick": 100,
+            "velocity_uncertainty_mps": 0.005,
+            "acceleration_uncertainty_mps2": 0.0
+          }
+        ],
+        "untracked_motion_bounds": {
+          "speed_mps": 0.0,
+          "acceleration_mps2": 0.0
+        },
+        "trajectory": [
+          [
+            0.65,
+            2.0,
+            0.0,
+            0.0,
+            "WALK"
+          ],
+          [
+            0.9053310885779289,
+            3.521939949928845,
+            0.0,
+            1.4045773810339173,
+            "WALK"
+          ]
+        ],
+        "trajectory_durations_s": [
+          2.969568872306721
+        ],
+        "trajectory_movements": [
+          "FORWARD"
+        ],
+        "attempt_id": 1,
+        "trajectory_source": "local_prefix_to_reobserve",
+        "provider_outcome": "SUCCEEDED",
+        "execution_tick_start": 0,
+        "execution_tick_end": 3,
+        "coverage_observation_ticks": [
+          0,
+          3
+        ],
+        "oracle": {
+          "dynamic_volume_checks": 2,
+          "envelope_oracle_intervals": 10,
+          "segments_checked": 2,
+          "static_volume_checks": 4
+        }
+      },
+      {
+        "task": 0,
+        "decision": 2,
+        "local": {
+          "decisions": 1,
+          "envelope_intervals": 407,
+          "segment_cache_hits": 170,
+          "local_prefixes_to_reobserve": 1,
+          "authorized_attempts": 1,
+          "v5_priced_segments": 1,
+          "continuous_seeded_samples": 32,
+          "observed_obstacle_checks": 388,
+          "continuous_output_paths": 32,
+          "candidate_trajectories": 14,
+          "candidate_kinematic_rejects": 18,
+          "geometry_segments": 225,
+          "reobserve_prefix_candidates": 381,
+          "envelope_coverage_rejects": 213,
+          "envelope_coverage_piece_checks": 480,
+          "obstacle_projection_checks": 2,
+          "candidate_evidence_rejects": 14,
+          "continuous_rng_streams": 1,
+          "continuous_sampled_obstacles": 1,
+          "envelope_dynamic_rejects": 11,
+          "known_free_queries": 407,
+          "authorization_queries": 1,
+          "v5_quote_requests": 1,
+          "curve_samples": 2996,
+          "strategy_generator_calls": 1,
+          "capability_queries": 1,
+          "shorter_prefix_checks_skipped": 1,
+          "dynamic_prediction_checks": 194,
+          "segment_cache_inserts": 225
+        },
+        "provider": {
+          "envelope_intervals": 14,
+          "authorization_queries": 1,
+          "known_free_queries": 14,
+          "accepted_feedback": 1,
+          "observed_obstacle_checks": 28,
+          "geometry_segments": 1,
+          "capability_queries": 1,
+          "execution_calls": 1,
+          "dynamic_prediction_checks": 14,
+          "envelope_coverage_piece_checks": 18
+        },
+        "motion_model": {},
+        "v5": {
+          "priced_segments": 1,
+          "v5_weight_summations": 1,
+          "quote_calls": 1
+        },
+        "executed_v5": {
+          "priced_segments": 1,
+          "v5_weight_summations": 1,
+          "quote_calls": 1
+        },
+        "peak_bytes": 995801,
+        "evidence_tick": 3,
+        "map_revision": 2,
+        "obstacle_revision": 2,
+        "local_kind": "EXECUTE",
+        "local_reason": null,
+        "evidence_region_counts": {
+          "known_free": 11,
+          "unknown": 0,
+          "observed_static": 2,
+          "observed_dynamic": 1
+        },
+        "observed_obstacles": [
+          {
+            "low": [
+              2.0016885373043753,
+              1.636523747845887,
+              -0.49446584518468917
+            ],
+            "high": [
+              2.5497270013309437,
+              2.368028570311264,
+              2.605534154815311
+            ],
+            "source_id": "observed_0"
+          },
+          {
+            "low": [
+              3.0123565844910005,
+              0.7265703319970059,
+              -0.4932464935650832
+            ],
+            "high": [
+              3.3523565844910004,
+              1.3265703319970061,
+              2.506753506434917
+            ],
+            "source_id": "observed_1"
+          }
+        ],
+        "unknown_regions": [],
+        "observed_dynamic_tracks": [
+          {
+            "track_id": "track_0",
+            "position": [
+              2.269500020317821,
+              2.0083046470530195,
+              0.10038735197536225
+            ],
+            "velocity_mps": [
+              0.0,
+              0.1717474864741611,
+              0.0
+            ],
+            "radius_m": 0.16,
+            "uncertainty_m": 0.015,
+            "observed_at_tick": 3,
+            "valid_through_tick": 100,
+            "velocity_uncertainty_mps": 0.005,
+            "acceleration_uncertainty_mps2": 0.0
+          }
+        ],
+        "untracked_motion_bounds": {
+          "speed_mps": 0.0,
+          "acceleration_mps2": 0.0
+        },
+        "trajectory": [
+          [
+            0.9053310885779289,
+            3.521939949928845,
+            0.0,
+            1.4045773810339173,
+            "WALK"
+          ],
+          [
+            1.981790123397326,
+            3.046333715576081,
+            0.0,
+            -0.4160346167656992,
+            "WALK"
+          ]
+        ],
+        "trajectory_durations_s": [
+          2.5932279999955834
+        ],
+        "trajectory_movements": [
+          "FORWARD"
+        ],
+        "attempt_id": 2,
+        "trajectory_source": "local_prefix_to_reobserve",
+        "provider_outcome": "SUCCEEDED",
+        "execution_tick_start": 3,
+        "execution_tick_end": 6,
+        "coverage_observation_ticks": [
+          3,
+          6
+        ],
+        "oracle": {
+          "dynamic_volume_checks": 2,
+          "envelope_oracle_intervals": 10,
+          "segments_checked": 2,
+          "static_volume_checks": 4
+        }
+      },
+      {
+        "task": 0,
+        "decision": 3,
+        "local": {
+          "decisions": 1,
+          "envelope_intervals": 1596,
+          "segment_cache_hits": 271,
+          "local_prefixes_to_reobserve": 7,
+          "authorized_attempts": 1,
+          "v5_priced_segments": 7,
+          "continuous_seeded_samples": 32,
+          "observed_obstacle_checks": 2816,
+          "continuous_output_paths": 32,
+          "candidate_trajectories": 32,
+          "geometry_segments": 383,
+          "reobserve_prefix_candidates": 623,
+          "envelope_coverage_rejects": 188,
+          "envelope_coverage_piece_checks": 3608,
+          "obstacle_projection_checks": 2,
+          "candidate_evidence_rejects": 32,
+          "continuous_rng_streams": 1,
+          "candidate_quote_comparisons": 6,
+          "continuous_sampled_obstacles": 1,
+          "envelope_dynamic_rejects": 188,
+          "known_free_queries": 1596,
+          "authorization_queries": 1,
+          "v5_quote_requests": 7,
+          "curve_samples": 5278,
+          "strategy_generator_calls": 1,
+          "capability_queries": 1,
+          "segment_cache_peak_entries": 99,
+          "shorter_prefix_checks_skipped": 2,
+          "dynamic_prediction_checks": 1408,
+          "segment_cache_inserts": 383
+        },
+        "provider": {
+          "envelope_intervals": 12,
+          "authorization_queries": 1,
+          "known_free_queries": 12,
+          "accepted_feedback": 1,
+          "observed_obstacle_checks": 24,
+          "geometry_segments": 1,
+          "capability_queries": 1,
+          "execution_calls": 1,
+          "dynamic_prediction_checks": 12,
+          "envelope_coverage_piece_checks": 26
+        },
+        "motion_model": {},
+        "v5": {
+          "priced_segments": 7,
+          "v5_weight_summations": 7,
+          "quote_calls": 7
+        },
+        "executed_v5": {
+          "priced_segments": 1,
+          "v5_weight_summations": 1,
+          "quote_calls": 1
+        },
+        "peak_bytes": 1764923,
+        "evidence_tick": 6,
+        "map_revision": 3,
+        "obstacle_revision": 3,
+        "local_kind": "EXECUTE",
+        "local_reason": null,
+        "evidence_region_counts": {
+          "known_free": 11,
+          "unknown": 0,
+          "observed_static": 2,
+          "observed_dynamic": 1
+        },
+        "observed_obstacles": [
+          {
+            "low": [
+              1.9975813588283118,
+              1.6309502757872245,
+              -0.4925239450812458
+            ],
+            "high": [
+              2.54561982285488,
+              2.3624550982526014,
+              2.607476054918754
+            ],
+            "source_id": "observed_0"
+          },
+          {
+            "low": [
+              3.0124776617532434,
+              0.7272986374385952,
+              -0.4961078029737891
+            ],
+            "high": [
+              3.3524776617532432,
+              1.3272986374385953,
+              2.503892197026211
+            ],
+            "source_id": "observed_1"
+          }
+        ],
+        "unknown_regions": [],
+        "observed_dynamic_tracks": [
+          {
+            "track_id": "track_0",
+            "position": [
+              2.26828697128163,
+              2.5182168880624225,
+              0.10263650430854696
+            ],
+            "velocity_mps": [
+              0.0,
+              0.1717474864741611,
+              0.0
+            ],
+            "radius_m": 0.16,
+            "uncertainty_m": 0.015,
+            "observed_at_tick": 6,
+            "valid_through_tick": 100,
+            "velocity_uncertainty_mps": 0.005,
+            "acceleration_uncertainty_mps2": 0.0
+          }
+        ],
+        "untracked_motion_bounds": {
+          "speed_mps": 0.0,
+          "acceleration_mps2": 0.0
+        },
+        "trajectory": [
+          [
+            1.981790123397326,
+            3.046333715576081,
+            0.0,
+            -0.4160346167656992,
+            "WALK"
+          ],
+          [
+            2.263646858318638,
+            3.6436441005185065,
+            0.0,
+            1.1298995678337875,
+            "WALK"
+          ]
+        ],
+        "trajectory_durations_s": [
+          1.9427105316332796
+        ],
+        "trajectory_movements": [
+          "FORWARD"
+        ],
+        "attempt_id": 3,
+        "trajectory_source": "local_prefix_to_reobserve",
+        "provider_outcome": "SUCCEEDED",
+        "execution_tick_start": 6,
+        "execution_tick_end": 8,
+        "coverage_observation_ticks": [
+          6,
+          8
+        ],
+        "oracle": {
+          "dynamic_volume_checks": 2,
+          "envelope_oracle_intervals": 10,
+          "segments_checked": 2,
+          "static_volume_checks": 4
+        }
+      },
+      {
+        "task": 0,
+        "decision": 4,
+        "local": {
+          "decisions": 1,
+          "envelope_intervals": 253,
+          "segment_cache_hits": 132,
+          "continuous_seeded_samples": 32,
+          "observed_obstacle_checks": 46,
+          "continuous_output_paths": 32,
+          "candidate_trajectories": 15,
+          "candidate_kinematic_rejects": 17,
+          "geometry_segments": 238,
+          "reobserve_prefix_candidates": 354,
+          "envelope_coverage_rejects": 230,
+          "envelope_coverage_piece_checks": 1861,
+          "obstacle_projection_checks": 2,
+          "candidate_evidence_rejects": 15,
+          "continuous_rng_streams": 1,
+          "continuous_sampled_obstacles": 1,
+          "envelope_dynamic_rejects": 8,
+          "known_free_queries": 253,
+          "curve_samples": 2933,
+          "strategy_generator_calls": 1,
+          "capability_queries": 1,
+          "dynamic_prediction_checks": 23,
+          "segment_cache_inserts": 238
+        },
+        "provider": {
+          "capability_queries": 1
+        },
+        "motion_model": {},
+        "v5": {},
+        "executed_v5": {},
+        "peak_bytes": 1066261,
+        "evidence_tick": 8,
+        "map_revision": 4,
+        "obstacle_revision": 4,
+        "local_kind": "GLOBAL_REPLAN",
+        "local_reason": "bounded local alternatives exhausted",
+        "evidence_region_counts": {
+          "known_free": 11,
+          "unknown": 0,
+          "observed_static": 2,
+          "observed_dynamic": 1
+        },
+        "observed_obstacles": [
+          {
+            "low": [
+              2.004572711435317,
+              1.6353894802914866,
+              -0.5076796485712358
+            ],
+            "high": [
+              2.552611175461885,
+              2.3668943027568634,
+              2.5923203514287643
+            ],
+            "source_id": "observed_0"
+          },
+          {
+            "low": [
+              3.0122145101301196,
+              0.7249827513930709,
+              -0.4972837016846288
+            ],
+            "high": [
+              3.3522145101301195,
+              1.324982751393071,
+              2.502716298315371
+            ],
+            "source_id": "observed_1"
+          }
+        ],
+        "unknown_regions": [],
+        "observed_dynamic_tracks": [
+          {
+            "track_id": "track_0",
+            "position": [
+              2.271261681578298,
+              2.8683211660942187,
+              0.10007454955126915
+            ],
+            "velocity_mps": [
+              0.0,
+              0.1717474864741611,
+              0.0
+            ],
+            "radius_m": 0.16,
+            "uncertainty_m": 0.015,
+            "observed_at_tick": 8,
+            "valid_through_tick": 100,
+            "velocity_uncertainty_mps": 0.005,
+            "acceleration_uncertainty_mps2": 0.0
+          }
+        ],
+        "untracked_motion_bounds": {
+          "speed_mps": 0.0,
+          "acceleration_mps2": 0.0
+        },
+        "oracle": {}
+      }
+    ]
+  }
+}

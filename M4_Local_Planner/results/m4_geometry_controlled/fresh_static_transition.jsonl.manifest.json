@@ -1,0 +1,825 @@
+{
+  "actual_run_count": 48,
+  "cases": [
+    {
+      "authorized_transition": true,
+      "base_capabilities": {
+        "authorized_transition_edge_ids": [
+          10,
+          12
+        ],
+        "can_hover": true,
+        "can_reverse": false,
+        "can_rotate": true,
+        "can_stop": true,
+        "footprint_radius_m": [
+          [
+            "WALK",
+            0.16
+          ],
+          [
+            "FLY",
+            0.22
+          ]
+        ],
+        "max_acceleration_mps2": [
+          [
+            "WALK",
+            0.7
+          ],
+          [
+            "FLY",
+            0.95
+          ]
+        ],
+        "max_slope_rad": [
+          [
+            "WALK",
+            0.22
+          ],
+          [
+            "FLY",
+            1.5707963267948966
+          ]
+        ],
+        "max_speed_mps": [
+          [
+            "WALK",
+            0.95
+          ],
+          [
+            "FLY",
+            1.45
+          ]
+        ],
+        "max_yaw_rate_radps": [
+          [
+            "WALK",
+            0.85
+          ],
+          [
+            "FLY",
+            1.25
+          ]
+        ],
+        "modes": [
+          "FLY",
+          "WALK"
+        ],
+        "modified_trajectory_authorized": true,
+        "movement_types": [
+          "FLY",
+          "FORWARD",
+          "LAND",
+          "ROTATE",
+          "TAKEOFF"
+        ],
+        "provider_revision": 1,
+        "robot_geometry": {
+          "flying": {
+            "high_m": [
+              0.234,
+              0.2685,
+              0.141
+            ],
+            "low_m": [
+              -0.234,
+              -0.2685,
+              -0.141
+            ]
+          },
+          "land": {
+            "high_m": [
+              0.3,
+              0.33,
+              0.39
+            ],
+            "low_m": [
+              -0.3,
+              -0.33,
+              -0.19
+            ]
+          },
+          "reference_id": "m4-drawings-simulation-with-synthetic-transform-v1",
+          "rolling": {
+            "high_m": [
+              0.234,
+              0.195,
+              0.334
+            ],
+            "low_m": [
+              -0.234,
+              -0.195,
+              0.0
+            ]
+          },
+          "takeoff": {
+            "high_m": [
+              0.29,
+              0.32,
+              0.38
+            ],
+            "low_m": [
+              -0.29,
+              -0.32,
+              -0.18
+            ]
+          }
+        }
+      },
+      "case_id": "package_validation_v1-transition-000",
+      "dynamic_truth": [],
+      "family": "transition",
+      "faults": {
+        "capability_change_attempts": [],
+        "duplicate_feedback_calls": [],
+        "execute_outcomes": [],
+        "stale_evidence_decisions": [],
+        "stale_feedback_calls": [],
+        "unavailable_reconcile_calls": []
+      },
+      "index": 0,
+      "mode": "WALK",
+      "obstacles_truth": [],
+      "occlusion_regions": [],
+      "sensor": {
+        "detection_probability": 1.0,
+        "fov_rad": 6.283185307179586,
+        "max_track_age_ticks": 100,
+        "measurement_sigma_m": 0.012,
+        "min_range_m": 0.04,
+        "near_range_m": 0.0,
+        "range_m": 12.0,
+        "resolution_m": 0.1,
+        "untracked_motion_acceleration_bound_mps2": 0.0,
+        "untracked_motion_speed_bound_mps": 0.0
+      },
+      "split": "package_validation_v1",
+      "start": {
+        "mode": "WALK",
+        "x_m": 0.65,
+        "y_m": 2.0,
+        "yaw_rad": 0.0,
+        "z_m": 0.0
+      },
+      "targets": [
+        {
+          "mode": "FLY",
+          "x_m": 0.65,
+          "y_m": 2.0,
+          "yaw_rad": 0.0,
+          "z_m": 1.4
+        },
+        {
+          "mode": "FLY",
+          "x_m": 4.35,
+          "y_m": 2.0,
+          "yaw_rad": 0.0,
+          "z_m": 1.4
+        },
+        {
+          "mode": "WALK",
+          "x_m": 4.35,
+          "y_m": 2.0,
+          "yaw_rad": 0.0,
+          "z_m": 0.0
+        }
+      ],
+      "terrain_slope_rad": 0.0,
+      "transition_case": true,
+      "workspace": {
+        "high": [
+          5.0,
+          4.0,
+          3.0
+        ],
+        "low": [
+          0.0,
+          0.0,
+          -0.8
+        ],
+        "source_id": "workspace"
+      }
+    },
+    {
+      "authorized_transition": true,
+      "base_capabilities": {
+        "authorized_transition_edge_ids": [
+          10,
+          12
+        ],
+        "can_hover": true,
+        "can_reverse": false,
+        "can_rotate": true,
+        "can_stop": true,
+        "footprint_radius_m": [
+          [
+            "WALK",
+            0.16
+          ],
+          [
+            "FLY",
+            0.22
+          ]
+        ],
+        "max_acceleration_mps2": [
+          [
+            "WALK",
+            0.7
+          ],
+          [
+            "FLY",
+            0.95
+          ]
+        ],
+        "max_slope_rad": [
+          [
+            "WALK",
+            0.22
+          ],
+          [
+            "FLY",
+            1.5707963267948966
+          ]
+        ],
+        "max_speed_mps": [
+          [
+            "WALK",
+            0.95
+          ],
+          [
+            "FLY",
+            1.45
+          ]
+        ],
+        "max_yaw_rate_radps": [
+          [
+            "WALK",
+            0.85
+          ],
+          [
+            "FLY",
+            1.25
+          ]
+        ],
+        "modes": [
+          "FLY",
+          "WALK"
+        ],
+        "modified_trajectory_authorized": true,
+        "movement_types": [
+          "FLY",
+          "FORWARD",
+          "LAND",
+          "ROTATE",
+          "TAKEOFF"
+        ],
+        "provider_revision": 1,
+        "robot_geometry": {
+          "flying": {
+            "high_m": [
+              0.234,
+              0.2685,
+              0.141
+            ],
+            "low_m": [
+              -0.234,
+              -0.2685,
+              -0.141
+            ]
+          },
+          "land": {
+            "high_m": [
+              0.3,
+              0.33,
+              0.39
+            ],
+            "low_m": [
+              -0.3,
+              -0.33,
+              -0.19
+            ]
+          },
+          "reference_id": "m4-drawings-simulation-with-synthetic-transform-v1",
+          "rolling": {
+            "high_m": [
+              0.234,
+              0.195,
+              0.334
+            ],
+            "low_m": [
+              -0.234,
+              -0.195,
+              0.0
+            ]
+          },
+          "takeoff": {
+            "high_m": [
+              0.29,
+              0.32,
+              0.38
+            ],
+            "low_m": [
+              -0.29,
+              -0.32,
+              -0.18
+            ]
+          }
+        }
+      },
+      "case_id": "package_validation_v1-transition-001",
+      "dynamic_truth": [],
+      "family": "transition",
+      "faults": {
+        "capability_change_attempts": [],
+        "duplicate_feedback_calls": [],
+        "execute_outcomes": [],
+        "stale_evidence_decisions": [],
+        "stale_feedback_calls": [],
+        "unavailable_reconcile_calls": []
+      },
+      "index": 1,
+      "mode": "WALK",
+      "obstacles_truth": [],
+      "occlusion_regions": [],
+      "sensor": {
+        "detection_probability": 1.0,
+        "fov_rad": 6.283185307179586,
+        "max_track_age_ticks": 100,
+        "measurement_sigma_m": 0.012,
+        "min_range_m": 0.04,
+        "near_range_m": 0.0,
+        "range_m": 12.0,
+        "resolution_m": 0.1,
+        "untracked_motion_acceleration_bound_mps2": 0.0,
+        "untracked_motion_speed_bound_mps": 0.0
+      },
+      "split": "package_validation_v1",
+      "start": {
+        "mode": "WALK",
+        "x_m": 0.65,
+        "y_m": 2.0,
+        "yaw_rad": 0.0,
+        "z_m": 0.0
+      },
+      "targets": [
+        {
+          "mode": "FLY",
+          "x_m": 0.65,
+          "y_m": 2.0,
+          "yaw_rad": 0.0,
+          "z_m": 1.4
+        },
+        {
+          "mode": "FLY",
+          "x_m": 4.35,
+          "y_m": 2.0,
+          "yaw_rad": 0.0,
+          "z_m": 1.4
+        },
+        {
+          "mode": "WALK",
+          "x_m": 4.35,
+          "y_m": 2.0,
+          "yaw_rad": 0.0,
+          "z_m": 0.0
+        }
+      ],
+      "terrain_slope_rad": 0.0,
+      "transition_case": true,
+      "workspace": {
+        "high": [
+          5.0,
+          4.0,
+          3.0
+        ],
+        "low": [
+          0.0,
+          0.0,
+          -0.8
+        ],
+        "source_id": "workspace"
+      }
+    },
+    {
+      "authorized_transition": true,
+      "base_capabilities": {
+        "authorized_transition_edge_ids": [],
+        "can_hover": false,
+        "can_reverse": false,
+        "can_rotate": true,
+        "can_stop": true,
+        "footprint_radius_m": [
+          [
+            "WALK",
+            0.16
+          ]
+        ],
+        "max_acceleration_mps2": [
+          [
+            "WALK",
+            0.7
+          ]
+        ],
+        "max_slope_rad": [
+          [
+            "WALK",
+            0.22
+          ]
+        ],
+        "max_speed_mps": [
+          [
+            "WALK",
+            0.95
+          ]
+        ],
+        "max_yaw_rate_radps": [
+          [
+            "WALK",
+            0.85
+          ]
+        ],
+        "modes": [
+          "WALK"
+        ],
+        "modified_trajectory_authorized": true,
+        "movement_types": [
+          "FORWARD",
+          "ROTATE"
+        ],
+        "provider_revision": 1,
+        "robot_geometry": {
+          "flying": {
+            "high_m": [
+              0.234,
+              0.2685,
+              0.141
+            ],
+            "low_m": [
+              -0.234,
+              -0.2685,
+              -0.141
+            ]
+          },
+          "land": {
+            "high_m": [
+              0.3,
+              0.33,
+              0.39
+            ],
+            "low_m": [
+              -0.3,
+              -0.33,
+              -0.19
+            ]
+          },
+          "reference_id": "m4-drawings-simulation-with-synthetic-transform-v1",
+          "rolling": {
+            "high_m": [
+              0.234,
+              0.195,
+              0.334
+            ],
+            "low_m": [
+              -0.234,
+              -0.195,
+              0.0
+            ]
+          },
+          "takeoff": {
+            "high_m": [
+              0.29,
+              0.32,
+              0.38
+            ],
+            "low_m": [
+              -0.29,
+              -0.32,
+              -0.18
+            ]
+          }
+        }
+      },
+      "case_id": "package_validation_v1-static_walk-000",
+      "dynamic_truth": [],
+      "family": "static_walk",
+      "faults": {
+        "capability_change_attempts": [],
+        "duplicate_feedback_calls": [],
+        "execute_outcomes": [],
+        "stale_evidence_decisions": [],
+        "stale_feedback_calls": [],
+        "unavailable_reconcile_calls": []
+      },
+      "index": 0,
+      "mode": "WALK",
+      "obstacles_truth": [
+        {
+          "high": [
+            2.691845818434473,
+            2.4327737925504174,
+            2.6
+          ],
+          "low": [
+            1.9715709848678404,
+            1.5672262074495824,
+            -0.5
+          ],
+          "source_id": "center_block"
+        }
+      ],
+      "occlusion_regions": [],
+      "sensor": {
+        "detection_probability": 1.0,
+        "fov_rad": 6.283185307179586,
+        "max_track_age_ticks": 100,
+        "measurement_sigma_m": 0.012,
+        "min_range_m": 0.04,
+        "near_range_m": 0.0,
+        "range_m": 12.0,
+        "resolution_m": 0.1,
+        "untracked_motion_acceleration_bound_mps2": 0.0,
+        "untracked_motion_speed_bound_mps": 0.0
+      },
+      "split": "package_validation_v1",
+      "start": {
+        "mode": "WALK",
+        "x_m": 0.65,
+        "y_m": 2.0,
+        "yaw_rad": 0.0,
+        "z_m": 0.0
+      },
+      "targets": [
+        {
+          "mode": "WALK",
+          "x_m": 4.35,
+          "y_m": 2.0,
+          "yaw_rad": 0.0,
+          "z_m": 0.0
+        }
+      ],
+      "terrain_slope_rad": 0.0,
+      "transition_case": false,
+      "workspace": {
+        "high": [
+          5.0,
+          4.0,
+          3.0
+        ],
+        "low": [
+          0.0,
+          0.0,
+          -0.8
+        ],
+        "source_id": "workspace"
+      }
+    },
+    {
+      "authorized_transition": true,
+      "base_capabilities": {
+        "authorized_transition_edge_ids": [],
+        "can_hover": false,
+        "can_reverse": false,
+        "can_rotate": true,
+        "can_stop": true,
+        "footprint_radius_m": [
+          [
+            "WALK",
+            0.16
+          ]
+        ],
+        "max_acceleration_mps2": [
+          [
+            "WALK",
+            0.7
+          ]
+        ],
+        "max_slope_rad": [
+          [
+            "WALK",
+            0.22
+          ]
+        ],
+        "max_speed_mps": [
+          [
+            "WALK",
+            0.95
+          ]
+        ],
+        "max_yaw_rate_radps": [
+          [
+            "WALK",
+            0.85
+          ]
+        ],
+        "modes": [
+          "WALK"
+        ],
+        "modified_trajectory_authorized": true,
+        "movement_types": [
+          "FORWARD",
+          "ROTATE"
+        ],
+        "provider_revision": 1,
+        "robot_geometry": {
+          "flying": {
+            "high_m": [
+              0.234,
+              0.2685,
+              0.141
+            ],
+            "low_m": [
+              -0.234,
+              -0.2685,
+              -0.141
+            ]
+          },
+          "land": {
+            "high_m": [
+              0.3,
+              0.33,
+              0.39
+            ],
+            "low_m": [
+              -0.3,
+              -0.33,
+              -0.19
+            ]
+          },
+          "reference_id": "m4-drawings-simulation-with-synthetic-transform-v1",
+          "rolling": {
+            "high_m": [
+              0.234,
+              0.195,
+              0.334
+            ],
+            "low_m": [
+              -0.234,
+              -0.195,
+              0.0
+            ]
+          },
+          "takeoff": {
+            "high_m": [
+              0.29,
+              0.32,
+              0.38
+            ],
+            "low_m": [
+              -0.29,
+              -0.32,
+              -0.18
+            ]
+          }
+        }
+      },
+      "case_id": "package_validation_v1-static_walk-001",
+      "dynamic_truth": [],
+      "family": "static_walk",
+      "faults": {
+        "capability_change_attempts": [],
+        "duplicate_feedback_calls": [],
+        "execute_outcomes": [],
+        "stale_evidence_decisions": [],
+        "stale_feedback_calls": [],
+        "unavailable_reconcile_calls": []
+      },
+      "index": 1,
+      "mode": "WALK",
+      "obstacles_truth": [
+        {
+          "high": [
+            2.941279370340427,
+            2.3787407122601243,
+            2.6
+          ],
+          "low": [
+            2.243970649600017,
+            1.6212592877398757,
+            -0.5
+          ],
+          "source_id": "center_block"
+        }
+      ],
+      "occlusion_regions": [],
+      "sensor": {
+        "detection_probability": 1.0,
+        "fov_rad": 6.283185307179586,
+        "max_track_age_ticks": 100,
+        "measurement_sigma_m": 0.012,
+        "min_range_m": 0.04,
+        "near_range_m": 0.0,
+        "range_m": 12.0,
+        "resolution_m": 0.1,
+        "untracked_motion_acceleration_bound_mps2": 0.0,
+        "untracked_motion_speed_bound_mps": 0.0
+      },
+      "split": "package_validation_v1",
+      "start": {
+        "mode": "WALK",
+        "x_m": 0.65,
+        "y_m": 2.0,
+        "yaw_rad": 0.0,
+        "z_m": 0.0
+      },
+      "targets": [
+        {
+          "mode": "WALK",
+          "x_m": 4.35,
+          "y_m": 2.0,
+          "yaw_rad": 0.0,
+          "z_m": 0.0
+        }
+      ],
+      "terrain_slope_rad": 0.0,
+      "transition_case": false,
+      "workspace": {
+        "high": [
+          5.0,
+          4.0,
+          3.0
+        ],
+        "low": [
+          0.0,
+          0.0,
+          -0.8
+        ],
+        "source_id": "workspace"
+      }
+    }
+  ],
+  "cpu_cycles": "N/A",
+  "master_seed": 433455,
+  "methods": [
+    "motion_primitive_search",
+    "deterministic_sampling_then_primitive",
+    "primitive_then_deterministic_sampling",
+    "continuous_sampling_then_primitive",
+    "hybrid_portfolio",
+    "global_replan_only"
+  ],
+  "planned_run_count": 48,
+  "profiles": {
+    "efficient_dynamic_wait": {
+      "dynamic_wait_enabled": true,
+      "longest_prefix_first": true,
+      "reuse_segment_checks": true
+    }
+  },
+  "robot_geometry": {
+    "flying": {
+      "high_m": [
+        0.234,
+        0.2685,
+        0.141
+      ],
+      "low_m": [
+        -0.234,
+        -0.2685,
+        -0.141
+      ]
+    },
+    "land": {
+      "high_m": [
+        0.3,
+        0.33,
+        0.39
+      ],
+      "low_m": [
+        -0.3,
+        -0.33,
+        -0.19
+      ]
+    },
+    "reference_id": "m4-drawings-simulation-with-synthetic-transform-v1",
+    "rolling": {
+      "high_m": [
+        0.234,
+        0.195,
+        0.334
+      ],
+      "low_m": [
+        -0.234,
+        -0.195,
+        0.0
+      ]
+    },
+    "takeoff": {
+      "high_m": [
+        0.29,
+        0.32,
+        0.38
+      ],
+      "low_m": [
+        -0.29,
+        -0.32,
+        -0.18
+      ]
+    }
+  },
+  "runner_sha256": "b947185c7c5212de871aafd07a5a37c74185372d7d55f107b568ad63272995ce",
+  "source_sha256": "92cd7a10c713ba6cb98148f634c5510efe627ef67d9ebf26f4514acc989843a0",
+  "split": "package_validation_v1",
+  "study": "fully_observed_local_route_package_diagnostic",
+  "timers_used": false
+}

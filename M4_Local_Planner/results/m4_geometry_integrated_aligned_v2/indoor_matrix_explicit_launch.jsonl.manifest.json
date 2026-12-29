@@ -1,0 +1,25 @@
+{
+  "actual_run_count": 6,
+  "actual_v2_stack": true,
+  "aligned_ground_graph": true,
+  "families": [
+    "clutter",
+    "multiroom",
+    "maze_bottleneck_dead_end"
+  ],
+  "geometry": "m4-drawings-simulation-walk-base-fly-center",
+  "launch_xy_m": [
+    0.625,
+    0.625
+  ],
+  "max_decisions": 96,
+  "methods": [
+    "deterministic_trajectory_sampling"
+  ],
+  "panoramic_simulated_sensor": true,
+  "planned_run_count": 6,
+  "reuse_segment_checks": true,
+  "runner_sha256": "92aa0513ec91b8d0c539884271cb0e1786c6c79a055efba734eefb9153820aa6",
+  "source_sha256": "b895f590b475698a08c6ab3a509d4de8948e02442cbc0d56140a98bbbb52aec9",
+  "timers_used": false
+}
