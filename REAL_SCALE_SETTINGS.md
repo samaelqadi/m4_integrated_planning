@@ -16,7 +16,7 @@ generator = tuned_generator(map_id, config, "config/profiles/real_scale.yaml")  
 ```
 
 `config` is the usual `MultimodalBuildConfig`, built for the robot with `build_robot_config`.
-`GraphGenerator` without these settings behaves as before.
+`GraphGenerator` without these settings now starts profile I, with the earlier, untuned values.
 
 ## Try it
 

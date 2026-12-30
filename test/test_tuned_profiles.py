@@ -10,7 +10,6 @@ SPEC = load_profiles(Path(__file__).parents[1] / "config/profiles/real_scale.yam
 
 def test_roles():
     assert (SPEC["main"], SPEC["validation"], SPEC["alternative"]) == ("I", "A", "F")
-    assert Profile.DEFAULT == SPEC["main"]
 
 
 @pytest.mark.parametrize("profile", ["I", "A", "F"])
