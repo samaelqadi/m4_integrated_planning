@@ -169,8 +169,14 @@ def _expanded_region_bounds(region):
 
 
 def _swept_box_covered(a, b, body: Box, regions, counters, *, expanded_bounds=None):
-    sweep = Box(tuple(min(p, q) + lo for p, q, lo in zip(a, b, body.low)),
-                tuple(max(p, q) + hi for p, q, hi in zip(a, b, body.high)))
+    ax, ay, az = a
+    bx, by, bz = b
+    lx, ly, lz = body.low
+    hx, hy, hz = body.high
+    sweep = Box((min(ax, bx) + lx, min(ay, by) + ly, min(az, bz) + lz),
+                (max(ax, bx) + hx, max(ay, by) + hy, max(az, bz) + hz))
+    sx, sy, sz = sweep.low
+    ex, ey, ez = sweep.high
     uncovered = [sweep]
     if expanded_bounds is None:
         expanded_bounds = (
@@ -185,8 +191,6 @@ def _swept_box_covered(a, b, body: Box, regions, counters, *, expanded_bounds=No
         # uncertainty independently. Metric-scale gaps remain uncovered.
         # Compare the expanded faces first. Most observed boxes do not
         # intersect this sweep and need no temporary Box or tuple allocation.
-        sx, sy, sz = sweep.low
-        ex, ey, ez = sweep.high
         lx, ly, lz = low
         hx, hy, hz = high
         if lx >= ex or hx <= sx or ly >= ey or hy <= sy or lz >= ez or hz <= sz:
@@ -250,9 +254,12 @@ def _envelope_intervals(a: Pose, b: Pose, body: BodyEnvelope, *, restricted_view
         relative = _relative_envelope_intervals(a.yaw_rad, turn, count, body)
         if bands is not None and len(bands) < 512:
             relative = bands[key] = tuple(relative)
-    direction = sub(end, start)
+    x, y, z = start
+    dx, dy, dz = sub(end, start)
     for box, left, right in relative:
-        yield add(start, scale(direction, left)), add(start, scale(direction, right)), box, left, right
+        first = (x + dx * left, y + dy * left, z + dz * left)
+        last = (x + dx * right, y + dy * right, z + dz * right)
+        yield first, last, box, left, right
 
 
 class SweepEvidenceCache:
@@ -377,6 +384,7 @@ def envelope_evidence_safe(a: Pose, b: Pose, body: BodyEnvelope, duration_s: flo
            for track in evidence.dynamic_tracks):
         return False
     localization = evidence.localization_sigma_m
+    sigma_x, sigma_y, sigma_z = localization
     static_margin = tuple(value + evidence.obstacle_uncertainty_m for value in localization)
     if sweep_reuse is not None and (sweep_reuse.evidence is not evidence or sweep_reuse.body != body):
         raise ValueError("sweep cache requires its original evidence and body")
@@ -394,7 +402,10 @@ def envelope_evidence_safe(a: Pose, b: Pose, body: BodyEnvelope, duration_s: flo
             a, b, body, restricted_view=sensor_limited and evidence.sensor_fov_rad < math.tau - 1e-12,
             bands=None if sweep_reuse is None else sweep_reuse.bands, counters=counters):
         counters["envelope_intervals"] = counters.get("envelope_intervals", 0) + 1
-        occupied = Box(sub(body_box.low, localization), add(body_box.high, localization))
+        x0, y0, z0 = body_box.low
+        x1, y1, z1 = body_box.high
+        occupied = Box((x0 - sigma_x, y0 - sigma_y, z0 - sigma_z),
+                       (x1 + sigma_x, y1 + sigma_y, z1 + sigma_z))
         key = (p0, p1, body_box) if static_cache is not None else None
         if static_cache is not None and key in static_cache:
             static_ok = static_cache[key]
@@ -412,11 +423,14 @@ def envelope_evidence_safe(a: Pose, b: Pose, body: BodyEnvelope, duration_s: flo
             counters["dynamic_prediction_checks"] = counters.get("dynamic_prediction_checks", 0) + 1
             elapsed0 = start_s + f0 * duration_s - track.observed_at_tick
             elapsed1 = start_s + f1 * duration_s - track.observed_at_tick
-            q0 = add(track.position, scale(track.velocity_mps, elapsed0))
-            q1 = add(track.position, scale(track.velocity_mps, elapsed1))
+            tx, ty, tz = track.position
+            vx, vy, vz = track.velocity_mps
+            relative_start = (tx + vx * elapsed0 - p0[0], ty + vy * elapsed0 - p0[1],
+                              tz + vz * elapsed0 - p0[2])
+            relative_end = (tx + vx * elapsed1 - p1[0], ty + vy * elapsed1 - p1[1],
+                            tz + vz * elapsed1 - p1[2])
             radius = (track.radius_m + track.uncertainty_m + track.velocity_uncertainty_mps * elapsed1
                       + .5 * track.acceleration_uncertainty_mps2 * elapsed1**2)
-            relative_start, relative_end = sub(q0, p0), sub(q1, p1)
             clearance_radius = radius + 1e-10
             if _axis_separation_certifies_clear(relative_start, relative_end, occupied, clearance_radius):
                 counters["dynamic_axis_clearance_certificates"] = counters.get(
