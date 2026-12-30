@@ -247,3 +247,8 @@ integrated optimization worktree for measurements and reproduction.
 ## Final Graph Generation integration
 
 Steps 9–11: exact dynamic sweep optimization preserved all 64 paired decisions and the 32/48 local-ticket completion count. Verified Profile I room-loop completion and mixed-clutter completion with rotation enabled. The original rotation-disabled clutter and obstructed flight crossing remain unresolved. The final graph source, cycle evidence and open acceptance gaps are documented in [the integration report](../FINAL_GRAPH_INTEGRATION.md). Locked sets were untouched.
+
+
+## Local Planner performance follow-up
+
+Steps 9–11: retained the exact sweep-allocation optimization after 64 paired decisions and 48 paired local missions. The fresh 144-mission method comparison retained Motion Primitives A* and the Global Planner fallback. The separate A* loop trial was excluded after its p95 and total cycles increased in an interleaved repeat. Upstream final-graph source and locked datasets were untouched. See [performance and acceptance evidence](PROFILE_I_LOCAL_OPTIMIZATION.md).

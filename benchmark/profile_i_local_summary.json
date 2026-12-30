@@ -1,0 +1,517 @@
+{
+  "locked_used": false,
+  "local_decisions_clock": "Windows QueryProcessCycleTime",
+  "sweep_allocations_cycles": {
+    "baseline": {
+      "n": 64,
+      "median": 829277221.0,
+      "p95": 3471217718,
+      "p99": 3753584302,
+      "max": 3753584302,
+      "sum": 81681245664
+    },
+    "candidate": {
+      "n": 64,
+      "median": 667704634.0,
+      "p95": 2769389511,
+      "p99": 3656585649,
+      "max": 3656585649,
+      "sum": 64598637449
+    },
+    "reduction_pct": {
+      "median": 19.48354336866561,
+      "p95": 20.218501517800792,
+      "p99": 2.584160769969035,
+      "max": 2.584160769969035,
+      "sum": 20.913745959837815
+    }
+  },
+  "astar_loop_cycles": {
+    "baseline": {
+      "n": 64,
+      "median": 703837465.5,
+      "p95": 2867160748,
+      "p99": 3143992844,
+      "max": 3143992844,
+      "sum": 65707766993
+    },
+    "candidate": {
+      "n": 64,
+      "median": 704805111.5,
+      "p95": 2640593078,
+      "p99": 2896918598,
+      "max": 2896918598,
+      "sum": 62758590770
+    },
+    "reduction_pct": {
+      "median": -0.13748145664747025,
+      "p95": 7.902161403334052,
+      "p99": 7.8586134975312305,
+      "max": 7.8586134975312305,
+      "sum": 4.488322093359498
+    }
+  },
+  "geometry_parity": {
+    "seed": 433455,
+    "comparisons": 2400,
+    "accepted": 1716,
+    "rejected": 684,
+    "mismatches": 0,
+    "by_evidence": {
+      "WALK_clear": {
+        "comparisons": 200,
+        "accepted": 196,
+        "rejected": 4
+      },
+      "WALK_partitioned": {
+        "comparisons": 200,
+        "accepted": 196,
+        "rejected": 4
+      },
+      "WALK_static": {
+        "comparisons": 200,
+        "accepted": 160,
+        "rejected": 40
+      },
+      "WALK_tracked_dynamic": {
+        "comparisons": 200,
+        "accepted": 171,
+        "rejected": 29
+      },
+      "WALK_untracked_dynamic": {
+        "comparisons": 200,
+        "accepted": 54,
+        "rejected": 146
+      },
+      "WALK_occluded": {
+        "comparisons": 200,
+        "accepted": 100,
+        "rejected": 100
+      },
+      "FLY_clear": {
+        "comparisons": 200,
+        "accepted": 188,
+        "rejected": 12
+      },
+      "FLY_partitioned": {
+        "comparisons": 200,
+        "accepted": 188,
+        "rejected": 12
+      },
+      "FLY_static": {
+        "comparisons": 200,
+        "accepted": 172,
+        "rejected": 28
+      },
+      "FLY_tracked_dynamic": {
+        "comparisons": 200,
+        "accepted": 155,
+        "rejected": 45
+      },
+      "FLY_untracked_dynamic": {
+        "comparisons": 200,
+        "accepted": 64,
+        "rejected": 136
+      },
+      "FLY_occluded": {
+        "comparisons": 200,
+        "accepted": 72,
+        "rejected": 128
+      }
+    }
+  },
+  "distance_parity": {
+    "seed": 433455,
+    "distance_comparisons": 20000,
+    "identical": 20000,
+    "axis_clearance_certificates": 13707,
+    "false_clearance_certificates": 0
+  },
+  "memory": {
+    "published": {
+      "n": 8,
+      "median": 1290536.0,
+      "p95": 4632844,
+      "p99": 4632844,
+      "max": 4632844,
+      "sum": 14853288
+    },
+    "allocated_sweeps": {
+      "n": 8,
+      "median": 1289984.0,
+      "p95": 4631924,
+      "p99": 4631924,
+      "max": 4631924,
+      "sum": 14482920
+    },
+    "astar_loop": {
+      "n": 8,
+      "median": 1209500.0,
+      "p95": 4482476,
+      "p99": 4482476,
+      "max": 4482476,
+      "sum": 13994640
+    }
+  },
+  "astar_loop_interleaved_cycles": {
+    "baseline": {
+      "n": 64,
+      "median": 764999248.0,
+      "p95": 3064404841,
+      "p99": 3606539321,
+      "max": 3606539321,
+      "sum": 69799952206
+    },
+    "candidate": {
+      "n": 64,
+      "median": 742871143.5,
+      "p95": 3077759877,
+      "p99": 3481320200,
+      "max": 3481320200,
+      "sum": 70486958896
+    },
+    "reduction_pct": {
+      "median": 2.892565523149382,
+      "p95": -0.4358117381005666,
+      "p99": 3.4720021010412827,
+      "max": 3.4720021010412827,
+      "sum": -0.9842509461502891
+    },
+    "median_paired_slowdown_pct": 0.8336114150432117
+  },
+  "selection": "sweep-allocation optimization only",
+  "astar_loop_selection_reason": "interleaved p95 and total cycles increased",
+  "mission_output_parity": {
+    "matched_trials": 48,
+    "completed": 32,
+    "mission_completion_verified": 32,
+    "unsafe_approvals": 0,
+    "execution_collisions": 0,
+    "execution_unverified": 0,
+    "recovered_faults": 4,
+    "decisions": 69
+  },
+  "cycles_in_missions": {
+    "baseline": {
+      "n": 69,
+      "median": 382031602,
+      "p95": 2167228438,
+      "p99": 4216767604,
+      "max": 4216767604,
+      "sum": 42404374531
+    },
+    "candidate": {
+      "n": 69,
+      "median": 199991634,
+      "p95": 1462601531,
+      "p99": 2763879796,
+      "max": 2763879796,
+      "sum": 27535067918
+    },
+    "reduction_pct": {
+      "median": 47.65049986623882,
+      "p95": 32.51281196966279,
+      "p99": 34.455012569860365,
+      "max": 34.455012569860365,
+      "sum": 35.065501560763956
+    }
+  },
+  "cycles_of_completed_missions": {
+    "baseline": {
+      "n": 32,
+      "median": 1115991139.0,
+      "p95": 10973097966,
+      "p99": 13006420208,
+      "max": 13006420208,
+      "sum": 86930553368
+    },
+    "candidate": {
+      "n": 32,
+      "median": 982443709.5,
+      "p95": 9227627327,
+      "p99": 10563075984,
+      "max": 10563075984,
+      "sum": 67766866174
+    },
+    "reduction_pct": {
+      "median": 11.966710561847925,
+      "p95": 15.90681723983799,
+      "p99": 18.785678033815532,
+      "max": 18.785678033815532,
+      "sum": 22.04482365696564
+    }
+  },
+  "all_mission_process_cycles": {
+    "baseline": {
+      "n": 48,
+      "median": 639310402.5,
+      "p95": 8458378622,
+      "p99": 13006420208,
+      "max": 13006420208,
+      "sum": 95069044793
+    },
+    "candidate": {
+      "n": 48,
+      "median": 414019867.0,
+      "p95": 7199417088,
+      "p99": 10563075984,
+      "max": 10563075984,
+      "sum": 75754506253
+    },
+    "reduction_pct": {
+      "median": 35.239616721237375,
+      "p95": 14.884194598778977,
+      "p99": 18.785678033815532,
+      "max": 18.785678033815532,
+      "sum": 20.316327551260027
+    }
+  },
+  "algorithm_comparison": {
+    "continuous_trajectory_sampling": {
+      "mission_attempts": 24,
+      "completed": 21,
+      "mission_completion_verified": 21,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "recovered_faults": 4,
+      "decisions": 71,
+      "peak_python_bytes": {
+        "n": 24,
+        "median": 164310.0,
+        "p95": 2211234,
+        "p99": 2871431,
+        "max": 2871431,
+        "sum": 16117222
+      },
+      "geometry_segments": {
+        "n": 24,
+        "median": 140.5,
+        "p95": 2348,
+        "p99": 3561,
+        "max": 3561,
+        "sum": 12431
+      },
+      "v5_quote_requests": {
+        "n": 24,
+        "median": 13.0,
+        "p95": 90,
+        "p99": 132,
+        "max": 132,
+        "sum": 591
+      },
+      "astar_completion_advantage_pp": 12.5,
+      "paired_completion_bootstrap_95_pct_interval_pp": [
+        0,
+        25.0
+      ],
+      "shared_completions_with_astar": 21,
+      "median_paired_v5_cost_delta_vs_astar": 2.999206542994994
+    },
+    "global_replan_only": {
+      "mission_attempts": 24,
+      "completed": 4,
+      "mission_completion_verified": 4,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "recovered_faults": 0,
+      "decisions": 32,
+      "peak_python_bytes": {
+        "n": 24,
+        "median": 13576.5,
+        "p95": 95951,
+        "p99": 96223,
+        "max": 96223,
+        "sum": 637212
+      },
+      "geometry_segments": {
+        "n": 24,
+        "median": 1.0,
+        "p95": 3,
+        "p99": 3,
+        "max": 3,
+        "sum": 32
+      },
+      "v5_quote_requests": {
+        "n": 24,
+        "median": 0.0,
+        "p95": 3,
+        "p99": 3,
+        "max": 3,
+        "sum": 12
+      },
+      "astar_completion_advantage_pp": 83.33333333333334,
+      "paired_completion_bootstrap_95_pct_interval_pp": [
+        58.333333333333336,
+        100
+      ],
+      "shared_completions_with_astar": 4,
+      "median_paired_v5_cost_delta_vs_astar": 0.0
+    },
+    "motion_primitive_search": {
+      "mission_attempts": 24,
+      "completed": 24,
+      "mission_completion_verified": 24,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "recovered_faults": 4,
+      "decisions": 43,
+      "peak_python_bytes": {
+        "n": 24,
+        "median": 993319.0,
+        "p95": 4391354,
+        "p99": 4691645,
+        "max": 4691645,
+        "sum": 33532628
+      },
+      "geometry_segments": {
+        "n": 24,
+        "median": 850.0,
+        "p95": 4969,
+        "p99": 5256,
+        "max": 5256,
+        "sum": 31206
+      },
+      "v5_quote_requests": {
+        "n": 24,
+        "median": 4.0,
+        "p95": 12,
+        "p99": 12,
+        "max": 12,
+        "sum": 119
+      },
+      "astar_completion_advantage_pp": 0,
+      "paired_completion_bootstrap_95_pct_interval_pp": [
+        0,
+        0
+      ],
+      "shared_completions_with_astar": 24,
+      "median_paired_v5_cost_delta_vs_astar": 0.0
+    },
+    "path_integral_mppi": {
+      "mission_attempts": 24,
+      "completed": 20,
+      "mission_completion_verified": 20,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "recovered_faults": 4,
+      "decisions": 126,
+      "peak_python_bytes": {
+        "n": 24,
+        "median": 270226.0,
+        "p95": 486540,
+        "p99": 493092,
+        "max": 493092,
+        "sum": 7013043
+      },
+      "geometry_segments": {
+        "n": 24,
+        "median": 15.0,
+        "p95": 136,
+        "p99": 141,
+        "max": 141,
+        "sum": 767
+      },
+      "v5_quote_requests": {
+        "n": 24,
+        "median": 4.0,
+        "p95": 6,
+        "p99": 9,
+        "max": 9,
+        "sum": 100
+      },
+      "astar_completion_advantage_pp": 16.666666666666664,
+      "paired_completion_bootstrap_95_pct_interval_pp": [
+        0,
+        41.66666666666667
+      ],
+      "shared_completions_with_astar": 20,
+      "median_paired_v5_cost_delta_vs_astar": 0.3332235532860457
+    },
+    "reachable_dynamic_window": {
+      "mission_attempts": 24,
+      "completed": 12,
+      "mission_completion_verified": 12,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "recovered_faults": 4,
+      "decisions": 154,
+      "peak_python_bytes": {
+        "n": 24,
+        "median": 118044.0,
+        "p95": 225578,
+        "p99": 279162,
+        "max": 279162,
+        "sum": 3310039
+      },
+      "geometry_segments": {
+        "n": 24,
+        "median": 35.0,
+        "p95": 133,
+        "p99": 151,
+        "max": 151,
+        "sum": 1044
+      },
+      "v5_quote_requests": {
+        "n": 24,
+        "median": 4.5,
+        "p95": 12,
+        "p99": 12,
+        "max": 12,
+        "sum": 126
+      },
+      "astar_completion_advantage_pp": 50.0,
+      "paired_completion_bootstrap_95_pct_interval_pp": [
+        25.0,
+        75.0
+      ],
+      "shared_completions_with_astar": 12,
+      "median_paired_v5_cost_delta_vs_astar": 0.09181181178596276
+    },
+    "timed_elastic_band": {
+      "mission_attempts": 24,
+      "completed": 20,
+      "mission_completion_verified": 20,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "recovered_faults": 4,
+      "decisions": 56,
+      "peak_python_bytes": {
+        "n": 24,
+        "median": 194664.5,
+        "p95": 279419,
+        "p99": 293833,
+        "max": 293833,
+        "sum": 4751188
+      },
+      "geometry_segments": {
+        "n": 24,
+        "median": 31.0,
+        "p95": 223,
+        "p99": 224,
+        "max": 224,
+        "sum": 1542
+      },
+      "v5_quote_requests": {
+        "n": 24,
+        "median": 4.0,
+        "p95": 9,
+        "p99": 13,
+        "max": 13,
+        "sum": 104
+      },
+      "astar_completion_advantage_pp": 16.666666666666664,
+      "paired_completion_bootstrap_95_pct_interval_pp": [
+        0,
+        41.66666666666667
+      ],
+      "shared_completions_with_astar": 20,
+      "median_paired_v5_cost_delta_vs_astar": -1.192547917908417
+    }
+  }
+}
