@@ -111,3 +111,18 @@ host-specific memory observations, not Jetson measurements. Native C++ live
 sizes are reported from the actual Stack. CPU cycles are `N/A` because no
 valid Jetson PMU measurement is available; host operation counts do not imply
 Jetson speed, energy or power.
+
+### Second exact-sweep optimization
+
+Motion-primitive A* retains the same state expansions, frontier, and worst-case
+search bound. Each search can additionally retain 4,096 grid points, 4,096
+search-tube verdicts, 512 relative angular envelope bands (each at most 256
+intervals), and 8,192 static swept-interval verdicts. Expanded known-region
+bounds require O(B) space. The existing 4,096 complete-sweep entries remain
+bounded. Each grid, tube, angular-band or static-interval lookup is expected
+O(1), while a cache miss invokes the original calculation. A valid single
+known-region containment proof avoids uncovered-region subdivision. The
+worst-case geometry work and safety guards remain the same. Dynamic-track
+prediction remains time-specific; unknown regions with time-dependent growth
+never use the static-interval verdict cache. These finite caches lower actual
+work and may increase auxiliary storage within the existing asymptotic bound.

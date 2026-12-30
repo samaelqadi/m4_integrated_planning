@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from itertools import product
+from functools import lru_cache
 import hashlib
 import heapq
 import math
@@ -12,7 +13,7 @@ from .contracts import (Box, Capabilities, CostQuoteProvider, GlobalEdgeTicket, 
                         Movement, ObservationEvidence, Pose, Trajectory)
 from .geometry import (add, distance, dot, norm, norm2, scale, segment_box_distance_sq,
                        segment_evidence_safe, sub, trajectory_digest,
-                       trajectory_evidence_safe)
+                       trajectory_evidence_safe, SweepEvidenceCache)
 from .motion_models import MotionControlInput, MotionModelProvider
 
 
@@ -452,6 +453,11 @@ def motion_primitive_paths(request, capabilities, counters):
     if direct_length<=1e-9:
         return []
     direction=scale(direct,1/direct_length)
+    speed=capabilities.speed(mode) or 0.
+    accel=capabilities.acceleration(mode) or 0.
+    rotate=capabilities.can_rotate and Movement.ROTATE in capabilities.movement_types
+    yaw_rate=capabilities.yaw_rate(mode) or 0.
+    horizontal_sq=direct[0]*direct[0]+direct[1]*direct[1]
     if mode is Mode.WALK:
         actions=tuple((dx,dy,0) for dx,dy in product((-1,0,1),repeat=2)
                       if dx or dy)
@@ -461,12 +467,11 @@ def motion_primitive_paths(request, capabilities, counters):
                       if dx or dy or dz)
         connector_limit=step*1.5
 
-    def point_for(state):
-        ix,iy,iz,_=state
+    @lru_cache(maxsize=4096)
+    def grid_point(ix,iy,iz):
         x=start[0]+ix*step
         y=start[1]+iy*step
         if mode is Mode.WALK:
-            horizontal_sq=direct[0]*direct[0]+direct[1]*direct[1]
             progress=(0.0 if horizontal_sq<=1e-12 else
                       min(1.0,max(0.0,((x-start[0])*direct[0]+
                                        (y-start[1])*direct[1])/horizontal_sq)))
@@ -475,6 +480,10 @@ def motion_primitive_paths(request, capabilities, counters):
             z=start[2]+iz*step
         return (x,y,z)
 
+    def point_for(state):
+        return grid_point(*state[:3])
+
+    @lru_cache(maxsize=4096)
     def within_tube(point):
         delta=sub(point,start)
         progress=dot(delta,direction)
@@ -486,37 +495,42 @@ def motion_primitive_paths(request, capabilities, counters):
     def direction_yaw(dx,dy,current_yaw):
         return current_yaw if math.hypot(dx,dy)<=1e-12 else math.atan2(dy,dx)
 
+    action_headings=tuple((dx,dy,dz,None if dx==dy==0 else math.atan2(dy,dx))
+                          for dx,dy,dz in actions)
+
     # Evidence and capabilities are immutable for this search. Static sweeps
     # do not depend on arrival time; dynamic sweeps retain their exact times.
     time_dependent = bool(request.evidence.dynamic_tracks) or any(
         box.source_id == "untracked_dynamic" for box in request.evidence.unknown_regions)
     sweep_cache = {}
+    body = capabilities.robot_geometry.for_mode(mode) if capabilities.robot_geometry is not None else None
+    sweep_reuse = SweepEvidenceCache(request.evidence, body) if body is not None else None
 
     def checked_sweep(a, b, duration, start_s):
         key = (a, b, duration, start_s) if time_dependent else (a, b)
         if key in sweep_cache:
             counters["primitive_sweep_cache_hits"] = counters.get("primitive_sweep_cache_hits", 0) + 1
             return sweep_cache[key]
-        result = segment_evidence_safe(a, b, duration, request.evidence,
-                                       capabilities, counters, start_s=start_s)
+        if sweep_reuse is None:
+            result = segment_evidence_safe(a, b, duration, request.evidence,
+                                           capabilities, counters, start_s=start_s)
+        else:
+            result = segment_evidence_safe(a, b, duration, request.evidence,
+                                           capabilities, counters, start_s=start_s, sweep_reuse=sweep_reuse)
         if len(sweep_cache) < 4096:
             sweep_cache[key] = result
         return result
 
     def safe_connector(source_pose, end_xyz, elapsed_s):
-        dx,dy,dz=(end_xyz[i]-source_pose.xyz()[i] for i in range(3))
+        dx,dy,dz=(q-p for p,q in zip(source_pose.xyz(),end_xyz))
         dist=math.sqrt(dx*dx+dy*dy+dz*dz)
         if dist<=1e-9:
             return True
-        speed=capabilities.speed(mode) or 0.0
-        accel=capabilities.acceleration(mode) or 0.0
         if speed<=0 or accel<=0:
             return False
         duration=max(dist/speed,2.0*math.sqrt(dist/accel))
         yaw=direction_yaw(dx,dy,source_pose.yaw_rad)
         turn=abs(_delta_yaw(source_pose.yaw_rad,yaw))
-        rotate=(capabilities.can_rotate and Movement.ROTATE in capabilities.movement_types)
-        yaw_rate=capabilities.yaw_rate(mode) or 0.0
         turn_time=(turn/yaw_rate if rotate and turn>1e-8 and yaw_rate>0 else 0.0)
         if rotate and turn>1e-8 and yaw_rate<=0:
             return False
@@ -576,16 +590,16 @@ def motion_primitive_paths(request, capabilities, counters):
                         "primitive_goal_candidates",0)+1
                     counters["primitive_output_paths"]=counters.get(
                         "primitive_output_paths",0)+1
-        for dx,dy,dz in actions:
+        for dx,dy,dz,heading in action_headings:
             nxt=(state[0]+dx,state[1]+dy,state[2]+dz,0)
             point=point_for(nxt)
             if not within_tube(point):
                 continue
-            old_point=point_for(state)
+            old_point=xyz
             length=distance(old_point,point)
             if length<=1e-9:
                 continue
-            next_yaw=direction_yaw(dx,dy,yaw)
+            next_yaw=yaw if heading is None else heading
             nxt=(nxt[0],nxt[1],nxt[2],next_yaw)
             # The search keeps one geometric-cost label per state. Reject
             # dominated labels before repeating swept-volume validation.
@@ -593,13 +607,10 @@ def motion_primitive_paths(request, capabilities, counters):
             if next_cost+1e-10>=best_cost.get(nxt,math.inf):
                 counters["primitive_dominated_edges"] = counters.get("primitive_dominated_edges", 0) + 1
                 continue
-            duration=max(length/(capabilities.speed(mode) or 1e-9),
-                         2.0*math.sqrt(length/(capabilities.acceleration(mode) or 1e-9)))
+            duration=max(length/(speed or 1e-9),2.0*math.sqrt(length/(accel or 1e-9)))
             turn=abs(_delta_yaw(yaw,next_yaw))
-            rotate=(capabilities.can_rotate and Movement.ROTATE in capabilities.movement_types)
             turn_time=0.0
             if rotate and turn>1e-8:
-                yaw_rate=capabilities.yaw_rate(mode) or 0.0
                 if yaw_rate<=0:
                     counters["primitive_edges_rejected"]=counters.get(
                         "primitive_edges_rejected",0)+1

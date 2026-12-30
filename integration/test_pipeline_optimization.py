@@ -120,9 +120,9 @@ def test_primitive_sweep_reuse_keeps_time_sensitive_keys(dynamic, monkeypatch):
     calls=[]
     original=algorithms.segment_evidence_safe
 
-    def checked(a,b,duration,observation,caps,counters,*,start_s=0.):
+    def checked(a,b,duration,observation,caps,counters,*,start_s=0.,sweep_reuse=None):
         calls.append((a,b,duration,start_s))
-        return original(a,b,duration,observation,caps,counters,start_s=start_s)
+        return original(a,b,duration,observation,caps,counters,start_s=start_s,sweep_reuse=sweep_reuse)
 
     monkeypatch.setattr(algorithms,"segment_evidence_safe",checked)
     counters={}

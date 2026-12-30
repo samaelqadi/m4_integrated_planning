@@ -228,3 +228,17 @@ for wait in (False, True):
     print(wait, row["outcome"], row["moves"], row["global_replans"])
 PY
 ```
+
+## Further exact-sweep efficiency qualification
+
+Steps 9–11: the second bounded-cache optimization produced identical decisions
+in 64 paired laptop measurements and reduced median cycles by 26.11%. The
+2,400 old/new geometry comparisons matched. Both versions completed 32/48
+local-ticket attempts with zero unsafe approvals, collisions or unverified
+execution. The 16 partial-observation cases were unresolved in both versions.
+Three fresh integrated Profile I missions matched dispatches, coverage and
+stop states, but none verified complete exploration. Existing acceptance
+status for those cases remains open. Local Planner and upstream interfaces,
+search limits and safety policy are preserved. Locked sets were untouched.
+See PRIMITIVE_OPTIMIZATION_V2.md and the raw paired benchmark evidence in the
+integrated optimization worktree for measurements and reproduction.

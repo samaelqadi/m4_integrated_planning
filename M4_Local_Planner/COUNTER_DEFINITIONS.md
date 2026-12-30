@@ -121,3 +121,12 @@ For each named counter, report median, p95, p99 and maximum over decisions or
 missions, with the sample count. Do not sum unlike operations into a synthetic
 workload score. Report traced Python peak bytes separately from process peak RSS
 and upstream live structures.
+
+### Second exact-sweep optimization counters
+
+- `envelope_band_cache_hits`: reuse of relative body-envelope interval bounds for the same yaw sweep.
+- `envelope_static_interval_cache_hits`: reuse of static evidence verdicts within a single immutable evidence/body search when tracked obstacles are evaluated separately. Dynamic prediction still executes for accepted intervals.
+- `envelope_coverage_containment_hits`: successful full containment of a positive-volume swept interval in one known-free box. Existing per-region and piece checks remain counted for the containment proof.
+- `known_free_queries`: actual known-free verification calls, excluding cached static interval verdicts.
+
+The three new counters count avoided or shortened computations and must be interpreted alongside the original search-state, edge, and dynamic-prediction counters.

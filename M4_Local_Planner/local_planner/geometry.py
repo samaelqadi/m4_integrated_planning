@@ -154,25 +154,43 @@ def _remove_known_box(piece: Box, region: Box):
             inner_hi[axis] = hi[axis]
 
 
-def _swept_box_covered(a, b, body: Box, regions, counters):
+def _expanded_region_bounds(region):
+    return (tuple(math.nextafter(value, -math.inf) for value in region.low),
+            tuple(math.nextafter(value, math.inf) for value in region.high))
+
+
+def _swept_box_covered(a, b, body: Box, regions, counters, *, expanded_bounds=None):
     sweep = Box(tuple(min(p, q) + lo for p, q, lo in zip(a, b, body.low)),
                 tuple(max(p, q) + hi for p, q, hi in zip(a, b, body.high)))
     uncovered = [sweep]
-    for region in regions:
+    if expanded_bounds is None:
+        expanded_bounds = (
+            _expanded_region_bounds(region) for region in regions
+            if not any(math.nextafter(lo, -math.inf) >= end or
+                       math.nextafter(hi, math.inf) <= start
+                       for lo, hi, start, end in zip(region.low, region.high, sweep.low, sweep.high)))
+    for low, high in expanded_bounds:
         # The mapping fixture removes blocked closed boxes using nextafter()
         # at their faces. Restore the single representable boundary step
         # for union coverage, then check the actual blocked volumes and
         # uncertainty independently. Metric-scale gaps remain uncovered.
         # Compare the expanded faces first. Most observed boxes do not
         # intersect this sweep and need no temporary Box or tuple allocation.
-        if any(math.nextafter(lo, -math.inf) >= end or
-               math.nextafter(hi, math.inf) <= start
-               for lo, hi, start, end in zip(region.low, region.high, sweep.low, sweep.high)):
+        if any(lo >= end or hi <= start for lo, hi, start, end
+               in zip(low, high, sweep.low, sweep.high)):
             continue
-        region = Box(tuple(math.nextafter(value, -math.inf) for value in region.low),
-                     tuple(math.nextafter(value, math.inf) for value in region.high))
         counters["envelope_coverage_regions_intersecting"] = counters.get(
             "envelope_coverage_regions_intersecting", 0) + 1
+        # A single region containing the entire swept bounding box removes
+        # every remaining piece in the same union-coverage calculation.
+        if all(math.isfinite(v) for v in (*low, *high)) and all(
+                lo <= a < b <= hi for lo, hi, a, b in zip(low, high, sweep.low, sweep.high)):
+            counters["envelope_coverage_piece_checks"] = counters.get(
+                "envelope_coverage_piece_checks", 0) + len(uncovered)
+            counters["envelope_coverage_containment_hits"] = counters.get(
+                "envelope_coverage_containment_hits", 0) + 1
+            return True
+        region = Box(low, high)
         pieces = []
         for piece in uncovered:
             counters["envelope_coverage_piece_checks"] = counters.get("envelope_coverage_piece_checks", 0) + 1
@@ -189,24 +207,52 @@ def _swept_box_covered(a, b, body: Box, regions, counters):
     return False
 
 
-def _envelope_intervals(a: Pose, b: Pose, body: BodyEnvelope, *, restricted_view=False):
-    """Enclose every intermediate orientation, including between yaw samples."""
-    turn = math.remainder(b.yaw_rad - a.yaw_rad, math.tau)
-    count = max(1, math.ceil(abs(turn) / math.radians(7.5)))
-    if restricted_view:
-        count = max(count, math.ceil(min(256., distance(a.xyz(), b.xyz()) / .20)))
+def _relative_envelope_intervals(yaw_start, turn, count, body):
+    """Pure body-local envelopes, independent of translation and evidence."""
     drift = abs(turn) * body.horizontal_radius_m / (2 * count)
     x0, y0, z0 = body.low_m
     x1, y1, z1 = body.high_m
-    direction = sub(b.xyz(), a.xyz())
     for i in range(count):
-        yaw = a.yaw_rad + turn * (i + .5) / count
+        yaw = yaw_start + turn * (i + .5) / count
         c, s = math.cos(yaw), math.sin(yaw)
         xs, ys = zip(*((c*x - s*y, s*x + c*y) for x in (x0, x1) for y in (y0, y1)))
         box = Box((min(xs) - drift, min(ys) - drift, z0),
                   (max(xs) + drift, max(ys) + drift, z1))
         left, right = i / count, (i + 1) / count
-        yield add(a.xyz(), scale(direction, left)), add(a.xyz(), scale(direction, right)), box, left, right
+        yield box, left, right
+
+
+def _envelope_intervals(a: Pose, b: Pose, body: BodyEnvelope, *, restricted_view=False,
+                        bands=None, counters=None):
+    """Enclose every intermediate orientation, including between yaw samples."""
+    turn = math.remainder(b.yaw_rad - a.yaw_rad, math.tau)
+    count = max(1, math.ceil(abs(turn) / math.radians(7.5)))
+    start, end = a.xyz(), b.xyz()
+    if restricted_view:
+        count = max(count, math.ceil(min(256., distance(start, end) / .20)))
+    key = (a.yaw_rad, turn, count, body)
+    if bands is not None and key in bands:
+        relative = bands[key]
+        counters["envelope_band_cache_hits"] = counters.get("envelope_band_cache_hits", 0) + 1
+    else:
+        relative = _relative_envelope_intervals(a.yaw_rad, turn, count, body)
+        if bands is not None and len(bands) < 512:
+            relative = bands[key] = tuple(relative)
+    direction = sub(end, start)
+    for box, left, right in relative:
+        yield add(start, scale(direction, left)), add(start, scale(direction, right)), box, left, right
+
+
+class SweepEvidenceCache:
+    """Bounded geometry reuse tied to one immutable observation and body."""
+
+    def __init__(self, evidence, body):
+        self.evidence = evidence
+        self.body = body
+        self.bands = {}
+        self.static_intervals = {}
+        self.expanded_regions = tuple(_expanded_region_bounds(r) for r in evidence.known_free_regions)
+        self.time_dependent_unknown = any(r.source_id == "untracked_dynamic" for r in evidence.unknown_regions)
 
 
 def _clip_blind_halfplane(polygon, normal):
@@ -261,9 +307,39 @@ def _horizontal_sweep_may_hit(a, b, radius, obstacle, margin):
     return segment_box_distance_sq((*a[:2], 0.), (*b[:2], 0.), expanded) <= radius**2 + 1e-10
 
 
+def _static_envelope_interval_safe(p0, p1, body_box, occupied, radius, evidence,
+                                   unknowns, static_margin, sensor_limited, counters,
+                                   expanded_bounds):
+    localization = evidence.localization_sigma_m
+    counters["known_free_queries"] = counters.get("known_free_queries", 0) + 1
+    if not _swept_box_covered(p0, p1, occupied, evidence.known_free_regions, counters,
+                              expanded_bounds=expanded_bounds):
+        counters["envelope_coverage_rejects"] = counters.get("envelope_coverage_rejects", 0) + 1
+        return False
+    if sensor_limited:
+        offset = tuple((lo + hi) / 2 for lo, hi in zip(body_box.low, body_box.high))
+        extent = tuple((hi - lo) / 2 + sig
+                       for lo, hi, sig in zip(body_box.low, body_box.high, localization))
+        if not _sensor_supports_interval(add(p0, offset), add(p1, offset), extent, evidence, counters):
+            return False
+    for obstacle in evidence.observed_obstacles:
+        counters["observed_obstacle_checks"] = counters.get("observed_obstacle_checks", 0) + 1
+        if (_box_segment_hits(p0, p1, body_box, obstacle, static_margin) and
+                _horizontal_sweep_may_hit(p0, p1, radius, obstacle, static_margin)):
+            counters["envelope_static_rejects"] = counters.get("envelope_static_rejects", 0) + 1
+            return False
+    for obstacle in unknowns:
+        counters["unknown_region_checks"] = counters.get("unknown_region_checks", 0) + 1
+        if (_box_segment_hits(p0, p1, body_box, obstacle, localization) and
+                _horizontal_sweep_may_hit(p0, p1, radius, obstacle, localization)):
+            counters["envelope_unknown_rejects"] = counters.get("envelope_unknown_rejects", 0) + 1
+            return False
+    return True
+
+
 def envelope_evidence_safe(a: Pose, b: Pose, body: BodyEnvelope, duration_s: float,
                            evidence: ObservationEvidence, counters: dict[str, int],
-                           *, start_s: float) -> bool:
+                           *, start_s: float, sweep_reuse=None) -> bool:
     """Require coverage of the full envelope and check timed obstacle evidence."""
     end_s = start_s + duration_s
     if any(start_s < track.observed_at_tick or end_s > track.valid_through_tick
@@ -271,36 +347,36 @@ def envelope_evidence_safe(a: Pose, b: Pose, body: BodyEnvelope, duration_s: flo
         return False
     localization = evidence.localization_sigma_m
     static_margin = tuple(value + evidence.obstacle_uncertainty_m for value in localization)
-    unknowns = tuple(dilated_unknown_region(box, evidence, end_s, counters)
-                     for box in evidence.unknown_regions)
+    if sweep_reuse is not None and (sweep_reuse.evidence is not evidence or sweep_reuse.body != body):
+        raise ValueError("sweep cache requires its original evidence and body")
+    if sweep_reuse is not None and not sweep_reuse.time_dependent_unknown:
+        unknowns = evidence.unknown_regions
+    else:
+        unknowns = tuple(dilated_unknown_region(box, evidence, end_s, counters)
+                         for box in evidence.unknown_regions)
     counters["geometry_segments"] = counters.get("geometry_segments", 0) + 1
     sensor_limited = evidence.sensor_origin is not None and evidence.sensor_range_m is not None
+    body_radius = body.horizontal_radius_m
+    static_cache = (sweep_reuse.static_intervals if sweep_reuse is not None and
+                    not sweep_reuse.time_dependent_unknown and evidence.dynamic_tracks else None)
     for p0, p1, body_box, f0, f1 in _envelope_intervals(
-            a, b, body, restricted_view=sensor_limited and evidence.sensor_fov_rad < math.tau - 1e-12):
+            a, b, body, restricted_view=sensor_limited and evidence.sensor_fov_rad < math.tau - 1e-12,
+            bands=None if sweep_reuse is None else sweep_reuse.bands, counters=counters):
         counters["envelope_intervals"] = counters.get("envelope_intervals", 0) + 1
-        offset = tuple((lo + hi) / 2 for lo, hi in zip(body_box.low, body_box.high))
-        extent = tuple((hi - lo) / 2 + sig
-                       for lo, hi, sig in zip(body_box.low, body_box.high, localization))
-        counters["known_free_queries"] = counters.get("known_free_queries", 0) + 1
         occupied = Box(sub(body_box.low, localization), add(body_box.high, localization))
-        if not _swept_box_covered(p0, p1, occupied, evidence.known_free_regions, counters):
-            counters["envelope_coverage_rejects"] = counters.get("envelope_coverage_rejects", 0) + 1
+        key = (p0, p1, body_box) if static_cache is not None else None
+        if static_cache is not None and key in static_cache:
+            static_ok = static_cache[key]
+            counters["envelope_static_interval_cache_hits"] = counters.get(
+                "envelope_static_interval_cache_hits", 0) + 1
+        else:
+            static_ok = _static_envelope_interval_safe(
+                p0, p1, body_box, occupied, body_radius, evidence, unknowns, static_margin,
+                sensor_limited, counters, None if sweep_reuse is None else sweep_reuse.expanded_regions)
+            if static_cache is not None and len(static_cache) < 8192:
+                static_cache[key] = static_ok
+        if not static_ok:
             return False
-        if sensor_limited:
-            if not _sensor_supports_interval(add(p0, offset), add(p1, offset), extent, evidence, counters):
-                return False
-        for obstacle in evidence.observed_obstacles:
-            counters["observed_obstacle_checks"] = counters.get("observed_obstacle_checks", 0) + 1
-            if (_box_segment_hits(p0, p1, body_box, obstacle, static_margin) and
-                    _horizontal_sweep_may_hit(p0, p1, body.horizontal_radius_m, obstacle, static_margin)):
-                counters["envelope_static_rejects"] = counters.get("envelope_static_rejects", 0) + 1
-                return False
-        for obstacle in unknowns:
-            counters["unknown_region_checks"] = counters.get("unknown_region_checks", 0) + 1
-            if (_box_segment_hits(p0, p1, body_box, obstacle, localization) and
-                    _horizontal_sweep_may_hit(p0, p1, body.horizontal_radius_m, obstacle, localization)):
-                counters["envelope_unknown_rejects"] = counters.get("envelope_unknown_rejects", 0) + 1
-                return False
         for track in evidence.dynamic_tracks:
             counters["dynamic_prediction_checks"] = counters.get("dynamic_prediction_checks", 0) + 1
             elapsed0 = start_s + f0 * duration_s - track.observed_at_tick
@@ -317,13 +393,13 @@ def envelope_evidence_safe(a: Pose, b: Pose, body: BodyEnvelope, duration_s: flo
 
 def segment_evidence_safe(a: Pose, b: Pose, duration_s: float, evidence: ObservationEvidence,
                           capabilities: Capabilities, counters: dict[str, int], *,
-                          start_s: float = 0.0) -> bool:
+                          start_s: float = 0.0, sweep_reuse=None) -> bool:
     mode = a.mode
     if b.mode != mode:
         return False
     if capabilities.robot_geometry is not None:
         return envelope_evidence_safe(a, b, capabilities.robot_geometry.for_mode(mode),
-                                      duration_s, evidence, counters, start_s=start_s)
+                                      duration_s, evidence, counters, start_s=start_s, sweep_reuse=sweep_reuse)
     radius = capabilities.radius(mode)
     if radius is None:
         return False

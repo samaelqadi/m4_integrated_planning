@@ -1,0 +1,306 @@
+{
+  "locked_used": false,
+  "decision_cycles": {
+    "baseline": {
+      "n": 64,
+      "median": 440108202.0,
+      "p95": 1970990647,
+      "p99": 2293839973,
+      "max": 2293839973,
+      "sum": 46578867101
+    },
+    "optimized": {
+      "n": 64,
+      "median": 325208794.5,
+      "p95": 1595039556,
+      "p99": 2471112528,
+      "max": 2471112528,
+      "sum": 34448194079
+    },
+    "median_reduction_pct": 26.107081617170135,
+    "sum_reduction_pct": 26.04329769484576
+  },
+  "identical_decisions": 64,
+  "decision_counter_sums": {
+    "primitive_state_expansions": [
+      9772,
+      9772
+    ],
+    "primitive_edges_checked": [
+      72012,
+      72012
+    ],
+    "primitive_goal_candidates": [
+      224,
+      224
+    ],
+    "envelope_intervals": [
+      504352,
+      504352
+    ],
+    "known_free_queries": [
+      504352,
+      424728
+    ],
+    "envelope_band_cache_hits": [
+      0,
+      74576
+    ],
+    "envelope_static_interval_cache_hits": [
+      0,
+      79624
+    ],
+    "envelope_coverage_containment_hits": [
+      0,
+      334424
+    ],
+    "envelope_coverage_piece_checks": [
+      628048,
+      527276
+    ],
+    "dynamic_prediction_checks": [
+      265824,
+      265824
+    ]
+  },
+  "paired_cluster_median_reduction": {
+    "configs": 16,
+    "percent": 33.673751677305106,
+    "bootstrap_95_pct_interval": [
+      27.167363979442705,
+      38.183513429538316
+    ],
+    "bootstrap_seed": 433455
+  },
+  "local_missions": {
+    "pairs": 48,
+    "functional_parity": 48,
+    "unresolved_incremental_sensor_pairs": 16,
+    "cycle_pairs": 46,
+    "excluded_from_cycle_summary": "two authorized_transition partial cases had different synthetic speed draws across processes; replayed with PYTHONHASHSEED=433455 for behavioral parity",
+    "baseline": {
+      "completed": 32,
+      "mission_completion_verified": 32,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "decisions": 69
+    },
+    "optimized": {
+      "completed": 32,
+      "mission_completion_verified": 32,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "decisions": 69
+    },
+    "matched_mission_cycles": {
+      "baseline": {
+        "n": 46,
+        "median": 226881674.5,
+        "p95": 3125401718,
+        "p99": 5569728296,
+        "max": 5569728296,
+        "sum": 35738634100
+      },
+      "optimized": {
+        "n": 46,
+        "median": 185866776.0,
+        "p95": 2769453235,
+        "p99": 4803317997,
+        "max": 4803317997,
+        "sum": 29540879781
+      },
+      "median_reduction_pct": 18.077660344489388,
+      "sum_reduction_pct": 17.341889177012504
+    },
+    "matched_local_plan_cycles": {
+      "baseline": {
+        "n": 67,
+        "median": 155003577,
+        "p95": 1416816052,
+        "p99": 1920695178,
+        "max": 1920695178,
+        "sum": 20902804873
+      },
+      "optimized": {
+        "n": 67,
+        "median": 119580409,
+        "p95": 809850730,
+        "p99": 1535367204,
+        "max": 1535367204,
+        "sum": 14775566502
+      },
+      "median_reduction_pct": 22.853129382943205,
+      "sum_reduction_pct": 29.31299607027624
+    },
+    "complete_mission_cycles": {
+      "baseline": {
+        "n": 32,
+        "median": 512234208.5,
+        "p95": 5079474910,
+        "p99": 5569728296,
+        "max": 5569728296,
+        "sum": 33272245120
+      },
+      "optimized": {
+        "n": 32,
+        "median": 394222100.0,
+        "p95": 3746559130,
+        "p99": 4803317997,
+        "max": 4803317997,
+        "sum": 27216854000
+      },
+      "median_reduction_pct": 23.038701153048823,
+      "sum_reduction_pct": 18.199526657009667
+    },
+    "complete_local_plan_cycles": {
+      "baseline": {
+        "n": 53,
+        "median": 218533124,
+        "p95": 1800546902,
+        "p99": 1920695178,
+        "max": 1920695178,
+        "sum": 20833549664
+      },
+      "optimized": {
+        "n": 53,
+        "median": 155079306,
+        "p95": 1395636162,
+        "p99": 1535367204,
+        "max": 1535367204,
+        "sum": 14693742198
+      },
+      "median_reduction_pct": 29.036247154916428,
+      "sum_reduction_pct": 29.470769816098485
+    }
+  },
+  "integrated_profile_i": [
+    {
+      "scenario": "complex_profile_i_development_v1-room_loop-4",
+      "outcome": "UNRESOLVED",
+      "completed": false,
+      "moves": 96,
+      "decisions": 96,
+      "global_replans": 0,
+      "mission_completion_seen_free_cells": 1153,
+      "mission_completion_required_free_cells": 2188,
+      "independent_oracle_executed_segments": 96,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "mission_v5_cost": 20.30244407178251,
+      "process_peak_rss_kib": [
+        123180,
+        123228
+      ]
+    },
+    {
+      "scenario": "complex_profile_i_development_v1-mixed_clutter-4",
+      "outcome": "NO_REACHABLE_TARGET",
+      "completed": false,
+      "moves": 18,
+      "decisions": 20,
+      "global_replans": 0,
+      "mission_completion_seen_free_cells": 595,
+      "mission_completion_required_free_cells": 2227,
+      "independent_oracle_executed_segments": 20,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "mission_v5_cost": 2.30625,
+      "process_peak_rss_kib": [
+        103492,
+        103464
+      ]
+    },
+    {
+      "scenario": "complex_profile_i_development_v1-obstructed_flight_crossing-4",
+      "outcome": "UNRESOLVED",
+      "completed": false,
+      "moves": 96,
+      "decisions": 96,
+      "global_replans": 0,
+      "mission_completion_seen_free_cells": 6045,
+      "mission_completion_required_free_cells": 10565,
+      "independent_oracle_executed_segments": 96,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "mission_v5_cost": 16.022380682098802,
+      "process_peak_rss_kib": [
+        111252,
+        111356
+      ]
+    }
+  ],
+  "geometry_parity": {
+    "seed": 433455,
+    "comparisons": 2400,
+    "accepted": 1716,
+    "rejected": 684,
+    "mismatches": 0,
+    "by_evidence": {
+      "WALK_clear": {
+        "comparisons": 200,
+        "accepted": 196,
+        "rejected": 4
+      },
+      "WALK_partitioned": {
+        "comparisons": 200,
+        "accepted": 196,
+        "rejected": 4
+      },
+      "WALK_static": {
+        "comparisons": 200,
+        "accepted": 160,
+        "rejected": 40
+      },
+      "WALK_tracked_dynamic": {
+        "comparisons": 200,
+        "accepted": 171,
+        "rejected": 29
+      },
+      "WALK_untracked_dynamic": {
+        "comparisons": 200,
+        "accepted": 54,
+        "rejected": 146
+      },
+      "WALK_occluded": {
+        "comparisons": 200,
+        "accepted": 100,
+        "rejected": 100
+      },
+      "FLY_clear": {
+        "comparisons": 200,
+        "accepted": 188,
+        "rejected": 12
+      },
+      "FLY_partitioned": {
+        "comparisons": 200,
+        "accepted": 188,
+        "rejected": 12
+      },
+      "FLY_static": {
+        "comparisons": 200,
+        "accepted": 172,
+        "rejected": 28
+      },
+      "FLY_tracked_dynamic": {
+        "comparisons": 200,
+        "accepted": 155,
+        "rejected": 45
+      },
+      "FLY_untracked_dynamic": {
+        "comparisons": 200,
+        "accepted": 64,
+        "rejected": 136
+      },
+      "FLY_occluded": {
+        "comparisons": 200,
+        "accepted": 72,
+        "rejected": 128
+      }
+    }
+  }
+}
