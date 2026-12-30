@@ -1,0 +1,196 @@
+{
+  "runs": 32,
+  "scope": "fresh fixed local tickets; includes simulated providers, independent oracle and V5",
+  "methods": {
+    "motion_primitive_search": {
+      "runs": 8,
+      "completed": 8,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "attempt_cycles": {
+        "n": 8,
+        "median": 3350090799.5,
+        "p95": 11356585717.449999,
+        "p99": 12114247425.89,
+        "max": 12303662853
+      },
+      "completed_cycles": {
+        "n": 8,
+        "median": 3350090799.5,
+        "p95": 11356585717.449999,
+        "p99": 12114247425.89,
+        "max": 12303662853
+      },
+      "plan_cycles": {
+        "n": 17,
+        "median": 854606923,
+        "p95": 4376085306.4,
+        "p99": 4436529160.48,
+        "max": 4451640124
+      },
+      "plan_calls": 17
+    },
+    "timed_elastic_band": {
+      "runs": 8,
+      "completed": 6,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "attempt_cycles": {
+        "n": 8,
+        "median": 4562766749.0,
+        "p95": 11416332105.999998,
+        "p99": 12369820524.4,
+        "max": 12608192629
+      },
+      "completed_cycles": {
+        "n": 6,
+        "median": 4562766749.0,
+        "p95": 8475341336.75,
+        "p99": 9057369746.550001,
+        "max": 9202876849
+      },
+      "plan_cycles": {
+        "n": 31,
+        "median": 1002613297,
+        "p95": 2203182160.5,
+        "p99": 2224884306.2,
+        "max": 2226668903
+      },
+      "plan_calls": 31
+    },
+    "reachable_dynamic_window": {
+      "runs": 8,
+      "completed": 2,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "attempt_cycles": {
+        "n": 8,
+        "median": 1029710525.0,
+        "p95": 9977046122.5,
+        "p99": 10056482791.7,
+        "max": 10076341959
+      },
+      "completed_cycles": {
+        "n": 2,
+        "median": 1816814350.0,
+        "p95": 2155130970.4,
+        "p99": 2185203558.88,
+        "max": 2192721706
+      },
+      "plan_cycles": {
+        "n": 67,
+        "median": 11856290,
+        "p95": 24227309.9,
+        "p99": 28206617.960000005,
+        "max": 28799591
+      },
+      "plan_calls": 67
+    },
+    "path_integral_mppi": {
+      "runs": 8,
+      "completed": 5,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "attempt_cycles": {
+        "n": 8,
+        "median": 1626247122.0,
+        "p95": 3649496430.8999996,
+        "p99": 3738644624.58,
+        "max": 3760931673
+      },
+      "completed_cycles": {
+        "n": 5,
+        "median": 2827139613,
+        "p95": 3697254391.8,
+        "p99": 3748196216.76,
+        "max": 3760931673
+      },
+      "plan_cycles": {
+        "n": 51,
+        "median": 23988038,
+        "p95": 34858808.0,
+        "p99": 43772109.0,
+        "max": 48117334
+      },
+      "plan_calls": 51
+    }
+  },
+  "paired_completed": {
+    "timed_elastic_band": {
+      "joint_completed": 6,
+      "astar_cycles": {
+        "n": 6,
+        "median": 3827030159.0,
+        "p95": 11627179184.75,
+        "p99": 12168366119.35,
+        "max": 12303662853
+      },
+      "candidate_cycles": {
+        "n": 6,
+        "median": 4562766749.0,
+        "p95": 8475341336.75,
+        "p99": 9057369746.550001,
+        "max": 9202876849
+      },
+      "A_star_minus_candidate_cycles": {
+        "n": 6,
+        "median": 495534487.5,
+        "p95": 4778547722.0,
+        "p99": 5764451986.800001,
+        "max": 6010928053
+      }
+    },
+    "reachable_dynamic_window": {
+      "joint_completed": 2,
+      "astar_cycles": {
+        "n": 2,
+        "median": 3246120114.5,
+        "p95": 3439757159.75,
+        "p99": 3456969341.55,
+        "max": 3461272387
+      },
+      "candidate_cycles": {
+        "n": 2,
+        "median": 1816814350.0,
+        "p95": 2155130970.4,
+        "p99": 2185203558.88,
+        "max": 2192721706
+      },
+      "A_star_minus_candidate_cycles": {
+        "n": 2,
+        "median": 1429305764.5,
+        "p95": 1961259430.1499999,
+        "p99": 2008544200.43,
+        "max": 2020365393
+      }
+    },
+    "path_integral_mppi": {
+      "joint_completed": 5,
+      "astar_cycles": {
+        "n": 5,
+        "median": 3461272387,
+        "p95": 11762475918.4,
+        "p99": 12195425466.08,
+        "max": 12303662853
+      },
+      "candidate_cycles": {
+        "n": 5,
+        "median": 2827139613,
+        "p95": 3697254391.8,
+        "p99": 3748196216.76,
+        "max": 3760931673
+      },
+      "A_star_minus_candidate_cycles": {
+        "n": 5,
+        "median": 1572093251,
+        "p95": 8256253370.199999,
+        "p99": 8740144742.84,
+        "max": 8861117586
+      }
+    }
+  }
+}

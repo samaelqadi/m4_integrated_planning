@@ -35,8 +35,11 @@ class MapEvidenceAdapter:
     def _rle_row(row, *, detection_rng, false_positive_rng,
                  detection_probability, false_positive_probability, counters):
         """Return (unknown runs, occupied runs) for one censored map row."""
-        states=[]
-        for raw in row:
+        runs={-1:[],1:[]}
+        start=0
+        state=0
+        processed=0
+        for index,raw in enumerate(row):
             value=int(raw)
             counters["evidence_cells_processed"]+=1
             if value>0 and detection_rng.random()>detection_probability:
@@ -45,19 +48,14 @@ class MapEvidenceAdapter:
             elif value==0 and false_positive_rng.random()<false_positive_probability:
                 value=1
                 counters["evidence_false_positives"]+=1
-            states.append(-1 if value<0 else 1 if value>0 else 0)
-        runs={-1:[],1:[]}
-        start=0
-        while start<len(states):
-            state=states[start]
-            if state==0:
-                start+=1
-                continue
-            end=start+1
-            while end<len(states) and states[end]==state:
-                end+=1
-            runs[state].append((start,end))
-            start=end
+            current=-1 if value<0 else 1 if value>0 else 0
+            if current!=state:
+                if state:
+                    runs[state].append((start,index))
+                state,start=current,index
+            processed=index+1
+        if state:
+            runs[state].append((start,processed))
         return runs[-1],runs[1]
 
     def build(self, world, ticket: GlobalEdgeTicket, *, sensor_tick: int,

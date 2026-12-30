@@ -163,11 +163,16 @@ def _swept_box_covered(a, b, body: Box, regions, counters):
         # at their faces. Restore the single representable boundary step
         # for union coverage, then check the actual blocked volumes and
         # uncertainty independently. Metric-scale gaps remain uncovered.
+        # Compare the expanded faces first. Most observed boxes do not
+        # intersect this sweep and need no temporary Box or tuple allocation.
+        if any(math.nextafter(lo, -math.inf) >= end or
+               math.nextafter(hi, math.inf) <= start
+               for lo, hi, start, end in zip(region.low, region.high, sweep.low, sweep.high)):
+            continue
         region = Box(tuple(math.nextafter(value, -math.inf) for value in region.low),
                      tuple(math.nextafter(value, math.inf) for value in region.high))
-        if any(lo >= end or hi <= start for lo, hi, start, end
-               in zip(region.low, region.high, sweep.low, sweep.high)):
-            continue
+        counters["envelope_coverage_regions_intersecting"] = counters.get(
+            "envelope_coverage_regions_intersecting", 0) + 1
         pieces = []
         for piece in uncovered:
             counters["envelope_coverage_piece_checks"] = counters.get("envelope_coverage_piece_checks", 0) + 1

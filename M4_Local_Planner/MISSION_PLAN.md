@@ -7,6 +7,11 @@ the Local Planner source and ticket interface. The integrated regression suite
 and built-in-settings development missions passed their outcome checks.
 Full mixed-mode qualification with the tuned profile and incremental observations remains open.
 
+The [counted optimization validation](../PIPELINE_OPTIMIZATION.md) measures
+actual laptop process cycles, verifies the selected planner's identical
+outputs across paired fresh tickets and Profile I missions, and documents
+the current completion certificate and unresolved outcomes.
+
 ## Implementation checklist
 
 | Step | Status | Evidence and decisions | Remaining work |

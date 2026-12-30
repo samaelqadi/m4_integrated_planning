@@ -1,0 +1,313 @@
+{
+  "runtime": "baseline",
+  "counter": "QueryProcessCycleTime",
+  "locked_used": false,
+  "rows": [
+    {
+      "seed": 41729,
+      "replicate": 0,
+      "publication": 1,
+      "cycles": {
+        "graph_generation": 1554966182,
+        "price_and_delta": 659093436
+      },
+      "observe_cycles": 2228035521,
+      "evidence_build_cycles_batch": 40835780,
+      "evidence_builds": 16,
+      "evidence_cells_processed": 13824,
+      "nodes": 1210,
+      "edges": 3024,
+      "priced": 3024,
+      "cache_hits": 1664
+    },
+    {
+      "seed": 41729,
+      "replicate": 0,
+      "publication": 2,
+      "cycles": {
+        "graph_generation": 3173336040,
+        "price_and_delta": 572180288
+      },
+      "observe_cycles": 3765792830,
+      "evidence_build_cycles_batch": 15516129,
+      "evidence_builds": 16,
+      "evidence_cells_processed": 13824,
+      "nodes": 2076,
+      "edges": 5189,
+      "priced": 2715,
+      "cache_hits": 1529
+    },
+    {
+      "seed": 41729,
+      "replicate": 0,
+      "publication": 3,
+      "cycles": {
+        "graph_generation": 3190587441,
+        "price_and_delta": 1382725296
+      },
+      "observe_cycles": 4635516679,
+      "evidence_build_cycles_batch": 25209987,
+      "evidence_builds": 16,
+      "evidence_cells_processed": 13824,
+      "nodes": 4218,
+      "edges": 10545,
+      "priced": 6153,
+      "cache_hits": 3358
+    },
+    {
+      "seed": 41729,
+      "replicate": 1,
+      "publication": 1,
+      "cycles": {
+        "graph_generation": 1589371565,
+        "price_and_delta": 746907091
+      },
+      "observe_cycles": 2350043064,
+      "evidence_build_cycles_batch": 26300864,
+      "evidence_builds": 16,
+      "evidence_cells_processed": 13824,
+      "nodes": 1210,
+      "edges": 3024,
+      "priced": 3024,
+      "cache_hits": 1664
+    },
+    {
+      "seed": 41729,
+      "replicate": 1,
+      "publication": 2,
+      "cycles": {
+        "graph_generation": 3204779517,
+        "price_and_delta": 686518064
+      },
+      "observe_cycles": 3920075239,
+      "evidence_build_cycles_batch": 14670423,
+      "evidence_builds": 16,
+      "evidence_cells_processed": 13824,
+      "nodes": 2076,
+      "edges": 5189,
+      "priced": 2715,
+      "cache_hits": 1529
+    },
+    {
+      "seed": 41729,
+      "replicate": 1,
+      "publication": 3,
+      "cycles": {
+        "graph_generation": 3252162366,
+        "price_and_delta": 1474478454
+      },
+      "observe_cycles": 4782615438,
+      "evidence_build_cycles_batch": 23245473,
+      "evidence_builds": 16,
+      "evidence_cells_processed": 13824,
+      "nodes": 4218,
+      "edges": 10545,
+      "priced": 6153,
+      "cache_hits": 3358
+    },
+    {
+      "seed": 51733,
+      "replicate": 0,
+      "publication": 1,
+      "cycles": {
+        "graph_generation": 1551092490,
+        "price_and_delta": 738447462
+      },
+      "observe_cycles": 2302536725,
+      "evidence_build_cycles_batch": 28549457,
+      "evidence_builds": 16,
+      "evidence_cells_processed": 13824,
+      "nodes": 1210,
+      "edges": 3024,
+      "priced": 3024,
+      "cache_hits": 1664
+    },
+    {
+      "seed": 51733,
+      "replicate": 0,
+      "publication": 2,
+      "cycles": {
+        "graph_generation": 2967000960,
+        "price_and_delta": 620756365
+      },
+      "observe_cycles": 3614698405,
+      "evidence_build_cycles_batch": 25092754,
+      "evidence_builds": 16,
+      "evidence_cells_processed": 13824,
+      "nodes": 2014,
+      "edges": 5032,
+      "priced": 2805,
+      "cache_hits": 1562
+    },
+    {
+      "seed": 51733,
+      "replicate": 0,
+      "publication": 3,
+      "cycles": {
+        "graph_generation": 5199544108,
+        "price_and_delta": 1052530138
+      },
+      "observe_cycles": 6294386547,
+      "evidence_build_cycles_batch": 17319808,
+      "evidence_builds": 16,
+      "evidence_cells_processed": 13824,
+      "nodes": 3541,
+      "edges": 8852,
+      "priced": 4741,
+      "cache_hits": 2592
+    },
+    {
+      "seed": 51733,
+      "replicate": 1,
+      "publication": 1,
+      "cycles": {
+        "graph_generation": 1570682554,
+        "price_and_delta": 658350071
+      },
+      "observe_cycles": 2243436467,
+      "evidence_build_cycles_batch": 26133761,
+      "evidence_builds": 16,
+      "evidence_cells_processed": 13824,
+      "nodes": 1210,
+      "edges": 3024,
+      "priced": 3024,
+      "cache_hits": 1664
+    },
+    {
+      "seed": 51733,
+      "replicate": 1,
+      "publication": 2,
+      "cycles": {
+        "graph_generation": 3208036481,
+        "price_and_delta": 679908062
+      },
+      "observe_cycles": 3915325056,
+      "evidence_build_cycles_batch": 26029579,
+      "evidence_builds": 16,
+      "evidence_cells_processed": 13824,
+      "nodes": 2014,
+      "edges": 5032,
+      "priced": 2805,
+      "cache_hits": 1562
+    },
+    {
+      "seed": 51733,
+      "replicate": 1,
+      "publication": 3,
+      "cycles": {
+        "graph_generation": 5156569931,
+        "price_and_delta": 1057677200
+      },
+      "observe_cycles": 6264464234,
+      "evidence_build_cycles_batch": 38305197,
+      "evidence_builds": 16,
+      "evidence_cells_processed": 13824,
+      "nodes": 3541,
+      "edges": 8852,
+      "priced": 4741,
+      "cache_hits": 2592
+    },
+    {
+      "seed": 61739,
+      "replicate": 0,
+      "publication": 1,
+      "cycles": {
+        "graph_generation": 1680110616,
+        "price_and_delta": 617205933
+      },
+      "observe_cycles": 2311250675,
+      "evidence_build_cycles_batch": 27105050,
+      "evidence_builds": 16,
+      "evidence_cells_processed": 13824,
+      "nodes": 1166,
+      "edges": 2914,
+      "priced": 2914,
+      "cache_hits": 1598
+    },
+    {
+      "seed": 61739,
+      "replicate": 0,
+      "publication": 2,
+      "cycles": {
+        "graph_generation": 2861386268,
+        "price_and_delta": 344413327
+      },
+      "observe_cycles": 3220484120,
+      "evidence_build_cycles_batch": 13624196,
+      "evidence_builds": 16,
+      "evidence_cells_processed": 13824,
+      "nodes": 1998,
+      "edges": 4992,
+      "priced": 2605,
+      "cache_hits": 1442
+    },
+    {
+      "seed": 61739,
+      "replicate": 0,
+      "publication": 3,
+      "cycles": {
+        "graph_generation": 4930229365,
+        "price_and_delta": 432932264
+      },
+      "observe_cycles": 5389615500,
+      "evidence_build_cycles_batch": 22598729,
+      "evidence_builds": 16,
+      "evidence_cells_processed": 13824,
+      "nodes": 3067,
+      "edges": 7667,
+      "priced": 3072,
+      "cache_hits": 1670
+    },
+    {
+      "seed": 61739,
+      "replicate": 1,
+      "publication": 1,
+      "cycles": {
+        "graph_generation": 1569226404,
+        "price_and_delta": 634674581
+      },
+      "observe_cycles": 2216315506,
+      "evidence_build_cycles_batch": 22835283,
+      "evidence_builds": 16,
+      "evidence_cells_processed": 13824,
+      "nodes": 1166,
+      "edges": 2914,
+      "priced": 2914,
+      "cache_hits": 1598
+    },
+    {
+      "seed": 61739,
+      "replicate": 1,
+      "publication": 2,
+      "cycles": {
+        "graph_generation": 2889316927,
+        "price_and_delta": 581248285
+      },
+      "observe_cycles": 3498452781,
+      "evidence_build_cycles_batch": 25386492,
+      "evidence_builds": 16,
+      "evidence_cells_processed": 13824,
+      "nodes": 1998,
+      "edges": 4992,
+      "priced": 2605,
+      "cache_hits": 1442
+    },
+    {
+      "seed": 61739,
+      "replicate": 1,
+      "publication": 3,
+      "cycles": {
+        "graph_generation": 4364103717,
+        "price_and_delta": 709469020
+      },
+      "observe_cycles": 5106625648,
+      "evidence_build_cycles_batch": 32445070,
+      "evidence_builds": 16,
+      "evidence_cells_processed": 13824,
+      "nodes": 3067,
+      "edges": 7667,
+      "priced": 3072,
+      "cache_hits": 1670
+    }
+  ]
+}

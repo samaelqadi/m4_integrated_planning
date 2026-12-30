@@ -3,6 +3,7 @@
 Current software stack: Graph Generation -> Cost Function V5 -> Weighted Graph and Hybrid Weighted DFS-NN Global Planner -> modular Local Planner -> simulated Motion Control. The external live controller is not supplied here.
 
 - [Updated Graph Generation setup and validation](GRAPH_GENERATION_UPDATE.md)
+- [Pipeline optimization and laptop cycle measurements](PIPELINE_OPTIMIZATION.md)
 - [Local Planner module, setup and tests](M4_Local_Planner/README.md)
 - [One-page architecture and exact interfaces (PDF)](M4_Local_Planner/M4_Local_Planner_Architecture.pdf)
 - [Architecture and complete typed interface contract](M4_Local_Planner/ARCHITECTURE_AND_INTERFACES.md)

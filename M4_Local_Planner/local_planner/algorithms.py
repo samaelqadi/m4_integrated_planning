@@ -486,6 +486,23 @@ def motion_primitive_paths(request, capabilities, counters):
     def direction_yaw(dx,dy,current_yaw):
         return current_yaw if math.hypot(dx,dy)<=1e-12 else math.atan2(dy,dx)
 
+    # Evidence and capabilities are immutable for this search. Static sweeps
+    # do not depend on arrival time; dynamic sweeps retain their exact times.
+    time_dependent = bool(request.evidence.dynamic_tracks) or any(
+        box.source_id == "untracked_dynamic" for box in request.evidence.unknown_regions)
+    sweep_cache = {}
+
+    def checked_sweep(a, b, duration, start_s):
+        key = (a, b, duration, start_s) if time_dependent else (a, b)
+        if key in sweep_cache:
+            counters["primitive_sweep_cache_hits"] = counters.get("primitive_sweep_cache_hits", 0) + 1
+            return sweep_cache[key]
+        result = segment_evidence_safe(a, b, duration, request.evidence,
+                                       capabilities, counters, start_s=start_s)
+        if len(sweep_cache) < 4096:
+            sweep_cache[key] = result
+        return result
+
     def safe_connector(source_pose, end_xyz, elapsed_s):
         dx,dy,dz=(end_xyz[i]-source_pose.xyz()[i] for i in range(3))
         dist=math.sqrt(dx*dx+dy*dy+dz*dz)
@@ -506,18 +523,16 @@ def motion_primitive_paths(request, capabilities, counters):
         translation_source = source_pose
         if rotate and turn_time>0:
             turned=Pose(source_pose.x_m,source_pose.y_m,source_pose.z_m,yaw,mode)
-            if not segment_evidence_safe(source_pose,turned,turn_time,request.evidence,
-                                         capabilities,counters,
-                                         start_s=request.evidence.sensor_tick+elapsed_s):
+            if not checked_sweep(source_pose,turned,turn_time,
+                                 request.evidence.sensor_tick+elapsed_s):
                 counters["primitive_edges_rejected"]=counters.get(
                     "primitive_edges_rejected",0)+1
                 return False
             translation_source = turned
         endpoint=Pose(*end_xyz,yaw,mode)
         counters["primitive_edges_checked"]=counters.get("primitive_edges_checked",0)+1
-        return segment_evidence_safe(translation_source,endpoint,duration,request.evidence,
-                                     capabilities,counters,
-                                     start_s=request.evidence.sensor_tick+elapsed_s+turn_time)
+        return checked_sweep(translation_source,endpoint,duration,
+                             request.evidence.sensor_tick+elapsed_s+turn_time)
 
     # A state includes discrete position and incoming horizontal heading. This
     # preserves distinct turning states while keeping the search finite.
@@ -591,8 +606,8 @@ def motion_primitive_paths(request, capabilities, counters):
                     continue
                 turn_time=turn/yaw_rate
                 turned=Pose(*old_point,next_yaw,mode)
-                if not segment_evidence_safe(current,turned,turn_time,request.evidence,
-                        capabilities,counters,start_s=request.evidence.sensor_tick+elapsed[state]):
+                if not checked_sweep(current,turned,turn_time,
+                                     request.evidence.sensor_tick+elapsed[state]):
                     counters["primitive_edges_checked"]=counters.get(
                                                "primitive_edges_checked",0)+1
                     counters["primitive_edges_rejected"]=counters.get(
@@ -601,10 +616,9 @@ def motion_primitive_paths(request, capabilities, counters):
             endpoint=Pose(*point,next_yaw,mode)
             counters["primitive_edges_checked"]=counters.get(
                 "primitive_edges_checked",0)+1
-            if not segment_evidence_safe(
+            if not checked_sweep(
                     (Pose(*old_point,yaw,mode) if not rotate else Pose(*old_point,next_yaw,mode)),
-                    endpoint,duration,request.evidence,capabilities,counters,
-                    start_s=request.evidence.sensor_tick+elapsed[state]+turn_time):
+                    endpoint,duration,request.evidence.sensor_tick+elapsed[state]+turn_time):
                 counters["primitive_edges_rejected"]=counters.get(
                     "primitive_edges_rejected",0)+1
                 continue

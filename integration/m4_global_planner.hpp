@@ -414,7 +414,7 @@ private:
         std::unordered_map<Place,int,PlaceHash> owners;
         split_places_ = false;
         component_.assign(n, -1); remaining_.clear(); downstream_.clear(); score_.clear();
-        std::vector<int> number(n, -1), low(n), active;
+        std::vector<int> number(n, -1), low(n), best_exit(n), active;
         struct Frame { int u; std::size_t next; };
         std::vector<Frame> dfs;
         int seq = 0;
@@ -428,6 +428,7 @@ private:
                 const int v = index_.at(e.to);
                 if (number[v] < 0) push(v);
                 else if (component_[v] < 0) low[u] = std::min(low[u],number[v]);
+                else best_exit[u] = std::max(best_exit[u],score_[component_[v]]);
                 continue;
             }
             if (low[u] == number[u]) {
@@ -436,25 +437,26 @@ private:
                 while (active[begin] != u) --begin;
                 int count = 0, best = 0;
                 for (std::size_t j=begin;j<active.size();++j) {
-                    const int v=active[j]; component_[v]=c; if (!target(v)) continue;
+                    const int v=active[j]; component_[v]=c;
+                    best = std::max(best,best_exit[v]);
+                    if (!target(v)) continue;
                     if (observation_mode_) { ++count; continue; }
                     auto entry = owners.emplace(place(graph_->nodes[v].pose),c);
                     if (!entry.second && entry.first->second==c) continue;
                     if (!entry.second) { split_places_=true; entry.first->second=c; }
                     ++count;
                 }
-                for (std::size_t j=begin;j<active.size();++j)
-                    for (const auto& e:graph_->nodes[active[j]].outgoing) {
-                        M4_OP(scc_edges);
-                        if (is_failed(e)) continue;
-                        const int t=component_[index_.at(e.to)];
-                        if (t!=c) best=std::max(best,score_[t]);
-                    }
                 remaining_.push_back(count); downstream_.push_back(best); score_.push_back(count+best);
                 active.resize(begin);
             }
             dfs.pop_back();
-            if (!dfs.empty()) { const int p=dfs.back().u; low[p]=std::min(low[p],low[u]); }
+            if (!dfs.empty()) {
+                const int p=dfs.back().u;
+                low[p]=std::min(low[p],low[u]);
+                // A finished child with an assigned component is a downstream
+                // exit. An active child's exits are included with its component.
+                if (component_[u] >= 0) best_exit[p] = std::max(best_exit[p],score_[component_[u]]);
+            }
         }
         coverage_valid_=true;
     }

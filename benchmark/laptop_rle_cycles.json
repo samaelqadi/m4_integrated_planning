@@ -1,0 +1,146 @@
+[
+  {
+    "method": "baseline",
+    "repetition": 0,
+    "cycles": 115007504,
+    "cells": 65536
+  },
+  {
+    "method": "optimized",
+    "repetition": 0,
+    "cycles": 96470181,
+    "cells": 65536
+  },
+  {
+    "method": "optimized",
+    "repetition": 1,
+    "cycles": 97708060,
+    "cells": 65536
+  },
+  {
+    "method": "baseline",
+    "repetition": 1,
+    "cycles": 104502926,
+    "cells": 65536
+  },
+  {
+    "method": "baseline",
+    "repetition": 2,
+    "cycles": 115387137,
+    "cells": 65536
+  },
+  {
+    "method": "optimized",
+    "repetition": 2,
+    "cycles": 62258513,
+    "cells": 65536
+  },
+  {
+    "method": "optimized",
+    "repetition": 3,
+    "cycles": 61391921,
+    "cells": 65536
+  },
+  {
+    "method": "baseline",
+    "repetition": 3,
+    "cycles": 73976942,
+    "cells": 65536
+  },
+  {
+    "method": "baseline",
+    "repetition": 4,
+    "cycles": 87585733,
+    "cells": 65536
+  },
+  {
+    "method": "optimized",
+    "repetition": 4,
+    "cycles": 83696386,
+    "cells": 65536
+  },
+  {
+    "method": "optimized",
+    "repetition": 5,
+    "cycles": 67237953,
+    "cells": 65536
+  },
+  {
+    "method": "baseline",
+    "repetition": 5,
+    "cycles": 80750658,
+    "cells": 65536
+  },
+  {
+    "method": "baseline",
+    "repetition": 6,
+    "cycles": 116375663,
+    "cells": 65536
+  },
+  {
+    "method": "optimized",
+    "repetition": 6,
+    "cycles": 74759196,
+    "cells": 65536
+  },
+  {
+    "method": "optimized",
+    "repetition": 7,
+    "cycles": 100348824,
+    "cells": 65536
+  },
+  {
+    "method": "baseline",
+    "repetition": 7,
+    "cycles": 109910304,
+    "cells": 65536
+  },
+  {
+    "method": "baseline",
+    "repetition": 8,
+    "cycles": 120054568,
+    "cells": 65536
+  },
+  {
+    "method": "optimized",
+    "repetition": 8,
+    "cycles": 100190079,
+    "cells": 65536
+  },
+  {
+    "method": "optimized",
+    "repetition": 9,
+    "cycles": 98159502,
+    "cells": 65536
+  },
+  {
+    "method": "baseline",
+    "repetition": 9,
+    "cycles": 102185399,
+    "cells": 65536
+  },
+  {
+    "method": "baseline",
+    "repetition": 10,
+    "cycles": 95194186,
+    "cells": 65536
+  },
+  {
+    "method": "optimized",
+    "repetition": 10,
+    "cycles": 101391135,
+    "cells": 65536
+  },
+  {
+    "method": "optimized",
+    "repetition": 11,
+    "cycles": 98655852,
+    "cells": 65536
+  },
+  {
+    "method": "baseline",
+    "repetition": 11,
+    "cycles": 88474782,
+    "cells": 65536
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "scenario": "complex_profile_i_development_v1-room_loop-3",
+    "outcome": "UNRESOLVED",
+    "moves": 96,
+    "observed": 1160,
+    "required": 2105,
+    "cost_v5": 24.555144598482087,
+    "scc_edges_before": 834724,
+    "scc_edges_after": 417362,
+    "safety_findings": 0,
+    "executed_collisions": 0,
+    "dispatch_and_publication_parity": true
+  },
+  {
+    "scenario": "complex_profile_i_development_v1-mixed_clutter-3",
+    "outcome": "NO_REACHABLE_TARGET",
+    "moves": 23,
+    "observed": 705,
+    "required": 2160,
+    "cost_v5": 2.93125,
+    "scc_edges_before": 412,
+    "scc_edges_after": 206,
+    "safety_findings": 0,
+    "executed_collisions": 0,
+    "dispatch_and_publication_parity": true
+  },
+  {
+    "scenario": "complex_profile_i_development_v1-obstructed_flight_crossing-3",
+    "outcome": "UNRESOLVED",
+    "moves": 96,
+    "observed": 6045,
+    "required": 10565,
+    "cost_v5": 16.022380682098802,
+    "scc_edges_before": 463902,
+    "scc_edges_after": 231951,
+    "safety_findings": 0,
+    "executed_collisions": 0,
+    "dispatch_and_publication_parity": true
+  }
+]

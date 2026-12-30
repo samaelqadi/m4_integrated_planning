@@ -1,0 +1,278 @@
+{
+  "counter": "Windows QueryProcessCycleTime (user + kernel cycles)",
+  "laptop": "12th Gen Intel Core i7-1255U; Windows x86-64",
+  "notes": "Cycle counts are laptop-specific and are not elapsed seconds or Jetson PMU counts.",
+  "local_and_global": {
+    "Local plan motion_primitive_search": {
+      "baseline_cycles": {
+        "n": 32,
+        "median": 1402176068.0,
+        "p95": 5447741456.2,
+        "p99": 5835543885.400001,
+        "max": 5878296748
+      },
+      "optimized_cycles": {
+        "n": 32,
+        "median": 970758049.0,
+        "p95": 4390577742.1,
+        "p99": 4533287404.58,
+        "max": 4579112560
+      },
+      "median_cycle_change_percent": -30.76774941789978,
+      "paired_cycle_delta": {
+        "n": 32,
+        "median": -84768333.0,
+        "p95": 67797500.7,
+        "p99": 75875813.47000001,
+        "max": 79273650
+      }
+    },
+    "Local plan reachable_dynamic_window": {
+      "baseline_cycles": {
+        "n": 32,
+        "median": 8623871.5,
+        "p95": 12551939.1,
+        "p99": 13812784.590000002,
+        "max": 14364154
+      },
+      "optimized_cycles": {
+        "n": 32,
+        "median": 8728181.5,
+        "p95": 15289873.049999999,
+        "p99": 16981728.650000002,
+        "max": 17232080
+      },
+      "median_cycle_change_percent": 1.2095495625137735,
+      "paired_cycle_delta": {
+        "n": 32,
+        "median": 659930.0,
+        "p95": 6932219.299999999,
+        "p99": 9220795.630000003,
+        "max": 9934858
+      }
+    },
+    "Local plan timed_elastic_band": {
+      "baseline_cycles": {
+        "n": 32,
+        "median": 1262097089.5,
+        "p95": 2044005204.1,
+        "p99": 2162389268.6600003,
+        "max": 2213314430
+      },
+      "optimized_cycles": {
+        "n": 32,
+        "median": 1229296397.0,
+        "p95": 2055975691.3999999,
+        "p99": 2311930346.5800004,
+        "max": 2411214940
+      },
+      "median_cycle_change_percent": -2.598904059987534,
+      "paired_cycle_delta": {
+        "n": 32,
+        "median": -329117.0,
+        "p95": 180427070.49999997,
+        "p99": 299588712.83000016,
+        "max": 345274717
+      }
+    },
+    "Local plan path_integral_mppi": {
+      "baseline_cycles": {
+        "n": 32,
+        "median": 23722502.0,
+        "p95": 35803167.4,
+        "p99": 37329001.2,
+        "max": 37569152
+      },
+      "optimized_cycles": {
+        "n": 32,
+        "median": 23445735.0,
+        "p95": 31329271.5,
+        "p99": 31671167.84,
+        "max": 31703543
+      },
+      "median_cycle_change_percent": -1.1666855376384835,
+      "paired_cycle_delta": {
+        "n": 32,
+        "median": -416454.5,
+        "p95": 8614120.799999997,
+        "p99": 10287847.69,
+        "max": 10298047
+      }
+    },
+    "Global decision 300 nodes": {
+      "baseline_cycles": {
+        "n": 27,
+        "median": 185381,
+        "p95": 433895.89999999997,
+        "p99": 504371.8999999999,
+        "max": 523244
+      },
+      "optimized_cycles": {
+        "n": 27,
+        "median": 242301,
+        "p95": 467212.8,
+        "p99": 539970.3399999999,
+        "max": 561626
+      },
+      "median_cycle_change_percent": 30.704333238034103,
+      "paired_cycle_delta": {
+        "n": 27,
+        "median": 42036,
+        "p95": 153630.5,
+        "p99": 178174.27999999997,
+        "max": 185642
+      }
+    },
+    "Global decision 1000 nodes": {
+      "baseline_cycles": {
+        "n": 27,
+        "median": 649356,
+        "p95": 825336.7,
+        "p99": 852126.0,
+        "max": 858236
+      },
+      "optimized_cycles": {
+        "n": 27,
+        "median": 473374,
+        "p95": 829775.5999999999,
+        "p99": 898110.84,
+        "max": 903406
+      },
+      "median_cycle_change_percent": -27.101004687721375,
+      "paired_cycle_delta": {
+        "n": 27,
+        "median": -99741,
+        "p95": 146138.09999999992,
+        "p99": 226462.49999999988,
+        "max": 242823
+      }
+    },
+    "Global decision 3000 nodes": {
+      "baseline_cycles": {
+        "n": 27,
+        "median": 1275473,
+        "p95": 1394927.0,
+        "p99": 1506458.6999999997,
+        "max": 1544407
+      },
+      "optimized_cycles": {
+        "n": 27,
+        "median": 1235786,
+        "p95": 1455632.8,
+        "p99": 1553534.8599999999,
+        "max": 1584355
+      },
+      "median_cycle_change_percent": -3.111551557735836,
+      "paired_cycle_delta": {
+        "n": 27,
+        "median": -22456,
+        "p95": 457603.69999999995,
+        "p99": 504460.83999999997,
+        "max": 509145
+      }
+    },
+    "scc_edges": {
+      "baseline": 475524,
+      "optimized": 237762,
+      "samples": 81
+    }
+  },
+  "actual_profile_i_components": {
+    "graph_generation": {
+      "baseline_cycles": {
+        "n": 18,
+        "median": 3070168500.0,
+        "p95": 5163016057.55,
+        "p99": 5192238497.91,
+        "max": 5199544108
+      },
+      "optimized_cycles": {
+        "n": 18,
+        "median": 4121845084.5,
+        "p95": 6385274016.75,
+        "p99": 6549702984.15,
+        "max": 6590810226
+      },
+      "median_cycle_change_percent": 34.25468616787646,
+      "paired_cycle_delta": {
+        "n": 18,
+        "median": 911961711.0,
+        "p95": 1522134507.4499996,
+        "p99": 1687962396.6899996,
+        "max": 1729419369
+      }
+    },
+    "price_and_delta": {
+      "baseline_cycles": {
+        "n": 18,
+        "median": 669500749.0,
+        "p95": 1396488269.6999998,
+        "p99": 1458880417.1399999,
+        "max": 1474478454
+      },
+      "optimized_cycles": {
+        "n": 18,
+        "median": 832259251.5,
+        "p95": 1764073933.3999999,
+        "p99": 1803212976.28,
+        "max": 1812997737
+      },
+      "median_cycle_change_percent": 24.310428740087936,
+      "paired_cycle_delta": {
+        "n": 18,
+        "median": 214619253.5,
+        "p95": 411855196.04999995,
+        "p99": 426588992.01,
+        "max": 430272441
+      }
+    },
+    "observe_cycles": {
+      "baseline_cycles": {
+        "n": 18,
+        "median": 3690245617.5,
+        "p95": 6268952580.95,
+        "p99": 6289299753.79,
+        "max": 6294386547
+      },
+      "optimized_cycles": {
+        "n": 18,
+        "median": 4993173520.0,
+        "p95": 7248143148.299999,
+        "p99": 7828201156.0599985,
+        "max": 7973215658
+      },
+      "median_cycle_change_percent": 35.30734909137793,
+      "paired_cycle_delta": {
+        "n": 18,
+        "median": 1206901873.0,
+        "p95": 1765243321.9499996,
+        "p99": 1922412383.5899997,
+        "max": 1961704649
+      }
+    },
+    "evidence_build_cycles_batch": {
+      "baseline_cycles": {
+        "n": 18,
+        "median": 25298239.5,
+        "p95": 38684784.449999996,
+        "p99": 40405580.88999999,
+        "max": 40835780
+      },
+      "optimized_cycles": {
+        "n": 18,
+        "median": 31787488.0,
+        "p95": 39912214.8,
+        "p99": 40656496.559999995,
+        "max": 40842567
+      },
+      "median_cycle_change_percent": 25.650988480838755,
+      "paired_cycle_delta": {
+        "n": 18,
+        "median": 6288333.0,
+        "p95": 16509615.649999984,
+        "p99": 24200994.329999983,
+        "max": 26123839
+      }
+    }
+  }
+}

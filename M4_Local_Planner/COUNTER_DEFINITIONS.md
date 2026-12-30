@@ -2,6 +2,15 @@
 
 All operation counters count calls or discrete loop work. No duration is inferred from a counter. Counters from different owners remain separate.
 
+The optimized primitive search reports `primitive_sweep_cache_hits` for
+geometry verdicts reused within one immutable decision. Dynamic-track or
+untracked-motion evidence keeps the exact duration and start time in its key.
+`envelope_coverage_regions_intersecting` counts evidence regions that pass the
+expanded-face broad-phase check and require a temporary expanded box.
+Native `scc_edges` counts one traversal of each reachable edge per coverage
+analysis; previous versions counted two traversals. Neither counter denotes a
+hardware clock cycle.
+
 ## Local Planner
 
 | Counter | Definition |
