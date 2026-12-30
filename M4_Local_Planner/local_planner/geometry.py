@@ -354,7 +354,7 @@ def _axis_separation_certifies_clear(a, b, box, radius):
 
     Every coordinate of the relative segment lies between its endpoints.
     Eight ulps of the operand scale cover rounded subtraction and interpolation;
-    near contacts and any nonfinite calculation use the original exact query.
+    a near contact or nonfinite calculation on an axis cannot certify clearance.
     """
     if not math.isfinite(radius) or radius < 0.0:
         return False

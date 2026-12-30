@@ -2,7 +2,7 @@
 
 Current software stack: Graph Generation -> Cost Function V5 -> Weighted Graph and Hybrid Weighted DFS-NN Global Planner -> modular Local Planner -> simulated Motion Control. The external live controller is not supplied here.
 
-- [Updated Graph Generation setup and validation](GRAPH_GENERATION_UPDATE.md)
+- [Final Graph Generation integration and validation](FINAL_GRAPH_INTEGRATION.md)
 - [Pipeline optimization and laptop cycle measurements](PIPELINE_OPTIMIZATION.md)
 - [Local Planner module, setup and tests](M4_Local_Planner/README.md)
 - [One-page architecture and exact interfaces (PDF)](M4_Local_Planner/M4_Local_Planner_Architecture.pdf)
@@ -27,7 +27,7 @@ python -m pytest -q -rs tests
 ```
 
 See [SOURCE_REVISION.md](SOURCE_REVISION.md) for provenance and
-[the refresh results](GRAPH_GENERATION_UPDATE.md#results) for current graph
+[the final branch results](FINAL_GRAPH_INTEGRATION.md#profile-i-closed-loop-evidence) for current graph
 validation. Final locked mission evaluation and live hardware integration are open.
 
 ---

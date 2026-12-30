@@ -242,3 +242,8 @@ status for those cases remains open. Local Planner and upstream interfaces,
 search limits and safety policy are preserved. Locked sets were untouched.
 See PRIMITIVE_OPTIMIZATION_V2.md and the raw paired benchmark evidence in the
 integrated optimization worktree for measurements and reproduction.
+
+
+## Final Graph Generation integration
+
+Steps 9–11: exact dynamic sweep optimization preserved all 64 paired decisions and the 32/48 local-ticket completion count. Verified Profile I room-loop completion and mixed-clutter completion with rotation enabled. The original rotation-disabled clutter and obstructed flight crossing remain unresolved. The final graph source, cycle evidence and open acceptance gaps are documented in [the integration report](../FINAL_GRAPH_INTEGRATION.md). Locked sets were untouched.

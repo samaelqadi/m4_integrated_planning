@@ -1,5 +1,7 @@
 # Graph Generation update
 
+This page records the earlier `updated`-branch integration. See [Final Graph Generation integration](FINAL_GRAPH_INTEGRATION.md) for the current source and evidence.
+
 Graph Generation source comes from `updated` at
 `2283cbe4d55b7eb6775fa9f685a5a9e1758950db`. **I** is the default.
 **A** is the validation profile. **F** is an explicit alternative.

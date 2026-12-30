@@ -130,3 +130,10 @@ and upstream live structures.
 - `known_free_queries`: actual known-free verification calls, excluding cached static interval verdicts.
 
 The three new counters count avoided or shortened computations and must be interpreted alongside the original search-state, edge, and dynamic-prediction counters.
+
+### Exact dynamic separation
+
+`dynamic_axis_clearance_certificates` counts timed swept-interval predictions
+where a coordinate separation proves clearance. These are a subset of
+`dynamic_prediction_checks`. Indeterminate and tangent cases use the exact
+segment-to-box distance. This counter does not measure CPU cycles.

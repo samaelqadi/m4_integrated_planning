@@ -126,3 +126,10 @@ worst-case geometry work and safety guards remain the same. Dynamic-track
 prediction remains time-specific; unknown regions with time-dependent growth
 never use the static-interval verdict cache. These finite caches lower actual
 work and may increase auxiliary storage within the existing asymptotic bound.
+
+### Dynamic separation fast path
+
+The coordinate-separation certificate visits at most three axes using constant
+auxiliary space. Ambiguous intervals use the same piecewise-quadratic exact
+query. Worst-case search time and space bounds are unchanged. See
+[the measured operation and cycle results](../FINAL_GRAPH_INTEGRATION.md#local-planner-cycle-optimization).

@@ -1,0 +1,166 @@
+{
+  "locked_scenarios_used": false,
+  "platform": "Windows laptop Intel Core i7-1255U",
+  "counter": "QueryProcessCycleTime",
+  "comparisons": 64,
+  "cycles": {
+    "baseline": {
+      "n": 64,
+      "median": 305409059.5,
+      "p95": 1555792806,
+      "p99": 1589530835,
+      "max": 1589530835,
+      "total": 31259450066
+    },
+    "optimized": {
+      "n": 64,
+      "median": 262448188.0,
+      "p95": 1062743317,
+      "p99": 1123827668,
+      "max": 1123827668,
+      "total": 24701928908
+    },
+    "reduction_pct": {
+      "median": 14.066665727052541,
+      "p95": 31.69120509482546,
+      "p99": 29.298152432506917,
+      "max": 29.298152432506917,
+      "total": 20.977723997558183
+    }
+  },
+  "previous_outlier": {
+    "scenario": "package_development_v1-mixed_flight-091",
+    "rotation": false,
+    "baseline_cycles": 1913142896,
+    "optimized_cycles": 2471112528,
+    "matched_repetitions_now": [
+      [
+        1413310548,
+        1032609237
+      ],
+      [
+        1471232164,
+        1053656244
+      ],
+      [
+        1555792806,
+        1062743317
+      ],
+      [
+        1589530835,
+        1015970906
+      ]
+    ]
+  },
+  "dynamic_predictions": 265824,
+  "axis_separation_certificates": 264104,
+  "geometry_parity": {
+    "seed": 433455,
+    "comparisons": 2400,
+    "accepted": 1716,
+    "rejected": 684,
+    "mismatches": 0,
+    "by_evidence": {
+      "WALK_clear": {
+        "comparisons": 200,
+        "accepted": 196,
+        "rejected": 4
+      },
+      "WALK_partitioned": {
+        "comparisons": 200,
+        "accepted": 196,
+        "rejected": 4
+      },
+      "WALK_static": {
+        "comparisons": 200,
+        "accepted": 160,
+        "rejected": 40
+      },
+      "WALK_tracked_dynamic": {
+        "comparisons": 200,
+        "accepted": 171,
+        "rejected": 29
+      },
+      "WALK_untracked_dynamic": {
+        "comparisons": 200,
+        "accepted": 54,
+        "rejected": 146
+      },
+      "WALK_occluded": {
+        "comparisons": 200,
+        "accepted": 100,
+        "rejected": 100
+      },
+      "FLY_clear": {
+        "comparisons": 200,
+        "accepted": 188,
+        "rejected": 12
+      },
+      "FLY_partitioned": {
+        "comparisons": 200,
+        "accepted": 188,
+        "rejected": 12
+      },
+      "FLY_static": {
+        "comparisons": 200,
+        "accepted": 172,
+        "rejected": 28
+      },
+      "FLY_tracked_dynamic": {
+        "comparisons": 200,
+        "accepted": 155,
+        "rejected": 45
+      },
+      "FLY_untracked_dynamic": {
+        "comparisons": 200,
+        "accepted": 64,
+        "rejected": 136
+      },
+      "FLY_occluded": {
+        "comparisons": 200,
+        "accepted": 72,
+        "rejected": 128
+      }
+    }
+  },
+  "distance_parity": {
+    "seed": 433455,
+    "distance_comparisons": 20000,
+    "identical": 20000,
+    "axis_clearance_certificates": 13707,
+    "false_clearance_certificates": 0
+  },
+  "local_mission_parity": {
+    "completed": 32,
+    "mission_completion_verified": 32,
+    "unsafe_approvals": 0,
+    "execution_collisions": 0,
+    "execution_unverified": 0,
+    "decisions": 68
+  },
+  "completed_mission_cycles": {
+    "baseline": {
+      "n": 32,
+      "median": 478255695.0,
+      "p95": 4066346045,
+      "p99": 4927112304,
+      "max": 4927112304,
+      "total": 29765914865
+    },
+    "optimized": {
+      "n": 32,
+      "median": 319536921.0,
+      "p95": 4400967937,
+      "p99": 4601030284,
+      "max": 4601030284,
+      "total": 27833032544
+    },
+    "reduction_pct": {
+      "median": 33.187011813837366,
+      "p95": -8.229055970567313,
+      "p99": 6.618116249050699,
+      "max": 6.618116249050699,
+      "total": 6.493609653075916
+    }
+  }
+}
