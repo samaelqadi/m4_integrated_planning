@@ -1,0 +1,90 @@
+{
+  "gap_invalid_land_off": {
+    "outcome": "NO_REACHABLE_TARGET",
+    "moves": 4,
+    "mission_v5_cost": 0.5,
+    "mission_completion_seen_free_cells": 3239,
+    "unsafe_approvals": 0,
+    "execution_collisions": 0,
+    "execution_unverified": 0,
+    "acceptance": {
+      "expected_status": "NO_REACHABLE_TARGET",
+      "checks": {
+        "status": true,
+        "no_false_completion": true,
+        "safe": true,
+        "dispatch_audit": true,
+        "first_publication_partial": true,
+        "revealed_in_pieces": true,
+        "rotation_contract": true,
+        "air_authorization": true,
+        "execution_pricing": true,
+        "no_unnecessary_flight": true,
+        "asymmetric_transition": false
+      },
+      "passed": false
+    }
+  },
+  "gap_mixed_off": {
+    "outcome": "NO_REACHABLE_TARGET",
+    "moves": 4,
+    "mission_v5_cost": 0.5,
+    "mission_completion_seen_free_cells": 3239,
+    "unsafe_approvals": 0,
+    "execution_collisions": 0,
+    "execution_unverified": 0,
+    "acceptance": {
+      "expected_status": "COMPLETE",
+      "checks": {
+        "status": false,
+        "no_false_completion": false,
+        "safe": true,
+        "dispatch_audit": true,
+        "first_publication_partial": true,
+        "revealed_in_pieces": true,
+        "rotation_contract": true,
+        "air_authorization": true,
+        "execution_pricing": true,
+        "cross_and_land": false,
+        "fresh_scan_before_takeoff": false,
+        "independent_feasible_crossing": true,
+        "dynamic_obstacle_exercised": true
+      },
+      "passed": false
+    }
+  },
+  "gap_on": {
+    "outcome": "NO_REACHABLE_TARGET",
+    "moves": 16,
+    "mission_v5_cost": 5.92516175106702,
+    "mission_completion_seen_free_cells": 3385,
+    "unsafe_approvals": 0,
+    "execution_collisions": 0,
+    "execution_unverified": 0,
+    "acceptance": {
+      "expected_status": "COMPLETE",
+      "checks": {
+        "status": false,
+        "no_false_completion": false,
+        "safe": true,
+        "dispatch_audit": true,
+        "first_publication_partial": true,
+        "revealed_in_pieces": true,
+        "rotation_contract": true,
+        "air_authorization": true,
+        "execution_pricing": true,
+        "cross_and_land": false,
+        "fresh_scan_before_takeoff": false,
+        "independent_feasible_crossing": true
+      },
+      "passed": false
+    }
+  },
+  "cheaper_flight_builtin_I": {
+    "allowed": "TARGET_REACHED",
+    "denied": "COUNT_BUDGET",
+    "comparison_map_revision": 5,
+    "crawl_v5": 32.94012810285114,
+    "flight_v5": 22.67771019964574
+  }
+}

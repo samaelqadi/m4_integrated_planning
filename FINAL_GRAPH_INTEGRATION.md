@@ -48,15 +48,24 @@ existing full-envelope checks rejected the 29 landing edges considered in those
 routes. No crossing was authorized. The added pads alone do not establish
 complete transformation clearance. Tuned I's simple rotation-disabled gap also retained the earlier
 no-authorized-route outcome after four crawl moves. The straight and denied-flight
-controls met their acceptance conditions. Other gap qualifications are reported
-in the raw mission records.
+controls met their acceptance conditions. Tuned I gap-on and mixed gap-off
+also retained the prior no-authorized-route outcomes. Three matched reruns
+of the previous graph reproduced the same outcomes, executed poses, coverage,
+V5 movement costs, and acceptance flags. The invalid-landing control refused
+flight as expected, though it did not exercise a takeoff-only transition.
+
+The cheaper-flight development fixture uses the built-in I configuration.
+At map revision 5 both arms saw the same quote, 32.9401 for crawling and 22.6777
+for the full air route. The authorized arm took off, landed and reached its
+target. The denied arm dispatched no air movement and exhausted its budget.
+Both retained full sweep checks. See `benchmark/final_graph_policy_summary.json`.
 
 ## Local Planner cycle optimization
 
 The previous 2.471 billion-cycle maximum came from one `mixed_flight-091`
 rotation-off run. Search-state expansions, checked edges, dynamic predictions,
 trajectory, and V5 cost matched the other repetitions. Across four new baseline
-repetitions the unchanged preceding implementation used 1.413–1.590 billion
+repetitions the unchanged preceding implementation used 1.413â€“1.590 billion
 cycles on that case. The previous spike did not repeat. CPU scheduling,
 frequency and runtime effects were not isolated, so its physical cause is
 unknown.

@@ -1,0 +1,1600 @@
+{
+  "outcome": "TARGET_REACHED",
+  "steps": [
+    {
+      "map_revision": 5,
+      "graph_revision": 5,
+      "edge_id": 663,
+      "movement": "ROTATE",
+      "decision": "EXECUTE",
+      "command_references": [
+        {
+          "edge_id": 663,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 662,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 681,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 697,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 699,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 702,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 884,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 928,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8008,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8075,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8956,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8919,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9909,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9906,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9904,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9902,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9900,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9897,
+          "edge_revision": 5
+        }
+      ],
+      "executed_segments": 1,
+      "v5_quote": 0.7534110086261911
+    },
+    {
+      "map_revision": 5,
+      "graph_revision": 5,
+      "edge_id": 662,
+      "movement": "FORWARD",
+      "decision": "EXECUTE",
+      "command_references": [
+        {
+          "edge_id": 662,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 681,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 697,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 699,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 702,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 884,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 928,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8008,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8075,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8956,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8919,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9909,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9906,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9904,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9902,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9900,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9897,
+          "edge_revision": 5
+        }
+      ],
+      "executed_segments": 1,
+      "v5_quote": 0.23074363861129368
+    },
+    {
+      "map_revision": 6,
+      "graph_revision": 6,
+      "edge_id": 15009,
+      "movement": "ROTATE",
+      "decision": "EXECUTE",
+      "command_references": [
+        {
+          "edge_id": 15009,
+          "edge_revision": 6
+        },
+        {
+          "edge_id": 683,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 2666,
+          "edge_revision": 2
+        },
+        {
+          "edge_id": 2668,
+          "edge_revision": 2
+        },
+        {
+          "edge_id": 695,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 697,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 699,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 702,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 884,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 928,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8008,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8075,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8956,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8919,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9909,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9906,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9904,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9902,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9900,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9897,
+          "edge_revision": 5
+        }
+      ],
+      "executed_segments": 1,
+      "v5_quote": 0.038728935237278606
+    },
+    {
+      "map_revision": 6,
+      "graph_revision": 6,
+      "edge_id": 683,
+      "movement": "ROTATE",
+      "decision": "EXECUTE",
+      "command_references": [
+        {
+          "edge_id": 683,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 2666,
+          "edge_revision": 2
+        },
+        {
+          "edge_id": 2668,
+          "edge_revision": 2
+        },
+        {
+          "edge_id": 695,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 697,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 699,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 702,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 884,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 928,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8008,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8075,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8956,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8919,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9909,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9906,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9904,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9902,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9900,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9897,
+          "edge_revision": 5
+        }
+      ],
+      "executed_segments": 1,
+      "v5_quote": 0.160813390911974
+    },
+    {
+      "map_revision": 6,
+      "graph_revision": 6,
+      "edge_id": 2666,
+      "movement": "ROTATE",
+      "decision": "EXECUTE",
+      "command_references": [
+        {
+          "edge_id": 2666,
+          "edge_revision": 2
+        },
+        {
+          "edge_id": 2668,
+          "edge_revision": 2
+        },
+        {
+          "edge_id": 695,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 697,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 699,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 702,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 884,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 928,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8008,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8075,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8956,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8919,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9909,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9906,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9904,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9902,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9900,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9897,
+          "edge_revision": 5
+        }
+      ],
+      "executed_segments": 1,
+      "v5_quote": 0.2829247184787684
+    },
+    {
+      "map_revision": 6,
+      "graph_revision": 6,
+      "edge_id": 2668,
+      "movement": "ROTATE",
+      "decision": "EXECUTE",
+      "command_references": [
+        {
+          "edge_id": 2668,
+          "edge_revision": 2
+        },
+        {
+          "edge_id": 695,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 697,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 699,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 702,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 884,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 928,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8008,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8075,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8956,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8919,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9909,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9906,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9904,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9902,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9900,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9897,
+          "edge_revision": 5
+        }
+      ],
+      "executed_segments": 1,
+      "v5_quote": 0.10922740885004331
+    },
+    {
+      "map_revision": 6,
+      "graph_revision": 6,
+      "edge_id": 695,
+      "movement": "ROTATE",
+      "decision": "EXECUTE",
+      "command_references": [
+        {
+          "edge_id": 695,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 697,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 699,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 702,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 884,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 928,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8008,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8075,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8956,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8919,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9909,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9906,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9904,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9902,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9900,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9897,
+          "edge_revision": 5
+        }
+      ],
+      "executed_segments": 1,
+      "v5_quote": 0.29328703449121984
+    },
+    {
+      "map_revision": 6,
+      "graph_revision": 6,
+      "edge_id": 697,
+      "movement": "ROTATE",
+      "decision": "EXECUTE",
+      "command_references": [
+        {
+          "edge_id": 697,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 699,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 702,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 884,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 928,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8008,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8075,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8956,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8919,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9909,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9906,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9904,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9902,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9900,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9897,
+          "edge_revision": 5
+        }
+      ],
+      "executed_segments": 1,
+      "v5_quote": 0.11841246245554346
+    },
+    {
+      "map_revision": 6,
+      "graph_revision": 6,
+      "edge_id": 699,
+      "movement": "ROTATE",
+      "decision": "EXECUTE",
+      "command_references": [
+        {
+          "edge_id": 699,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 702,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 884,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 928,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8008,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8075,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8956,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8919,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9909,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9906,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9904,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9902,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9900,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9897,
+          "edge_revision": 5
+        }
+      ],
+      "executed_segments": 1,
+      "v5_quote": 0.10157882970624055
+    },
+    {
+      "map_revision": 6,
+      "graph_revision": 6,
+      "edge_id": 702,
+      "movement": "FORWARD",
+      "decision": "EXECUTE",
+      "command_references": [
+        {
+          "edge_id": 702,
+          "edge_revision": 1
+        },
+        {
+          "edge_id": 884,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 928,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8008,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8075,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8956,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8919,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9909,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9906,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9904,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9902,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9900,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9897,
+          "edge_revision": 5
+        }
+      ],
+      "executed_segments": 1,
+      "v5_quote": 0.2970040812853672
+    },
+    {
+      "map_revision": 7,
+      "graph_revision": 7,
+      "edge_id": 884,
+      "movement": "TAKEOFF",
+      "decision": "EXECUTE",
+      "command_references": [
+        {
+          "edge_id": 884,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 928,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8008,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8075,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8956,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8919,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9909,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9906,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9904,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9902,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9900,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9897,
+          "edge_revision": 5
+        }
+      ],
+      "executed_segments": 2,
+      "v5_quote": 6.921515749833858
+    },
+    {
+      "map_revision": 8,
+      "graph_revision": 8,
+      "edge_id": 928,
+      "movement": "FLY",
+      "decision": "EXECUTE",
+      "command_references": [
+        {
+          "edge_id": 928,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8008,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8075,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8956,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8919,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9909,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9906,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9904,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9902,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9900,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9897,
+          "edge_revision": 5
+        }
+      ],
+      "executed_segments": 3,
+      "v5_quote": 3.5403543460392273
+    },
+    {
+      "map_revision": 9,
+      "graph_revision": 9,
+      "edge_id": 8008,
+      "movement": "FLY",
+      "decision": "EXECUTE",
+      "command_references": [
+        {
+          "edge_id": 8008,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8075,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8956,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8919,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9909,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9906,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9904,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9902,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9900,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9897,
+          "edge_revision": 5
+        }
+      ],
+      "executed_segments": 3,
+      "v5_quote": 1.9726220066585298
+    },
+    {
+      "map_revision": 10,
+      "graph_revision": 10,
+      "edge_id": 8075,
+      "movement": "FLY",
+      "decision": "EXECUTE",
+      "command_references": [
+        {
+          "edge_id": 8075,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8956,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8919,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9909,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9906,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9904,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9902,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9900,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9897,
+          "edge_revision": 5
+        }
+      ],
+      "executed_segments": 3,
+      "v5_quote": 3.806573680039764
+    },
+    {
+      "map_revision": 11,
+      "graph_revision": 11,
+      "edge_id": 8956,
+      "movement": "LAND",
+      "decision": "EXECUTE",
+      "command_references": [
+        {
+          "edge_id": 8956,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 8919,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9909,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9906,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9904,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9902,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9900,
+          "edge_revision": 5
+        },
+        {
+          "edge_id": 9897,
+          "edge_revision": 5
+        }
+      ],
+      "executed_segments": 2,
+      "v5_quote": 4.829427517037586
+    }
+  ],
+  "publications": [
+    {
+      "map_revision": 1,
+      "graph_revision": 1,
+      "ground_unknown": 3251,
+      "air_unknown": 45906,
+      "nodes": 291,
+      "edges": 1041,
+      "v5_priced": 1041,
+      "v5_cache_hits": 647
+    },
+    {
+      "map_revision": 2,
+      "graph_revision": 2,
+      "ground_unknown": 2743,
+      "air_unknown": 38634,
+      "nodes": 874,
+      "edges": 3203,
+      "v5_priced": 2357,
+      "v5_cache_hits": 1488
+    },
+    {
+      "map_revision": 3,
+      "graph_revision": 3,
+      "ground_unknown": 2235,
+      "air_unknown": 31362,
+      "nodes": 1366,
+      "edges": 5104,
+      "v5_priced": 2048,
+      "v5_cache_hits": 1296
+    },
+    {
+      "map_revision": 4,
+      "graph_revision": 4,
+      "ground_unknown": 1701,
+      "air_unknown": 24456,
+      "nodes": 2016,
+      "edges": 7472,
+      "v5_priced": 2474,
+      "v5_cache_hits": 1549
+    },
+    {
+      "map_revision": 5,
+      "graph_revision": 5,
+      "ground_unknown": 22,
+      "air_unknown": 6172,
+      "nodes": 3897,
+      "edges": 14352,
+      "v5_priced": 7082,
+      "v5_cache_hits": 4356
+    },
+    {
+      "map_revision": 6,
+      "graph_revision": 6,
+      "ground_unknown": 21,
+      "air_unknown": 6110,
+      "nodes": 3895,
+      "edges": 14383,
+      "v5_priced": 46,
+      "v5_cache_hits": 36
+    },
+    {
+      "map_revision": 7,
+      "graph_revision": 7,
+      "ground_unknown": 21,
+      "air_unknown": 6073,
+      "nodes": 3893,
+      "edges": 14338,
+      "v5_priced": 0,
+      "v5_cache_hits": 0
+    },
+    {
+      "map_revision": 8,
+      "graph_revision": 8,
+      "ground_unknown": 21,
+      "air_unknown": 5546,
+      "nodes": 3897,
+      "edges": 14375,
+      "v5_priced": 64,
+      "v5_cache_hits": 0
+    },
+    {
+      "map_revision": 9,
+      "graph_revision": 9,
+      "ground_unknown": 21,
+      "air_unknown": 5389,
+      "nodes": 3898,
+      "edges": 14380,
+      "v5_priced": 33,
+      "v5_cache_hits": 0
+    },
+    {
+      "map_revision": 10,
+      "graph_revision": 10,
+      "ground_unknown": 21,
+      "air_unknown": 5289,
+      "nodes": 3898,
+      "edges": 14380,
+      "v5_priced": 0,
+      "v5_cache_hits": 0
+    },
+    {
+      "map_revision": 11,
+      "graph_revision": 11,
+      "ground_unknown": 21,
+      "air_unknown": 5157,
+      "nodes": 3899,
+      "edges": 14392,
+      "v5_priced": 17,
+      "v5_cache_hits": 0
+    }
+  ],
+  "checks": [
+    {
+      "map_revision": 5,
+      "graph_revision": 5,
+      "crawl": {
+        "cost_v5": 32.94012810285114,
+        "edge_ids": [
+          663,
+          662,
+          681,
+          697,
+          699,
+          701,
+          704,
+          706,
+          563,
+          564,
+          2384,
+          2383,
+          2551,
+          2550,
+          2903,
+          2906,
+          2910,
+          2912,
+          2462,
+          2459,
+          2050,
+          2047,
+          1907,
+          1906,
+          2108,
+          2113,
+          2320,
+          2319,
+          4593,
+          4592,
+          4767,
+          4770,
+          4959,
+          4964,
+          5136,
+          5133,
+          5132,
+          5331,
+          5333,
+          5221,
+          5223,
+          5044,
+          5040,
+          4866,
+          7016,
+          7015,
+          7132,
+          7133,
+          6790,
+          6788,
+          6787,
+          7065,
+          7070,
+          7256,
+          7252,
+          7251,
+          7602,
+          7599,
+          7598,
+          7829,
+          8100,
+          8099,
+          8540,
+          8536,
+          8533,
+          8532,
+          9578,
+          9583,
+          11315,
+          11314,
+          11486,
+          11491,
+          13181,
+          13180,
+          14323,
+          14322,
+          14930,
+          14927,
+          14453,
+          14455,
+          14085,
+          14081,
+          13322,
+          13325,
+          13326,
+          13131,
+          13132,
+          13081,
+          13078,
+          12604,
+          12600,
+          11204,
+          11206,
+          10425,
+          10422,
+          9448,
+          9451,
+          9454,
+          11024,
+          11020,
+          11017,
+          11013,
+          10177,
+          10180,
+          10181,
+          9957,
+          9959,
+          9902,
+          9900,
+          9897
+        ]
+      },
+      "flight": {
+        "cost_v5": 22.67771019964574,
+        "edge_ids": [
+          663,
+          662,
+          681,
+          697,
+          699,
+          702,
+          884,
+          928,
+          8008,
+          8075,
+          8956,
+          8919,
+          9909,
+          9906,
+          9904,
+          9902,
+          9900,
+          9897
+        ]
+      },
+      "allowed": true,
+      "available_air_edges": {
+        "FLY": 1311,
+        "LAND": 1934,
+        "TAKEOFF": 1934
+      },
+      "observed_clearance_exclusions": 0
+    },
+    {
+      "map_revision": 6,
+      "graph_revision": 6,
+      "crawl": {
+        "cost_v5": 31.955973455613655,
+        "edge_ids": [
+          15009,
+          683,
+          2666,
+          2668,
+          695,
+          697,
+          699,
+          701,
+          704,
+          706,
+          563,
+          564,
+          2384,
+          2383,
+          2551,
+          2550,
+          2903,
+          2906,
+          2910,
+          2912,
+          2462,
+          2459,
+          2050,
+          2047,
+          1907,
+          1906,
+          2108,
+          2113,
+          2320,
+          2319,
+          4593,
+          4592,
+          4767,
+          4770,
+          4959,
+          4964,
+          5136,
+          5133,
+          5132,
+          5331,
+          5333,
+          5221,
+          5223,
+          5044,
+          5040,
+          4866,
+          7016,
+          7015,
+          7132,
+          7133,
+          6790,
+          6788,
+          6787,
+          7065,
+          7070,
+          7256,
+          7252,
+          7251,
+          7602,
+          7599,
+          7598,
+          7829,
+          8100,
+          8099,
+          8540,
+          8536,
+          8533,
+          8532,
+          9578,
+          9583,
+          11315,
+          11314,
+          11486,
+          11491,
+          13181,
+          13180,
+          14323,
+          14322,
+          14930,
+          14927,
+          14453,
+          14455,
+          14085,
+          14081,
+          13322,
+          13325,
+          13326,
+          13131,
+          13132,
+          13081,
+          13078,
+          12604,
+          12600,
+          11204,
+          11206,
+          10425,
+          10422,
+          9448,
+          9451,
+          9454,
+          11024,
+          11020,
+          11017,
+          11013,
+          10177,
+          10180,
+          10181,
+          9957,
+          9959,
+          9902,
+          9900,
+          9897
+        ]
+      },
+      "flight": {
+        "cost_v5": 21.693555552408256,
+        "edge_ids": [
+          15009,
+          683,
+          2666,
+          2668,
+          695,
+          697,
+          699,
+          702,
+          884,
+          928,
+          8008,
+          8075,
+          8956,
+          8919,
+          9909,
+          9906,
+          9904,
+          9902,
+          9900,
+          9897
+        ]
+      },
+      "allowed": true,
+      "available_air_edges": {
+        "FLY": 1312,
+        "LAND": 1950,
+        "TAKEOFF": 1950
+      },
+      "observed_clearance_exclusions": 0
+    },
+    {
+      "map_revision": 7,
+      "graph_revision": 7,
+      "crawl": {
+        "cost_v5": 30.931323435990958,
+        "edge_ids": [
+          883,
+          886,
+          890,
+          893,
+          895,
+          630,
+          626,
+          505,
+          2384,
+          2383,
+          2551,
+          2550,
+          2903,
+          2906,
+          2910,
+          2912,
+          2462,
+          2459,
+          2050,
+          2047,
+          1907,
+          1906,
+          2108,
+          2113,
+          2320,
+          2319,
+          4593,
+          4592,
+          4767,
+          4770,
+          4959,
+          4964,
+          5136,
+          5133,
+          5132,
+          5331,
+          5333,
+          5221,
+          5223,
+          5044,
+          5040,
+          4866,
+          7016,
+          7015,
+          7132,
+          7133,
+          6790,
+          6788,
+          6787,
+          7065,
+          7070,
+          7256,
+          7252,
+          7251,
+          7602,
+          7599,
+          7598,
+          7829,
+          8100,
+          8099,
+          8540,
+          8536,
+          8533,
+          8532,
+          9578,
+          9583,
+          11315,
+          11314,
+          11486,
+          11491,
+          13181,
+          13180,
+          14323,
+          14322,
+          14930,
+          14927,
+          14453,
+          14455,
+          14085,
+          14081,
+          13322,
+          13325,
+          13326,
+          13131,
+          13132,
+          13081,
+          13078,
+          12604,
+          12600,
+          11204,
+          11206,
+          10425,
+          10422,
+          9448,
+          9451,
+          9454,
+          11024,
+          11020,
+          11017,
+          11013,
+          10177,
+          10180,
+          10181,
+          9957,
+          9959,
+          9902,
+          9900,
+          9897
+        ]
+      },
+      "flight": {
+        "cost_v5": 20.29157869099182,
+        "edge_ids": [
+          884,
+          928,
+          8008,
+          8075,
+          8956,
+          8919,
+          9909,
+          9906,
+          9904,
+          9902,
+          9900,
+          9897
+        ]
+      },
+      "allowed": true,
+      "available_air_edges": {
+        "FLY": 1304,
+        "LAND": 1932,
+        "TAKEOFF": 1932
+      },
+      "observed_clearance_exclusions": 0
+    }
+  ],
+  "landing_confirmed": true,
+  "source_sha256": "bc431028d7fc2fa2e8ee2fbe6a6c4c0519cd94acfa58afccfa3c682ce81ec78f",
+  "seed": 7,
+  "upstream_permission": true,
+  "timers_used": false
+}
