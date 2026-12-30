@@ -16,6 +16,7 @@ from .graph_snapshot import GraphSnapshot
 from .heading_prm import HeadingPrm
 from .incremental_ground import GroundMaintainer
 from .incremental_multimodal import MultimodalMaintainer
+from .landing_search import LandingSearchOptions
 from .multimodal import MultimodalBuildConfig, _lattice, _positive_float
 from .multimodal_heading import Revision, TransitionPolicy
 from .prm import PrmBuildConfig
@@ -62,6 +63,7 @@ class ProfileSettings:
     ground_bridge: BridgeOptions | None = None
     flight_bridge: BridgeOptions | None = None
     rebuild_on_growth: bool = False
+    landing_search: LandingSearchOptions | None = None
     # Validation-baseline lattice. None keeps the original lattice recipe.
     ground_lattice_spacing_m: float | None = None
     ground_lattice_phase: float = .5
@@ -270,7 +272,8 @@ class GraphGenerator:
         self._engine = MultimodalMaintainer(ground, f, _flight_resolver(self._profile, seed, settings),
                                           settings.transitions,
                                           rebuild_on_growth=settings.rebuild_on_growth,
-                                          max_probes=settings.flight_probe_limit)
+                                          max_probes=settings.flight_probe_limit,
+                                          landing_search=settings.landing_search)
         self._lock = RLock()
         self._latest = -1
         self._current: CostInput | None = None

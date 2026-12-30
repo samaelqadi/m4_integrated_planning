@@ -5,6 +5,7 @@ import math
 import yaml
 
 from .generation import GraphGenerator, Profile, ProfileSettings
+from .landing_search import LandingSearchOptions
 from .multimodal_heading import TransitionPolicy
 from .sampling_options import BridgeOptions, prm_star_coefficient
 
@@ -23,6 +24,8 @@ def profile_settings(spec, profile):
     entry, shared = spec["profiles"][name], spec["shared"]
     values = dict(transitions=TransitionPolicy(**entry["transitions"]),
                   attempt_ceiling=shared["attempt_ceiling"], flight_probe_limit=shared["flight_probe_limit"])
+    if shared.get("landing_search"):
+        values["landing_search"] = LandingSearchOptions(**shared["landing_search"])
     if "lattice" in entry:
         ground, flight = entry["lattice"]["ground"], entry["lattice"]["flight"]
         values |= dict(ground_lattice_spacing_m=ground["spacing"], ground_lattice_phase=ground["phase"],

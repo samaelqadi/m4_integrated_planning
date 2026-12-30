@@ -9,6 +9,8 @@ shared:
   attempt_ceiling: 384
   flight_probe_limit: 16000
   bridge_sigma_and_cap: [0.95, 300]
+  # extra landing spots where a floor patch has none that can be used; remove to turn off
+  landing_search: {tries: 12, spacing_m: 0.075, lower_height: true}
   # attempts per unit of space: the larger of `minimum` and `per_spacing` / spacing^dimension
   ground_attempt_density: {minimum: 26.0, per_spacing: 2.5}
   flight_attempt_density: {minimum: 18.0, per_spacing: 2.5}

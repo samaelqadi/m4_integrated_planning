@@ -86,7 +86,7 @@ def aircraft_check(world,a,b,radius,**shape):
 
 
 def compose(world, ground, flight, policy, takeoff, land, *, fly_check=aircraft_check,
-            transition_check=None, attachment=(), links=()):
+            transition_check=None, attachment=(), links=(), search=None):
     """Choose the tile-center-nearest ground position, then check both directions."""
     g={i:ground_pose(p) for i,p in ground.states.items()}
     f={} if flight is None else {i:flight_pose_key(n) for i,n in flight.graph.nodes.items()}
@@ -122,17 +122,25 @@ def compose(world, ground, flight, policy, takeoff, land, *, fly_check=aircraft_
     selected = {v[1] for v in tiles.values()}
     if attachment:
         selected.add(attachment[0][:3])
-    for a in sorted(selected):
+    def check(a, b, kind):
+        if transition_check is not None:
+            limits = takeoff if kind is MovementType.TAKEOFF else land
+            return transition_check(world,a,b,ground.config,limits,kind)
+        if kind is MovementType.TAKEOFF:
+            return check_takeoff(world,a,b,walk_config=ground.config,limits=takeoff)
+        return check_land(world,b,a,walk_config=ground.config,limits=land)
+
+    def nearest(b, q):
+        choices=sorted((d,i,p) for i,p in f.items() if p!=q and
+                       (d:=math.dist(b,p[:3]))<=policy.attachment_m)
+        return [p for _,_,p in choices[:policy.checks]]
+
+    def add_pad(a, group, height):
         # WALK XYZ is the supported base, not the flight sphere center.
-        b=(*a[:2],a[2]+policy.height_m)
-        group=tuple(sorted(by_position[a]))
+        b=(*a[:2],a[2]+height)
         q=fly_pose(b)
-        if transition_check is None:
-            up=check_takeoff(world,a,b,walk_config=ground.config,limits=takeoff)
-            down=check_land(world,b,a,walk_config=ground.config,limits=land)
-        else:
-            up=transition_check(world,a,b,ground.config,takeoff,MovementType.TAKEOFF)
-            down=transition_check(world,a,b,ground.config,land,MovementType.LAND)
+        up=check(a,b,MovementType.TAKEOFF)
+        down=check(a,b,MovementType.LAND)
         attachments=[]
         if up.valid or down.valid:
             poses.add(q)
@@ -141,9 +149,7 @@ def compose(world, ground, flight, policy, takeoff, land, *, fly_check=aircraft_
                     moves.add(motion(p,q,MovementType.TAKEOFF))
                 if down.valid:
                     moves.add(motion(q,p,MovementType.LAND))
-            choices=sorted((d,i,p) for i,p in f.items() if p!=q and
-                           (d:=math.dist(b,p[:3]))<=policy.attachment_m)
-            for _,_,p in choices[:policy.checks]:
+            for p in nearest(b, q):
                 out=fly_check(world,b,p[:3],flight.config.clearance_m,**shape)
                 inc=fly_check(world,p[:3],b,flight.config.clearance_m,**shape)
                 attachments.append((p,out,inc))
@@ -152,6 +158,21 @@ def compose(world, ground, flight, policy, takeoff, land, *, fly_check=aircraft_
                 if inc.valid:
                     moves.add(motion(p,q,MovementType.FLY))
         pads.append(Pad(group,q,up,down,tuple(attachments)))
+
+    for a in sorted(selected):
+        add_pad(a, tuple(sorted(by_position[a])), policy.height_m)
+    if search is not None:
+        def usable(pose, height):
+            a = pose[:3]
+            b = (*a[:2], a[2]+height)
+            return check(a,b,MovementType.LAND).valid and any(
+                fly_check(world,p[:3],b,flight.config.clearance_m,**shape).valid
+                for p in nearest(b, fly_pose(b)))
+        for pose, height, more, extra in search.spots(world, list(pads), size, policy.height_m,
+                                                      land.support_radius_m, usable, moves):
+            poses.update(more)
+            moves.update(extra)
+            add_pad(pose[:3], (pose,), height)
     return MultimodalGraph(tuple(sorted(poses)),tuple(sorted(moves,key=motion_key)),tuple(pads))
 
 
