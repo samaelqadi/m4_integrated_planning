@@ -44,20 +44,27 @@ def segment_box_distance_sq(a: tuple[float, ...], b: tuple[float, ...], box: Box
     coordinate crosses a box face. On each interval the squared distance is a
     convex quadratic, so checking its clamped minimizer is exact up to float64.
     """
-    d = sub(b, a)
+    axes = tuple(zip(a, sub(b, a), box.low, box.high))
     cuts = {0.0, 1.0}
-    for x, dx, lo, hi in zip(a, d, box.low, box.high):
+    for x, dx, lo, hi in axes:
         if dx:
             for face in (lo, hi):
                 t = (face - x) / dx
                 if 0.0 < t < 1.0:
                     cuts.add(t)
+
+    def distance_at(t):
+        return sum((lo - q if q < lo else q - hi if q > hi else 0.0) ** 2
+                   for x, dx, lo, hi in axes for q in (x + dx * t,))
+
     ordered = sorted(cuts)
-    best = min(point_box_distance_sq(add(a, scale(d, t)), box) for t in ordered)
+    best = min(distance_at(t) for t in ordered)
+    if best == 0.0:
+        return best
     for left, right in zip(ordered, ordered[1:]):
         middle = (left + right) * 0.5
         aa = bb = 0.0
-        for x, dx, lo, hi in zip(a, d, box.low, box.high):
+        for x, dx, lo, hi in axes:
             q = x + middle * dx
             bound = lo if q < lo else hi if q > hi else None
             if bound is not None:
@@ -66,7 +73,9 @@ def segment_box_distance_sq(a: tuple[float, ...], b: tuple[float, ...], box: Box
                 bb += r * dx
         if aa:
             t = min(right, max(left, -bb / aa))
-            best = min(best, point_box_distance_sq(add(a, scale(d, t)), box))
+            best = min(best, distance_at(t))
+            if best == 0.0:
+                return best
     return best
 
 
@@ -176,15 +185,18 @@ def _swept_box_covered(a, b, body: Box, regions, counters, *, expanded_bounds=No
         # uncertainty independently. Metric-scale gaps remain uncovered.
         # Compare the expanded faces first. Most observed boxes do not
         # intersect this sweep and need no temporary Box or tuple allocation.
-        if any(lo >= end or hi <= start for lo, hi, start, end
-               in zip(low, high, sweep.low, sweep.high)):
+        sx, sy, sz = sweep.low
+        ex, ey, ez = sweep.high
+        lx, ly, lz = low
+        hx, hy, hz = high
+        if lx >= ex or hx <= sx or ly >= ey or hy <= sy or lz >= ez or hz <= sz:
             continue
         counters["envelope_coverage_regions_intersecting"] = counters.get(
             "envelope_coverage_regions_intersecting", 0) + 1
         # A single region containing the entire swept bounding box removes
         # every remaining piece in the same union-coverage calculation.
-        if all(math.isfinite(v) for v in (*low, *high)) and all(
-                lo <= a < b <= hi for lo, hi, a, b in zip(low, high, sweep.low, sweep.high)):
+        if (lx <= sx < ex <= hx and ly <= sy < ey <= hy and lz <= sz < ez <= hz
+                and all(math.isfinite(v) for v in (*low, *high))):
             counters["envelope_coverage_piece_checks"] = counters.get(
                 "envelope_coverage_piece_checks", 0) + len(uncovered)
             counters["envelope_coverage_containment_hits"] = counters.get(
@@ -337,6 +349,25 @@ def _static_envelope_interval_safe(p0, p1, body_box, occupied, radius, evidence,
     return True
 
 
+def _axis_separation_certifies_clear(a, b, box, radius):
+    """Reject the exact distance query only for well-separated finite intervals.
+
+    Every coordinate of the relative segment lies between its endpoints.
+    Eight ulps of the operand scale cover rounded subtraction and interpolation;
+    near contacts and any nonfinite calculation use the original exact query.
+    """
+    if not math.isfinite(radius) or radius < 0.0:
+        return False
+    for x, y, lo, hi in zip(a, b, box.low, box.high):
+        if not all(math.isfinite(v) for v in (x, y, lo, hi)):
+            continue
+        gap = max(lo - max(x, y), min(x, y) - hi)
+        tolerance = 8.0 * math.ulp(max(abs(x), abs(y), abs(lo), abs(hi), radius))
+        if math.isfinite(gap) and gap > radius + tolerance:
+            return True
+    return False
+
+
 def envelope_evidence_safe(a: Pose, b: Pose, body: BodyEnvelope, duration_s: float,
                            evidence: ObservationEvidence, counters: dict[str, int],
                            *, start_s: float, sweep_reuse=None) -> bool:
@@ -385,7 +416,13 @@ def envelope_evidence_safe(a: Pose, b: Pose, body: BodyEnvelope, duration_s: flo
             q1 = add(track.position, scale(track.velocity_mps, elapsed1))
             radius = (track.radius_m + track.uncertainty_m + track.velocity_uncertainty_mps * elapsed1
                       + .5 * track.acceleration_uncertainty_mps2 * elapsed1**2)
-            if segment_box_distance_sq(sub(q0, p0), sub(q1, p1), occupied) <= (radius + 1e-10)**2:
+            relative_start, relative_end = sub(q0, p0), sub(q1, p1)
+            clearance_radius = radius + 1e-10
+            if _axis_separation_certifies_clear(relative_start, relative_end, occupied, clearance_radius):
+                counters["dynamic_axis_clearance_certificates"] = counters.get(
+                    "dynamic_axis_clearance_certificates", 0) + 1
+                continue
+            if segment_box_distance_sq(relative_start, relative_end, occupied) <= clearance_radius**2:
                 counters["envelope_dynamic_rejects"] = counters.get("envelope_dynamic_rejects", 0) + 1
                 return False
     return True

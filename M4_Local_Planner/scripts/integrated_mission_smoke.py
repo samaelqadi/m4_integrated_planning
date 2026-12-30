@@ -404,8 +404,8 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
         raise ValueError("hover capability requires an explicitly flight-authorized fixture")
     if not math.isfinite(localization_limit_m) or localization_limit_m < .005:
         raise ValueError("localization fixture must bound its uncertainty above 5 mm")
-    if mapping_viewpoints and (not panoramic_observation or flight_authorized or dynamic_truth):
-        raise ValueError("the mapping viewpoint fixture is for static panoramic WALK scenes")
+    if mapping_viewpoints and (not panoramic_observation or flight_authorized):
+        raise ValueError("the mapping viewpoint fixture is for panoramic WALK scenes")
     if not math.isfinite(sensor_offset_m) or sensor_offset_m < 0 or (
             sensor_offset_m and (not mapping_viewpoints or robot_geometry is None or sensor_offset_m >
                                  min(*robot_geometry.rolling.high_m[:2],
