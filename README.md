@@ -25,7 +25,9 @@ cd M4_Local_Planner
 python -m pytest -q -rs tests
 ```
 
-See [SOURCE_REVISION.md](SOURCE_REVISION.md) for the source relationship. The current version passed the targeted software simulation qualification and blind tests. Final locked mission evaluation and live hardware integration are open.
+See [SOURCE_REVISION.md](SOURCE_REVISION.md) for provenance and
+[the refresh results](GRAPH_GENERATION_UPDATE.md#results) for current graph
+validation. Final locked mission evaluation and live hardware integration are open.
 
 ---
 

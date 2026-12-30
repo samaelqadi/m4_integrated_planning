@@ -79,3 +79,39 @@ python scripts/qualify_incremental_cheaper_flight.py --output /tmp/m4-cheaper-fl
 
 All mission evidence here is from simulation and development fixtures.
 Hardware and locked mission qualification remain open.
+
+## Results
+
+- 751 Graph Generation, V5, and real-scale integration tests passed.
+  Twelve optional external comparison tests were skipped because their backends
+  were unavailable. All 177 Local Planner tests and all three Stack checks passed.
+- The strict C++17 and ASan/UBSan Global Planner suites passed. Each exercised
+  2,500 randomized directed graphs and 400 randomized heading graphs.
+- All 14 built-in-settings autonomous mission checks met their expected outcome,
+  including rotation on and off, a moving obstacle, denied flight, asymmetric
+  transitions, and execution and feedback failures. The two cheaper-flight
+  controls used the same observed-map update sequence before permission was
+  applied. At the first comparable publication, the crawl cost was 32.9401 V5
+  units and flight including takeoff and landing cost 22.6777. Authorized flight
+  landed and reached the target. The denied run did not fly and stopped at its
+  decision budget.
+- The multiroom and maze development replays reused 45 and 31 previously
+  verified moves, respectively. The updated stack completed the remaining 53
+  and 104 moves with full fixture coverage and zero unsafe approvals,
+  collisions, or unverified execution.
+- In the paired clutter retest with built-in Profile I, the rotation-enabled
+  run completed after 69 moves. With rotation unavailable, the planner
+  reported `NO_REACHABLE_TARGET` after 23 moves.
+- Tuned **I** completed the straight crawl, with rotation disabled. The tuned
+  **I** gap cases and tuned **A** gap validation with rotation enabled
+  returned `NO_REACHABLE_TARGET`. The corrected independent oracle verified
+  a continuous crossing witness for the rerun of **I** with rotation off and
+  **A** with rotation on. Under incremental observation, the simulator did
+  not find a complete authorized takeoff, flight and landing route in the
+  published graph. In the **I** rotation-off replay, no far-side landing
+  with the required heading was available in the observed graph. The reruns
+  recorded zero unsafe approvals, unverified executions or collisions.
+
+See the [case summary](integration/graph_generation_validation/summary.json)
+and the raw tuned gap reruns in the same directory. Mixed-mode mission
+acceptance for tuned **I** and **A** remains open under incremental observations.

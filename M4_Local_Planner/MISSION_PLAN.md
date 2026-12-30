@@ -2,6 +2,11 @@
 
 This is the working checklist for completing the current Local Planner. Update each row with the source revision, commands, results, and outstanding work as evidence arrives. Use the same 11 rows for the final implementation report.
 
+The [Graph Generation refresh](../GRAPH_GENERATION_UPDATE.md#results) preserves
+the Local Planner source and ticket interface. The integrated regression suite
+and built-in-settings development missions passed their outcome checks.
+Full mixed-mode qualification with the tuned profile and incremental observations remains open.
+
 ## Implementation checklist
 
 | Step | Status | Evidence and decisions | Remaining work |
@@ -218,4 +223,3 @@ for wait in (False, True):
     print(wait, row["outcome"], row["moves"], row["global_replans"])
 PY
 ```
-
