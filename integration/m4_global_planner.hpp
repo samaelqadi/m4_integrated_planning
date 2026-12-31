@@ -150,7 +150,12 @@ public:
                     }
                     if (total_) total_ = add(*total_, p.weight);
                 } else {
-                    if (*st.execution_status == Execution::DEFERRED) {
+                    // A completed local observation maneuver may return to its
+                    // original confirmed anchor without traversing the native
+                    // directed edge. This is a temporary deferral, not evidence
+                    // that the same graph edge has physically failed.
+                    if (*st.execution_status == Execution::DEFERRED ||
+                        (*st.execution_status == Execution::STOPPED_EARLY && st.confirmed_current_node_id == p.from)) {
                         if (p.revision == revision_ || pending_valid()) deferred_.insert(p.edge);
                     } else if (!(observation_mode_ && cancel_requested_ && *st.execution_status == Execution::CANCELLED)) {
                         failed_[p.edge] = p.edge_revision;

@@ -62,7 +62,15 @@ class MapEvidenceAdapter:
               localization_sigma_m: tuple[float,float,float],
               detection_rng: random.Random, false_positive_rng: random.Random,
               mode_override: Mode | None = None) -> ObservationEvidence:
-        mode=ticket.source.mode if mode_override is None else mode_override
+        return self.build_snapshot(world,graph_id=ticket.graph_id,frame_id=ticket.frame_id,
+            map_revision=ticket.map_revision,source_pose=ticket.source,sensor_tick=sensor_tick,
+            localization_sigma_m=localization_sigma_m,detection_rng=detection_rng,
+            false_positive_rng=false_positive_rng,mode_override=mode_override)
+
+    def build_snapshot(self,world,*,graph_id,frame_id,map_revision,source_pose,sensor_tick,
+                       localization_sigma_m,detection_rng,false_positive_rng,mode_override=None):
+        """Publish observed evidence for advisory provider queries without a ticket."""
+        mode=source_pose.mode if mode_override is None else mode_override
         if mode is Mode.WALK:
             geometry=world.geometry
             occupancy=world.occupancy
@@ -132,7 +140,7 @@ class MapEvidenceAdapter:
         self.counters["evidence_obstacle_runs"]+=len(obstacles)
         self.counters["evidence_unknown_runs"]+=len(unknown)
         self.counters["evidence_builds"]+=1
-        return ObservationEvidence(ticket.graph_id,ticket.frame_id,ticket.map_revision,
-            ticket.map_revision,sensor_tick,sensor_tick,tuple(known),tuple(obstacles),
+        return ObservationEvidence(graph_id,frame_id,map_revision,
+            map_revision,sensor_tick,sensor_tick,tuple(known),tuple(obstacles),
             tuple(unknown),(),tuple(float(v) for v in localization_sigma_m),
-            self.obstacle_uncertainty_m,None,ticket.source.yaw_rad,None,math.tau,False)
+            self.obstacle_uncertainty_m,None,source_pose.yaw_rad,None,math.tau,False)

@@ -1,0 +1,1407 @@
+{
+  "maze_final_verified_prefix.json": {
+    "recorded_steps": 619,
+    "component_counters": {
+      "local_operations": {
+        "authorization_queries": {
+          "total": 576,
+          "median": 1,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "authorized_attempts": {
+          "total": 576,
+          "median": 1,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "candidate_quote_comparisons": {
+          "total": 15,
+          "median": 0,
+          "p95": 0,
+          "p99": 1,
+          "max": 2
+        },
+        "capability_queries": {
+          "total": 579,
+          "median": 1,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "decisions": {
+          "total": 579,
+          "median": 1,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "envelope_coverage_containment_hits": {
+          "total": 5172,
+          "median": 1,
+          "p95": 51,
+          "p99": 91,
+          "max": 91
+        },
+        "envelope_coverage_piece_checks": {
+          "total": 5172,
+          "median": 1,
+          "p95": 51,
+          "p99": 91,
+          "max": 91
+        },
+        "envelope_coverage_regions_intersecting": {
+          "total": 5172,
+          "median": 1,
+          "p95": 51,
+          "p99": 91,
+          "max": 91
+        },
+        "envelope_intervals": {
+          "total": 5172,
+          "median": 1,
+          "p95": 51,
+          "p99": 91,
+          "max": 91
+        },
+        "envelope_static_rejects": {
+          "total": 183,
+          "median": 0,
+          "p95": 0,
+          "p99": 12,
+          "max": 14
+        },
+        "geometry_segments": {
+          "total": 1069,
+          "median": 1,
+          "p95": 5,
+          "p99": 19,
+          "max": 19
+        },
+        "known_free_queries": {
+          "total": 5172,
+          "median": 1,
+          "p95": 51,
+          "p99": 91,
+          "max": 91
+        },
+        "observed_obstacle_checks": {
+          "total": 456764,
+          "median": 95,
+          "p95": 4845,
+          "p99": 7733,
+          "max": 7733
+        },
+        "rotation_clearance_certificates": {
+          "total": 501,
+          "median": 0,
+          "p95": 0,
+          "p99": 35,
+          "max": 37
+        },
+        "rotation_clearance_intervals": {
+          "total": 1254,
+          "median": 0,
+          "p95": 0,
+          "p99": 76,
+          "max": 162
+        },
+        "rotation_escape_candidates": {
+          "total": 29,
+          "median": 0,
+          "p95": 0,
+          "p99": 2,
+          "max": 3
+        },
+        "segment_cache_hits": {
+          "total": 30,
+          "median": 0,
+          "p95": 0,
+          "p99": 2,
+          "max": 2
+        },
+        "segment_cache_inserts": {
+          "total": 1003,
+          "median": 1,
+          "p95": 5,
+          "p99": 14,
+          "max": 14
+        },
+        "segment_cache_peak_entries": {
+          "total": 45,
+          "median": 0,
+          "p95": 0,
+          "p99": 2,
+          "max": 14
+        },
+        "unknown_region_checks": {
+          "total": 169237,
+          "median": 49,
+          "p95": 1683,
+          "p99": 2528,
+          "max": 2528
+        },
+        "v5_priced_segments": {
+          "total": 819,
+          "median": 1,
+          "p95": 5,
+          "p99": 5,
+          "max": 5
+        },
+        "v5_quote_requests": {
+          "total": 591,
+          "median": 1,
+          "p95": 1,
+          "p99": 2,
+          "max": 3
+        }
+      },
+      "global_planner_operations": {
+        "direct_edge_inspections": {
+          "total": 1286,
+          "median": 2,
+          "p95": 3,
+          "p99": 3,
+          "max": 3
+        },
+        "edge_validation": {
+          "total": 1736577,
+          "median": 0,
+          "p95": 24295,
+          "p99": 24538,
+          "max": 24629
+        },
+        "install_calls": {
+          "total": 726,
+          "median": 1,
+          "p95": 2,
+          "p99": 3,
+          "max": 3
+        },
+        "node_validation": {
+          "total": 694631,
+          "median": 0,
+          "p95": 9717,
+          "p99": 9816,
+          "max": 9851
+        },
+        "place_lookups": {
+          "total": 683582,
+          "median": 0,
+          "p95": 9594,
+          "p99": 9805,
+          "max": 9842
+        },
+        "place_updates": {
+          "total": 1186,
+          "median": 2,
+          "p95": 3,
+          "p99": 3,
+          "max": 3
+        },
+        "relaxations": {
+          "total": 465654,
+          "median": 19,
+          "p95": 3529,
+          "p99": 10182,
+          "max": 18935
+        },
+        "reverse_edge_inspections": {
+          "total": 2130,
+          "median": 2,
+          "p95": 16,
+          "p99": 28,
+          "max": 37
+        },
+        "route_choices": {
+          "total": 579,
+          "median": 1,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "route_extraction": {
+          "total": 3645,
+          "median": 3,
+          "p95": 21,
+          "p99": 25,
+          "max": 30
+        },
+        "route_refs": {
+          "total": 3645,
+          "median": 3,
+          "p95": 21,
+          "p99": 25,
+          "max": 30
+        },
+        "scc_edges": {
+          "total": 3882904,
+          "median": 1383,
+          "p95": 24325,
+          "p99": 24325,
+          "max": 24325
+        },
+        "scc_vertices": {
+          "total": 1552989,
+          "median": 555,
+          "p95": 9729,
+          "p99": 9729,
+          "max": 9729
+        },
+        "search_calls": {
+          "total": 510,
+          "median": 1,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "search_edge_inspections": {
+          "total": 943515,
+          "median": 33,
+          "p95": 7133,
+          "p99": 21901,
+          "max": 41181
+        },
+        "target_checks": {
+          "total": 2019929,
+          "median": 1802,
+          "p95": 9915,
+          "p99": 12768,
+          "max": 18937
+        }
+      },
+      "graph_generation_operations": {
+        "attachment_checks": {
+          "total": 102,
+          "median": 0,
+          "p95": 1,
+          "p99": 1,
+          "max": 37
+        },
+        "flight_calibration_reused": {
+          "total": 113,
+          "median": 0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "ground_changed": {
+          "total": 1630,
+          "median": 0,
+          "p95": 22,
+          "p99": 44,
+          "max": 73
+        },
+        "ground_checks": {
+          "total": 136869,
+          "median": 0,
+          "p95": 398,
+          "p99": 4941,
+          "max": 4994
+        },
+        "noop": {
+          "total": 476,
+          "median": 1,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        }
+      },
+      "stack_v5_operations": {
+        "cache_hits": {
+          "total": 348293,
+          "median": 0,
+          "p95": 1000,
+          "p99": 12679,
+          "max": 12802
+        },
+        "priced_edges": {
+          "total": 667403,
+          "median": 0,
+          "p95": 1895,
+          "p99": 24486,
+          "max": 24602
+        }
+      },
+      "map_evidence_operations": {
+        "evidence_builds": {
+          "total": 579,
+          "median": 1,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "evidence_cells_processed": {
+          "total": 1319541,
+          "median": 2279,
+          "p95": 2279,
+          "p99": 2279,
+          "max": 2279
+        },
+        "evidence_obstacle_runs": {
+          "total": 45505,
+          "median": 95,
+          "p95": 95,
+          "p99": 95,
+          "max": 95
+        },
+        "evidence_unknown_runs": {
+          "total": 22368,
+          "median": 33,
+          "p95": 51,
+          "p99": 52,
+          "max": 53
+        }
+      },
+      "provider_operations": {
+        "accepted_feedback": {
+          "total": 563,
+          "median": 1,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "authorization_queries": {
+          "total": 576,
+          "median": 1,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "capability_queries": {
+          "total": 659,
+          "median": 1,
+          "p95": 1,
+          "p99": 6,
+          "max": 6
+        },
+        "envelope_coverage_containment_hits": {
+          "total": 4056,
+          "median": 1,
+          "p95": 51,
+          "p99": 51,
+          "max": 51
+        },
+        "envelope_coverage_piece_checks": {
+          "total": 4056,
+          "median": 1,
+          "p95": 51,
+          "p99": 51,
+          "max": 51
+        },
+        "envelope_coverage_regions_intersecting": {
+          "total": 4056,
+          "median": 1,
+          "p95": 51,
+          "p99": 51,
+          "max": 51
+        },
+        "envelope_intervals": {
+          "total": 4056,
+          "median": 1,
+          "p95": 51,
+          "p99": 51,
+          "max": 51
+        },
+        "envelope_static_rejects": {
+          "total": 15,
+          "median": 0,
+          "p95": 0,
+          "p99": 1,
+          "max": 1
+        },
+        "execution_calls": {
+          "total": 563,
+          "median": 1,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "geometry_segments": {
+          "total": 820,
+          "median": 1,
+          "p95": 5,
+          "p99": 5,
+          "max": 5
+        },
+        "known_free_queries": {
+          "total": 4056,
+          "median": 1,
+          "p95": 51,
+          "p99": 51,
+          "max": 51
+        },
+        "observed_obstacle_checks": {
+          "total": 363512,
+          "median": 95,
+          "p95": 4845,
+          "p99": 4845,
+          "max": 4845
+        },
+        "rotation_clearance_certificates": {
+          "total": 89,
+          "median": 0,
+          "p95": 0,
+          "p99": 6,
+          "max": 13
+        },
+        "rotation_clearance_intervals": {
+          "total": 166,
+          "median": 0,
+          "p95": 0,
+          "p99": 8,
+          "max": 19
+        },
+        "support_validation_calls": {
+          "total": 170,
+          "median": 0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "unknown_region_checks": {
+          "total": 138901,
+          "median": 48,
+          "p95": 1683,
+          "p99": 1683,
+          "max": 1683
+        }
+      }
+    },
+    "memory_peak_traced_bytes": null
+  },
+  "maze_dense_terminal_recovered.json": {
+    "recorded_steps": 59,
+    "component_counters": {
+      "local_operations": {
+        "authorization_queries": {
+          "total": 14,
+          "median": 0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "authorized_attempts": {
+          "total": 14,
+          "median": 0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "capability_queries": {
+          "total": 37,
+          "median": 1,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "decisions": {
+          "total": 37,
+          "median": 1,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "envelope_coverage_containment_hits": {
+          "total": 2292,
+          "median": 2,
+          "p95": 100,
+          "p99": 100,
+          "max": 100
+        },
+        "envelope_coverage_piece_checks": {
+          "total": 2292,
+          "median": 2,
+          "p95": 100,
+          "p99": 100,
+          "max": 100
+        },
+        "envelope_coverage_regions_intersecting": {
+          "total": 2292,
+          "median": 2,
+          "p95": 100,
+          "p99": 100,
+          "max": 100
+        },
+        "envelope_intervals": {
+          "total": 2292,
+          "median": 2,
+          "p95": 100,
+          "p99": 100,
+          "max": 100
+        },
+        "envelope_static_rejects": {
+          "total": 322,
+          "median": 0,
+          "p95": 14,
+          "p99": 14,
+          "max": 14
+        },
+        "geometry_segments": {
+          "total": 450,
+          "median": 1,
+          "p95": 19,
+          "p99": 19,
+          "max": 19
+        },
+        "known_free_queries": {
+          "total": 2292,
+          "median": 2,
+          "p95": 100,
+          "p99": 100,
+          "max": 100
+        },
+        "observed_obstacle_checks": {
+          "total": 191992,
+          "median": 190,
+          "p95": 8380,
+          "p99": 8380,
+          "max": 8380
+        },
+        "rotation_clearance_certificates": {
+          "total": 1369,
+          "median": 0,
+          "p95": 65,
+          "p99": 65,
+          "max": 65
+        },
+        "rotation_clearance_intervals": {
+          "total": 2337,
+          "median": 0,
+          "p95": 108,
+          "p99": 136,
+          "max": 136
+        },
+        "segment_cache_hits": {
+          "total": 46,
+          "median": 0,
+          "p95": 2,
+          "p99": 2,
+          "max": 2
+        },
+        "segment_cache_inserts": {
+          "total": 338,
+          "median": 1,
+          "p95": 14,
+          "p99": 15,
+          "max": 15
+        },
+        "segment_cache_peak_entries": {
+          "total": 15,
+          "median": 0,
+          "p95": 1,
+          "p99": 12,
+          "max": 12
+        },
+        "unknown_region_checks": {
+          "total": 65010,
+          "median": 66,
+          "p95": 2838,
+          "p99": 2838,
+          "max": 2838
+        },
+        "v5_priced_segments": {
+          "total": 15,
+          "median": 0,
+          "p95": 1,
+          "p99": 2,
+          "max": 2
+        },
+        "v5_quote_requests": {
+          "total": 14,
+          "median": 0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        }
+      },
+      "global_planner_operations": {
+        "direct_edge_inspections": {
+          "total": 58,
+          "median": 1,
+          "p95": 3,
+          "p99": 3,
+          "max": 3
+        },
+        "edge_validation": {
+          "total": 270709,
+          "median": 0,
+          "p95": 24730,
+          "p99": 24845,
+          "max": 24845
+        },
+        "install_calls": {
+          "total": 59,
+          "median": 1,
+          "p95": 2,
+          "p99": 3,
+          "max": 3
+        },
+        "node_validation": {
+          "total": 108293,
+          "median": 0,
+          "p95": 9895,
+          "p99": 9941,
+          "max": 9941
+        },
+        "place_lookups": {
+          "total": 108282,
+          "median": 0,
+          "p95": 9895,
+          "p99": 9941,
+          "max": 9941
+        },
+        "place_updates": {
+          "total": 60,
+          "median": 1,
+          "p95": 2,
+          "p99": 2,
+          "max": 2
+        },
+        "relaxations": {
+          "total": 23402,
+          "median": 2,
+          "p95": 3161,
+          "p99": 3162,
+          "max": 3162
+        },
+        "reverse_edge_inspections": {
+          "total": 0,
+          "median": 0,
+          "p95": 0,
+          "p99": 0,
+          "max": 0
+        },
+        "route_choices": {
+          "total": 37,
+          "median": 1,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "route_extraction": {
+          "total": 134,
+          "median": 2,
+          "p95": 11,
+          "p99": 13,
+          "max": 13
+        },
+        "route_refs": {
+          "total": 134,
+          "median": 2,
+          "p95": 11,
+          "p99": 13,
+          "max": 13
+        },
+        "scc_edges": {
+          "total": 0,
+          "median": 0,
+          "p95": 0,
+          "p99": 0,
+          "max": 0
+        },
+        "scc_vertices": {
+          "total": 0,
+          "median": 0,
+          "p95": 0,
+          "p99": 0,
+          "max": 0
+        },
+        "search_calls": {
+          "total": 32,
+          "median": 1,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "search_edge_inspections": {
+          "total": 44975,
+          "median": 2,
+          "p95": 6067,
+          "p99": 6069,
+          "max": 6069
+        },
+        "target_checks": {
+          "total": 23460,
+          "median": 3,
+          "p95": 3163,
+          "p99": 3164,
+          "max": 3164
+        }
+      },
+      "graph_generation_operations": {
+        "attachment_checks": {
+          "total": 91,
+          "median": 0,
+          "p95": 1,
+          "p99": 81,
+          "max": 81
+        },
+        "flight_calibration_reused": {
+          "total": 11,
+          "median": 0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "ground_changed": {
+          "total": 1,
+          "median": 0,
+          "p95": 0,
+          "p99": 1,
+          "max": 1
+        },
+        "ground_checks": {
+          "total": 49659,
+          "median": 0,
+          "p95": 4994,
+          "p99": 5010,
+          "max": 5010
+        },
+        "noop": {
+          "total": 13,
+          "median": 0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        }
+      },
+      "stack_v5_operations": {
+        "cache_hits": {
+          "total": 127457,
+          "median": 0,
+          "p95": 12861,
+          "p99": 12975,
+          "max": 12975
+        },
+        "priced_edges": {
+          "total": 246174,
+          "median": 0,
+          "p95": 24730,
+          "p99": 24845,
+          "max": 24845
+        }
+      },
+      "map_evidence_operations": {
+        "evidence_builds": {
+          "total": 37,
+          "median": 1,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "evidence_cells_processed": {
+          "total": 84323,
+          "median": 2279,
+          "p95": 2279,
+          "p99": 2279,
+          "max": 2279
+        },
+        "evidence_obstacle_runs": {
+          "total": 3515,
+          "median": 95,
+          "p95": 95,
+          "p99": 95,
+          "max": 95
+        },
+        "evidence_unknown_runs": {
+          "total": 1221,
+          "median": 33,
+          "p95": 33,
+          "p99": 33,
+          "max": 33
+        }
+      },
+      "provider_operations": {
+        "accepted_feedback": {
+          "total": 14,
+          "median": 0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "authorization_queries": {
+          "total": 14,
+          "median": 0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "capability_queries": {
+          "total": 152,
+          "median": 1,
+          "p95": 6,
+          "p99": 6,
+          "max": 6
+        },
+        "envelope_coverage_containment_hits": {
+          "total": 275,
+          "median": 2,
+          "p95": 12,
+          "p99": 20,
+          "max": 20
+        },
+        "envelope_coverage_piece_checks": {
+          "total": 275,
+          "median": 2,
+          "p95": 12,
+          "p99": 20,
+          "max": 20
+        },
+        "envelope_coverage_regions_intersecting": {
+          "total": 275,
+          "median": 2,
+          "p95": 12,
+          "p99": 20,
+          "max": 20
+        },
+        "envelope_intervals": {
+          "total": 275,
+          "median": 2,
+          "p95": 12,
+          "p99": 20,
+          "max": 20
+        },
+        "envelope_static_rejects": {
+          "total": 23,
+          "median": 0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "execution_calls": {
+          "total": 14,
+          "median": 0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "geometry_segments": {
+          "total": 38,
+          "median": 1,
+          "p95": 1,
+          "p99": 2,
+          "max": 2
+        },
+        "known_free_queries": {
+          "total": 275,
+          "median": 2,
+          "p95": 12,
+          "p99": 20,
+          "max": 20
+        },
+        "observed_obstacle_checks": {
+          "total": 24285,
+          "median": 190,
+          "p95": 1140,
+          "p99": 1900,
+          "max": 1900
+        },
+        "rotation_clearance_certificates": {
+          "total": 176,
+          "median": 0,
+          "p95": 9,
+          "p99": 9,
+          "max": 9
+        },
+        "rotation_clearance_intervals": {
+          "total": 238,
+          "median": 0,
+          "p95": 12,
+          "p99": 19,
+          "max": 19
+        },
+        "support_validation_calls": {
+          "total": 14,
+          "median": 0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "unknown_region_checks": {
+          "total": 8316,
+          "median": 66,
+          "p95": 396,
+          "p99": 660,
+          "max": 660
+        }
+      }
+    },
+    "memory_peak_traced_bytes": null
+  },
+  "reconnaissance_flight_rotation_clearance.json": {
+    "recorded_steps": 640,
+    "component_counters": {
+      "local_operations": {
+        "authorization_queries": {
+          "total": 609,
+          "median": 1.0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "authorized_attempts": {
+          "total": 609,
+          "median": 1.0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "capability_queries": {
+          "total": 635,
+          "median": 1.0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "decisions": {
+          "total": 635,
+          "median": 1.0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "envelope_coverage_containment_hits": {
+          "total": 1798,
+          "median": 1.0,
+          "p95": 7,
+          "p99": 43,
+          "max": 49
+        },
+        "envelope_coverage_piece_checks": {
+          "total": 1871,
+          "median": 1.0,
+          "p95": 7,
+          "p99": 43,
+          "max": 50
+        },
+        "envelope_coverage_regions_intersecting": {
+          "total": 1871,
+          "median": 1.0,
+          "p95": 7,
+          "p99": 43,
+          "max": 50
+        },
+        "envelope_intervals": {
+          "total": 1806,
+          "median": 1.0,
+          "p95": 7,
+          "p99": 43,
+          "max": 49
+        },
+        "envelope_static_rejects": {
+          "total": 26,
+          "median": 0.0,
+          "p95": 0,
+          "p99": 1,
+          "max": 1
+        },
+        "geometry_segments": {
+          "total": 681,
+          "median": 1.0,
+          "p95": 1,
+          "p99": 3,
+          "max": 3
+        },
+        "known_free_queries": {
+          "total": 1806,
+          "median": 1.0,
+          "p95": 7,
+          "p99": 43,
+          "max": 49
+        },
+        "observed_obstacle_checks": {
+          "total": 74790,
+          "median": 17.0,
+          "p95": 187,
+          "p99": 3075,
+          "max": 5096
+        },
+        "rotation_clearance_certificates": {
+          "total": 107,
+          "median": 0.0,
+          "p95": 0,
+          "p99": 5,
+          "max": 6
+        },
+        "rotation_clearance_intervals": {
+          "total": 616,
+          "median": 0.0,
+          "p95": 0,
+          "p99": 22,
+          "max": 165
+        },
+        "segment_cache_inserts": {
+          "total": 673,
+          "median": 1.0,
+          "p95": 1,
+          "p99": 3,
+          "max": 3
+        },
+        "segment_cache_peak_entries": {
+          "total": 3,
+          "median": 0.0,
+          "p95": 0,
+          "p99": 0,
+          "max": 2
+        },
+        "transition_post_rotation_segments": {
+          "total": 8,
+          "median": 0.0,
+          "p95": 0,
+          "p99": 1,
+          "max": 1
+        },
+        "unknown_region_checks": {
+          "total": 112318,
+          "median": 34.0,
+          "p95": 210,
+          "p99": 3454,
+          "max": 12645
+        },
+        "v5_priced_segments": {
+          "total": 655,
+          "median": 1.0,
+          "p95": 1,
+          "p99": 3,
+          "max": 3
+        },
+        "v5_quote_requests": {
+          "total": 609,
+          "median": 1.0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        }
+      },
+      "global_planner_operations": {
+        "direct_edge_inspections": {
+          "total": 1564,
+          "median": 2.0,
+          "p95": 3,
+          "p99": 3,
+          "max": 4
+        },
+        "edge_validation": {
+          "total": 163661,
+          "median": 0.0,
+          "p95": 2379,
+          "p99": 7405,
+          "max": 7415
+        },
+        "install_calls": {
+          "total": 676,
+          "median": 1.0,
+          "p95": 2,
+          "p99": 2,
+          "max": 2
+        },
+        "node_validation": {
+          "total": 67765,
+          "median": 0.0,
+          "p95": 989,
+          "p99": 3056,
+          "max": 3057
+        },
+        "place_lookups": {
+          "total": 66781,
+          "median": 0.0,
+          "p95": 982,
+          "p99": 3000,
+          "max": 3057
+        },
+        "place_updates": {
+          "total": 1280,
+          "median": 2.0,
+          "p95": 2,
+          "p99": 3,
+          "max": 3
+        },
+        "relaxations": {
+          "total": 270119,
+          "median": 31.5,
+          "p95": 2914,
+          "p99": 5286,
+          "max": 7532
+        },
+        "reverse_edge_inspections": {
+          "total": 3921,
+          "median": 5.0,
+          "p95": 17,
+          "p99": 24,
+          "max": 35
+        },
+        "route_choices": {
+          "total": 635,
+          "median": 1.0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "route_extraction": {
+          "total": 2814,
+          "median": 3.0,
+          "p95": 11,
+          "p99": 16,
+          "max": 21
+        },
+        "route_refs": {
+          "total": 2814,
+          "median": 3.0,
+          "p95": 11,
+          "p99": 16,
+          "max": 21
+        },
+        "scc_edges": {
+          "total": 1723392,
+          "median": 2205.0,
+          "p95": 4408,
+          "p99": 4408,
+          "max": 4408
+        },
+        "scc_vertices": {
+          "total": 689280,
+          "median": 882.0,
+          "p95": 1763,
+          "p99": 1763,
+          "max": 1763
+        },
+        "search_calls": {
+          "total": 622,
+          "median": 1.0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "search_edge_inspections": {
+          "total": 573826,
+          "median": 51.0,
+          "p95": 6510,
+          "p99": 11973,
+          "max": 16782
+        },
+        "target_checks": {
+          "total": 960937,
+          "median": 1013.5,
+          "p95": 3027,
+          "p99": 5288,
+          "max": 7535
+        }
+      },
+      "graph_generation_operations": {
+        "air_changed": {
+          "total": 6535,
+          "median": 0.0,
+          "p95": 0,
+          "p99": 463,
+          "max": 851
+        },
+        "attachment_checks": {
+          "total": 2,
+          "median": 0.0,
+          "p95": 0,
+          "p99": 0,
+          "max": 1
+        },
+        "flight_calibration_reused": {
+          "total": 5,
+          "median": 0.0,
+          "p95": 0,
+          "p99": 0,
+          "max": 1
+        },
+        "ground_changed": {
+          "total": 438,
+          "median": 0.0,
+          "p95": 0,
+          "p99": 31,
+          "max": 62
+        },
+        "ground_checks": {
+          "total": 33193,
+          "median": 0.0,
+          "p95": 474,
+          "p99": 1512,
+          "max": 1512
+        },
+        "new_safety": {
+          "total": 19116,
+          "median": 0.0,
+          "p95": 91,
+          "p99": 888,
+          "max": 1955
+        },
+        "noop": {
+          "total": 578,
+          "median": 1.0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "reused_safety": {
+          "total": 34786,
+          "median": 0.0,
+          "p95": 10,
+          "p99": 1654,
+          "max": 1897
+        }
+      },
+      "stack_v5_operations": {
+        "cache_hits": {
+          "total": 25109,
+          "median": 0.0,
+          "p95": 0,
+          "p99": 1091,
+          "max": 5012
+        },
+        "priced_edges": {
+          "total": 49165,
+          "median": 0.0,
+          "p95": 0,
+          "p99": 2021,
+          "max": 9803
+        }
+      },
+      "map_evidence_operations": {
+        "evidence_builds": {
+          "total": 643,
+          "median": 1.0,
+          "p95": 1,
+          "p99": 2,
+          "max": 2
+        },
+        "evidence_cells_processed": {
+          "total": 734774,
+          "median": 748.0,
+          "p95": 748,
+          "p99": 10982,
+          "max": 10982
+        },
+        "evidence_obstacle_runs": {
+          "total": 12712,
+          "median": 17.0,
+          "p95": 17,
+          "p99": 106,
+          "max": 123
+        },
+        "evidence_unknown_runs": {
+          "total": 19607,
+          "median": 20.0,
+          "p95": 35,
+          "p99": 281,
+          "max": 316
+        }
+      },
+      "provider_operations": {
+        "accepted_feedback": {
+          "total": 609,
+          "median": 1.0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "authorization_queries": {
+          "total": 609,
+          "median": 1.0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "capability_queries": {
+          "total": 765,
+          "median": 1.0,
+          "p95": 1,
+          "p99": 6,
+          "max": 6
+        },
+        "envelope_coverage_containment_hits": {
+          "total": 1798,
+          "median": 1.0,
+          "p95": 7,
+          "p99": 43,
+          "max": 49
+        },
+        "envelope_coverage_piece_checks": {
+          "total": 1871,
+          "median": 1.0,
+          "p95": 7,
+          "p99": 43,
+          "max": 50
+        },
+        "envelope_coverage_regions_intersecting": {
+          "total": 1871,
+          "median": 1.0,
+          "p95": 7,
+          "p99": 43,
+          "max": 50
+        },
+        "envelope_intervals": {
+          "total": 1806,
+          "median": 1.0,
+          "p95": 7,
+          "p99": 43,
+          "max": 49
+        },
+        "envelope_static_rejects": {
+          "total": 26,
+          "median": 0.0,
+          "p95": 0,
+          "p99": 1,
+          "max": 1
+        },
+        "execution_calls": {
+          "total": 609,
+          "median": 1.0,
+          "p95": 1,
+          "p99": 1,
+          "max": 1
+        },
+        "geometry_segments": {
+          "total": 681,
+          "median": 1.0,
+          "p95": 1,
+          "p99": 3,
+          "max": 3
+        },
+        "known_free_queries": {
+          "total": 1806,
+          "median": 1.0,
+          "p95": 7,
+          "p99": 43,
+          "max": 49
+        },
+        "observed_obstacle_checks": {
+          "total": 74790,
+          "median": 17.0,
+          "p95": 187,
+          "p99": 3075,
+          "max": 5096
+        },
+        "rotation_clearance_certificates": {
+          "total": 107,
+          "median": 0.0,
+          "p95": 0,
+          "p99": 5,
+          "max": 6
+        },
+        "rotation_clearance_intervals": {
+          "total": 616,
+          "median": 0.0,
+          "p95": 0,
+          "p99": 22,
+          "max": 165
+        },
+        "unknown_region_checks": {
+          "total": 112318,
+          "median": 34.0,
+          "p95": 210,
+          "p99": 3454,
+          "max": 12645
+        }
+      }
+    },
+    "memory_peak_traced_bytes": null
+  }
+}

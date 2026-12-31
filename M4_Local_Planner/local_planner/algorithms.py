@@ -10,7 +10,7 @@ import random
 from types import MappingProxyType, SimpleNamespace
 
 from .contracts import (Box, Capabilities, CostQuoteProvider, GlobalEdgeTicket, Mode,
-                        Movement, ObservationEvidence, Pose, Trajectory)
+                        Movement, ObservationEvidence, ObservationManeuverRequest, Pose, Trajectory)
 from .geometry import (add, distance, dot, norm, norm2, scale, segment_box_distance_sq,
                        segment_evidence_safe, sub, trajectory_digest,
                        trajectory_evidence_safe, SweepEvidenceCache, fixed_heading_crawl_safe)
@@ -18,7 +18,8 @@ from .motion_models import MotionControlInput, MotionModelProvider
 
 
 def _yaw(a: Pose, b: Pose) -> float:
-    return math.atan2(b.y_m - a.y_m, b.x_m - a.x_m)
+    yaw=math.atan2(b.y_m - a.y_m, b.x_m - a.x_m)
+    return -math.pi if yaw==math.pi else yaw
 
 
 def _delta_yaw(a: float, b: float) -> float:
@@ -71,10 +72,11 @@ def _remove_duplicates(points):
 
 
 def trajectory_from_path(points, ticket: GlobalEdgeTicket, capabilities: Capabilities,
-                         counters: dict[str, int], *, complete: bool = True) -> Trajectory:
+                         counters: dict[str, int], *, complete: bool = True,
+                         observation_translation: bool = False) -> Trajectory:
     """Turn a geometric path into a timed trajectory using provider capabilities."""
     points = _remove_duplicates(points)
-    if ticket.movement in (Movement.TAKEOFF, Movement.LAND, Movement.ROTATE):
+    if ticket.movement in (Movement.TAKEOFF, Movement.LAND) or (ticket.movement is Movement.ROTATE and not observation_translation):
         points = [ticket.source.xyz(), ticket.target.xyz()]
         movement = ticket.movement
     else:
@@ -1377,8 +1379,70 @@ class LocalPlanner:
         return None,("Motion Control rejected all safe local candidates"+
                      (f": {last_reason}" if last_reason else ""))
 
+    def _rotation_recovery(self, ticket, evidence, capabilities, candidate_safe, confirmed_pose):
+        """Try a directed alternate turn or a safe stopped escape heading."""
+        if (ticket.source.mode is not Mode.WALK or Mode.FLY in capabilities.modes or not capabilities.can_rotate
+                or not capabilities.modified_trajectory_authorized):
+            return None, None
+        turn=_delta_yaw(ticket.source.yaw_rad,ticket.target.yaw_rad)
+        omega=capabilities.yaw_rate(Mode.WALK)
+        if not omega or abs(turn)<=1e-8:
+            return None, None
+        # Every alternate turn contains the confirmed initial orientation.
+        # If the current evidence cannot certify it, further rotation search
+        # cannot establish a safe trajectory without a new observation.
+        if not segment_evidence_safe(ticket.source,ticket.source,1e-9,evidence,capabilities,
+                                     self.counters,start_s=evidence.sensor_tick):
+            self._count("rotation_recovery_start_rejects")
+            return None,None
+        complement=turn-math.copysign(math.tau,turn)
+
+        def rotation(delta, complete):
+            count=max(1,math.ceil(abs(delta)/(math.pi*.75)))
+            poses=[ticket.source]
+            for i in range(1,count+1):
+                yaw=math.remainder(ticket.source.yaw_rad+delta*i/count,math.tau)
+                if yaw==math.pi:
+                    yaw=-math.pi
+                poses.append(ticket.target if complete and i==count else Pose(*ticket.source.xyz(),yaw,Mode.WALK))
+            return Trajectory(tuple(poses),(abs(delta)/(count*omega),)*count,
+                              (Movement.ROTATE,)*count,ticket)
+
+        alternate=rotation(complement,True)
+        if candidate_safe(alternate):
+            self._count("alternate_rotation_candidates")
+            decision,error=self._price_and_authorize([(alternate,"alternate_directed_rotation")],
+                                                     ticket,evidence,confirmed_pose)
+            if decision is not None or error:
+                return decision,error
+        if not capabilities.can_stop or capabilities.robot_geometry is None:
+            return None,None
+        body=capabilities.robot_geometry.rolling
+        step=min(body.high_m[0]-body.low_m[0],body.high_m[1]-body.low_m[1])/3.
+        speed,acceleration=capabilities.speed(Mode.WALK),capabilities.acceleration(Mode.WALK)
+        if step<=0. or not speed or not acceleration:
+            return None,None
+        duration=max(step/speed,2.*math.sqrt(step/acceleration))
+        candidates=[]
+        # Offer only partial turns that expose a clear forward departure in
+        # the same observed evidence. The departure itself is not dispatched:
+        # confirmed feedback reanchors the Global Planner at the new heading.
+        for arc in (turn,complement):
+            for fraction in (.125,.25,.375,.5,.625,.75,.875):
+                partial=rotation(arc*fraction,False)
+                if not candidate_safe(partial):
+                    continue
+                p=partial.poses[-1]
+                forward=Pose(p.x_m+step*math.cos(p.yaw_rad),p.y_m+step*math.sin(p.yaw_rad),
+                             p.z_m,p.yaw_rad,Mode.WALK)
+                if segment_evidence_safe(p,forward,duration,evidence,capabilities,self.counters,
+                                         start_s=evidence.sensor_tick+math.fsum(partial.durations_s)):
+                    candidates.append((partial,"rotation_escape_prefix"))
+        self._count("rotation_escape_candidates",len(candidates))
+        return self._price_and_authorize(candidates,ticket,evidence,confirmed_pose)
+
     def plan(self, ticket: GlobalEdgeTicket, evidence: ObservationEvidence,
-             confirmed_pose: Pose):
+             confirmed_pose: Pose, *, observation_waypoint=None):
         self._count("decisions")
         self._count("capability_queries")
         try:
@@ -1422,6 +1486,53 @@ class LocalPlanner:
         def candidate_safe(trajectory):
             return trajectory_evidence_safe(trajectory, evidence, capabilities, self.counters,
                                             segment_cache=segment_cache)
+        if observation_waypoint is not None:
+            # This is an explicit Global Planner request to stop for Mapping
+            # observations inside the local maneuvering region. The parent
+            # ticket remains the actual native directed edge.
+            if (ticket.movement not in (Movement.FORWARD,Movement.ROTATE) or ticket.source.mode is not Mode.WALK
+                    or not capabilities.can_stop or not capabilities.modified_trajectory_authorized
+                    or not capabilities.can_rotate or Mode.FLY in capabilities.modes):
+                return {"kind":"GLOBAL_REPLAN","reason":"local observation maneuver is not authorized"}
+            try:
+                intent=observation_waypoint if isinstance(observation_waypoint,ObservationManeuverRequest) else None
+                requested=((*intent.viewpoint.xyz(),intent.viewpoint.yaw_rad) if intent is not None else
+                           tuple(float(x) for x in observation_waypoint))
+                waypoint=requested[:3]
+                if (len(requested) not in (3,4) or not all(math.isfinite(x) for x in requested)
+                        or not 1e-6 < distance(ticket.source.xyz(),waypoint) <= request.primitive_max_detour_m):
+                    raise ValueError("observation waypoint outside local maneuvering region")
+                points=(ticket.source.xyz(),waypoint)
+                if intent is not None and intent.departure is not None:
+                    if (intent.viewpoint.mode is not Mode.WALK or intent.departure.mode is not Mode.WALK
+                            or distance(*points)+distance(waypoint,intent.departure.xyz())>request.primitive_max_detour_m):
+                        raise ValueError("observation departure outside local maneuvering region")
+                    points=(*points,intent.departure.xyz())
+                observation=trajectory_from_path(points,ticket,capabilities,self.counters,complete=False,
+                                                 observation_translation=True)
+                if len(requested)==4:
+                    end=observation.poses[-1]
+                    final_yaw=intent.departure.yaw_rad if intent is not None and intent.departure is not None else requested[3]
+                    requested_yaw=math.remainder(final_yaw,math.tau)
+                    if requested_yaw==math.pi:
+                        requested_yaw=-math.pi
+                    delta=_delta_yaw(end.yaw_rad,requested_yaw)
+                    omega=capabilities.yaw_rate(Mode.WALK)
+                    if abs(delta)>1e-8:
+                        if not omega or Movement.ROTATE not in capabilities.movement_types:
+                            raise ValueError("observation departure heading cannot be reached")
+                        departed=Pose(*end.xyz(),requested_yaw,Mode.WALK)
+                        observation=Trajectory((*observation.poses,departed),(*observation.durations_s,abs(delta)/omega),
+                                               (*observation.movements,Movement.ROTATE),ticket)
+            except (TypeError,ValueError):
+                return {"kind":"GLOBAL_REPLAN","reason":"invalid observation waypoint"}
+            if candidate_safe(observation):
+                decision,error=self._price_and_authorize([(observation,"requested_observation_waypoint")],
+                    ticket,evidence,confirmed_pose)
+                if decision is not None:
+                    return decision
+                return {"kind":"GLOBAL_REPLAN","reason":error or "observation maneuver rejected"}
+            return {"kind":"GLOBAL_REPLAN","reason":"requested observation maneuver lacks clear evidence"}
         try:
             direct = trajectory_from_path(_direct_path(ticket), ticket, capabilities, self.counters)
         except ValueError as exc:
@@ -1452,7 +1563,15 @@ class LocalPlanner:
             self._count("mpc_stop_capability_rejects")
             return {"kind":"GLOBAL_REPLAN",
                     "reason":"receding-horizon prefix requires supplied stop capability"}
-        if ticket.movement in (Movement.TAKEOFF,Movement.LAND,Movement.ROTATE):
+        if ticket.movement is Movement.ROTATE:
+            if Mode.FLY in capabilities.modes:
+                return {"kind":"GLOBAL_REPLAN","reason":direct_rejection or
+                        "directed transition or rotation has no local detour"}
+            decision,error=self._rotation_recovery(ticket,evidence,capabilities,candidate_safe,confirmed_pose)
+            if decision is not None:
+                return decision
+            return {"kind":"GLOBAL_REPLAN","reason":error or direct_rejection or "directed rotation has no safe recovery"}
+        if ticket.movement in (Movement.TAKEOFF,Movement.LAND):
             return {"kind":"GLOBAL_REPLAN",
                     "reason":direct_rejection or
                     "directed transition or rotation has no local detour"}

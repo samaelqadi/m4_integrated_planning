@@ -55,9 +55,9 @@ from m4_planning_core.flight_reference import FlightReference
 from local_planner.algorithms import LocalPlanner
 from local_planner.algorithms import trajectory_from_path
 from local_planner.campaign import _duration_prefix, _elapsed_simulation_ticks
-from local_planner.contracts import (Box,Capabilities,Mode,Movement,Outcome,
+from local_planner.contracts import (Box,Capabilities,Mode,Movement,Outcome,ObservationManeuverRequest,
                                      Pose,Trajectory)
-from local_planner.geometry import trajectory_evidence_safe
+from local_planner.geometry import trajectory_evidence_safe, segment_evidence_safe
 from local_planner.motion_models import SyntheticKinematicMotionModel
 from local_planner.oracle import MissionOracle
 from local_planner.providers import FaultPlan,IntegratedV5QuoteAdapter,SimMotionControl
@@ -329,6 +329,25 @@ def _traversed_observation_poses(poses, spatial_step_m):
             yield (*end.xyz(), end.yaw_rad, mode)
 
 
+def _confirmed_edge_observation(poses, requested):
+    """Return the requested Mapping view only when actually traversed."""
+    for start, end in zip(poses, poses[1:]):
+        if start.mode is not Mode.WALK or end.mode is not Mode.WALK:
+            continue
+        delta=tuple(b-a for a,b in zip(start.xyz(),end.xyz()))
+        length_sq=math.fsum(v*v for v in delta)
+        if length_sq==0.:
+            continue
+        fraction=math.fsum((b-a)*d for a,b,d in zip(start.xyz(),requested[:3],delta))/length_sq
+        if not 0.<=fraction<=1.:
+            continue
+        position=tuple(a+fraction*d for a,d in zip(start.xyz(),delta))
+        if math.dist(position,requested[:3])<=1e-9:
+            yaw=start.yaw_rad+fraction*math.remainder(end.yaw_rad-start.yaw_rad,math.tau)
+            return (*position,yaw,NodeMode.WALK)
+    return None
+
+
 def _observed_world_snapshot(truth, floor, sky):
     elevations = truth.elevation_m
     if elevations is not None:
@@ -403,14 +422,21 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
                      ground_resolution_m=GROUND_RESOLUTION, resume_record=None,
                      measure_python_peak=True, environment=None, mixed_observer=None,
                      rescue_exclusion_provider=None, rescue_oracle_exclusions=None,
-                     edge_observation_targets=False, roadmap_recovery=False, mapping_refinement_factor=1):
+                     edge_observation_targets=False, roadmap_recovery=False, mapping_refinement_factor=1,
+                     roadmap_recovery_limit=2, resume_audited_dispatches=False,
+                     local_observation_recovery=False, checkpoint_callback=None):
     if max_decisions is not None and (type(max_decisions) is not int or max_decisions < 0):
         raise ValueError("diagnostic decision limit must be a nonnegative integer or None")
+    if type(roadmap_recovery_limit) is not int or roadmap_recovery_limit < 1:
+        raise ValueError("roadmap recovery limit must be a positive integer")
     if (type(mapping_refinement_factor) is not int or mapping_refinement_factor<1 or
             (mapping_refinement_factor!=1 and (flight_authorized or mixed_observer is not None or rescue_exclusion_provider is not None or not mapping_viewpoints))):
         raise ValueError("equivalent raster refinement requires a ground Mapping stream")
     if edge_observation_targets and (not mapping_viewpoints or not scan_traversed_path or flight_authorized):
         raise ValueError("edge observation targets require a ground mapping stream and traversed path observations")
+    if local_observation_recovery and (not edge_observation_targets or not rotation_enabled
+            or not can_stop or dynamic_truth or dynamic_observer is not None or robot_geometry is None):
+        raise ValueError("local observation recovery requires authorized static crawling and Mapping")
     if (rescue_exclusion_provider is None) != (rescue_oracle_exclusions is None):
         raise ValueError("rescue exclusions require a Mapping provider and independent oracle reference")
     if rescue_exclusion_provider is not None and not (mapping_viewpoints or mixed_observer is not None):
@@ -473,6 +499,10 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
     current=ground_pose(HeadingGroundState(launch_x,launch_y,env.relief.height(launch_x,launch_y),0.))
     scan(current)
     prefix_moves=0
+    prefix_deferrals=set()
+    prefix_observation_rays=set()
+    prefix_v5_cost=0.
+    last_walk_position=None
     if resume_record is not None:
         compatible={"family":family,"rotation_enabled":rotation_enabled,
             "aligned_ground_graph_fixture":aligned_ground_graph,"ground_resolution_m":ground_resolution_m,
@@ -482,17 +512,64 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
         if (not mapping_viewpoints or not rotation_enabled or
                 any(resume_record.get(key)!=value for key,value in compatible.items()) or
                 any(resume_record.get(key) for key in ("unsafe_approvals","execution_collisions",
-                                                       "execution_unverified","global_replans",
-                                                       "reused_verified_prefix_moves"))):
+                                                       "execution_unverified","reused_verified_prefix_moves"))
+                or (resume_record.get("global_replans") and not resume_audited_dispatches)):
             raise ValueError("resume requires a verified static prefix with matching simulation inputs")
-        for step in resume_record["steps"]:
-            if (step["local_kind"]!="EXECUTE" or step["executed_oracle_segments"]!=1 or
-                    tuple(step["ticket_source"][:4])!=current[:4] or
-                    step["ticket_source"][4]!="WALK" or step["ticket_target"][4]!="WALK"):
-                raise ValueError("resume fixture requires continuous confirmed WALK movements")
-            current=(*step["ticket_target"][:4],NodeMode.WALK)
-            scan(current)
-            prefix_moves+=1
+        if resume_audited_dispatches:
+            if (not scan_traversed_path or flight_authorized or dynamic_truth or dynamic_observer is not None
+                    or robot_geometry is None or any(resume_record.get(key) for key in
+                    ("unauthorized_dispatches","duplicate_dispatches","execution_pricing_failures"))):
+                raise ValueError("audited resume requires static walking with a supplied envelope")
+            for dispatch in resume_record["dispatches"]:
+                poses=tuple(Pose(*p[:4],Mode(p[4])) for p in dispatch["executed_poses"])
+                movements=tuple(Movement(v) for v in dispatch["executed_movements"])
+                durations=tuple(dispatch["durations_s"])
+                if (not poses or dispatch["provider_outcome"]!="SUCCEEDED" or dispatch["swept_oracle_failures"]
+                        or (*poses[0].xyz(),poses[0].yaw_rad)!=current[:4]
+                        or any(p.mode is not Mode.WALK for p in poses)
+                        or len(movements)!=len(poses)-1 or len(durations)!=len(movements)
+                        or "executed_v5_cost" not in dispatch):
+                    raise ValueError("prior dispatch was incomplete or not continuously confirmed")
+                trajectory=SimpleNamespace(poses=poses,movements=movements,durations_s=durations)
+                audit_caps=SimpleNamespace(robot_geometry=robot_geometry)
+                if (_audit_local_trajectory(env,oracle_world,None,trajectory)
+                        or _audit_body_truth(env,audit_caps,(),trajectory,0,{})):
+                    raise ValueError("prior dispatch failed independent replay safety")
+                for pose in _traversed_observation_poses(poses,floor.pitch/2):
+                    scan(pose)
+                selected=dispatch.get("selected_observation_pose")
+                if selected is not None:
+                    verified=_confirmed_edge_observation(poses,selected)
+                    if verified is None:
+                        raise ValueError("prior selected observation was not traversed")
+                    from scripts.edge_visibility import optimistic_ray_signatures
+                    prefix_observation_rays.update(optimistic_ray_signatures(floor.observed(),floor.pitch,
+                                                                           SPEC["range_m"],verified))
+                    scan(verified)
+                p=poses[-1]
+                if p.xyz()!=current[:3]:
+                    last_walk_position=current[:3]
+                current=(*p.xyz(),p.yaw_rad,NodeMode.WALK)
+                scan(current)
+                prefix_moves+=1
+                prefix_v5_cost+=dispatch["executed_v5_cost"]
+            if list(current[:4])!=resume_record["final_confirmed_pose"][:4]:
+                raise ValueError("replayed final pose differs from confirmed prior pose")
+            for step in reversed(resume_record["steps"]):
+                if step["local_kind"]=="EXECUTE":
+                    break
+                if step.get("global_feedback_status")=="DEFERRED" and "ticket_source" in step and "ticket_target" in step:
+                    a,b=(Pose(*step[key][:4],Mode(step[key][4])) for key in ("ticket_source","ticket_target"))
+                    prefix_deferrals.add((int(floor.mask.sum()),prefix_moves+1,a,b,Movement(step["movement"])))
+        else:
+            for step in resume_record["steps"]:
+                if (step["local_kind"]!="EXECUTE" or step["executed_oracle_segments"]!=1 or
+                        tuple(step["ticket_source"][:4])!=current[:4] or
+                        step["ticket_source"][4]!="WALK" or step["ticket_target"][4]!="WALK"):
+                    raise ValueError("resume fixture requires continuous confirmed WALK movements")
+                current=(*step["ticket_target"][:4],NodeMode.WALK)
+                scan(current)
+                prefix_moves+=1
         if int(floor.mask.sum())!=resume_record["observation_publications"][-1]["observed_ground_cells"]:
             raise ValueError("reconstructed observed map disagrees with the prefix")
     exclusion_grids=[floor.grid]
@@ -608,7 +685,25 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
     caps=_stack_capabilities(stack.revision,rotation_enabled=rotation_enabled,
         flight_authorized=flight_authorized,can_stop=can_stop,can_hover=can_hover,
         provider_revision=1,robot_geometry=robot_geometry)
-    provider=SimMotionControl(caps,faults or FaultPlan())
+    support_checker=None
+    if local_observation_recovery:
+        from m4_planning_core.heading_validation import HeadingGroundValidator
+        from m4_planning_core.overhead import OverheadWalk
+        support_checker=OverheadWalk(env.config.walk,env.config.rolling_height_m,env.config.overhead_policy)
+        support_validator=HeadingGroundValidator(env.config.walk,walk=support_checker,rotation_enabled=True)
+        def support_trajectory(trajectory):
+            for a,b,movement in zip(trajectory.poses,trajectory.poses[1:],trajectory.movements):
+                source=HeadingGroundState(*a.xyz(),a.yaw_rad)
+                target=HeadingGroundState(*b.xyz(),b.yaw_rad)
+                if movement is Movement.ROTATE:
+                    if not support_validator.check_rotation(world,source,target,allow_sub_tolerance=True): return False
+                elif movement is Movement.FORWARD:
+                    if not support_validator.check_forward(world,source,target): return False
+                else:
+                    return False
+            return True
+    provider=SimMotionControl(caps,faults or FaultPlan(),
+        support_validator=support_trajectory if local_observation_recovery else None)
     quote_provider=IntegratedV5QuoteAdapter(rotation_cost_per_rad=rotation_cost_per_rad,
                                            graph_prefix=f"actual-stack-{method}")
     executed_quote=IntegratedV5QuoteAdapter(rotation_cost_per_rad=rotation_cost_per_rad,
@@ -625,6 +720,9 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
                                              false_positive_probability=0.0)
     adapter.feedback_sequence=1
     steps=[]; map_revision=published; stamp=1; state_seq=1
+    localization_sequence=prefix_moves+1
+    localization_refresh_attempts={}
+    localization_refreshes=[]
     approved_oracle_segments=0; executed_oracle_segments=0
     unsafe_approvals=0; execution_collisions=0
     execution_unverified=0
@@ -646,6 +744,7 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
     bridge_metrics=[]
     prior_bridge_counts={}
     alignment_retries=0
+    graph_publication_recoveries=[]
     outcome="UNRESOLVED"; reason="count budget exhausted" if max_decisions is not None else "no terminal status"; global_terminal_status="UNRESOLVED"
     total_priced,total_hits=priced,hits
     mission_peak_traced_bytes=0
@@ -657,6 +756,27 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
     attempted_edge_views=set()
     edge_view_selections=[]
     roadmap_attempts={}
+    retained_deferrals=set(prefix_deferrals)
+    completed_escape_positions=set()
+    executed_recovery_actions=set()
+    consumed_local_views=set()
+    attempted_observation_rays=set(prefix_observation_rays)
+    retreat_reference=last_walk_position if prefix_deferrals else None
+    active_retreat=None
+    attempted_retreats=set()
+    retreat_selections=[]
+    local_observation_request=None
+    local_observation_seen=0
+    local_view_cache={}
+    attempted_local_observations=set()
+    local_observation_selections=[]
+    def recovery_edges():
+        blocked={( (*a.xyz(),a.yaw_rad,a.mode.value),(*b.xyz(),b.yaw_rad,b.mode.value),m.value)
+                 for count,rev,a,b,m in retained_deferrals
+                 if count==int(floor.mask.sum()) and rev==localization_sequence}
+        for i,(a,b,m) in stack.revision.edges.items():
+            if i in stack._allowed and (stack.revision.states[a],stack.revision.states[b],m.movement.value) not in blocked:
+                yield i,a,b,stack._weights[i][0],m.movement.value
     roadmap_recoveries=[]
     decision_indices = count() if max_decisions is None else range(max_decisions)
     for decision_index in decision_indices:
@@ -671,7 +791,8 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
         stack_v5_delta={"priced_edges":0,"cache_hits":0}
         evidence_holder=[]
         def build_evidence(ticket):
-            evidence=_map_evidence(map_evidence_adapter,world,ticket,env,state_seq,
+            loc_revision=localization_sequence if roadmap_recovery and dynamic_observer is None else state_seq
+            evidence=_map_evidence(map_evidence_adapter,world,ticket,env,loc_revision,
                                    localization_limit_m=localization_limit_m)
             if robot_geometry is not None:
                 tracks = tuple(dynamic_observer(confirmed_pose, simulation_tick)) if dynamic_observer else ()
@@ -708,11 +829,41 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
                         else:
                             attempted_edge_views.add(edge_view["pose_key"])
                             edge_view=None
+                if active_retreat is not None:
+                    if current[:3]==active_retreat[:3]:
+                        active_retreat=None
+                        retreat_reference=None
+                    else:
+                        nominated={i for i,p in stack.revision.states.items() if p==active_retreat}
+                        if nominated:
+                            targets=nominated
+                        else:
+                            attempted_retreats.add(active_retreat)
+                            active_retreat=None
+                if local_observation_request is not None:
+                    request=local_observation_request
+                    if int(floor.mask.sum())>local_observation_seen or math.dist(current[:3],request["waypoint"])<=1e-8:
+                        attempted_local_observations.add((local_observation_seen,request["source_pose"],request["waypoint"]))
+                        local_observation_request=None
+                    elif request["source_pose"]==current:
+                        targets={request["target_id"]} if request["target_id"] in stack.revision.states else set()
+                    else:
+                        targets={i for i,p in stack.revision.states.items() if p==request["source_pose"]}
                 if not stack.update_targets(stack.id,stack.revision.number,
                         stack.revision.map_revision,adapter.feedback_sequence,mapping_target_revision,targets):
                     reason="Stack rejected the current mapping viewpoint publication"
                     break
-            handoff=adapter.next(stack,build_evidence,confirmed_pose)
+            def requested_waypoint(ticket):
+                request=local_observation_request
+                if (request is not None and request["source_pose"]==current
+                        and ticket.movement in (Movement.FORWARD,Movement.ROTATE)):
+                    if "departure_xyz" in request:
+                        yaw=request["departure_yaw_rad"]
+                        return ObservationManeuverRequest(Pose(*request["waypoint"],yaw,Mode.WALK),
+                            Pose(*request["departure_xyz"],request.get("departure_pose_yaw_rad",yaw),Mode.WALK))
+                    return (*request["waypoint"],request["departure_yaw_rad"]) if "departure_yaw_rad" in request else request["waypoint"]
+                return None
+            handoff=adapter.next(stack,build_evidence,confirmed_pose,observation_waypoint=requested_waypoint)
         else:
             handoff=adapter.retry_after_observation(stack,waiting_handoff,build_evidence,confirmed_pose)
             waiting_handoff=None
@@ -807,6 +958,238 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
                 outcome="WAIT_GRAPH"; global_terminal_status=status
                 reason="WAIT_GRAPH persisted after exact confirmed-pose reanchor"
                 break
+            if (roadmap_recovery and status in ("NO_REACHABLE_TARGET","UNRESOLVED")
+                    and dynamic_observer is None and confirmed_pose.mode is Mode.WALK
+                    and can_stop and stack.has_local_exclusions()):
+                # A stationary, confirmed robot can request a new independent
+                # localization measurement. Only a new evidence revision may
+                # release the previous measurement's temporary local deferrals.
+                key=(int(floor.mask.sum()),confirmed_pose)
+                attempts=localization_refresh_attempts.get(key,0)
+                if attempts<12:
+                    localization_refresh_attempts[key]=attempts+1
+                    previous=localization_sequence
+                    localization_sequence+=1
+                    adapter.refresh_local_exclusions(stack)
+                    record={"local_kind":"LOCALIZATION_EVIDENCE_REFRESH",
+                            "confirmed_pose":current,"map_revision":map_revision,
+                            "previous_localization_revision":previous,
+                            "localization_revision":localization_sequence}
+                    localization_refreshes.append(record)
+                    steps.append(record)
+                    continue
+            if local_observation_recovery and status in ("NO_REACHABLE_TARGET","UNRESOLVED"):
+                from integration.exploration import local_observation_approach
+                from scripts.edge_visibility import local_viewpoints
+                if local_observation_request is not None:
+                    request=local_observation_request
+                    attempted_local_observations.add((local_observation_seen,request["source_pose"],request["waypoint"]))
+                    local_observation_request=None
+                local_observation_seen=int(floor.mask.sum())
+                if local_observation_seen not in local_view_cache:
+                    def support_state(x,y):
+                        result=support_checker.check_state(world,x,y)
+                        return result.ground_z_m if result.valid else None
+                    local_view_cache[local_observation_seen]=local_viewpoints(world.occupancy,world.geometry.resolution_m,
+                        SPEC["range_m"],support_state,excluded=latest_exclusions[0] if rescue_exclusion_provider is not None else None,
+                        reachable_start=current,footprint_radius=env.config.walk.footprint_radius_m,include_signatures=True)
+                def support_state(x,y):
+                    result=support_checker.check_state(world,x,y)
+                    return result.ground_z_m if result.valid else None
+                loc_rng=rng_for("integrated",env.seed,env.name,f"localization_{localization_sequence}")
+                sigma=tuple(loc_rng.uniform(.005,localization_limit_m) for _ in range(3))
+                advisory=map_evidence_adapter.build_snapshot(world,graph_id=stack.id,frame_id=stack.frame,
+                    map_revision=stack.revision.map_revision,source_pose=confirmed_pose,sensor_tick=simulation_tick,
+                    localization_sigma_m=sigma,
+                    detection_rng=rng_for("integrated",env.seed,env.name,f"walk_detection_{localization_sequence}"),
+                    false_positive_rng=rng_for("integrated",env.seed,env.name,f"walk_false_positive_{localization_sequence}"))
+                # The entire proposed maneuver uses the current measurement.
+                # Its final egress pose must also admit a turn under the supplied
+                # upper localization bound for the subsequent measurement.
+                exit_evidence=replace(advisory,localization_sigma_m=(localization_limit_m,)*3)
+                body=caps.robot_geometry.rolling
+                escape_step=min(body.high_m[0]-body.low_m[0],body.high_m[1]-body.low_m[1])/3.
+                maneuver_distance=float(planner.params.get("primitive_max_detour_m",1.2))
+                exit_cache={}
+                forward_exit_cache={}
+                def forward_exit(waypoint,yaw):
+                    b=Pose(*waypoint,yaw,Mode.WALK)
+                    for length in (escape_step*3,escape_step*2,escape_step):
+                        end=Pose(b.x_m+length*math.cos(yaw),b.y_m+length*math.sin(yaw),b.z_m,yaw,Mode.WALK)
+                        duration=max(length/caps.speed(Mode.WALK),2.*math.sqrt(length/caps.acceleration(Mode.WALK)))
+                        reverse_yaw=math.remainder(yaw+math.pi,math.tau)
+                        reverse=Pose(*end.xyz(),reverse_yaw,Mode.WALK)
+                        if (support_validator.check_forward(world,HeadingGroundState(*waypoint,yaw),HeadingGroundState(*end.xyz(),yaw))
+                                and segment_evidence_safe(b,end,duration,advisory,caps,{})
+                                and support_validator.check_rotation(world,HeadingGroundState(*end.xyz(),yaw),HeadingGroundState(*end.xyz(),reverse_yaw))
+                                and segment_evidence_safe(end,reverse,math.pi/caps.yaw_rate(Mode.WALK),exit_evidence,caps,{})):
+                            return end.xyz()
+                    return None
+                def departure_heading(waypoint,arrival_yaw):
+                    key=(waypoint,arrival_yaw)
+                    if key in exit_cache:
+                        return exit_cache[key]
+                    a=Pose(*waypoint,arrival_yaw,Mode.WALK)
+                    start=HeadingGroundState(*waypoint,arrival_yaw)
+                    if waypoint not in forward_exit_cache:
+                        departures=[]
+                        for k in range(-8,8):
+                            yaw=k*math.pi/8
+                            end=forward_exit(waypoint,yaw)
+                            if end is not None:
+                                departures.append((yaw,end))
+                        forward_exit_cache[waypoint]=tuple(departures)
+                    options=list(forward_exit_cache[waypoint])
+                    straight=forward_exit(waypoint,arrival_yaw)
+                    if straight is not None:
+                        options.append((arrival_yaw,straight))
+                    for yaw,end in sorted(options,key=lambda value:abs(math.remainder(value[0]-arrival_yaw,math.tau))):
+                        b=Pose(*waypoint,yaw,Mode.WALK)
+                        turn=abs(math.remainder(yaw-arrival_yaw,math.tau))
+                        if turn>1e-9 and not support_validator.check_rotation(world,start,HeadingGroundState(*waypoint,yaw)):
+                            continue
+                        if not segment_evidence_safe(a,b,max(1e-9,turn/caps.yaw_rate(Mode.WALK)),advisory,caps,{}):
+                            continue
+                        exit_cache[key]=(yaw,end)
+                        return yaw,end
+                    exit_cache[key]=None
+                    return None
+                def supports_approach(source,waypoint,require_departure=True):
+                    yaw=math.atan2(waypoint[1]-source[1],waypoint[0]-source[0])
+                    start=HeadingGroundState(*source[:4]); facing=HeadingGroundState(*source[:3],yaw)
+                    turn=abs(math.remainder(yaw-source[3],math.tau))
+                    a,b=Pose(*source[:4],Mode.WALK),Pose(*source[:3],yaw,Mode.WALK)
+                    if turn>1e-9 and (not support_validator.check_rotation(world,start,facing)
+                            or not segment_evidence_safe(a,b,turn/caps.yaw_rate(Mode.WALK),advisory,caps,{})):
+                        return False
+                    if not support_validator.check_forward(world,facing,HeadingGroundState(*waypoint,yaw)):
+                        return False
+                    length=math.dist(b.xyz(),waypoint)
+                    duration=max(length/caps.speed(Mode.WALK),2.*math.sqrt(length/caps.acceleration(Mode.WALK)))
+                    if not segment_evidence_safe(b,Pose(*waypoint,yaw,Mode.WALK),duration,advisory,caps,{}):
+                        return False
+                    if not require_departure:
+                        return True
+                    # Prefer an explicitly checked return to the confirmed
+                    # approach location. A different egress destination is
+                    # used only when that whole return maneuver is unavailable.
+                    return_yaw=math.atan2(source[1]-waypoint[1],source[0]-waypoint[0])
+                    at_view=Pose(*waypoint,yaw,Mode.WALK)
+                    return_start=Pose(*waypoint,return_yaw,Mode.WALK)
+                    return_end=Pose(*source[:3],return_yaw,Mode.WALK)
+                    return_turn=abs(math.remainder(return_yaw-yaw,math.tau))
+                    reverse_end=Pose(*source[:3],math.remainder(return_yaw+math.pi,math.tau),Mode.WALK)
+                    restore=Pose(*source[:4],Mode.WALK)
+                    restore_turn=abs(math.remainder(restore.yaw_rad-return_yaw,math.tau))
+                    if (2.*length<=maneuver_distance and
+                            support_validator.check_rotation(world,HeadingGroundState(*waypoint,yaw),HeadingGroundState(*waypoint,return_yaw))
+                            and segment_evidence_safe(at_view,return_start,return_turn/caps.yaw_rate(Mode.WALK),advisory,caps,{})
+                            and support_validator.check_forward(world,HeadingGroundState(*waypoint,return_yaw),HeadingGroundState(*source[:3],return_yaw))
+                            and segment_evidence_safe(return_start,return_end,duration,advisory,caps,{})
+                            and (restore_turn<=1e-9 or support_validator.check_rotation(world,
+                                 HeadingGroundState(*return_end.xyz(),return_yaw),HeadingGroundState(*restore.xyz(),restore.yaw_rad)))
+                            and segment_evidence_safe(return_end,restore,max(1e-9,restore_turn/caps.yaw_rate(Mode.WALK)),advisory,caps,{})
+                            and segment_evidence_safe(return_end,reverse_end,math.pi/caps.yaw_rate(Mode.WALK),exit_evidence,caps,{})):
+                        return (True,return_yaw,source[:3],source[3])
+                    departure=departure_heading(waypoint,yaw)
+                    if departure is None or math.dist(source[:3],waypoint)+math.dist(waypoint,departure[1])>maneuver_distance:
+                        return False
+                    return (True,departure[0],departure[1])
+                attempted={(source,waypoint) for seen,source,waypoint in attempted_local_observations if seen==local_observation_seen}
+                def robust_view(view):
+                    radius=body.horizontal_radius_m+math.sqrt(2.)*localization_limit_m
+                    x,y,z=view
+                    if not any(region.low[0]+radius<=x<=region.high[0]-radius
+                            and region.low[1]+radius<=y<=region.high[1]-radius
+                            for region in advisory.known_free_regions):
+                        return False
+                    for boxes,extra in ((advisory.observed_obstacles,advisory.obstacle_uncertainty_m),
+                                        (advisory.unknown_regions,0.)):
+                        for obstacle in boxes:
+                            dx=max(obstacle.low[0]-extra-x,x-obstacle.high[0]-extra,0.)
+                            dy=max(obstacle.low[1]-extra-y,y-obstacle.high[1]-extra,0.)
+                            if math.hypot(dx,dy)<=radius+1e-10:
+                                return False
+                    return True
+                def select_observation(views):
+                    comfortable=[]; constrained=[]
+                    for item in views:
+                        (comfortable if robust_view(item[0]) else constrained).append(item)
+                    for candidates in (comfortable,constrained):
+                        request=local_observation_approach(stack.revision.states,recovery_edges(),
+                            stack.confirmed_node_id,candidates,supports_approach,attempted,max_distance_m=maneuver_distance)
+                        if request is not None:
+                            return request
+                    return None
+                def untried_views(items):
+                    from collections import Counter
+                    counts=Counter(ray[0] for ray in attempted_observation_rays)
+                    occupancy=world.occupancy.ravel()
+                    result=[]
+                    for point,_,signatures in items:
+                        if (local_observation_seen,point) in consumed_local_views or point[:2] in visited_views:
+                            continue
+                        remaining=[ray for ray in signatures if ray not in attempted_observation_rays]
+                        if remaining:
+                            # Do not starve a different unknown cell while
+                            # testing many distinct rays to the same one.
+                            tries,depth=min((counts[target],sum(occupancy[i]<0 for i in set(path) if i!=target))
+                                            for target,path in remaining)
+                            result.append((point,(-tries,-depth,len(remaining))))
+                    return tuple(result)
+                remaining_views=untried_views(local_view_cache[local_observation_seen])
+                local_observation_request=(select_observation(remaining_views)
+                    if remaining_views else None)
+                if local_observation_request is None:
+                    # M4's mission does not require returning to launch. A
+                    # last Mapping viewpoint may be an authorized stationary
+                    # terminal observation if it covers all remaining guaranteed
+                    # frontier targets. The independent oracle still checks the
+                    # final reachable coverage; this decision does not assert it.
+                    guaranteed=local_view_cache[local_observation_seen]
+                    remaining_targets={target for _,_,rays in guaranteed for target,path in rays
+                                       if (target,path) not in attempted_observation_rays}
+                    if remaining_targets:
+                        terminal_views=[]
+                        for point,_,rays in guaranteed:
+                            ids={target for target,path in rays if (target,path) not in attempted_observation_rays}
+                            if ids==remaining_targets and (local_observation_seen,point) not in consumed_local_views:
+                                terminal_views.append((point,len(ids)))
+                        local_observation_request=local_observation_approach(stack.revision.states,recovery_edges(),
+                            stack.confirmed_node_id,terminal_views,lambda source,view:supports_approach(source,view,False),
+                            attempted,max_distance_m=maneuver_distance)
+                        if local_observation_request is not None:
+                            local_observation_request["terminal_observation"]=True
+                if local_observation_request is None:
+                    optimistic_key=(local_observation_seen,"optimistic")
+                    if optimistic_key not in local_view_cache:
+                        local_view_cache[optimistic_key]=local_viewpoints(world.occupancy,world.geometry.resolution_m,
+                            SPEC["range_m"],support_state,excluded=latest_exclusions[0] if rescue_exclusion_provider is not None else None,
+                            reachable_start=current,footprint_radius=env.config.walk.footprint_radius_m,optimistic=True,
+                            include_signatures=True)
+                    remaining_views=untried_views(local_view_cache[optimistic_key])
+                    local_observation_request=select_observation(remaining_views)
+                    if local_observation_request is not None:
+                        local_observation_request["optimistic_visibility"]=True
+                if local_observation_request is not None:
+                    local_observation_selections.append({**local_observation_request,"map_revision":map_revision})
+                    continue
+            if (roadmap_recovery and status in ("NO_REACHABLE_TARGET","UNRESOLVED")
+                    and retreat_reference is not None and confirmed_pose.mode is Mode.WALK
+                    and dynamic_observer is None):
+                from integration.exploration import retreat_target
+                if active_retreat is not None:
+                    attempted_retreats.add(active_retreat)
+                    active_retreat=None
+                    local_observation_request=None
+                candidate=retreat_target(stack.revision.states,recovery_edges(),stack.confirmed_node_id,
+                                         retreat_reference,attempted_retreats)
+                if candidate is not None:
+                    active_retreat=stack.revision.states[candidate]
+                    retreat_selections.append({"map_revision":map_revision,"graph_revision":stack.revision.number,
+                                               "node_id":candidate,"retreat_pose":active_retreat,
+                                               "reference":retreat_reference})
+                    continue
             if edge_observation_targets and status in ("NO_REACHABLE_TARGET","UNRESOLVED"):
                 from integration.exploration import edge_observation_target
                 if edge_view is not None:
@@ -814,25 +1197,28 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
                 visible=lambda samples:_observed_mapping_viewpoints(samples,world.occupancy,
                     world.geometry.resolution_m,visited_views,sensor_offset_m,
                     excluded=latest_exclusions[0] if rescue_exclusion_provider is not None else None)
-                directed=((i,a,b,stack._weights[i][0],motion.movement.value)
-                          for i,(a,b,motion) in stack.revision.edges.items() if i in stack._allowed)
-                edge_view=edge_observation_target(stack.revision.states,directed,stack.confirmed_node_id,
-                    visible,floor.pitch/2,attempted_edge_views)
+                from scripts.edge_visibility import EdgeVisibility
+                continuous_view=EdgeVisibility(world.occupancy,world.geometry.resolution_m,SPEC["range_m"],
+                    excluded=latest_exclusions[0] if rescue_exclusion_provider is not None else None,
+                    offset=sensor_offset_m,frontier_only=True)
+                edge_view=edge_observation_target(stack.revision.states,recovery_edges(),stack.confirmed_node_id,
+                    visible,floor.pitch/2,attempted_edge_views,interior_view=continuous_view)
                 if edge_view is not None:
                     edge_view_seen=int(floor.mask.sum())
                     edge_view_selections.append({"map_revision":map_revision,"graph_revision":stack.revision.number,
                         "edge_id":edge_view["edge_id"],"source_id":edge_view["source_id"],"target_id":edge_view["target_id"],
-                        "source_pose":edge_view["pose_key"][0],"target_pose":edge_view["pose_key"][1],"observed_cells":edge_view_seen})
+                        "source_pose":edge_view["pose_key"][0],"target_pose":edge_view["pose_key"][1],
+                        "observation_pose":edge_view["observation_pose"],"observed_cells":edge_view_seen})
                     continue
             if (roadmap_recovery and status in ("NO_REACHABLE_TARGET","UNRESOLVED")
                     and rotation_enabled and confirmed_pose.mode is Mode.WALK and not flight_authorized
-                    and not stack.has_local_exclusions()):
+                    and dynamic_observer is None):
                 observed_count=int(floor.mask.sum())
                 attempts=roadmap_attempts.get(observed_count,0)
                 # This is a local recovery portfolio for the same observation
                 # publication, not a mission decision cap. Every subsequent
                 # new observation admits another independent recovery attempt.
-                if attempts<2:
+                if attempts<roadmap_recovery_limit:
                     roadmap_attempts[observed_count]=attempts+1
                     graph_seed=rng_for("roadmap_recovery",observed_count,env.name,
                                        f"attempt_{attempts}").randrange(1,2**31)
@@ -865,6 +1251,7 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
                     roadmap_recoveries.append(recovery)
                     steps.append(recovery)
                     edge_view=None
+                    active_retreat=None
                     continue
             outcome=status
             global_terminal_status=status
@@ -873,6 +1260,31 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
                     "upstream Global Planner returned a terminal status")
             break
         ticket=handoff.ticket
+        deferral_key=(int(floor.mask.sum()),localization_sequence,ticket.source,ticket.target,ticket.movement)
+        escape_key=(int(floor.mask.sum()),ticket.source.xyz())
+        recovery_action=None
+        if roadmap_recovery and dynamic_observer is None and handoff.local_decision.get("kind")=="EXECUTE":
+            if local_observation_request is not None:
+                intent=("observation",local_observation_request["waypoint"])
+            elif active_retreat is not None:
+                intent=("retreat",active_retreat)
+            elif edge_view is not None:
+                intent=("edge_view",edge_view["pose_key"])
+            else:
+                final_edge=handoff.route_references[-1]["edge_id"]
+                intent=("global_target",stack.revision.edges[final_edge][2].target)
+            planned=handoff.local_decision["trajectory"]
+            recovery_action=(int(floor.mask.sum()),intent,planned.poses,planned.movements)
+            if recovery_action in executed_recovery_actions:
+                handoff=replace(handoff,local_decision={"kind":"GLOBAL_REPLAN",
+                    "reason":"repeated recovery movement would revisit the same target under unchanged observations"})
+        if roadmap_recovery and dynamic_observer is None and deferral_key in retained_deferrals:
+            handoff=replace(handoff,local_decision={"kind":"GLOBAL_REPLAN",
+                "reason":"motion remains deferred under the unchanged observation"})
+        if (roadmap_recovery and dynamic_observer is None and escape_key in completed_escape_positions
+                and handoff.local_decision.get("source")=="rotation_escape_prefix"):
+            handoff=replace(handoff,local_decision={"kind":"GLOBAL_REPLAN",
+                "reason":"escape heading was already attempted at this position under unchanged observations"})
         edge_evidence=evidence_holder[0]
         if handoff.local_decision.get("kind")!="EXECUTE":
             debug={}
@@ -937,6 +1349,14 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
                           "provider_operations":_delta(provider_before,provider.counters),
                           "global_planner_operations":_delta(bridge_before,stack._bridge.metrics())})
             reason="local planner handed control back to actual Global Planner"
+            if roadmap_recovery and dynamic_observer is None:
+                retained_deferrals.add(deferral_key)
+                if retreat_reference is None and last_walk_position is not None:
+                    retreat_reference=last_walk_position
+            if local_observation_request is not None and local_observation_request["source_pose"]==current:
+                attempted_local_observations.add((local_observation_seen,
+                    local_observation_request["source_pose"],local_observation_request["waypoint"]))
+                local_observation_request=None
             global_replans+=1
             deferred_local_fallbacks+=1
             continue
@@ -1068,17 +1488,82 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
             reason="Motion Control and reconciliation supplied no confirmed localization"
             outcome="UNRESOLVED"; global_terminal_status="UNRESOLVED"
             break
+        if local.get("source")=="rotation_escape_prefix":
+            completed_escape_positions.add(escape_key)
+        if (recovery_action is not None and result.outcome.value=="SUCCEEDED"
+                and executed_poses==trajectory.poses):
+            executed_recovery_actions.add(recovery_action)
+        if confirmed.mode is Mode.WALK and confirmed.xyz()!=current[:3]:
+            last_walk_position=current[:3]
         current=(confirmed.x_m,confirmed.y_m,confirmed.z_m,confirmed.yaw_rad,
                  NodeMode.WALK if confirmed.mode is Mode.WALK else NodeMode.FLY)
+        if roadmap_recovery and dynamic_observer is None:
+            localization_sequence+=1
         if scan_traversed_path:
             for observation_pose in _traversed_observation_poses(executed_poses, floor.pitch / 2):
                 scan(observation_pose)
                 traversed_observation_count+=1
+            if edge_view is not None:
+                observation_pose=_confirmed_edge_observation(executed_poses,edge_view["observation_pose"])
+                if observation_pose is not None:
+                    from scripts.edge_visibility import optimistic_ray_signatures
+                    attempted_observation_rays.update(optimistic_ray_signatures(world.occupancy,world.geometry.resolution_m,
+                        SPEC["range_m"],observation_pose,
+                        excluded=latest_exclusions[0] if rescue_exclusion_provider is not None else None))
+                    scan(observation_pose)
+                    traversed_observation_count+=1
+                    dispatch["selected_observation_pose"]=observation_pose
+            if local.get("source")=="requested_observation_waypoint" and local_observation_request is not None:
+                request=local_observation_request
+                observation_pose=_confirmed_edge_observation(executed_poses,request["waypoint"])
+                if observation_pose is not None:
+                    from scripts.edge_visibility import optimistic_ray_signatures
+                    attempted_observation_rays.update(optimistic_ray_signatures(world.occupancy,world.geometry.resolution_m,
+                        SPEC["range_m"],observation_pose,
+                        excluded=latest_exclusions[0] if rescue_exclusion_provider is not None else None))
+                    scan(observation_pose)
+                    traversed_observation_count+=1
+                    dispatch["selected_observation_pose"]=observation_pose
+                    consumed_local_views.add((local_observation_seen,request["waypoint"]))
+                attempted_local_observations.add((local_observation_seen,request["source_pose"],request["waypoint"]))
+                local_observation_request=None
         scan(current)
         world=observed_snapshot()
         map_revision+=1; stamp+=1
-        published_count,published_hits=stack.observe(world,map_revision,stamp,
-                                                      confirmed_pose=current)
+        try:
+            published_count,published_hits=stack.observe(world,map_revision,stamp,confirmed_pose=current)
+        except KeyError as exc:
+            # The upstream provider can reject a malformed incremental graph.
+            # Never repair its graph by guessing a node: retain the confirmed
+            # actual pose and request a fresh, independently generated namespace.
+            recovered=False
+            for attempt in range(3):
+                _add_counts(prior_bridge_counts,stack._bridge.metrics())
+                old_graph_id=graph_id
+                graph_seed=rng_for("publication_recovery",env.seed,env.name,f"{map_revision}_{attempt}").randrange(1,2**31)
+                graph_id=f"{graph_id}-publication-{attempt+1}"
+                stack=make_stack();stack_ref["stack"]=stack
+                map_revision+=1;stamp+=1
+                try:
+                    published_count,published_hits=stack.observe(world,map_revision,stamp,confirmed_pose=current)
+                except KeyError:
+                    continue
+                anchor=next((i for i,p in stack.revision.states.items() if p==current),None)
+                if anchor is None or not stack.feedback(stack.id,stack.revision.number,1,stamp,anchor):
+                    continue
+                adapter.feedback_sequence=state_seq=1
+                mapping_target_revision=0
+                settled=replace(settled,confirmed_node_id=anchor,requires_reanchor=False)
+                confirmed_node=anchor
+                graph_publication_recoveries.append({"old_graph_id":old_graph_id,"new_graph_id":graph_id,
+                    "map_revision":map_revision,"confirmed_pose":current,"provider_error":str(exc)})
+                recovered=True
+                break
+            if not recovered:
+                outcome="WAIT_GRAPH";global_terminal_status="WAIT_GRAPH"
+                reason="actual Graph Generation provider rejected the confirmed-pose publication"
+                confirmed_pose=confirmed
+                break
         record_publication(map_revision)
         exclusions_cleared=adapter.refresh_local_exclusions(stack)
         local_exclusion_refreshes+=1
@@ -1138,6 +1623,11 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
                       "global_planner_operations":_delta(bridge_before,stack._bridge.metrics())})
         if not reached_target and result.outcome.value!="SUCCEEDED":
             reason=f"simulated Motion Control outcome: {result.outcome.value}"
+        if checkpoint_callback is not None:
+            checkpoint_callback({"dispatch":dispatch,"step":steps[-1],
+                "publication":publications[-1],"confirmed_pose":current,
+                "unsafe_approvals":unsafe_approvals,"execution_collisions":execution_collisions,
+                "execution_unverified":execution_unverified})
     current_bridge=dict(prior_bridge_counts)
     _add_counts(current_bridge,stack._bridge.metrics())
     if measure_python_peak:
@@ -1195,6 +1685,9 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
         "mission_completion_unfiltered_free_cells":sum(int(free.sum()) for free in required_free_masks),
         "diagnostic_decision_limit":max_decisions,
         "edge_observation_view_selections":edge_view_selections,
+        "localization_evidence_refreshes":localization_refreshes,
+        "retreat_recovery_selections":retreat_selections,
+        "local_observation_selections":local_observation_selections,
         "roadmap_recoveries":roadmap_recoveries,
         "mapping_refinement_factor":mapping_refinement_factor,
         "remaining_observation_witness":remaining_observation,
@@ -1207,6 +1700,7 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
         "unsafe_approvals":unsafe_approvals,"execution_collisions":execution_collisions,
         "execution_unverified":execution_unverified,"body_oracle_operations":body_oracle_operations,
         "upstream_alignment_retries":alignment_retries,
+        "graph_publication_recoveries":graph_publication_recoveries,
         "dispatches":dispatches,"unauthorized_dispatches":unauthorized_dispatches,
         "duplicate_dispatches":duplicate_dispatches,
         "execution_pricing_failures":execution_pricing_failures,
@@ -1225,6 +1719,7 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
         "graph_profile_file":None if graph_profile_file is None else graph_profile_file.name,
         "ground_resolution_m":ground_resolution_m,
         "reused_verified_prefix_moves":prefix_moves,
+        "reused_verified_prefix_v5_cost":prefix_v5_cost,
         "verified_prefix_method":resume_record["method"] if resume_record is not None else None,
         "aligned_ground_graph_fixture":aligned_ground_graph,
         "graph_ground_footprint_radius_m":env.config.walk.footprint_radius_m,

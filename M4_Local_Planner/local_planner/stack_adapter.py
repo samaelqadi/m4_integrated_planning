@@ -75,7 +75,7 @@ class StackLocalPlannerAdapter:
         self.feedback_sequence=0
 
     def next(self,stack,evidence: ObservationEvidence | object,confirmed_pose: Pose,*,
-             budget_exhausted: bool=False) -> StackHandoff | dict:
+             budget_exhausted: bool=False, observation_waypoint=None) -> StackHandoff | dict:
         global_decision=stack.next(budget_exhausted=budget_exhausted)
         if global_decision.get("status")!="MOVE":
             return global_decision
@@ -101,7 +101,10 @@ class StackLocalPlannerAdapter:
             raise ValueError("confirmed pose does not match the selected Stack edge source")
         if callable(evidence):
             evidence=evidence(ticket)
-        local=self.planner.plan(ticket,evidence,confirmed_pose)
+        if callable(observation_waypoint):
+            observation_waypoint=observation_waypoint(ticket)
+        local=(self.planner.plan(ticket,evidence,confirmed_pose) if observation_waypoint is None else
+               self.planner.plan(ticket,evidence,confirmed_pose,observation_waypoint=observation_waypoint))
         return StackHandoff(global_decision,command,refs,ref,ticket,motion,local)
 
     def retry_after_observation(self, stack, handoff: StackHandoff, build_evidence,

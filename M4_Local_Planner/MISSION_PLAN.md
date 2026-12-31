@@ -280,3 +280,21 @@ Full mission qualification has no default decision-count limit. The uncapped roo
 | 11. Integration | Current final-graph source and Profile I intact; physical transition/controller acceptance remains open. |
 
 See [Profile I recovery and fixed-heading qualification](../PROFILE_I_RECOVERY.md).
+
+## Final maze recovery evidence
+
+| Step | Current status |
+| --- | --- |
+| 1. Interfaces | Confirmed native directed movement tickets, optional observation request, confirmed source feedback and existing Motion Control authorization. |
+| 2. Constraints and safety | Dimension-aware swept geometry, uncertainty-expanded rotation certificates and fixed-heading WALK rules retained. |
+| 3. Obstacles | Incremental observed static and dynamic obstacle evidence retained. |
+| 4. Primary | Motion Primitives A* retained. |
+| 5. Fallback | Global Planner replan retained. |
+| 6. Activation | Capability-gated blocked-rotation recovery and safe partial movement. |
+| 7. Recovery | Weighted directed observation approaches, reanchoring and source-confirmed deferral. |
+| 8. Feedback | Partial, stale, duplicate, rejection and cancellation regressions retained. |
+| 9. Optimization | Actual Windows process cycles recorded, including cost of newly successful recovery. |
+| 10. Validation | 198 standalone tests, 256 integrated tests and 36 subtests. Maze reachable coverage 1784/1784 and authorized flight 10559/10559 with zero unsafe approvals, collisions or unverified dispatches. |
+| 11. Integration | Final-graph Profile I and V5 unchanged. Physical provider qualification remains open. |
+
+Maze raw coverage 1784/2075; 291 unobservable cells independently certified. Native terminal NO_REACHABLE_TARGET. The straight-only clutter remains limited by its supplied physical movement options. Locked sets remain untouched.

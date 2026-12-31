@@ -145,6 +145,45 @@ def test_interior_observations_use_only_the_audited_prefix():
     assert all(pose[1:4] == (0., 0., 0.) for pose in observations)
 
 
+def test_audited_dispatch_resume_replays_confirmed_views():
+    from pathlib import Path
+    profile=Path(integrated_mission_smoke._integrated_root)/"config/profiles/real_scale.yaml"
+    settings=dict(method="motion_primitive_search",can_stop=True,robot_geometry=M4_DRAWING_GEOMETRY,
+                  panoramic_observation=True,mapping_viewpoints=True,scan_traversed_path=True,
+                  localization_limit_m=.012,launch_xy=(.625,1.5),graph_profile="I",
+                  graph_profile_file=profile,measure_python_peak=False)
+    prefix=integrated_mission_smoke.run_full_mission(max_decisions=1,**settings)
+    assert prefix["moves"]==1
+    resumed=integrated_mission_smoke.run_full_mission(max_decisions=0,resume_record=prefix,
+        resume_audited_dispatches=True,**settings)
+    assert resumed["reused_verified_prefix_moves"]==1
+    assert resumed["reused_verified_prefix_v5_cost"]==pytest.approx(prefix["mission_v5_cost"])
+    assert resumed["final_confirmed_pose"]==prefix["final_confirmed_pose"]
+    assert resumed["observation_publications"][0]["observed_ground_cells"]==prefix["observation_publications"][-1]["observed_ground_cells"]
+
+
+def test_graph_publication_failure_reanchors_actual_confirmed_pose(monkeypatch):
+    from pathlib import Path
+    profile=Path(integrated_mission_smoke._integrated_root)/"config/profiles/real_scale.yaml"
+    original=integrated_mission_smoke.Stack.observe
+    calls=0
+    def fail_once(self,*args,**kwargs):
+        nonlocal calls
+        calls+=1
+        if calls==2:
+            raise KeyError("synthetic missing heading in graph publication")
+        return original(self,*args,**kwargs)
+    monkeypatch.setattr(integrated_mission_smoke.Stack,"observe",fail_once)
+    result=integrated_mission_smoke.run_full_mission(method="motion_primitive_search",can_stop=True,
+        robot_geometry=M4_DRAWING_GEOMETRY,panoramic_observation=True,mapping_viewpoints=True,
+        graph_profile="I",graph_profile_file=profile,localization_limit_m=.012,launch_xy=(.625,1.5),
+        max_decisions=2,measure_python_peak=False)
+    assert len(result["graph_publication_recoveries"])==1
+    recovered=result["graph_publication_recoveries"][0]
+    assert tuple(recovered["confirmed_pose"][:4])==tuple(result["dispatches"][0]["executed_poses"][-1][:4])
+    assert result["unsafe_approvals"]==result["execution_collisions"]==result["execution_unverified"]==0
+
+
 def test_observations_use_short_yaw_arc_and_skip_mode_transition():
     start = Pose(0., 0., 0., math.radians(168), Mode.WALK)
     turned = Pose(0., 0., 0., math.radians(-168), Mode.WALK)

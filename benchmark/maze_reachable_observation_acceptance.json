@@ -1,0 +1,17 @@
+{
+  "reachable_observation_verified": true,
+  "native_terminal_status": "NO_REACHABLE_TARGET",
+  "raw_free_cells": 2075,
+  "observed_free_cells": 1784,
+  "certified_unobservable_cells": 291,
+  "reachable_required_cells": 1784,
+  "unresolved_cells": [],
+  "audited_dispatches": 563,
+  "safety_counters": {
+    "unsafe_approvals": 0,
+    "execution_collisions": 0,
+    "execution_unverified": 0,
+    "unauthorized_dispatches": 0,
+    "duplicate_dispatches": 0
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "observed_cells": 1957,
+  "unknown_frontiers": 28,
+  "possibly_visible_frontiers": [
+    {
+      "target": [
+        5.9375,
+        2.9375
+      ],
+      "potential_view": [
+        5.287841796875,
+        1.312255859375
+      ]
+    },
+    {
+      "target": [
+        5.6875,
+        3.0625
+      ],
+      "potential_view": [
+        5.302001953125,
+        1.355224609375
+      ]
+    }
+  ]
+}

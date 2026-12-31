@@ -1,0 +1,123 @@
+{
+  "raw_missing_free_cells": 301,
+  "certified_unobservable": 290,
+  "remaining_potentially_observable": 11,
+  "potential_witnesses": [
+    {
+      "cell": [
+        5.8125,
+        2.0625
+      ],
+      "optimistic_viewpoint": [
+        4.474365234375,
+        1.187255859375
+      ]
+    },
+    {
+      "cell": [
+        5.9375,
+        2.1875
+      ],
+      "optimistic_viewpoint": [
+        4.571533203125,
+        1.093505859375
+      ]
+    },
+    {
+      "cell": [
+        5.9375,
+        2.8125
+      ],
+      "optimistic_viewpoint": [
+        5.214599609375,
+        1.218505859375
+      ]
+    },
+    {
+      "cell": [
+        5.8125,
+        2.9375
+      ],
+      "optimistic_viewpoint": [
+        5.295654296875,
+        1.265380859375
+      ]
+    },
+    {
+      "cell": [
+        5.9375,
+        2.9375
+      ],
+      "optimistic_viewpoint": [
+        5.287841796875,
+        1.312255859375
+      ]
+    },
+    {
+      "cell": [
+        5.0625,
+        3.0625
+      ],
+      "optimistic_viewpoint": [
+        5.286376953125,
+        1.326904296875
+      ]
+    },
+    {
+      "cell": [
+        5.1875,
+        3.0625
+      ],
+      "optimistic_viewpoint": [
+        5.278564453125,
+        1.314697265625
+      ]
+    },
+    {
+      "cell": [
+        5.3125,
+        3.0625
+      ],
+      "optimistic_viewpoint": [
+        5.312255859375,
+        1.312255859375
+      ]
+    },
+    {
+      "cell": [
+        5.4375,
+        3.0625
+      ],
+      "optimistic_viewpoint": [
+        5.281494140625,
+        1.319580078125
+      ]
+    },
+    {
+      "cell": [
+        5.5625,
+        3.0625
+      ],
+      "optimistic_viewpoint": [
+        5.329345703125,
+        1.327880859375
+      ]
+    },
+    {
+      "cell": [
+        5.6875,
+        3.0625
+      ],
+      "optimistic_viewpoint": [
+        5.302001953125,
+        1.355224609375
+      ]
+    }
+  ],
+  "graph_footprint_radius_m": 0.33459973736035953,
+  "configuration_square_m": 0.015625,
+  "visibility_refinement_depth": 5,
+  "connected_outer_squares": 57938,
+  "visibility_square_queries": 892455,
+  "reachable_observation_exhausted": false
+}

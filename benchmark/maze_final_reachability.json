@@ -1,0 +1,23 @@
+{
+  "raw_missing_free_cells": 291,
+  "certified_unobservable": 290,
+  "remaining_potentially_observable": 1,
+  "potential_witnesses": [
+    {
+      "cell": [
+        5.6875,
+        3.0625
+      ],
+      "optimistic_viewpoint": [
+        5.302001953125,
+        1.355224609375
+      ]
+    }
+  ],
+  "graph_footprint_radius_m": 0.33459973736035953,
+  "configuration_square_m": 0.015625,
+  "visibility_refinement_depth": 5,
+  "connected_outer_squares": 57938,
+  "visibility_square_queries": 737089,
+  "reachable_observation_exhausted": false
+}

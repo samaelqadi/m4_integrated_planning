@@ -26,9 +26,10 @@ class FaultPlan:
 
 class SimMotionControl:
     """A replaceable provider fixture. It models a contract, not a robot."""
-    def __init__(self, capabilities: Capabilities, faults: FaultPlan = FaultPlan()):
+    def __init__(self, capabilities: Capabilities, faults: FaultPlan = FaultPlan(), *, support_validator=None):
         self._capabilities = capabilities
         self.faults = faults
+        self.support_validator = support_validator
         self.counters = {"capability_queries":0,"authorization_queries":0,
                          "execution_calls":0,"reconciliation_calls":0,
                          "provider_rejections":0,"partials":0,"unknown_outcomes":0,
@@ -236,6 +237,11 @@ class SimMotionControl:
         if not ok:
             self.counters["provider_rejections"] += 1
             return Authorization(False,None,binding,reason)
+        if self.support_validator is not None:
+            self.counters["support_validation_calls"] = self.counters.get("support_validation_calls",0)+1
+            if not self.support_validator(trajectory):
+                self.counters["provider_rejections"] += 1
+                return Authorization(False,None,binding,"movement support provider rejected trajectory")
         token=hashlib.sha256((binding.trajectory_digest+binding.pose_digest+
                               str(binding.capability_revision)).encode()).hexdigest()
         self._tokens[token]=(binding,ticket.execution_id)
@@ -253,9 +259,12 @@ class SimMotionControl:
                 executed.append(b); left-=d
                 continue
             f=left/d
+            yaw=math.remainder(a.yaw_rad+math.remainder(b.yaw_rad-a.yaw_rad,math.tau)*f,math.tau)
+            if yaw==math.pi:
+                yaw=-math.pi
             pose=Pose(a.x_m+(b.x_m-a.x_m)*f,a.y_m+(b.y_m-a.y_m)*f,
                       a.z_m+(b.z_m-a.z_m)*f,
-                      a.yaw_rad+math.remainder(b.yaw_rad-a.yaw_rad,math.tau)*f,
+                      yaw,
                       a.mode if f < 1 else b.mode)
             if distance(executed[-1].xyz(),pose.xyz())>1e-9 or abs(pose.yaw_rad-executed[-1].yaw_rad)>1e-9:
                 executed.append(pose)

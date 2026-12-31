@@ -335,9 +335,51 @@ def _horizontal_sweep_may_hit(a, b, radius, obstacle, margin):
     return segment_box_distance_sq((*a[:2], 0.), (*b[:2], 0.), expanded) <= radius**2 + 1e-10
 
 
+def _stationary_rotation_clear(origin, body, first_yaw, last_yaw, obstacle, margin, counters):
+    """Certify a fixed-centre yaw sweep against an uncertainty-expanded box.
+
+    A separating axis at the midpoint remains separating throughout an interval
+    when its clearance exceeds the maximum displacement of any body point.
+    Subdivision is only a refinement of the broad-phase rejection; a contact
+    or an unresolved near-contact interval remains blocked.
+    """
+    low = tuple(x - m - p for x, m, p in zip(obstacle.low, margin, origin))
+    high = tuple(x + m - p for x, m, p in zip(obstacle.high, margin, origin))
+    if high[2] < body.low_m[2] or low[2] > body.high_m[2]:
+        return True
+    cx, cy = ((lo + hi) / 2.0 for lo, hi in zip(low[:2], high[:2]))
+    hx, hy = ((hi - lo) / 2.0 for lo, hi in zip(low[:2], high[:2]))
+    bx, by = ((lo + hi) / 2.0 for lo, hi in zip(body.low_m[:2], body.high_m[:2]))
+    ux, uy = ((hi - lo) / 2.0 for lo, hi in zip(body.low_m[:2], body.high_m[:2]))
+    radius = body.horizontal_radius_m
+    tolerance = max(1e-10, 32.0 * math.ulp(max(abs(v) for v in (*origin, *low, *high, radius))))
+    pending = [(first_yaw, last_yaw, 0)]
+    while pending:
+        left, right, depth = pending.pop()
+        middle = (left + right) / 2.0
+        c, s = math.cos(middle), math.sin(middle)
+        dx = cx - (c * bx - s * by)
+        dy = cy - (s * bx + c * by)
+        ac, ass = abs(c), abs(s)
+        gap = max(abs(dx) - hx - ux * ac - uy * ass,
+                  abs(dy) - hy - ux * ass - uy * ac,
+                  abs(dx * c + dy * s) - ux - hx * ac - hy * ass,
+                  abs(-dx * s + dy * c) - uy - hx * ass - hy * ac)
+        counters["rotation_clearance_intervals"] = counters.get("rotation_clearance_intervals", 0) + 1
+        if gap <= tolerance:
+            return False
+        if gap > radius * abs(right - left) / 2.0 + tolerance:
+            continue
+        if depth >= 12:
+            return False
+        pending.extend(((left, middle, depth + 1), (middle, right, depth + 1)))
+    counters["rotation_clearance_certificates"] = counters.get("rotation_clearance_certificates", 0) + 1
+    return True
+
+
 def _static_envelope_interval_safe(p0, p1, body_box, occupied, radius, evidence,
                                    unknowns, static_margin, sensor_limited, counters,
-                                   expanded_bounds):
+                                   expanded_bounds, rotation=None):
     localization = evidence.localization_sigma_m
     counters["known_free_queries"] = counters.get("known_free_queries", 0) + 1
     if not _swept_box_covered(p0, p1, occupied, evidence.known_free_regions, counters,
@@ -354,6 +396,8 @@ def _static_envelope_interval_safe(p0, p1, body_box, occupied, radius, evidence,
     for checked, obstacle in enumerate(evidence.observed_obstacles, 1):
         if (_box_segment_hits(p0, p1, body_box, obstacle, static_margin) and
                 _horizontal_sweep_may_hit(p0, p1, radius, obstacle, static_margin)):
+            if rotation is not None and _stationary_rotation_clear(p0, *rotation, obstacle, static_margin, counters):
+                continue
             counters["observed_obstacle_checks"] = counters.get("observed_obstacle_checks", 0) + checked
             counters["envelope_static_rejects"] = counters.get("envelope_static_rejects", 0) + 1
             return False
@@ -363,6 +407,8 @@ def _static_envelope_interval_safe(p0, p1, body_box, occupied, radius, evidence,
     for checked, obstacle in enumerate(unknowns, 1):
         if (_box_segment_hits(p0, p1, body_box, obstacle, localization) and
                 _horizontal_sweep_may_hit(p0, p1, radius, obstacle, localization)):
+            if rotation is not None and _stationary_rotation_clear(p0, *rotation, obstacle, localization, counters):
+                continue
             counters["unknown_region_checks"] = counters.get("unknown_region_checks", 0) + checked
             counters["envelope_unknown_rejects"] = counters.get("envelope_unknown_rejects", 0) + 1
             return False
@@ -411,6 +457,8 @@ def envelope_evidence_safe(a: Pose, b: Pose, body: BodyEnvelope, duration_s: flo
     counters["geometry_segments"] = counters.get("geometry_segments", 0) + 1
     sensor_limited = evidence.sensor_origin is not None and evidence.sensor_range_m is not None
     body_radius = body.horizontal_radius_m
+    turn = math.remainder(b.yaw_rad - a.yaw_rad, math.tau)
+    stationary_rotation = a.xyz() == b.xyz()
     static_cache = (sweep_reuse.static_intervals if sweep_reuse is not None and
                     not sweep_reuse.time_dependent_unknown and evidence.dynamic_tracks else None)
     for p0, p1, body_box, f0, f1 in _envelope_intervals(
@@ -421,7 +469,8 @@ def envelope_evidence_safe(a: Pose, b: Pose, body: BodyEnvelope, duration_s: flo
         x1, y1, z1 = body_box.high
         occupied = Box((x0 - sigma_x, y0 - sigma_y, z0 - sigma_z),
                        (x1 + sigma_x, y1 + sigma_y, z1 + sigma_z))
-        key = (p0, p1, body_box) if static_cache is not None else None
+        rotation = (body, a.yaw_rad + turn * f0, a.yaw_rad + turn * f1) if stationary_rotation else None
+        key = (p0, p1, body_box, rotation) if static_cache is not None else None
         if static_cache is not None and key in static_cache:
             static_ok = static_cache[key]
             counters["envelope_static_interval_cache_hits"] = counters.get(
@@ -429,7 +478,8 @@ def envelope_evidence_safe(a: Pose, b: Pose, body: BodyEnvelope, duration_s: flo
         else:
             static_ok = _static_envelope_interval_safe(
                 p0, p1, body_box, occupied, body_radius, evidence, unknowns, static_margin,
-                sensor_limited, counters, None if sweep_reuse is None else sweep_reuse.expanded_regions)
+                sensor_limited, counters, None if sweep_reuse is None else sweep_reuse.expanded_regions,
+                rotation)
             if static_cache is not None and len(static_cache) < 8192:
                 static_cache[key] = static_ok
         if not static_ok:

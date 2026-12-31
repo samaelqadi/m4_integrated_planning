@@ -1,0 +1,116 @@
+{
+  "baseline": {
+    "blocked_corner": {
+      "n": 32,
+      "median": 571417.5,
+      "p95": 751707,
+      "max": 1193750,
+      "outcomes": [
+        [
+          "GLOBAL_REPLAN",
+          null
+        ]
+      ]
+    },
+    "clear_direct": {
+      "n": 32,
+      "median": 3466755.5,
+      "p95": 4203711,
+      "max": 4354886,
+      "outcomes": [
+        [
+          "EXECUTE",
+          "original_directed_movement"
+        ]
+      ]
+    },
+    "corner_recovery": {
+      "n": 32,
+      "median": 651705.5,
+      "p95": 726642,
+      "max": 800794,
+      "outcomes": [
+        [
+          "GLOBAL_REPLAN",
+          null
+        ]
+      ]
+    }
+  },
+  "updated": {
+    "blocked_corner": {
+      "n": 32,
+      "median": 6780636.5,
+      "p95": 7639526,
+      "max": 8043445,
+      "outcomes": [
+        [
+          "GLOBAL_REPLAN",
+          null
+        ]
+      ]
+    },
+    "clear_direct": {
+      "n": 32,
+      "median": 3730075.0,
+      "p95": 4405018,
+      "max": 5922532,
+      "outcomes": [
+        [
+          "EXECUTE",
+          "original_directed_movement"
+        ]
+      ]
+    },
+    "corner_recovery": {
+      "n": 32,
+      "median": 21949632.5,
+      "p95": 25633227,
+      "max": 25813128,
+      "outcomes": [
+        [
+          "EXECUTE",
+          "rotation_escape_prefix"
+        ]
+      ]
+    }
+  },
+  "optimized": {
+    "blocked_corner": {
+      "n": 32,
+      "median": 1065679.0,
+      "p95": 1245969,
+      "max": 1367903,
+      "outcomes": [
+        [
+          "GLOBAL_REPLAN",
+          null
+        ]
+      ]
+    },
+    "clear_direct": {
+      "n": 32,
+      "median": 4024857.0,
+      "p95": 4859593,
+      "max": 5223566,
+      "outcomes": [
+        [
+          "EXECUTE",
+          "original_directed_movement"
+        ]
+      ]
+    },
+    "corner_recovery": {
+      "n": 32,
+      "median": 21776785.0,
+      "p95": 23629289,
+      "max": 23821199,
+      "outcomes": [
+        [
+          "EXECUTE",
+          "rotation_escape_prefix"
+        ]
+      ]
+    }
+  }
+}

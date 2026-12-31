@@ -1,0 +1,53 @@
+{
+  "raw_missing_free_cells": 294,
+  "certified_unobservable": 290,
+  "remaining_potentially_observable": 4,
+  "potential_witnesses": [
+    {
+      "cell": [
+        5.8125,
+        2.0625
+      ],
+      "optimistic_viewpoint": [
+        4.474365234375,
+        1.187255859375
+      ]
+    },
+    {
+      "cell": [
+        5.9375,
+        2.1875
+      ],
+      "optimistic_viewpoint": [
+        4.571533203125,
+        1.093505859375
+      ]
+    },
+    {
+      "cell": [
+        5.9375,
+        2.9375
+      ],
+      "optimistic_viewpoint": [
+        5.287841796875,
+        1.312255859375
+      ]
+    },
+    {
+      "cell": [
+        5.6875,
+        3.0625
+      ],
+      "optimistic_viewpoint": [
+        5.302001953125,
+        1.355224609375
+      ]
+    }
+  ],
+  "graph_footprint_radius_m": 0.33459973736035953,
+  "configuration_square_m": 0.015625,
+  "visibility_refinement_depth": 5,
+  "connected_outer_squares": 57938,
+  "visibility_square_queries": 782332,
+  "reachable_observation_exhausted": false
+}

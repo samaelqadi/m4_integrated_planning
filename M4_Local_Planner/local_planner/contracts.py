@@ -52,6 +52,17 @@ class Pose:
 
 
 @dataclass(frozen=True, slots=True)
+class ObservationManeuverRequest:
+    """Optional GP-selected Mapping view and a confirmed-mode egress request.
+
+    Both positions must be validated by planning and Motion Control. The request
+    carries no authority to execute and does not insert or replace graph nodes.
+    """
+    viewpoint: Pose
+    departure: Pose | None = None
+
+
+@dataclass(frozen=True, slots=True)
 class Box:
     """Axis-aligned metric box in the named planning frame."""
     low: tuple[float, float, float]
