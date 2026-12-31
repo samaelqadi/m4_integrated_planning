@@ -252,3 +252,8 @@ Steps 9–11: exact dynamic sweep optimization preserved all 64 paired decisions
 ## Local Planner performance follow-up
 
 Steps 9–11: retained the exact sweep-allocation optimization after 64 paired decisions and 48 paired local missions. The fresh 144-mission method comparison retained Motion Primitives A* and the Global Planner fallback. The separate A* loop trial was excluded after its p95 and total cycles increased in an interleaved repeat. Upstream final-graph source and locked datasets were untouched. See [performance and acceptance evidence](PROFILE_I_LOCAL_OPTIMIZATION.md).
+
+
+## Final Local Planner optimization pass
+
+Steps 9–11: reduced median laptop decision cycles by 14.3% and observed maximum by 13.2%. All 48 matched local missions and eight matched incremental Profile I integrated missions preserved functional results. Five additional packages were compared and the original A* plus Global Planner fallback retained. Upstream graph, V5 and native routing source and locked sets untouched. Two original integrated blockers remain open. See [final optimization evidence](FINAL_LOCAL_OPTIMIZATION.md).

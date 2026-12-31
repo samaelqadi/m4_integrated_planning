@@ -61,9 +61,12 @@ class Box:
     def __post_init__(self) -> None:
         if len(self.low) != 3 or len(self.high) != 3:
             raise ValueError("box endpoints must have three coordinates")
-        if not all(math.isfinite(v) for v in (*self.low, *self.high)):
+        lx, ly, lz = self.low
+        hx, hy, hz = self.high
+        if not (math.isfinite(lx) and math.isfinite(ly) and math.isfinite(lz) and
+                math.isfinite(hx) and math.isfinite(hy) and math.isfinite(hz)):
             raise ValueError("box endpoints must be finite")
-        if any(a > b for a, b in zip(self.low, self.high)):
+        if lx > hx or ly > hy or lz > hz:
             raise ValueError("box lower endpoint exceeds upper endpoint")
 
 

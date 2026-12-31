@@ -7,7 +7,7 @@ import hashlib
 import heapq
 import math
 import random
-from types import MappingProxyType
+from types import MappingProxyType, SimpleNamespace
 
 from .contracts import (Box, Capabilities, CostQuoteProvider, GlobalEdgeTicket, Mode,
                         Movement, ObservationEvidence, Pose, Trajectory)
@@ -1413,7 +1413,7 @@ class LocalPlanner:
             self._count("capability_provider_errors")
             return {"kind": "GLOBAL_REPLAN",
                     "reason": f"Motion Control capability provider unavailable: {type(exc).__name__}"}
-        request = type("PlanningRequest", (), {})()
+        request = SimpleNamespace()
         request.ticket, request.evidence, request.confirmed_pose = ticket, evidence, confirmed_pose
         request.capabilities = capabilities
         request.sample_offsets=tuple(self.params.get("sample_offsets",(.10,.25,.45)))
@@ -1455,8 +1455,6 @@ class LocalPlanner:
             direct_error = str(exc)
         direct_rejection=None
         direct_safe=(direct is not None and candidate_safe(direct))
-        direct_static_blocked=_direct_hits_observed_static_obstacle(
-            direct,evidence,capabilities)
         if direct_safe:
             decision,error=self._price_and_authorize(
                 [(direct,"original_directed_movement")],ticket,evidence,confirmed_pose)
@@ -1558,6 +1556,7 @@ class LocalPlanner:
                 break
 
         if not any_safe:
+            direct_static_blocked = _direct_hits_observed_static_obstacle(direct,evidence,capabilities)
             # A safe prefix is a bounded local action that ends at a confirmed,
             # stoppable pose. New evidence is required before planning the rest.
             prefix_routes=list(rejected_paths)+[_direct_path(ticket)]

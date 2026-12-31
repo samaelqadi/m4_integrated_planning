@@ -1,0 +1,69 @@
+{
+  "seed": 433455,
+  "comparisons": 2400,
+  "accepted": 1716,
+  "rejected": 684,
+  "mismatches": 0,
+  "by_evidence": {
+    "WALK_clear": {
+      "comparisons": 200,
+      "accepted": 196,
+      "rejected": 4
+    },
+    "WALK_partitioned": {
+      "comparisons": 200,
+      "accepted": 196,
+      "rejected": 4
+    },
+    "WALK_static": {
+      "comparisons": 200,
+      "accepted": 160,
+      "rejected": 40
+    },
+    "WALK_tracked_dynamic": {
+      "comparisons": 200,
+      "accepted": 171,
+      "rejected": 29
+    },
+    "WALK_untracked_dynamic": {
+      "comparisons": 200,
+      "accepted": 54,
+      "rejected": 146
+    },
+    "WALK_occluded": {
+      "comparisons": 200,
+      "accepted": 100,
+      "rejected": 100
+    },
+    "FLY_clear": {
+      "comparisons": 200,
+      "accepted": 188,
+      "rejected": 12
+    },
+    "FLY_partitioned": {
+      "comparisons": 200,
+      "accepted": 188,
+      "rejected": 12
+    },
+    "FLY_static": {
+      "comparisons": 200,
+      "accepted": 172,
+      "rejected": 28
+    },
+    "FLY_tracked_dynamic": {
+      "comparisons": 200,
+      "accepted": 155,
+      "rejected": 45
+    },
+    "FLY_untracked_dynamic": {
+      "comparisons": 200,
+      "accepted": 64,
+      "rejected": 136
+    },
+    "FLY_occluded": {
+      "comparisons": 200,
+      "accepted": 72,
+      "rejected": 128
+    }
+  }
+}

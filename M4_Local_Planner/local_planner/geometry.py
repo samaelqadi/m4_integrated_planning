@@ -164,8 +164,10 @@ def _remove_known_box(piece: Box, region: Box):
 
 
 def _expanded_region_bounds(region):
-    return (tuple(math.nextafter(value, -math.inf) for value in region.low),
-            tuple(math.nextafter(value, math.inf) for value in region.high))
+    lx, ly, lz = region.low
+    hx, hy, hz = region.high
+    return ((math.nextafter(lx, -math.inf), math.nextafter(ly, -math.inf), math.nextafter(lz, -math.inf)),
+            (math.nextafter(hx, math.inf), math.nextafter(hy, math.inf), math.nextafter(hz, math.inf)))
 
 
 def _swept_box_covered(a, b, body: Box, regions, counters, *, expanded_bounds=None):
@@ -179,11 +181,14 @@ def _swept_box_covered(a, b, body: Box, regions, counters, *, expanded_bounds=No
     ex, ey, ez = sweep.high
     uncovered = [sweep]
     if expanded_bounds is None:
-        expanded_bounds = (
-            _expanded_region_bounds(region) for region in regions
-            if not any(math.nextafter(lo, -math.inf) >= end or
-                       math.nextafter(hi, math.inf) <= start
-                       for lo, hi, start, end in zip(region.low, region.high, sweep.low, sweep.high)))
+        if isinstance(regions, (tuple, list)) and len(regions) == 1:
+            expanded_bounds = (_expanded_region_bounds(regions[0]),)
+        else:
+            expanded_bounds = (
+                _expanded_region_bounds(region) for region in regions
+                if not any(math.nextafter(lo, -math.inf) >= end or
+                           math.nextafter(hi, math.inf) <= start
+                           for lo, hi, start, end in zip(region.low, region.high, sweep.low, sweep.high)))
     for low, high in expanded_bounds:
         # The mapping fixture removes blocked closed boxes using nextafter()
         # at their faces. Restore the single representable boundary step
@@ -200,7 +205,8 @@ def _swept_box_covered(a, b, body: Box, regions, counters, *, expanded_bounds=No
         # A single region containing the entire swept bounding box removes
         # every remaining piece in the same union-coverage calculation.
         if (lx <= sx < ex <= hx and ly <= sy < ey <= hy and lz <= sz < ez <= hz
-                and all(math.isfinite(v) for v in (*low, *high))):
+                and math.isfinite(lx) and math.isfinite(ly) and math.isfinite(lz)
+                and math.isfinite(hx) and math.isfinite(hy) and math.isfinite(hz)):
             counters["envelope_coverage_piece_checks"] = counters.get(
                 "envelope_coverage_piece_checks", 0) + len(uncovered)
             counters["envelope_coverage_containment_hits"] = counters.get(
@@ -231,7 +237,10 @@ def _relative_envelope_intervals(yaw_start, turn, count, body):
     for i in range(count):
         yaw = yaw_start + turn * (i + .5) / count
         c, s = math.cos(yaw), math.sin(yaw)
-        xs, ys = zip(*((c*x - s*y, s*x + c*y) for x in (x0, x1) for y in (y0, y1)))
+        cx0, cx1, sy0, sy1 = c*x0, c*x1, s*y0, s*y1
+        sx0, sx1, cy0, cy1 = s*x0, s*x1, c*y0, c*y1
+        xs = (cx0 - sy0, cx0 - sy1, cx1 - sy0, cx1 - sy1)
+        ys = (sx0 + cy0, sx0 + cy1, sx1 + cy0, sx1 + cy1)
         box = Box((min(xs) - drift, min(ys) - drift, z0),
                   (max(xs) + drift, max(ys) + drift, z1))
         left, right = i / count, (i + 1) / count
@@ -341,18 +350,24 @@ def _static_envelope_interval_safe(p0, p1, body_box, occupied, radius, evidence,
                        for lo, hi, sig in zip(body_box.low, body_box.high, localization))
         if not _sensor_supports_interval(add(p0, offset), add(p1, offset), extent, evidence, counters):
             return False
-    for obstacle in evidence.observed_obstacles:
-        counters["observed_obstacle_checks"] = counters.get("observed_obstacle_checks", 0) + 1
+    checked = 0
+    for checked, obstacle in enumerate(evidence.observed_obstacles, 1):
         if (_box_segment_hits(p0, p1, body_box, obstacle, static_margin) and
                 _horizontal_sweep_may_hit(p0, p1, radius, obstacle, static_margin)):
+            counters["observed_obstacle_checks"] = counters.get("observed_obstacle_checks", 0) + checked
             counters["envelope_static_rejects"] = counters.get("envelope_static_rejects", 0) + 1
             return False
-    for obstacle in unknowns:
-        counters["unknown_region_checks"] = counters.get("unknown_region_checks", 0) + 1
+    if checked:
+        counters["observed_obstacle_checks"] = counters.get("observed_obstacle_checks", 0) + checked
+    checked = 0
+    for checked, obstacle in enumerate(unknowns, 1):
         if (_box_segment_hits(p0, p1, body_box, obstacle, localization) and
                 _horizontal_sweep_may_hit(p0, p1, radius, obstacle, localization)):
+            counters["unknown_region_checks"] = counters.get("unknown_region_checks", 0) + checked
             counters["envelope_unknown_rejects"] = counters.get("envelope_unknown_rejects", 0) + 1
             return False
+    if checked:
+        counters["unknown_region_checks"] = counters.get("unknown_region_checks", 0) + checked
     return True
 
 
@@ -366,7 +381,7 @@ def _axis_separation_certifies_clear(a, b, box, radius):
     if not math.isfinite(radius) or radius < 0.0:
         return False
     for x, y, lo, hi in zip(a, b, box.low, box.high):
-        if not all(math.isfinite(v) for v in (x, y, lo, hi)):
+        if not (math.isfinite(x) and math.isfinite(y) and math.isfinite(lo) and math.isfinite(hi)):
             continue
         gap = max(lo - max(x, y), min(x, y) - hi)
         tolerance = 8.0 * math.ulp(max(abs(x), abs(y), abs(lo), abs(hi), radius))

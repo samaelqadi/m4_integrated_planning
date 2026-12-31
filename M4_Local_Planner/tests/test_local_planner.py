@@ -88,6 +88,38 @@ def evidence(t,*,unknown=(),observed=(),sigma=(.05,.05,.05),uncertainty=.1):
         sigma,uncertainty)
 
 
+def test_static_blockage_probe_is_deferred_until_reobservation(monkeypatch):
+    from local_planner import algorithms
+
+    checked = []
+    original = algorithms._direct_hits_observed_static_obstacle
+
+    def observe_probe(*args):
+        checked.append(args[0])
+        return original(*args)
+
+    class Quote:
+        def quote(self, trajectory):
+            return math.fsum(trajectory.durations_s)
+
+    monkeypatch.setattr(algorithms, "_direct_hits_observed_static_obstacle", observe_probe)
+    t = ticket()
+    caps = capabilities()
+    planner = LocalPlanner.for_m4(SimMotionControl(caps), Quote())
+    clear = evidence(t, observed=(Box((.3, 1., -1.), (.6, 1.3, 1.)),))
+    direct = planner.plan(t, clear, t.source)
+    assert direct["kind"] == "EXECUTE"
+    assert direct["source"] == "original_directed_movement"
+    assert checked == []
+
+    blocked = evidence(t, observed=(Box((.45, -2., -2.), (.65, 2., 2.)),))
+    decision = planner.plan(t, blocked, t.source)
+    assert len(checked) == 1
+    if decision["kind"] == "EXECUTE":
+        assert decision["source"] != "original_directed_movement"
+        assert trajectory_evidence_safe(decision["trajectory"], blocked, caps, {})
+
+
 def test_planner_provider_unknown_margin_contract_regression():
     """A prior margin mismatch approved a path the executor rejected."""
     t=ticket()

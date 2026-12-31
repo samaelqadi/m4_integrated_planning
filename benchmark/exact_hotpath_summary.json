@@ -1,0 +1,544 @@
+{
+  "locked_used": false,
+  "graph_source": "b3bbca0a60b63ae4ad99be7549bc63ef89587c34",
+  "integrated_profile": "I",
+  "measurement": "Windows QueryProcessCycleTime",
+  "isolated_decision_cycles": {
+    "baseline": {
+      "n": 64,
+      "median": 647931662.5,
+      "p95": 2484485542,
+      "p99": 2890870221,
+      "max": 2890870221,
+      "sum": 58943017493
+    },
+    "optimized": {
+      "n": 64,
+      "median": 555000565.0,
+      "p95": 2204113507,
+      "p99": 2510032109,
+      "max": 2510032109,
+      "sum": 50612470577
+    },
+    "reduction_pct": {
+      "median": 14.342731321607548,
+      "p95": 11.284913124280116,
+      "p99": 13.17382251314837,
+      "max": 13.17382251314837,
+      "sum": 14.133220982433292
+    }
+  },
+  "median_paired_configuration_reduction_pct": {
+    "estimate": 13.844945665431025,
+    "bootstrap_ci95": [
+      11.031717338796293,
+      17.543410853953624
+    ],
+    "configurations": 16
+  },
+  "geometry_parity": {
+    "seed": 433455,
+    "comparisons": 2400,
+    "accepted": 1716,
+    "rejected": 684,
+    "mismatches": 0,
+    "by_evidence": {
+      "WALK_clear": {
+        "comparisons": 200,
+        "accepted": 196,
+        "rejected": 4
+      },
+      "WALK_partitioned": {
+        "comparisons": 200,
+        "accepted": 196,
+        "rejected": 4
+      },
+      "WALK_static": {
+        "comparisons": 200,
+        "accepted": 160,
+        "rejected": 40
+      },
+      "WALK_tracked_dynamic": {
+        "comparisons": 200,
+        "accepted": 171,
+        "rejected": 29
+      },
+      "WALK_untracked_dynamic": {
+        "comparisons": 200,
+        "accepted": 54,
+        "rejected": 146
+      },
+      "WALK_occluded": {
+        "comparisons": 200,
+        "accepted": 100,
+        "rejected": 100
+      },
+      "FLY_clear": {
+        "comparisons": 200,
+        "accepted": 188,
+        "rejected": 12
+      },
+      "FLY_partitioned": {
+        "comparisons": 200,
+        "accepted": 188,
+        "rejected": 12
+      },
+      "FLY_static": {
+        "comparisons": 200,
+        "accepted": 172,
+        "rejected": 28
+      },
+      "FLY_tracked_dynamic": {
+        "comparisons": 200,
+        "accepted": 155,
+        "rejected": 45
+      },
+      "FLY_untracked_dynamic": {
+        "comparisons": 200,
+        "accepted": 64,
+        "rejected": 136
+      },
+      "FLY_occluded": {
+        "comparisons": 200,
+        "accepted": 72,
+        "rejected": 128
+      }
+    }
+  },
+  "distance_parity": {
+    "seed": 433455,
+    "distance_comparisons": 20000,
+    "identical": 20000,
+    "axis_clearance_certificates": 13707,
+    "false_clearance_certificates": 0
+  },
+  "local_ticket_regression": {
+    "completed": 32,
+    "mission_completion_verified": 32,
+    "unsafe_approvals": 0,
+    "execution_collisions": 0,
+    "execution_unverified": 0,
+    "decisions": 67,
+    "recovered_faults": 4,
+    "pairs": 48
+  },
+  "local_ticket_completed_process_cycles": {
+    "baseline": {
+      "n": 32,
+      "median": 583213072.0,
+      "p95": 4429582952,
+      "p99": 4482797977,
+      "max": 4482797977,
+      "sum": 33866109849
+    },
+    "optimized": {
+      "n": 32,
+      "median": 228090565.0,
+      "p95": 2918488035,
+      "p99": 3573228682,
+      "max": 3573228682,
+      "sum": 22313611671
+    },
+    "reduction_pct": {
+      "median": 60.890697422502214,
+      "p95": 34.113706264778855,
+      "p99": 20.290213827764468,
+      "max": 20.290213827764468,
+      "sum": 34.11226807421792
+    }
+  },
+  "local_ticket_plan_cycles": {
+    "baseline": {
+      "n": 67,
+      "median": 125750459,
+      "p95": 637362837,
+      "p99": 1535865146,
+      "max": 1535865146,
+      "sum": 14136658176
+    },
+    "optimized": {
+      "n": 67,
+      "median": 52352379,
+      "p95": 517405672,
+      "p99": 1224586398,
+      "max": 1224586398,
+      "sum": 7969845877
+    },
+    "reduction_pct": {
+      "median": 58.36804142400784,
+      "p95": 18.820859647955913,
+      "p99": 20.26732287080626,
+      "max": 20.26732287080626,
+      "sum": 43.62284368924958
+    }
+  },
+  "peaks_python_bytes": {
+    "baseline": {
+      "n": 8,
+      "median": 1289984.0,
+      "p95": 4631924,
+      "p99": 4631924,
+      "max": 4631924,
+      "sum": 14482920
+    },
+    "optimized": {
+      "n": 8,
+      "median": 1285804.0,
+      "p95": 4629952,
+      "p99": 4629952,
+      "max": 4629952,
+      "sum": 14444616
+    },
+    "reduction_pct": {
+      "median": 0.32403502679102525,
+      "p95": 0.042574100956749295,
+      "p99": 0.042574100956749295,
+      "max": 0.042574100956749295,
+      "sum": 0.26447705296998025
+    }
+  },
+  "integrated_missions": [
+    {
+      "scenario": "complex_profile_i_development_v1-bottleneck_maze-13",
+      "outcome": "UNRESOLVED",
+      "rotation_enabled": true,
+      "moves": 224,
+      "graph_profile": "I",
+      "mission_completion_verified": false,
+      "mission_completion_seen_free_cells": 1642,
+      "mission_completion_required_free_cells": 2075,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "mission_v5_cost": 39.303214386824706,
+      "independent_oracle_executed_segments": 224,
+      "mission_peak_traced_bytes": [
+        null,
+        null
+      ],
+      "process_peak_rss_kib": [
+        170732,
+        170000
+      ]
+    },
+    {
+      "scenario": "complex_profile_i_development_v1-mixed_clutter-13",
+      "outcome": "NO_REACHABLE_TARGET",
+      "rotation_enabled": false,
+      "moves": 18,
+      "graph_profile": "I",
+      "mission_completion_verified": false,
+      "mission_completion_seen_free_cells": 622,
+      "mission_completion_required_free_cells": 2176,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "mission_v5_cost": 2.30625,
+      "independent_oracle_executed_segments": 20,
+      "mission_peak_traced_bytes": [
+        null,
+        null
+      ],
+      "process_peak_rss_kib": [
+        162864,
+        163364
+      ]
+    },
+    {
+      "scenario": "complex_profile_i_development_v1-mixed_clutter-13",
+      "outcome": "UNRESOLVED",
+      "rotation_enabled": true,
+      "moves": 223,
+      "graph_profile": "I",
+      "mission_completion_verified": false,
+      "mission_completion_seen_free_cells": 2101,
+      "mission_completion_required_free_cells": 2176,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "mission_v5_cost": 36.89480998290196,
+      "independent_oracle_executed_segments": 224,
+      "mission_peak_traced_bytes": [
+        null,
+        null
+      ],
+      "process_peak_rss_kib": [
+        216204,
+        216612
+      ]
+    },
+    {
+      "scenario": "complex_profile_i_development_v1-room_loop-13",
+      "outcome": "UNRESOLVED",
+      "rotation_enabled": true,
+      "moves": 224,
+      "graph_profile": "I",
+      "mission_completion_verified": false,
+      "mission_completion_seen_free_cells": 1609,
+      "mission_completion_required_free_cells": 2207,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "mission_v5_cost": 40.915364912447494,
+      "independent_oracle_executed_segments": 224,
+      "mission_peak_traced_bytes": [
+        null,
+        null
+      ],
+      "process_peak_rss_kib": [
+        162480,
+        163364
+      ]
+    },
+    {
+      "scenario": "development-gap_off-152",
+      "outcome": "NO_REACHABLE_TARGET",
+      "rotation_enabled": false,
+      "moves": 4,
+      "graph_profile": "I",
+      "mission_completion_verified": false,
+      "mission_completion_seen_free_cells": 3503,
+      "mission_completion_required_free_cells": 5564,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "mission_v5_cost": 0.5,
+      "independent_oracle_executed_segments": 4,
+      "mission_peak_traced_bytes": [
+        4962230,
+        4963709
+      ],
+      "process_peak_rss_kib": [
+        216764,
+        217224
+      ]
+    },
+    {
+      "scenario": "development-gap_on-152",
+      "outcome": "COMPLETE",
+      "rotation_enabled": true,
+      "moves": 22,
+      "graph_profile": "I",
+      "mission_completion_verified": true,
+      "mission_completion_seen_free_cells": 5564,
+      "mission_completion_required_free_cells": 5564,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "mission_v5_cost": 31.169197647485564,
+      "independent_oracle_executed_segments": 32,
+      "mission_peak_traced_bytes": [
+        13569805,
+        13568609
+      ],
+      "process_peak_rss_kib": [
+        177596,
+        177124
+      ]
+    },
+    {
+      "scenario": "development-straight_partial_off-None",
+      "outcome": "COMPLETE",
+      "rotation_enabled": false,
+      "moves": 17,
+      "graph_profile": "I",
+      "mission_completion_verified": true,
+      "mission_completion_seen_free_cells": 4680,
+      "mission_completion_required_free_cells": 4680,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "mission_v5_cost": 2.18125,
+      "independent_oracle_executed_segments": 18,
+      "mission_peak_traced_bytes": [
+        8871597,
+        8906313
+      ],
+      "process_peak_rss_kib": [
+        216764,
+        217224
+      ]
+    }
+  ],
+  "integrated_open_banks": {
+    "outcome": "COMPLETE",
+    "rotation_enabled": true,
+    "moves": 50,
+    "graph_profile": "I",
+    "mission_completion_verified": true,
+    "mission_completion_seen_free_cells": 6480,
+    "mission_completion_required_free_cells": 6480,
+    "unsafe_approvals": 0,
+    "execution_collisions": 0,
+    "execution_unverified": 0,
+    "mission_v5_cost": 30.642739993737315,
+    "independent_oracle_executed_segments": 58,
+    "mission_peak_traced_bytes": [
+      null,
+      null
+    ],
+    "process_peak_rss_kib": [
+      135764,
+      135728
+    ],
+    "air_moves": [
+      "TAKEOFF",
+      "FLY",
+      "FLY",
+      "FLY",
+      "LAND"
+    ]
+  },
+  "portfolio_comparison": {
+    "continuous_sampling_then_primitive": {
+      "completed": 11,
+      "mission_completion_verified": 11,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "decisions": 45,
+      "recovered_faults": 4,
+      "trials": 24,
+      "shared_completions": 11,
+      "median_v5_difference_vs_astar": 8.206153951981218,
+      "total_v5_difference_vs_astar": 68.06728202898137,
+      "completed_cases_with_higher_v5_cost": 7,
+      "mission_peak_python_bytes": {
+        "n": 24,
+        "median": 609847.5,
+        "p95": 4456830,
+        "p99": 4508366,
+        "max": 4508366,
+        "sum": 25974872
+      },
+      "mission_geometry_segments": {
+        "n": 24,
+        "median": 150.0,
+        "p95": 2856,
+        "p99": 6943,
+        "max": 6943,
+        "sum": 24345
+      }
+    },
+    "deterministic_sampling_then_primitive": {
+      "completed": 12,
+      "mission_completion_verified": 12,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "decisions": 35,
+      "recovered_faults": 4,
+      "trials": 24,
+      "shared_completions": 12,
+      "median_v5_difference_vs_astar": 0.0,
+      "total_v5_difference_vs_astar": 35.600540763405434,
+      "completed_cases_with_higher_v5_cost": 5,
+      "mission_peak_python_bytes": {
+        "n": 24,
+        "median": 137964.5,
+        "p95": 4465142,
+        "p99": 4662547,
+        "max": 4662547,
+        "sum": 21905990
+      },
+      "mission_geometry_segments": {
+        "n": 24,
+        "median": 42.0,
+        "p95": 5259,
+        "p99": 5432,
+        "max": 5432,
+        "sum": 20714
+      }
+    },
+    "motion_primitive_search": {
+      "completed": 12,
+      "mission_completion_verified": 12,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "decisions": 35,
+      "recovered_faults": 4,
+      "trials": 24,
+      "shared_completions": 12,
+      "median_v5_difference_vs_astar": 0.0,
+      "total_v5_difference_vs_astar": 0.0,
+      "completed_cases_with_higher_v5_cost": 0,
+      "mission_peak_python_bytes": {
+        "n": 24,
+        "median": 411372.5,
+        "p95": 4414998,
+        "p99": 4614777,
+        "max": 4614777,
+        "sum": 29496910
+      },
+      "mission_geometry_segments": {
+        "n": 24,
+        "median": 320.5,
+        "p95": 5183,
+        "p99": 5322,
+        "max": 5322,
+        "sum": 23507
+      }
+    },
+    "primitive_then_continuous_sampling": {
+      "completed": 11,
+      "mission_completion_verified": 11,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "decisions": 45,
+      "recovered_faults": 4,
+      "trials": 24,
+      "shared_completions": 11,
+      "median_v5_difference_vs_astar": 0.0,
+      "total_v5_difference_vs_astar": 0.16256250784082482,
+      "completed_cases_with_higher_v5_cost": 1,
+      "mission_peak_python_bytes": {
+        "n": 24,
+        "median": 896418.0,
+        "p95": 4360486,
+        "p99": 4605923,
+        "max": 4605923,
+        "sum": 33567204
+      },
+      "mission_geometry_segments": {
+        "n": 24,
+        "median": 524.0,
+        "p95": 5322,
+        "p99": 6943,
+        "max": 6943,
+        "sum": 31545
+      }
+    },
+    "primitive_then_deterministic_sampling": {
+      "completed": 12,
+      "mission_completion_verified": 12,
+      "unsafe_approvals": 0,
+      "execution_collisions": 0,
+      "execution_unverified": 0,
+      "decisions": 35,
+      "recovered_faults": 4,
+      "trials": 24,
+      "shared_completions": 12,
+      "median_v5_difference_vs_astar": 0.0,
+      "total_v5_difference_vs_astar": 0.0,
+      "completed_cases_with_higher_v5_cost": 0,
+      "mission_peak_python_bytes": {
+        "n": 24,
+        "median": 546154.0,
+        "p95": 4414830,
+        "p99": 4585555,
+        "max": 4585555,
+        "sum": 29981516
+      },
+      "mission_geometry_segments": {
+        "n": 24,
+        "median": 382.5,
+        "p95": 5183,
+        "p99": 5322,
+        "max": 5322,
+        "sum": 23821
+      }
+    }
+  }
+}
