@@ -1,0 +1,197 @@
+{
+  "ground_details": [
+    {
+      "xy": [
+        3.1875,
+        0.0625
+      ],
+      "air_solid_column": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "observed": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "fully_solid": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "xy": [
+        3.3125,
+        0.0625
+      ],
+      "air_solid_column": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "observed": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "fully_solid": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "xy": [
+        3.1875,
+        0.1875
+      ],
+      "air_solid_column": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "observed": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "fully_solid": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "xy": [
+        3.3125,
+        0.1875
+      ],
+      "air_solid_column": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "observed": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "fully_solid": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "xy": [
+        3.1875,
+        0.3125
+      ],
+      "air_solid_column": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "observed": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "fully_solid": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "xy": [
+        3.3125,
+        0.3125
+      ],
+      "air_solid_column": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "observed": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "fully_solid": [
+        true,
+        true,
+        false,
+        false
+      ]
+    }
+  ],
+  "missing_ground": 6,
+  "missing_air": 1,
+  "ground_positions": [
+    [
+      3.1875,
+      0.0625
+    ],
+    [
+      3.3125,
+      0.0625
+    ],
+    [
+      3.1875,
+      0.1875
+    ],
+    [
+      3.3125,
+      0.1875
+    ],
+    [
+      3.1875,
+      0.3125
+    ],
+    [
+      3.3125,
+      0.3125
+    ]
+  ],
+  "certified_excluded_missing_air": 0,
+  "oracle_excluded_missing_air": 0,
+  "air_components": [
+    {
+      "count": 1,
+      "bounds": [
+        [
+          3.0625,
+          2.0625,
+          1.5625
+        ],
+        [
+          3.0625,
+          2.0625,
+          1.5625
+        ]
+      ],
+      "certified_excluded": 0,
+      "oracle_excluded": 0
+    }
+  ]
+}

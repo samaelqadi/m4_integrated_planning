@@ -1,0 +1,154 @@
+{
+  "mission": "NO_REACHABLE_TARGET",
+  "observed": 602,
+  "unobserved": 1625,
+  "optimistic_forward_interval_m": [
+    0.6875,
+    3.141
+  ],
+  "within_range": 88,
+  "unobserved_visible_from_any_forward_pose": 20,
+  "witnesses": [
+    {
+      "cell": [
+        4.8125,
+        0.1875
+      ],
+      "viewpoint_x": 3.1354490168751576
+    },
+    {
+      "cell": [
+        4.8125,
+        0.3125
+      ],
+      "viewpoint_x": 3.103150708602832
+    },
+    {
+      "cell": [
+        4.8125,
+        0.4375
+      ],
+      "viewpoint_x": 3.080449192431123
+    },
+    {
+      "cell": [
+        4.8125,
+        0.9375
+      ],
+      "viewpoint_x": 3.080449192431123
+    },
+    {
+      "cell": [
+        3.9375,
+        1.9375
+      ],
+      "viewpoint_x": 2.712755128608411
+    },
+    {
+      "cell": [
+        0.8125,
+        2.4375
+      ],
+      "viewpoint_x": 0.8125
+    },
+    {
+      "cell": [
+        0.9375,
+        2.4375
+      ],
+      "viewpoint_x": 0.9375
+    },
+    {
+      "cell": [
+        1.0625,
+        2.4375
+      ],
+      "viewpoint_x": 1.0625
+    },
+    {
+      "cell": [
+        1.1875,
+        2.4375
+      ],
+      "viewpoint_x": 1.1875
+    },
+    {
+      "cell": [
+        1.3125,
+        2.4375
+      ],
+      "viewpoint_x": 1.3125
+    },
+    {
+      "cell": [
+        1.4375,
+        2.4375
+      ],
+      "viewpoint_x": 1.4375
+    },
+    {
+      "cell": [
+        1.5625,
+        2.4375
+      ],
+      "viewpoint_x": 1.5625
+    },
+    {
+      "cell": [
+        1.6875,
+        2.4375
+      ],
+      "viewpoint_x": 1.6875
+    },
+    {
+      "cell": [
+        1.8125,
+        2.4375
+      ],
+      "viewpoint_x": 1.8125
+    },
+    {
+      "cell": [
+        1.9375,
+        2.4375
+      ],
+      "viewpoint_x": 1.9375
+    },
+    {
+      "cell": [
+        2.0625,
+        2.4375
+      ],
+      "viewpoint_x": 2.0625
+    },
+    {
+      "cell": [
+        2.6875,
+        2.4375
+      ],
+      "viewpoint_x": 2.6875
+    },
+    {
+      "cell": [
+        2.8125,
+        2.4375
+      ],
+      "viewpoint_x": 2.8125
+    },
+    {
+      "cell": [
+        2.9375,
+        2.4375
+      ],
+      "viewpoint_x": 2.9375
+    },
+    {
+      "cell": [
+        3.0625,
+        2.4375
+      ],
+      "viewpoint_x": 3.0625
+    }
+  ],
+  "restriction": "no rotation, no steering, no flight; disregard uncertainty and dynamic obstacles"
+}

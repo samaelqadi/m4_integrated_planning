@@ -262,3 +262,21 @@ Steps 9–11: reduced median laptop decision cycles by 14.3% and observed maximu
 ## Rescue mission termination follow-up
 
 Full mission qualification has no default decision-count limit. The uncapped room loop and rotation-enabled mixed clutter completed. Maze stopped with no reachable target; the independent graph witness found no remaining safely reachable observation on the reconstructed graph. Human-size exclusion uses an explicit conservative simulation proxy and independently certified solid geometry, with separate raw and rescue-relevant coverage. Graph Generation, V5, native Global Planner, Local Planner safety and locked sets are preserved. See [mission stop and rescue-relevance policy](RESCUE_MISSION_TERMINATION.md).
+
+## Fixed-heading capability and terminal recovery follow-up
+
+| Step | Status and evidence |
+| --- | --- |
+| 1. Interfaces | Verified existing directed Global Planner tickets and Motion Control authorization. |
+| 2. Constraints and safety | Corrected rotation-disabled WALK to straight forward motion, with independent simulated provider validation. |
+| 3. Obstacle representation | Incremental observed grids, static/dynamic obstacles and full body swept checks retained. |
+| 4. Primary | Motion Primitives A* retained from previous matched comparison. |
+| 5. Fallback | Global Planner replanning retained; invalid detour search skipped when steering unavailable. |
+| 6. Activation | Safe straight prefixes, wait and fallback still use current explicit capabilities. |
+| 7. Recovery | Added development edge-interior observation targets and independently certified flight-return authorization. |
+| 8. Execution feedback | Confirmed pose reanchor and existing stale/duplicate/partial/cancellation handling retained. |
+| 9. Optimization | 64 actual laptop cycle measurements per version, 48 parity matches for other movement cases. |
+| 10. Validation | 194 integrated tests passed (including three new fixture tests); obstructed-flight coverage passed (10559/10559), maze coverage remains open. |
+| 11. Integration | Current final-graph source and Profile I intact; physical transition/controller acceptance remains open. |
+
+See [Profile I recovery and fixed-heading qualification](../PROFILE_I_RECOVERY.md).

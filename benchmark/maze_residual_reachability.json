@@ -1,0 +1,52 @@
+{
+  "missing_free_cells": 301,
+  "resolution_m": 0.0625,
+  "probe": {
+    "observed": {
+      "admissible_centres": 3777,
+      "reachable_centres": 3750,
+      "missing_cells_visible": 2,
+      "examples": [
+        {
+          "pose": [
+            5.28125,
+            1.28125,
+            0.0
+          ],
+          "new_free_cells": 1
+        },
+        {
+          "pose": [
+            4.53125,
+            1.15625,
+            0.0
+          ],
+          "new_free_cells": 1
+        }
+      ]
+    },
+    "oracle_only_truth": {
+      "admissible_centres": 4486,
+      "reachable_centres": 3750,
+      "missing_cells_visible": 2,
+      "examples": [
+        {
+          "pose": [
+            5.28125,
+            1.28125,
+            0.0
+          ],
+          "new_free_cells": 1
+        },
+        {
+          "pose": [
+            4.53125,
+            1.15625,
+            0.0
+          ],
+          "new_free_cells": 1
+        }
+      ]
+    }
+  }
+}

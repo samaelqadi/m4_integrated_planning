@@ -1,0 +1,26 @@
+{
+  "unknown_components_with_missing_free_cells": [
+    {
+      "unknown_cells": 45,
+      "missing_free_cells": 1,
+      "bounds_m": [
+        [
+          2.9375,
+          0.8125,
+          1.3125
+        ],
+        [
+          3.0625,
+          2.0625,
+          1.5625
+        ]
+      ],
+      "extents_m": [
+        0.25,
+        1.375,
+        0.375
+      ]
+    }
+  ],
+  "unknown_cells": 162
+}

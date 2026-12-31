@@ -13,7 +13,7 @@ from .contracts import (Box, Capabilities, CostQuoteProvider, GlobalEdgeTicket, 
                         Movement, ObservationEvidence, Pose, Trajectory)
 from .geometry import (add, distance, dot, norm, norm2, scale, segment_box_distance_sq,
                        segment_evidence_safe, sub, trajectory_digest,
-                       trajectory_evidence_safe, SweepEvidenceCache)
+                       trajectory_evidence_safe, SweepEvidenceCache, fixed_heading_crawl_safe)
 from .motion_models import MotionControlInput, MotionModelProvider
 
 
@@ -70,44 +70,6 @@ def _remove_duplicates(points):
     return out
 
 
-def _quadratic(a, control, b, t):
-    u = 1.0 - t
-    return tuple(u*u*x + 2*u*t*c + t*t*y for x, c, y in zip(a, control, b))
-
-
-def _round_corners(points, capabilities: Capabilities, mode: Mode, counters):
-    """Approximate nonholonomic bends by sampled quadratic fillets."""
-    if len(points) < 3:
-        return points
-    speed = capabilities.speed(mode) or 0.0
-    yaw_rate = capabilities.yaw_rate(mode) or 0.0
-    if speed <= 0 or yaw_rate <= 0:
-        return points
-    turn_radius = speed / yaw_rate
-    out = [points[0]]
-    for previous, corner, following in zip(points, points[1:], points[2:]):
-        before = sub(corner, previous)
-        after = sub(following, corner)
-        l1, l2 = norm(before), norm(after)
-        if l1 <= 1e-9 or l2 <= 1e-9:
-            continue
-        u, v = scale(before, 1/l1), scale(after, 1/l2)
-        angle = math.acos(min(1.0, max(-1.0, dot(u, v))))
-        if angle < 1e-3 or abs(math.pi - angle) < 1e-3:
-            out.append(corner)
-            continue
-        tangent = min(.28 * min(l1, l2), max(.08 * min(l1, l2), turn_radius * math.tan(angle/2)))
-        pre, post = sub(corner, scale(u, tangent)), add(corner, scale(v, tangent))
-        out.append(pre)
-        # Seven interior samples keep yaw changes bounded and expose the full curve to the oracle.
-        for i in range(1, 8):
-            out.append(_quadratic(pre, corner, post, i/8))
-            counters["curve_samples"] = counters.get("curve_samples", 0) + 1
-        out.append(post)
-    out.append(points[-1])
-    return _remove_duplicates(out)
-
-
 def trajectory_from_path(points, ticket: GlobalEdgeTicket, capabilities: Capabilities,
                          counters: dict[str, int], *, complete: bool = True) -> Trajectory:
     """Turn a geometric path into a timed trajectory using provider capabilities."""
@@ -119,8 +81,6 @@ def trajectory_from_path(points, ticket: GlobalEdgeTicket, capabilities: Capabil
         if len(points) < 2:
             raise ValueError("candidate path has no translation")
         movement = Movement.FORWARD if ticket.source.mode is Mode.WALK else Movement.FLY
-    if ticket.source.mode == Mode.WALK and not capabilities.can_rotate:
-        points = _round_corners(points, capabilities, Mode.WALK, counters)
     speed = capabilities.speed(ticket.source.mode)
     if speed is None or speed <= 0:
         raise ValueError("provider supplied no positive movement speed")
@@ -169,6 +129,20 @@ def trajectory_from_path(points, ticket: GlobalEdgeTicket, capabilities: Capabil
                               (movement,Movement.ROTATE),ticket)
         return Trajectory((ticket.source, ticket.target),(transition_duration,),
                           (movement,), ticket)
+
+    if ticket.source.mode is Mode.WALK and not capabilities.can_rotate:
+        destination=ticket.target.xyz() if complete else points[-1]
+        if complete and abs(_delta_yaw(ticket.source.yaw_rad,ticket.target.yaw_rad))>1e-8:
+            raise ValueError("rotation-disabled crawl cannot change heading")
+        endpoints=_remove_duplicates((*points,destination))
+        for xyz in endpoints[1:]:
+            end=ticket.target if complete and xyz==destination else Pose(*xyz,ticket.source.yaw_rad,Mode.WALK)
+            if not fixed_heading_crawl_safe(poses[-1],end):
+                raise ValueError("rotation-disabled crawl requires a fixed forward heading")
+            durations.append(duration_for(distance(poses[-1].xyz(),xyz)))
+            poses.append(end)
+            movements.append(Movement.FORWARD)
+        return Trajectory(tuple(poses),tuple(durations),tuple(movements),ticket)
 
     directions = [_yaw(Pose(*points[i], 0.0, ticket.source.mode),
                        Pose(*points[i+1], 0.0, ticket.source.mode))
@@ -1483,7 +1457,13 @@ class LocalPlanner:
                     "reason":direct_rejection or
                     "directed transition or rotation has no local detour"}
 
-        if self.method=="adaptive_switching":
+        fixed_heading = ticket.source.mode is Mode.WALK and not capabilities.can_rotate
+        if fixed_heading:
+            # There is no alternative spatial route around a blocker without
+            # steering. Keep straight prefixes, authorized waits and global fallback.
+            strategies=()
+            self._count("fixed_heading_detour_search_skipped")
+        elif self.method=="adaptive_switching":
             strategies=adaptive_strategy_order(request)
         elif self.method=="hybrid_portfolio":
             strategies=("hybrid_portfolio",)
@@ -1580,7 +1560,7 @@ class LocalPlanner:
                     if (route_index not in best_prefix or
                             progress>best_prefix[route_index][0]):
                         best_prefix[route_index]=(progress,trajectory)
-            if direct_static_blocked:
+            if direct_static_blocked and not fixed_heading:
                 direct_path=_direct_path(ticket)
                 material_deviation=max(evidence.localization_sigma_m)
                 alternative_routes=[route_index for route_index in best_prefix
@@ -1609,7 +1589,7 @@ class LocalPlanner:
                     return decision
                 if error:
                     last_error=error
-            if (not last_error and self.params.get("local_viewpoint_steps",False)
+            if (not fixed_heading and not last_error and self.params.get("local_viewpoint_steps",False)
                     and evidence.unknown_regions):
                 steps=[trajectory for trajectory in _local_viewpoint_steps(ticket,capabilities,self.counters)
                        if candidate_safe(trajectory)]

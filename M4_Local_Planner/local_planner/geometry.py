@@ -522,6 +522,16 @@ def segment_evidence_safe(a: Pose, b: Pose, duration_s: float, evidence: Observa
     return True
 
 
+def fixed_heading_crawl_safe(a: Pose, b: Pose) -> bool:
+    """A rotation-disabled crawl can advance only along its supplied heading."""
+    if abs(math.remainder(b.yaw_rad-a.yaw_rad, math.tau)) > 1e-8:
+        return False
+    dx,dy=b.x_m-a.x_m,b.y_m-a.y_m
+    if math.hypot(dx,dy) <= 1e-9:
+        return distance(a.xyz(),b.xyz()) <= 1e-9
+    return abs(math.remainder(math.atan2(dy,dx)-a.yaw_rad,math.tau)) <= 1e-8
+
+
 def trajectory_evidence_safe(trajectory: Trajectory, evidence: ObservationEvidence,
                              capabilities: Capabilities, counters: dict[str, int],
                              *, segment_cache=None) -> bool:
@@ -555,6 +565,9 @@ def trajectory_evidence_safe(trajectory: Trajectory, evidence: ObservationEviden
         if movement not in capabilities.movement_types:
             return False
         if a.mode not in capabilities.modes or b.mode not in capabilities.modes:
+            return False
+        if (movement is Movement.FORWARD and a.mode is Mode.WALK and not capabilities.can_rotate
+                and not fixed_heading_crawl_safe(a,b)):
             return False
         if (capabilities.robot_geometry is not None
                 and capabilities.robot_geometry.for_segment(a.mode, b.mode, movement) is None):

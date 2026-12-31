@@ -166,7 +166,7 @@ def test_mpc_campaign_keeps_model_provider_operations_separate():
     from scripts.local_ticket_pilot import _build_cases
 
     item=next(case for case in _build_cases("development") if case.level==2)
-    result=run_mission(item.case,"receding_horizon_kinematic_mpc",False)
+    result=run_mission(item.case,"receding_horizon_kinematic_mpc",True)
 
     assert result["motion_model_provider_operations"]["rollout_calls"]>0
     assert "motion_model.rollout_calls" in result["per_decision_operation_counts"]

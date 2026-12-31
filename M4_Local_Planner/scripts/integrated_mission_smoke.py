@@ -402,9 +402,15 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
                      graph_profile="I", graph_profile_file=None, sensor_offset_m=0.,
                      ground_resolution_m=GROUND_RESOLUTION, resume_record=None,
                      measure_python_peak=True, environment=None, mixed_observer=None,
-                     rescue_exclusion_provider=None, rescue_oracle_exclusions=None):
+                     rescue_exclusion_provider=None, rescue_oracle_exclusions=None,
+                     edge_observation_targets=False, roadmap_recovery=False, mapping_refinement_factor=1):
     if max_decisions is not None and (type(max_decisions) is not int or max_decisions < 0):
         raise ValueError("diagnostic decision limit must be a nonnegative integer or None")
+    if (type(mapping_refinement_factor) is not int or mapping_refinement_factor<1 or
+            (mapping_refinement_factor!=1 and (flight_authorized or mixed_observer is not None or rescue_exclusion_provider is not None or not mapping_viewpoints))):
+        raise ValueError("equivalent raster refinement requires a ground Mapping stream")
+    if edge_observation_targets and (not mapping_viewpoints or not scan_traversed_path or flight_authorized):
+        raise ValueError("edge observation targets require a ground mapping stream and traversed path observations")
     if (rescue_exclusion_provider is None) != (rescue_oracle_exclusions is None):
         raise ValueError("rescue exclusions require a Mapping provider and independent oracle reference")
     if rescue_exclusion_provider is not None and not (mapping_viewpoints or mixed_observer is not None):
@@ -513,6 +519,14 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
             latest_exclusions=tuple(mask.copy() for mask in provided)
             if mixed_observer is not None:
                 mixed_observer.rescue_exclusions=latest_exclusions
+        if mapping_refinement_factor>1:
+            # Equivalent observed geometry. Subdivide each already classified
+            # cell into identical children; unknown cells remain unknown.
+            n=mapping_refinement_factor
+            grid=observed.geometry
+            observed=replace(observed,geometry=replace(grid,rows=grid.rows*n,cols=grid.cols*n,
+                resolution_m=grid.resolution_m/n),occupancy=np.repeat(np.repeat(observed.occupancy,n,axis=0),n,axis=1),
+                elevation_m=np.repeat(np.repeat(observed.elevation_m,n,axis=0),n,axis=1))
         return mixed_observer.publish(observed) if mixed_observer is not None else observed
     world=observed_snapshot()
     def authorize_air(revision,weights):
@@ -524,6 +538,7 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
             if str(getattr(motion.movement,"value",motion.movement)).upper()
                in ("FLY","TAKEOFF","LAND"))
     stack_ref={}
+    graph_seed=SPEC["seed"]
     graph_id="fresh-local-planner-smoke" if resume_record is None else "fresh-local-planner-smoke-resume"
     required_free_masks=[floor.grid==0]
     if (flight_authorized or mixed_observer is not None) and sky is not None:
@@ -546,7 +561,7 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
             authorize_air,profile=graph_profile,profile_file=graph_profile_file,
             sensor_range=None if external_targets else SPEC["range_m"],
             near_range=0. if external_targets else SPEC["range_m"] if panoramic_observation else SPEC["near_m"],
-            seed=SPEC["seed"],rotation_enabled=rotation_enabled,
+            seed=graph_seed,rotation_enabled=rotation_enabled,
             rotation_cost_per_rad=rotation_cost_per_rad,completion_evidence=completion_evidence)
     stack=make_stack()
     stack_ref["stack"]=stack
@@ -637,6 +652,12 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
     waiting_handoff=None
     ticket_observation_waits=0
     mapping_target_revision=0
+    edge_view=None
+    edge_view_seen=0
+    attempted_edge_views=set()
+    edge_view_selections=[]
+    roadmap_attempts={}
+    roadmap_recoveries=[]
     decision_indices = count() if max_decisions is None else range(max_decisions)
     for decision_index in decision_indices:
         if measure_python_peak:
@@ -670,8 +691,23 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
                 targets=(mixed_observer.targets(world,stack.revision,current)
                          if mixed_observer is not None else
                          _observed_mapping_viewpoints(stack.revision.states,world.occupancy,
-                             floor.pitch,visited_views,sensor_offset_m,
+                             world.geometry.resolution_m,visited_views,sensor_offset_m,
                              excluded=latest_exclusions[0] if rescue_exclusion_provider is not None else None))
+                if edge_view is not None:
+                    source,target=edge_view["pose_key"]
+                    if current==target:
+                        attempted_edge_views.add(edge_view["pose_key"])
+                        edge_view=None
+                    elif int(floor.mask.sum())>edge_view_seen:
+                        edge_view=None
+                    else:
+                        desired=target if current==source else source
+                        nominated={i for i,p in stack.revision.states.items() if p==desired}
+                        if nominated:
+                            targets=nominated
+                        else:
+                            attempted_edge_views.add(edge_view["pose_key"])
+                            edge_view=None
                 if not stack.update_targets(stack.id,stack.revision.number,
                         stack.revision.map_revision,adapter.feedback_sequence,mapping_target_revision,targets):
                     reason="Stack rejected the current mapping viewpoint publication"
@@ -771,6 +807,65 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
                 outcome="WAIT_GRAPH"; global_terminal_status=status
                 reason="WAIT_GRAPH persisted after exact confirmed-pose reanchor"
                 break
+            if edge_observation_targets and status in ("NO_REACHABLE_TARGET","UNRESOLVED"):
+                from integration.exploration import edge_observation_target
+                if edge_view is not None:
+                    attempted_edge_views.add(edge_view["pose_key"])
+                visible=lambda samples:_observed_mapping_viewpoints(samples,world.occupancy,
+                    world.geometry.resolution_m,visited_views,sensor_offset_m,
+                    excluded=latest_exclusions[0] if rescue_exclusion_provider is not None else None)
+                directed=((i,a,b,stack._weights[i][0],motion.movement.value)
+                          for i,(a,b,motion) in stack.revision.edges.items() if i in stack._allowed)
+                edge_view=edge_observation_target(stack.revision.states,directed,stack.confirmed_node_id,
+                    visible,floor.pitch/2,attempted_edge_views)
+                if edge_view is not None:
+                    edge_view_seen=int(floor.mask.sum())
+                    edge_view_selections.append({"map_revision":map_revision,"graph_revision":stack.revision.number,
+                        "edge_id":edge_view["edge_id"],"source_id":edge_view["source_id"],"target_id":edge_view["target_id"],
+                        "source_pose":edge_view["pose_key"][0],"target_pose":edge_view["pose_key"][1],"observed_cells":edge_view_seen})
+                    continue
+            if (roadmap_recovery and status in ("NO_REACHABLE_TARGET","UNRESOLVED")
+                    and rotation_enabled and confirmed_pose.mode is Mode.WALK and not flight_authorized
+                    and not stack.has_local_exclusions()):
+                observed_count=int(floor.mask.sum())
+                attempts=roadmap_attempts.get(observed_count,0)
+                # This is a local recovery portfolio for the same observation
+                # publication, not a mission decision cap. Every subsequent
+                # new observation admits another independent recovery attempt.
+                if attempts<2:
+                    roadmap_attempts[observed_count]=attempts+1
+                    graph_seed=rng_for("roadmap_recovery",observed_count,env.name,
+                                       f"attempt_{attempts}").randrange(1,2**31)
+                    _add_counts(prior_bridge_counts,stack._bridge.metrics())
+                    old_graph_id=graph_id
+                    graph_id=f"{graph_id}-roadmap-{len(roadmap_recoveries)+1}"
+                    stack=make_stack()
+                    stack_ref["stack"]=stack
+                    map_revision+=1;stamp+=1
+                    new_priced,new_hits=stack.observe(world,map_revision,stamp,confirmed_pose=current)
+                    total_priced+=new_priced;total_hits+=new_hits
+                    _add_counts(graphgen_counts,stack.generator._engine._last.work)
+                    record_publication(map_revision)
+                    anchor=next((i for i,p in stack.revision.states.items() if p==current),None)
+                    if anchor is None or not stack.feedback(stack.id,stack.revision.number,1,stamp,anchor):
+                        reason="observed-map roadmap recovery could not anchor confirmed pose"
+                        break
+                    adapter.feedback_sequence=state_seq=1
+                    mapping_target_revision=0
+                    caps=_stack_capabilities(stack.revision,rotation_enabled=rotation_enabled,
+                        flight_authorized=flight_authorized,can_stop=can_stop,can_hover=can_hover,
+                        provider_revision=caps.provider_revision+1,robot_geometry=robot_geometry)
+                    provider.replace_capabilities(caps)
+                    recovery={"local_kind":"UPSTREAM_ROADMAP_RECOVERY","seed":graph_seed,
+                        "map_revision":map_revision,"observed_cells":observed_count,"prior_graph_id":old_graph_id,
+                        "graph_id":graph_id,"confirmed_pose":current,
+                        "graph_generation_operations":_delta(graphgen_before,graphgen_counts),
+                        "stack_v5_operations":{"priced_edges":new_priced,"cache_hits":new_hits},
+                        "global_planner_operations":stack._bridge.metrics()}
+                    roadmap_recoveries.append(recovery)
+                    steps.append(recovery)
+                    edge_view=None
+                    continue
             outcome=status
             global_terminal_status=status
             reason=("independent truth-coverage certificate accepted"
@@ -1099,6 +1194,9 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
             for free,excluded in zip(required_free_masks,latest_exclusions)),
         "mission_completion_unfiltered_free_cells":sum(int(free.sum()) for free in required_free_masks),
         "diagnostic_decision_limit":max_decisions,
+        "edge_observation_view_selections":edge_view_selections,
+        "roadmap_recoveries":roadmap_recoveries,
+        "mapping_refinement_factor":mapping_refinement_factor,
         "remaining_observation_witness":remaining_observation,
         "mission_completion_coverage_verified":completion_coverage_verified,
         "mission_completion_safety_verified":completion_safety_verified,

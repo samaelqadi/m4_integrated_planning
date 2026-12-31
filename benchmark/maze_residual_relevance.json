@@ -1,0 +1,37 @@
+{
+  "missing_free_cells": 301,
+  "certified_excluded_missing_free_cells": 0,
+  "truth_excluded_missing_free_cells": 0,
+  "checks": [
+    {
+      "pose": [
+        5.28125,
+        1.28125,
+        0.0
+      ],
+      "visible_free_cells": [
+        [
+          5.8125,
+          2.9375
+        ]
+      ],
+      "certified_excluded": 0,
+      "truth_excluded": 0
+    },
+    {
+      "pose": [
+        4.53125,
+        1.15625,
+        0.0
+      ],
+      "visible_free_cells": [
+        [
+          5.9375,
+          2.1875
+        ]
+      ],
+      "certified_excluded": 0,
+      "truth_excluded": 0
+    }
+  ]
+}

@@ -33,7 +33,7 @@ def test_full_fov_unknown_region_does_not_generate_stationary_reobserve_turns():
 def test_static_blocker_reobserve_excludes_direct_prefix_when_detour_prefix_is_safe():
     item = next(case for case in _build_cases("development") if case.level == 2)
     scenario = item.case
-    capabilities = scenario.capabilities(False)
+    capabilities = scenario.capabilities(True)
     ticket = _ticket(scenario)
     evidence = scenario.observe(scenario.start, 0, map_revision=1,
         obstacle_revision=1, localization_revision=1)
@@ -54,3 +54,26 @@ def test_static_blocker_reobserve_excludes_direct_prefix_when_detour_prefix_is_s
     assert abs(endpoint.y_m - scenario.start.y_m) > 0.4
     assert planner.counters["reobserve_static_direct_blocked"] == 1
     assert planner.counters["reobserve_alternative_prefix_candidates"] > 0
+
+
+def test_rotation_disabled_static_blocker_allows_only_straight_prefix():
+    item = next(case for case in _build_cases("development") if case.level == 2)
+    scenario = item.case
+    caps = scenario.capabilities(False)
+    ticket = _ticket(scenario)
+    observed = scenario.observe(scenario.start, 0, map_revision=1,
+        obstacle_revision=1, localization_revision=1)
+
+    class Quote:
+        def quote(self, trajectory):
+            return math.fsum(trajectory.durations_s)
+
+    planner = LocalPlanner.for_m4(SimMotionControl(caps), Quote())
+    decision = planner.plan(ticket, observed, scenario.start)
+    assert planner.counters["fixed_heading_detour_search_skipped"] == 1
+    assert planner.counters.get("primitive_state_expansions",0)==0
+    if decision["kind"]=="EXECUTE":
+        from local_planner.geometry import fixed_heading_crawl_safe
+        assert decision["source"]=="local_prefix_to_reobserve"
+        assert all(fixed_heading_crawl_safe(a,b) for a,b in zip(
+            decision["trajectory"].poses,decision["trajectory"].poses[1:]))

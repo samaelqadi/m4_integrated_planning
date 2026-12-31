@@ -1,0 +1,66 @@
+[
+  {
+    "attempt": 2,
+    "seed": 1259697154,
+    "nodes": 9670,
+    "reachable": 9670,
+    "reachable_targets": 0,
+    "edge_view": null
+  },
+  {
+    "attempt": 3,
+    "seed": 401192326,
+    "nodes": 9780,
+    "reachable": 9768,
+    "reachable_targets": 0,
+    "edge_view": null
+  },
+  {
+    "attempt": 4,
+    "seed": 638228515,
+    "nodes": 9781,
+    "reachable": 9769,
+    "reachable_targets": 0,
+    "edge_view": null
+  },
+  {
+    "attempt": 5,
+    "seed": 1151286787,
+    "nodes": 9860,
+    "reachable": 9859,
+    "reachable_targets": 0,
+    "edge_view": null
+  },
+  {
+    "attempt": 6,
+    "seed": 1101702915,
+    "nodes": 9698,
+    "reachable": 9686,
+    "reachable_targets": 32,
+    "edge_view": null
+  },
+  {
+    "attempt": 7,
+    "seed": 1514825156,
+    "nodes": 9863,
+    "reachable": 9859,
+    "reachable_targets": 0,
+    "edge_view": null
+  },
+  {
+    "attempt": 8,
+    "seed": 375207701,
+    "nodes": 9712,
+    "reachable": 9708,
+    "reachable_targets": 35,
+    "edge_view": null
+  },
+  {
+    "attempt": 9,
+    "seed": 179939667,
+    "nodes": 9869,
+    "reachable": 9868,
+    "reachable_targets": 26,
+    "edge_view": null
+  }
+]

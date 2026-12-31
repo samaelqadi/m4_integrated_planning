@@ -1,0 +1,42 @@
+{
+  "missing_ground": 6,
+  "missing_air": 44,
+  "certified_excluded_missing_air": 0,
+  "oracle_excluded_missing_air": 0,
+  "air_components": [
+    {
+      "count": 21,
+      "bounds": [
+        [
+          1.6875,
+          1.8125,
+          1.3125
+        ],
+        [
+          2.4375,
+          2.0625,
+          1.3125
+        ]
+      ],
+      "certified_excluded": 0,
+      "oracle_excluded": 0
+    },
+    {
+      "count": 23,
+      "bounds": [
+        [
+          2.9375,
+          0.8125,
+          1.5625
+        ],
+        [
+          3.0625,
+          2.0625,
+          1.6875
+        ]
+      ],
+      "certified_excluded": 0,
+      "oracle_excluded": 0
+    }
+  ]
+}

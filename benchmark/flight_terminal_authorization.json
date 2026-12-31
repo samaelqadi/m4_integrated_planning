@@ -1,0 +1,9 @@
+{
+  "map_revision": 1,
+  "graph_revision": 1,
+  "near_bank_landing_nodes": 354,
+  "reachable_ground_targets": 178,
+  "stop": "reachable ground targets remain",
+  "permitted_air_edges": 0,
+  "events": []
+}

@@ -10,7 +10,7 @@ from .contracts import (Authorization, Capabilities, ExecutionResult, GlobalEdge
                         Mode, Movement, ObservationEvidence, Outcome, Pose, SafetyBinding,
                         Trajectory)
 from .geometry import (dilated_unknown_region, distance, envelope_evidence_safe, pose_digest, segment_evidence_safe,
-                       segment_box_distance_sq, segment_covered, trajectory_digest)
+                       segment_box_distance_sq, segment_covered, trajectory_digest, fixed_heading_crawl_safe)
 
 
 @dataclass(frozen=True, slots=True)
@@ -102,6 +102,9 @@ class SimMotionControl:
                 return False, "movement not supplied by provider capabilities"
             if a.mode not in capabilities.modes or b.mode not in capabilities.modes:
                 return False, "mode not supplied by provider capabilities"
+            if (movement is Movement.FORWARD and a.mode is Mode.WALK and not capabilities.can_rotate
+                    and not fixed_heading_crawl_safe(a,b)):
+                return False, "rotation-disabled crawl requires a fixed forward heading"
             if movement in (Movement.TAKEOFF,Movement.LAND):
                 ticket=trajectory.parent_ticket
                 if (movement != ticket.movement or i != 0 or

@@ -1,0 +1,161 @@
+{
+  "original_outcome": "NO_REACHABLE_TARGET",
+  "original_moves": 315,
+  "coverage_seen": 1763,
+  "coverage_required": 2075,
+  "reconstructed_observed_map": true,
+  "reconstructed_graph_nodes": 9720,
+  "viewpoint_nodes": 1,
+  "witness": {
+    "status": "NO_WITNESS_ON_CURRENT_GRAPH",
+    "states_checked": 9719,
+    "body_oracle_operations": {
+      "segments_checked": 9718,
+      "static_volume_checks": 38872,
+      "dynamic_volume_checks": 0,
+      "collisions": 0,
+      "mission_completion_checks": 0,
+      "mission_goals_checked": 0,
+      "mission_goals_missing": 0,
+      "envelope_oracle_intervals": 40140
+    }
+  },
+  "edge_observation": {
+    "reachable_nodes": 9719,
+    "edge_sample_positions": 49079,
+    "observed_only_viewpoints": 237,
+    "true_free_observation_witnesses": 219,
+    "examples": [
+      {
+        "edge": 18795,
+        "source_node": 7514,
+        "target_node": 8830,
+        "pose": [
+          4.652874533126713,
+          1.1521144691357585,
+          0.0,
+          -0.10323469146508635,
+          "WALK"
+        ],
+        "cells": 1
+      },
+      {
+        "edge": 18795,
+        "source_node": 7514,
+        "target_node": 8830,
+        "pose": [
+          4.700319194585046,
+          1.1471990598993618,
+          0.0,
+          -0.10323469146508635,
+          "WALK"
+        ],
+        "cells": 1
+      },
+      {
+        "edge": 18795,
+        "source_node": 7514,
+        "target_node": 8830,
+        "pose": [
+          4.747763856043379,
+          1.1422836506629648,
+          0.0,
+          -0.10323469146508635,
+          "WALK"
+        ],
+        "cells": 1
+      },
+      {
+        "edge": 18795,
+        "source_node": 7514,
+        "target_node": 8830,
+        "pose": [
+          4.795208517501713,
+          1.137368241426568,
+          0.0,
+          -0.10323469146508635,
+          "WALK"
+        ],
+        "cells": 1
+      },
+      {
+        "edge": 18918,
+        "source_node": 7564,
+        "target_node": 8828,
+        "pose": [
+          4.654618175571681,
+          1.1591377420637075,
+          0.0,
+          -0.14097322835706375,
+          "WALK"
+        ],
+        "cells": 1
+      },
+      {
+        "edge": 18918,
+        "source_node": 7564,
+        "target_node": 8828,
+        "pose": [
+          4.701626926418772,
+          1.1524665145953232,
+          0.0,
+          -0.14097322835706375,
+          "WALK"
+        ],
+        "cells": 1
+      },
+      {
+        "edge": 18918,
+        "source_node": 7564,
+        "target_node": 8828,
+        "pose": [
+          4.748635677265863,
+          1.1457952871269392,
+          0.0,
+          -0.14097322835706375,
+          "WALK"
+        ],
+        "cells": 1
+      },
+      {
+        "edge": 18918,
+        "source_node": 7564,
+        "target_node": 8828,
+        "pose": [
+          4.795644428112955,
+          1.139124059658555,
+          0.0,
+          -0.14097322835706375,
+          "WALK"
+        ],
+        "cells": 1
+      },
+      {
+        "edge": 19048,
+        "source_node": 7617,
+        "target_node": 8835,
+        "pose": [
+          4.800599956303796,
+          1.1089510317786484,
+          0.0,
+          0.5096189035963326,
+          "WALK"
+        ],
+        "cells": 1
+      },
+      {
+        "edge": 19351,
+        "source_node": 7738,
+        "target_node": 8831,
+        "pose": [
+          4.6524422296773436,
+          1.1450036257610539,
+          0.0,
+          -0.06588803843306602,
+          "WALK"
+        ],
+        "cells": 1
+      }
+    ]
+  }
+}

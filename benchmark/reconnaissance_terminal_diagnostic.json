@@ -1,0 +1,47 @@
+{
+  "map_revision": 1,
+  "graph_revision": 1,
+  "near_bank_landing_nodes": 154,
+  "reachable_ground_targets": 0,
+  "far_unknown_points": 4447,
+  "roundtrip_air_nodes": 45,
+  "eligible_viewpoints": 25,
+  "rejected_edges": 0,
+  "stop": "authorized",
+  "air_edges": 6,
+  "events": [
+    {
+      "map_revision": 1,
+      "graph_revision": 1,
+      "policy": "crawl-infeasible observation sortie with certified return landing",
+      "unsupported_columns": [
+        18,
+        19
+      ],
+      "route_v5": 22.765631986184548,
+      "air_edges": [
+        2303,
+        2445,
+        2989,
+        3023,
+        2978,
+        2404
+      ],
+      "scout": [
+        2.4241451975582957,
+        0.7620285837238651,
+        0.7943403126010894,
+        0.0,
+        "FLY"
+      ],
+      "return_landing": [
+        1.4890658466838118,
+        0.8412324289192836,
+        0.0,
+        -2.940817999548129,
+        "WALK"
+      ],
+      "rejected_edges": 0
+    }
+  ]
+}

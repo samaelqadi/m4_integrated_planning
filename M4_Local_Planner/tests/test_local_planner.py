@@ -1022,3 +1022,20 @@ def test_quote_adapter_matches_integrated_v5_costfunction(movement,source,target
                        if item["operation"]=="PUBLISH")
     assert math.isclose(adapter_quote,source_weight,rel_tol=1e-12,abs_tol=1e-12)
 
+
+
+def test_fixed_heading_crawl_is_enforced_by_both_validators():
+    t=ticket()
+    caps=capabilities(rotation=False)
+    ev=evidence(t)
+    sideways=Pose(.5,.3,0.,0.,Mode.WALK)
+    turning=Pose(.5,.0,0.,.3,Mode.WALK)
+    for end in (sideways,turning):
+        path=Trajectory((t.source,end),(2.,),(Movement.FORWARD,),t)
+        assert not trajectory_evidence_safe(path,ev,caps,{})
+        assert not SimMotionControl(caps)._provider_swept_safe(path,ev,caps)[0]
+    with pytest.raises(ValueError,match="fixed forward heading"):
+        trajectory_from_path((t.source.xyz(),sideways.xyz(),t.target.xyz()),t,caps,{})
+    direct=trajectory_from_path((t.source.xyz(),t.target.xyz()),t,caps,{})
+    assert trajectory_evidence_safe(direct,ev,caps,{})
+    assert SimMotionControl(caps)._provider_swept_safe(direct,ev,caps)[0]
