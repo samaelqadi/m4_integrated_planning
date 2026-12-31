@@ -257,3 +257,8 @@ Steps 9–11: retained the exact sweep-allocation optimization after 64 paired d
 ## Final Local Planner optimization pass
 
 Steps 9–11: reduced median laptop decision cycles by 14.3% and observed maximum by 13.2%. All 48 matched local missions and eight matched incremental Profile I integrated missions preserved functional results. Five additional packages were compared and the original A* plus Global Planner fallback retained. Upstream graph, V5 and native routing source and locked sets untouched. Two original integrated blockers remain open. See [final optimization evidence](FINAL_LOCAL_OPTIMIZATION.md).
+
+
+## Rescue mission termination follow-up
+
+Full mission qualification has no default decision-count limit. The uncapped room loop and rotation-enabled mixed clutter completed. Maze stopped with no reachable target; the independent graph witness found no remaining safely reachable observation on the reconstructed graph. Human-size exclusion uses an explicit conservative simulation proxy and independently certified solid geometry, with separate raw and rescue-relevant coverage. Graph Generation, V5, native Global Planner, Local Planner safety and locked sets are preserved. See [mission stop and rescue-relevance policy](RESCUE_MISSION_TERMINATION.md).

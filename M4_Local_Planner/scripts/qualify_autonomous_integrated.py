@@ -53,8 +53,9 @@ def _position(pose):
     return (*pose[:2], MOUNT_M if pose[4]==smoke.NodeMode.WALK else pose[2])
 
 
-def _unknown_points(occupancy, pitch, z_floor=False):
-    cells = (np.argwhere(occupancy<0)[:,::-1]+.5)*pitch
+def _unknown_points(occupancy, pitch, z_floor=False, *, excluded=None):
+    from scripts.rescue_relevance import relevant_unknown
+    cells = (np.argwhere(relevant_unknown(occupancy, excluded))[:,::-1]+.5)*pitch
     return np.column_stack((cells,np.zeros(len(cells)))) if z_floor else cells
 
 
@@ -70,6 +71,7 @@ class AutonomousObservation:
         self.air_edges = {}
         self.landing = None
         self.events = []
+        self.rescue_exclusions = None
         self.map_adapter = smoke.MapEvidenceAdapter(obstacle_detection_probability=1.,
                                                     false_positive_probability=0.)
 
@@ -111,10 +113,11 @@ class AutonomousObservation:
     def targets(self, observed, revision, current):
         grid = observed.geometry
         pad = self.origin_padding_cells
-        ground = _unknown_points(observed.occupancy[:,pad:],grid.resolution_m,True)
+        excluded_ground,excluded_air=(self.rescue_exclusions if self.rescue_exclusions is not None else (None,None))
+        ground = _unknown_points(observed.occupancy[:,pad:],grid.resolution_m,True,excluded=excluded_ground)
         ground += (grid.origin_x_m+pad*grid.resolution_m,grid.origin_y_m,0.)
         air = _unknown_points(observed.airspace.occupancy,
-                              observed.airspace.geometry.resolution_m)
+                              observed.airspace.geometry.resolution_m,excluded=excluded_air)
         points = np.concatenate((ground,air))
         if len(points):
             tree = cKDTree(points)
@@ -300,7 +303,7 @@ def _crossing_witness(env,gap_span,rotation):
         smoke._audit_body_truth(env,caps,(),view,0,{}))
 
 
-def run(name,random_index=None,cohort="development",origin_padding_cells=0,*,profile_file=None,profile=None):
+def run(name,random_index=None,cohort="development",origin_padding_cells=0,*,profile_file=None,profile=None,max_decisions=None):
     gap,rotation,permission,length,ceiling = CASES[name]
     width,gap_span=1.5,(1.5,1.75)
     if random_index is not None:
@@ -349,7 +352,7 @@ def run(name,random_index=None,cohort="development",origin_padding_cells=0,*,pro
         dynamic_observation_ticks=tuple(range(1,20)) if moving else (),
         transition_interruption=Outcome.PARTIAL if name=="gap_partial_takeoff_off" else None,
         localization_limit_m=LOC,graph_profile="A" if profile_file is None else profile,
-        graph_profile_file=profile_file,launch_xy=START,max_decisions=160,
+        graph_profile_file=profile_file,launch_xy=START,max_decisions=max_decisions,
         planner_params=smoke.LocalPlanner.M4_PARAMETERS)
     result.update({"case":name,"permission_events":observer.events,
                    "fixture":{"length_m":length,"width_m":width,"ceiling_m":ceiling,"gap_span":gap_span,
@@ -373,6 +376,8 @@ if __name__ == "__main__":
     parser.add_argument("--profile-file",type=Path)
     parser.add_argument("--profile",choices=("I","A","F"))
     parser.add_argument("--output",type=Path,required=True)
+    parser.add_argument("--max-decisions",type=int,default=None,
+                        help="optional diagnostic limit for development experiments")
     args = parser.parse_args()
     if args.output.exists():
         parser.error("choose a new output to preserve evidence")
@@ -381,7 +386,7 @@ if __name__ == "__main__":
     if args.profile is not None and args.profile_file is None:
         parser.error("--profile requires --profile-file")
     result = run(args.case,args.random_index,args.cohort,args.origin_padding_cells,
-                 profile_file=args.profile_file,profile=args.profile)
+                 profile_file=args.profile_file,profile=args.profile,max_decisions=args.max_decisions)
     with args.output.open("x",encoding="utf-8") as stream:
         json.dump(result,stream,indent=2)
     print(result["outcome"],result["moves"],result.get("mission_completion_missing_free_cells"),

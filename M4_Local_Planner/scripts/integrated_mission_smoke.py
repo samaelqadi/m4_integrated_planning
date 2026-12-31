@@ -8,6 +8,7 @@ the independent oracle keeps a separate hidden-truth world.
 from __future__ import annotations
 
 from collections import deque
+from itertools import count
 from dataclasses import replace
 import importlib
 import json
@@ -349,9 +350,10 @@ def _panoramic_scan(sensor, pose):
     sensor.scan((*pose[:3], pose[3] + math.pi, pose[4]))
 
 
-def _observed_mapping_viewpoints(states, observed_ground, pitch, visited, sensor_offset_m=0.):
+def _observed_mapping_viewpoints(states, observed_ground, pitch, visited, sensor_offset_m=0., *, excluded=None):
     """Mapping fixture nominates views of opaque unknown cell boundaries."""
-    unknown = np.flatnonzero(observed_ground.ravel()<0)
+    from scripts.rescue_relevance import relevant_unknown
+    unknown = np.flatnonzero(relevant_unknown(observed_ground, excluded).ravel())
     if not unknown.size:
         return set()
     cols = observed_ground.shape[1]
@@ -387,7 +389,7 @@ def _observed_mapping_viewpoints(states, observed_ground, pitch, visited, sensor
 
 
 def run_full_mission(family="open_room",method="deterministic_trajectory_sampling",
-                     *,rotation_enabled=True,rotation_cost_per_rad=.5,max_decisions=96,
+                     *,rotation_enabled=True,rotation_cost_per_rad=.5,max_decisions=None,
                      force_first_fallback=False,environment_name=None,
                      flight_authorized=False,can_stop=False,can_hover=False,
                      faults: FaultPlan | None=None,
@@ -399,7 +401,14 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
                      localization_limit_m=.12, mapping_viewpoints=False,
                      graph_profile="I", graph_profile_file=None, sensor_offset_m=0.,
                      ground_resolution_m=GROUND_RESOLUTION, resume_record=None,
-                     measure_python_peak=True, environment=None, mixed_observer=None):
+                     measure_python_peak=True, environment=None, mixed_observer=None,
+                     rescue_exclusion_provider=None, rescue_oracle_exclusions=None):
+    if max_decisions is not None and (type(max_decisions) is not int or max_decisions < 0):
+        raise ValueError("diagnostic decision limit must be a nonnegative integer or None")
+    if (rescue_exclusion_provider is None) != (rescue_oracle_exclusions is None):
+        raise ValueError("rescue exclusions require a Mapping provider and independent oracle reference")
+    if rescue_exclusion_provider is not None and not (mapping_viewpoints or mixed_observer is not None):
+        raise ValueError("rescue exclusions require the external Mapping viewpoint interface")
     if can_hover and not flight_authorized:
         raise ValueError("hover capability requires an explicitly flight-authorized fixture")
     if not math.isfinite(localization_limit_m) or localization_limit_m < .005:
@@ -480,8 +489,30 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
             prefix_moves+=1
         if int(floor.mask.sum())!=resume_record["observation_publications"][-1]["observed_ground_cells"]:
             raise ValueError("reconstructed observed map disagrees with the prefix")
+    exclusion_grids=[floor.grid]
+    if (flight_authorized or mixed_observer is not None) and sky is not None:
+        exclusion_grids.append(sky.grid)
+    latest_exclusions=tuple(np.zeros(g.shape,dtype=bool) for g in exclusion_grids)
+    oracle_exclusions=()
+    if rescue_oracle_exclusions is not None:
+        oracle_exclusions=tuple(np.asarray(mask) for mask in rescue_oracle_exclusions)
+        if len(oracle_exclusions)!=len(exclusion_grids) or any(
+                mask.dtype!=np.bool_ or mask.shape!=grid.shape
+                for mask,grid in zip(oracle_exclusions,exclusion_grids)):
+            raise ValueError("independent rescue exclusion reference must match the map layers")
+
     def observed_snapshot():
+        nonlocal latest_exclusions
         observed=_observed_world_snapshot(truth,floor,sky)
+        if rescue_exclusion_provider is not None:
+            provided=tuple(np.asarray(mask) for mask in rescue_exclusion_provider(observed))
+            if len(provided)!=len(exclusion_grids) or any(
+                    mask.dtype!=np.bool_ or mask.shape!=grid.shape or np.any(mask & ~reference)
+                    for mask,grid,reference in zip(provided,exclusion_grids,oracle_exclusions)):
+                raise ValueError("Mapping rescue exclusion failed independent certification")
+            latest_exclusions=tuple(mask.copy() for mask in provided)
+            if mixed_observer is not None:
+                mixed_observer.rescue_exclusions=latest_exclusions
         return mixed_observer.publish(observed) if mixed_observer is not None else observed
     world=observed_snapshot()
     def authorize_air(revision,weights):
@@ -506,8 +537,9 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
         observations=[floor.mask]
         if (flight_authorized or mixed_observer is not None) and sky is not None:
             observations.append(sky.mask)
-        return (mixed_observer is None or current[4]==NodeMode.WALK) and all(bool(mask[free].all())
-                   for mask,free in zip(observations,required_free_masks))
+        return (mixed_observer is None or current[4]==NodeMode.WALK) and all(
+            bool(mask[free & ~excluded].all()) for mask,free,excluded in
+            zip(observations,required_free_masks,latest_exclusions))
     external_targets=mapping_viewpoints or mixed_observer is not None
     def make_stack():
         return Stack(graph_id,truth.frame_id or "test",env.config,
@@ -599,13 +631,14 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
     bridge_metrics=[]
     prior_bridge_counts={}
     alignment_retries=0
-    outcome="UNRESOLVED"; reason="count budget exhausted"; global_terminal_status="UNRESOLVED"
+    outcome="UNRESOLVED"; reason="count budget exhausted" if max_decisions is not None else "no terminal status"; global_terminal_status="UNRESOLVED"
     total_priced,total_hits=priced,hits
     mission_peak_traced_bytes=0
     waiting_handoff=None
     ticket_observation_waits=0
     mapping_target_revision=0
-    for decision_index in range(max_decisions):
+    decision_indices = count() if max_decisions is None else range(max_decisions)
+    for decision_index in decision_indices:
         if measure_python_peak:
             _, interval_peak = tracemalloc.get_traced_memory()
             mission_peak_traced_bytes = max(mission_peak_traced_bytes, interval_peak)
@@ -637,7 +670,8 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
                 targets=(mixed_observer.targets(world,stack.revision,current)
                          if mixed_observer is not None else
                          _observed_mapping_viewpoints(stack.revision.states,world.occupancy,
-                             floor.pitch,visited_views,sensor_offset_m))
+                             floor.pitch,visited_views,sensor_offset_m,
+                             excluded=latest_exclusions[0] if rescue_exclusion_provider is not None else None))
                 if not stack.update_targets(stack.id,stack.revision.number,
                         stack.revision.map_revision,adapter.feedback_sequence,mapping_target_revision,targets):
                     reason="Stack rejected the current mapping viewpoint publication"
@@ -749,7 +783,7 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
             debug={}
             wait_ticks=handoff.local_decision.get("simulated_hold_ticks",0)
             if (wait_ticks and robot_geometry is not None and dynamic_observer is not None and
-                    ticket_observation_waits<4 and decision_index+1<max_decisions):
+                    ticket_observation_waits<4 and (max_decisions is None or decision_index+1<max_decisions)):
                 hold=SimpleNamespace(poses=(confirmed_pose,confirmed_pose),
                     movements=(Movement.FORWARD if confirmed_pose.mode is Mode.WALK else Movement.FLY,),
                     durations_s=(wait_ticks,))
@@ -1016,9 +1050,10 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
         mission_peak_traced_bytes = max(mission_peak_traced_bytes, interval_peak)
         tracemalloc.stop()
     live_sizes=stack._bridge.live_sizes()
-    completion_required=sum(int(mask.sum()) for mask in required_free_masks)
+    rescue_required=[free & ~excluded for free,excluded in zip(required_free_masks,latest_exclusions)]
+    completion_required=sum(int(mask.sum()) for mask in rescue_required)
     completion_seen=sum(int((sensor.mask & free).sum())
-                        for sensor,free in zip(sensors,required_free_masks))
+                        for sensor,free in zip(sensors,rescue_required))
     completion_missing=max(0,completion_required-completion_seen)
     completion_coverage_verified=(completion_missing==0)
     completion_safety_verified=not any((unsafe_approvals,execution_collisions,execution_unverified,
@@ -1060,6 +1095,10 @@ def run_full_mission(family="open_room",method="deterministic_trajectory_samplin
         "mission_completion_required_free_cells":completion_required,
         "mission_completion_seen_free_cells":completion_seen,
         "mission_completion_missing_free_cells":completion_missing,
+        "mission_completion_excluded_free_cells":sum(int((free & excluded).sum())
+            for free,excluded in zip(required_free_masks,latest_exclusions)),
+        "mission_completion_unfiltered_free_cells":sum(int(free.sum()) for free in required_free_masks),
+        "diagnostic_decision_limit":max_decisions,
         "remaining_observation_witness":remaining_observation,
         "mission_completion_coverage_verified":completion_coverage_verified,
         "mission_completion_safety_verified":completion_safety_verified,
@@ -1112,7 +1151,8 @@ if __name__=="__main__":
     parser.add_argument("--rotation-cost",type=float,default=.5)
     parser.add_argument("--force-first-fallback",action="store_true")
     parser.add_argument("--authorize-flight",action="store_true")
-    parser.add_argument("--max-decisions",type=int,default=96)
+    parser.add_argument("--max-decisions",type=int,default=None,
+                        help="optional diagnostic limit; full missions run until a terminal outcome")
     args=parser.parse_args()
     print(json.dumps(run_full_mission(args.family,args.method,
         rotation_enabled=not args.rotation_disabled,

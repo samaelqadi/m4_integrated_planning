@@ -1,0 +1,23 @@
+{
+  "original_outcome": "NO_REACHABLE_TARGET",
+  "original_moves": 315,
+  "coverage_seen": 1763,
+  "coverage_required": 2075,
+  "reconstructed_observed_map": true,
+  "reconstructed_graph_nodes": 9720,
+  "viewpoint_nodes": 1,
+  "witness": {
+    "status": "NO_WITNESS_ON_CURRENT_GRAPH",
+    "states_checked": 9719,
+    "body_oracle_operations": {
+      "segments_checked": 9718,
+      "static_volume_checks": 38872,
+      "dynamic_volume_checks": 0,
+      "collisions": 0,
+      "mission_completion_checks": 0,
+      "mission_goals_checked": 0,
+      "mission_goals_missing": 0,
+      "envelope_oracle_intervals": 40140
+    }
+  }
+}
